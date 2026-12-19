@@ -83,6 +83,11 @@
       "src": "img/torre-aquila/beato-T37.jpg",
       "didascalia": "Castello del Buonconsiglio, Torre Aquila, Sala dei Mesi.",
       "crediti": "Trento, Castello del Buonconsiglio, Musei e Collezioni Provinciali. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 339, Taf. 37"
+     },
+     {
+      "src": "img/torre-aquila/tesi-fig1079.jpg",
+      "didascalia": "Venceslao (?), Gennaio, dipinto murale. Trento, torre Aquila, secondo piano.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1079"
      }
     ],
     "visitabile": "Sì",
@@ -486,6 +491,16 @@
       "src": "img/castel-pietra/beato-T48.jpg",
       "didascalia": "Castel Pietra, Camera d'Amore o del Giudizio.",
       "crediti": "Soprintendenza per i beni culturali, Provincia Autonoma di Trento. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 350, Taf. 48"
+     },
+     {
+      "src": "img/castel-pietra/tesi-fig1082.jpg",
+      "didascalia": "Camera di Amore o del Giudizio. Calliano, castel Pietra, primo piano.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1082"
+     },
+     {
+      "src": "img/castel-pietra/tesi-fig1083.jpg",
+      "didascalia": "Camera di Amore o del Giudizio. Calliano, castel Pietra, primo piano.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1083"
      }
     ],
     "perduto": false
@@ -694,6 +709,11 @@
       "src": "img/torre-burri/beato-T33b.jpg",
       "didascalia": "Torre Burri (Casa Pandolfi), Parete esterna della torre.",
       "crediti": "Soprintendenza per i beni culturali, Provincia Autonoma di Trento. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 335, Taf. 33b"
+     },
+     {
+      "src": "img/torre-burri/tesi-fig1085.jpg",
+      "didascalia": "Stemmi e scene allegoriche, dipinto murale. Ala, torre Burri.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1085"
      }
     ],
     "perduto": false
@@ -2431,6 +2451,11 @@
       "src": "img/castel-roncolo/beato-T32b.jpg",
       "didascalia": "Castel Roncolo (Runkelstein), Palazzo ovest, sala del torneo.",
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 334, Taf. 32b"
+     },
+     {
+      "src": "img/castel-roncolo/tesi-fig1084.jpg",
+      "didascalia": "Sala del Torneo. Bolzano, castel Roncolo.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1084"
      }
     ],
     "perduto": false
@@ -3675,7 +3700,13 @@
     "motivo": "frammenti",
     "visitabile": "No",
     "visita": "Decorazione perduta, nota solo dai documenti.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/milano-castello-visconteo/buganza-fig3.jpg",
+      "didascalia": "Milano, Castello Sforzesco, veduta aerea della Rocchetta.",
+      "crediti": "Immagine tratta da S. Buganza, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, p. 257, fig. 3"
+     }
+    ],
     "perduto": true
    },
    {
@@ -3798,7 +3829,13 @@
     "motivo": "stoffe",
     "visitabile": "Da verificare",
     "visita": "Castello di proprietà comunale: verificare l'accesso.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/castello-abbiategrasso/buganza-fig4.jpg",
+      "didascalia": "Abbiategrasso, castello.",
+      "crediti": "Immagine tratta da S. Buganza, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, p. 258, fig. 4"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -3876,7 +3913,13 @@
     "motivo": "frammenti",
     "visitabile": "No",
     "visita": "Ala distrutta nel 1527; il castello ospita i Musei Civici.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/castello-pavia/buganza-fig6.jpg",
+      "didascalia": "Pavia, castello, veduta aerea.",
+      "crediti": "Immagine tratta da S. Buganza, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, p. 259, fig. 6"
+     }
+    ],
     "perduto": true
    },
    {
@@ -4220,6 +4263,11 @@
       "src": "img/padova-castello-carrarese/valenzano-fig71.jpg",
       "didascalia": "Castello carrarese, Ala nord, primo piano: Sala di Luigi d'Ungheria con gli stemmi.",
       "crediti": "Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 235, fig. 71"
+     },
+     {
+      "src": "img/padova-castello-carrarese/tesi-fig1017.jpg",
+      "didascalia": "Sala di re Luigi d'Ungheria, dipinto murale. Padova, castello, primo piano.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1017"
      }
     ],
     "perduto": false
@@ -5743,6 +5791,11 @@
       "src": "img/ferrara-belfiore/tesi-fig545.jpg",
       "didascalia": "",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Pinacoteca Nazionale di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 545"
+     },
+     {
+      "src": "img/ferrara-belfiore/tesi-fig546.jpg",
+      "didascalia": "Cosmè Tura, Calliope, olio su tavola. Londra,.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 546"
      }
     ],
     "perduto": true
@@ -5944,7 +5997,78 @@
     "motivo": "mesi",
     "visitabile": "Sì",
     "visita": "Museo Schifanoia.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig590.jpg",
+      "didascalia": "Salone dei Mesi. Ferrara, palazzo Schifanoia, addizione borsiana, salone del primo piano.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 590"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig603.jpg",
+      "didascalia": "Francesco del Cossa e bottega, Marzo, dipinto murale a fresco. Salone dei Mesi, primo riquadro della parete est.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 603"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig604.jpg",
+      "didascalia": "Francesco del Cossa e bottega, Trionfo di Minerva, particolare del mese di Marzo.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 604"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig607.jpg",
+      "didascalia": "Francesco del Cossa e bottega, Aprile, dipinto murale a fresco. Salone dei Mesi, secondo riquadro della parete est.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 607"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig610.jpg",
+      "didascalia": "Francesco del Cossa e bottega, Scene di corte, di caccia e di vita cittadina, particolare del mese di Aprile.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 610"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig615.jpg",
+      "didascalia": "Maestro dagli occhi spalancati e bottega, Cavalieri con banderuole, dipinto murale. Salone dei Mesi, primo riquadro della parete nord.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 615"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig620.jpg",
+      "didascalia": "Maestro dagli occhi spalancati e bottega, Luglio, dipinto murale. Salone dei Mesi, terzo riquadro della parete nord.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 620"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig626.jpg",
+      "didascalia": "Gherardo da Vicenza e bottega, Agosto, dipinto murale. Salone dei Mesi, quinto riquadro della parete nord.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 626"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig630.jpg",
+      "didascalia": "Gherardo da Vicenza e bottega, Settembre, dipinto murale. Salone dei Mesi, sesto riquadro della parete nord.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 630"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig635.jpg",
+      "didascalia": "Gherardo da Vicenza e bottega (?), Corteo che esce dalla città di Ferrara (particolare), dipinto murale. Salone dei Mesi, settimo riquadro della parete nord.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 635"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig591.jpg",
+      "didascalia": "Anonimo ferrarese, Pontefice in trono e genuflessio di vari dignitari, dipinto murale. Salone dei Mesi, primo riquadro della parete sud (e particolari).",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 591"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig596.jpg",
+      "didascalia": "Anonimo ferrarese, Scene di torneo e di giostra, dipinto murale. Salone dei Mesi, terzo e quarto riquadro della parete sud.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 596"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig600.jpg",
+      "didascalia": "Anonimo ferrarese, Febbraio, dipinto murale. Salone dei Mesi, quinto riquadro della parete sud.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 600"
+     },
+     {
+      "src": "img/ferrara-schifanoia/tesi-fig638.jpg",
+      "didascalia": "Anonimo ferrarese, Dicembre, dipinto murale. Salone dei Mesi, terzo riquadro della parete ovest.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 638"
+     }
+    ],
     "perduto": false
    },
    {
@@ -7535,7 +7659,13 @@
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Musei di palazzo dei Pio: verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/carpi-palazzo-pio/tesi-fig1047.jpg",
+      "didascalia": "Sala della Dama. Carpi, palazzo Pio, torre del Passerino.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1047"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -7707,7 +7837,18 @@
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Palazzo Ducale: ingresso contingentato.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/mantova-palazzo-ducale/tesi-fig1034.jpg",
+      "didascalia": "Andrea Mantegna, Medaglioni con i profili degli imperatori romani, dipinto murale. Mantova, castello, camera picta, volta.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1034"
+     },
+     {
+      "src": "img/mantova-palazzo-ducale/tesi-fig1035.jpg",
+      "didascalia": "Andrea Mantegna, Impresa gonzaghesca del lacero, dipinto murale. Mantova, castello, camera picta, parete ovest, lunetta.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1035"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -7742,7 +7883,18 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Locale pubblico.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/mantova-torre-masseria/tesi-fig1031.jpg",
+      "didascalia": "Torre della Masseria, ambiente del piano terra, Mantova.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1031"
+     },
+     {
+      "src": "img/mantova-torre-masseria/tesi-fig1032.jpg",
+      "didascalia": "Stemma Gonzaga, dipinto murale. Torre della.",
+      "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1032"
+     }
+    ],
     "perduto": false
    }
   ]
