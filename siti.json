@@ -1,0 +1,312 @@
+[
+ {
+  "id": "torre-aquila",
+  "nome": "Castello del Buonconsiglio, Torre Aquila",
+  "comune": "Trento",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 46.0703,
+  "lon": 11.1286,
+  "approx": false,
+  "kq": "\"Torre Aquila\"",
+  "ambienti": [
+   {
+    "nome": "Sala dei Mesi",
+    "collocazione": "Trento, Castello del Buonconsiglio, Torre Aquila: sala principale della torre, raggiunta dal camminamento di ronda lungo le mura orientali del castello. Il ciclo corre nella parte alta delle pareti e comincia sulla parete est con gennaio e febbraio.",
+    "autore": "Maestro Venceslao (attribuzione), pittore forse di formazione boema, documentato a Trento nel 1397 a colloquio con il principe vescovo.",
+    "committenza": "Principe vescovo Giorgio di Liechtenstein (1390–1419).",
+    "soggetto": "Ciclo dei Mesi: l'anno scandito dalla vita di corte e dai lavori dei campi.",
+    "iconografia": "Undici mesi conservati (marzo è perduto). Gennaio: nobili in battaglia a palle di neve e caccia alla lepre nella neve; febbraio: torneo; aprile: aratura e semina, villaggio presso il bosco e pellegrino; ottobre: vendemmia e torchio. Per maggio è discussa la lettura della figura come uomo selvatico o scimmia; la scena del torneo è stata confrontata con quella di Castel Roncolo; Rasmo ha identificato il castello dipinto con Stenico. Nel Cinquecento Marcello Fogolino intervenne sul ciclo come restauratore.",
+    "cronologia": "Fine XIV – inizio XV secolo (ca. 1397–1407; alcune schede indicano 1391–1407)",
+    "da": 1391,
+    "a": 1407,
+    "fonti": "Attribuzione e documento del 1397: cultura.trentino.it e Curzel 2000/2002. Disposizione dei mesi e lettura di Rasmo: finestresullarte.info. Descrizione delle scene: didascalie Dagli Orti. Maggio: Groff 2007. Torneo: Stampfer 2014, De Gramatica 2012, Paulmichl 2023. Fogolino: Camerlengo, Perini, Volpin 2017.",
+    "bib": [
+     "Giarelli, Fabio, Il ciclo dei mesi di Torre Aquila nel castello del Buonconsiglio, in Arte medievale nelle Alpi. Pittura, scultura e architettura fra Trecento e Quattrocento, a cura di L. Giarelli, Tricase 2023, pp. 237–263",
+     "Paulmichl, Stefanie, Eine Turnierdarstellung am Hofe des Fürstbischofs von Trient, in Turniere im Spätmittelalter und in der Frühen Neuzeit, hrsg. von W. Augustyn, R. Beuing, Passau 2023, pp. 401–427",
+     "Bugna, Serena, Trento prima della rivolta: gli affreschi di torre Aquila come specchio del governo di Giorgio di Liechtenstein, in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, 2023, pp. 275–297",
+     "Camerlengo, Lia; Perini, Roberto; Volpin, Stefano, Per Marcello Fogolino restauratore: i Mesi di Torre Aquila, in Ordine e bizzarria. Il Rinascimento di Marcello Fogolino, a cura di G.C.F. Villa, L. Dal Prà, M. Botteri, Trento 2017, pp. 303–317",
+     "Stampfer, Helmut, La scena del torneo di Torre Aquila a Trento e quella di Castel Roncolo, in Artus a Castel Roncolo, 2014, pp. 85–94 (ed. ted.: Die Turnierbilder im Adlerturm zu Trient und auf Runkelstein, in Artus auf Runkelstein, 2014, pp. 85–94)",
+     "De Gramatica, Francesca, Pittura \"cortese\" e cavalleresca a Trento: il torneo nei Mesi di Torre Aquila, in I cavalieri dell'imperatore. Tornei, battaglie e castelli, a cura di F. Marzatico, J. Ramharter, Trento 2012, pp. 63–81",
+     "Groff, Alberto, Uomo selvatico o scimmia? Un'ipotesi di lettura per il \"Mese di maggio\" in Torre Aquila, in L'officina dell'arte, 2007, pp. 47–53",
+     "Giacomini, Roberta, Abbigliamento tardogotico negli affreschi di Torre Aquila, in Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, a cura di L. Dal Prà, E. Chini, M. Botteri, Trento 2003, pp. 230–247",
+     "De Gramatica, Francesca, Il ciclo dei Mesi di Torre Aquila, in Il Gotico nelle Alpi 1350–1450, a cura di E. Castelnuovo, F. de Gramatica, Trento 2002, pp. 342–365",
+     "Curzel, Emanuele, Venceslao pittore a Trento: un nuovo documento per l'attribuzione dei \"Mesi\" di Torre Aquila?, in Il Gotico nelle Alpi 1350–1450, Trento 2002, pp. 338–341 (già in Studi trentini di scienze storiche, sez. 2, 79, 2000, 1/2, pp. 5–8)",
+     "Šebesta, Giuseppe, Il lavoro dell'uomo nel ciclo dei Mesi di Torre Aquila, Trento 1996",
+     "Booton, Diane E., Pictorial seasons: a cultural study of the cycle of calendar paintings in the Torre dell'Aquila, tesi di dottorato, 1994",
+     "Castelnuovo, Enrico, Il ciclo dei mesi di Torre Aquila a Trento, Trento 1987",
+     "Castelnuovo, Enrico, I mesi di Trento. Gli affreschi di torre Aquila e il gotico internazionale, Trento 1986"
+    ],
+    "extra": [],
+    "motivo": "mesi"
+   },
+   {
+    "nome": "Ultimo piano (lacerti)",
+    "collocazione": "Trento, Castello del Buonconsiglio, Torre Aquila, ultimo piano.",
+    "autore": "Riferiti alla stessa mano del ciclo dei Mesi.",
+    "committenza": "Principe vescovo Giorgio di Liechtenstein (presumibilmente, come per la sala sottostante).",
+    "soggetto": "Lacerti di decorazione pittorica.",
+    "iconografia": "Frammenti superstiti; uno reca un'iscrizione che tramanda la memoria del pittore.",
+    "cronologia": "Fine XIV – inizio XV secolo",
+    "da": 1391,
+    "a": 1407,
+    "fonti": "finestresullarte.info (scheda sul ciclo dei Mesi). Soggetto e lettura dell'iscrizione da verificare sulla bibliografia della Sala dei Mesi.",
+    "bib": [],
+    "extra": [
+     "Per la bibliografia vedi la scheda Sala dei Mesi, in particolare Curzel 2000/2002 e De Gramatica 2002."
+    ],
+    "motivo": "frammenti"
+   }
+  ],
+  "tipo": "torre"
+ },
+ {
+  "id": "castello-avio",
+  "nome": "Castello di Avio (Castel Sabbionara)",
+  "comune": "Avio, loc. Sabbionara",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.7464,
+  "lon": 10.9521,
+  "approx": false,
+  "kq": "\"Castello di Avio\"",
+  "ambienti": [
+   {
+    "nome": "Camera d'Amore",
+    "collocazione": "Avio, Castello di Sabbionara, mastio, quarto piano.",
+    "autore": "Anonimo maestro della Camera d'Amore, pittore aggiornato sulla lezione di Giotto; gli studi lo riconoscono attivo anche nella chiesa dei Domenicani di Bolzano.",
+    "committenza": "Guglielmo III di Castelbarco.",
+    "soggetto": "Allegoria dell'amor cortese.",
+    "iconografia": "Amore bendato con arco e frecce, i cui strali trafiggono il cuore di una dama e di un cavaliere; un cavaliere trafitto al cuore da una lancia; una dama con il cagnolino, simbolo di fedeltà; un bacio. Per la figura di Amore Beato ha proposto il confronto con le personificazioni del Cupido \"ferino\" nell'arte tardomedievale dell'Europa occidentale.",
+    "cronologia": "1335–1345",
+    "da": 1335,
+    "a": 1345,
+    "fonti": "Collocazione, committenza, cronologia e scene: FAI, fondoambiente.it (2026). Bolzano: museionline.info. Cupido \"ferino\": Beato 2023.",
+    "bib": [
+     "Beato, Marcello, Il Cupido \"ferino\" di Sabbionara d'Avio e le personificazioni amorose nell'arte tardomedievale in Europa occidentale, in Il castello di Avio e la Vallagarina. Dai Castelbarco alla Serenissima, a cura di D. De Cristofaro, Mori 2023, pp. 153–185",
+     "De Cristofaro, Dario, La pittura in Vallagarina tra Tre e Quattrocento, in Il castello di Avio e la Vallagarina, a cura di D. De Cristofaro, Mori 2023, pp. 111–151",
+     "Moiola, Cristiano, L'amore impossibile di Sabbionara d'Avio, in Arte trentina, 2, n. 5, ottobre 2020, pp. 28–33",
+     "De Cristofaro, Dario, Nuove osservazioni sulla Camera d'Amore nel castello di Sabbionara d'Avio, in Studi trentini. Arte, 94, 2015, n. 2, pp. 179–189",
+     "Meneghetti, Maria Luisa, Storie al muro. Temi e personaggi della letteratura profana nell'arte medievale, Torino 2015",
+     "Sommerer, Sabine, Die Camera d'Amore in Avio. Wahrnehmung und Wirkung profaner Wandmalereien des Trecento, Zürich 2012",
+     "Castellum Ava. Il castello di Avio e la sua decorazione pittorica, con testi di E. Castelnuovo, G.M. Varanini, Trento 1987",
+     "Morassi, Antonio, Una \"camera d'amore\" nel Castello di Avio, in Festschrift für Julius Schlosser zum 60. Geburtstage, Leipzig-Zürich 1927, pp. 99–103"
+    ],
+    "extra": [],
+    "motivo": "amore"
+   },
+   {
+    "nome": "Casa delle Guardie, stanza delle battaglie",
+    "collocazione": "Avio, Castello di Sabbionara, Casa delle Guardie (gestita dalla Provincia autonoma di Trento). L'anticamera conserva altra decorazione, da schedare a parte.",
+    "autore": "Anonimo, probabilmente artista locale, di vena più semplice e popolare rispetto al maestro della Camera d'Amore.",
+    "committenza": "Castelbarco (non documentata nel dettaglio).",
+    "soggetto": "Scene di battaglia.",
+    "iconografia": "Scontri di cavalieri e armati, assedi: un compendio della vita militare di metà Trecento.",
+    "cronologia": "Metà del XIV secolo; per alcuni studi due o tre decenni dopo la Camera d'Amore (datazione discussa)",
+    "da": 1345,
+    "a": 1375,
+    "fonti": "FAI, fondoambiente.it (restauro 2023: datazione alla metà del Trecento, artista locale); museionline.info (scarto di due o tre decenni); dolomiti.it (gestione PAT). Restauri: primi anni Novanta e 2022–2023.",
+    "bib": [
+     "De Cristofaro, Dario, La pittura in Vallagarina tra Tre e Quattrocento, in Il castello di Avio e la Vallagarina, a cura di D. De Cristofaro, Mori 2023, pp. 111–151",
+     "Großmann, G. Ulrich, Das Castello di Avio bei Sabbionara, in In situ, 10, 2018, Heft 1, pp. 37–50",
+     "Boccia, Lionello Giorgio, I guerrieri di Avio, Milano 1991",
+     "Castellum Ava. Il castello di Avio e la sua decorazione pittorica, con testi di E. Castelnuovo, G.M. Varanini, Trento 1987",
+     "Gerola, Giuseppe, Il castello di Avio, in Emporium, 43, 1916, pp. 68–74"
+    ],
+    "extra": [],
+    "motivo": "battaglia"
+   },
+   {
+    "nome": "Palazzo baronale, sala baronale",
+    "collocazione": "Avio, Castello di Sabbionara, Palazzo baronale.",
+    "autore": "Anonimo.",
+    "committenza": "Castelbarco.",
+    "soggetto": "Decorazione ornamentale a finti tessuti.",
+    "iconografia": "Pareti dipinte a imitazione di stoffe (le \"stoffe di pietra\").",
+    "cronologia": "XIV secolo (da precisare)",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Titoli di Flores D'Arcais 2002 e Frattaroli 2003. Cronologia e collocazione puntuale da verificare sui testi.",
+    "bib": [
+     "Frattaroli, Paola, Affreschi ornamentali: Trento, Castello di Avio, Castello di Stenico, Rocca di Riva del Garda, in Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, a cura di L. Dal Prà, E. Chini, M. Botteri, Trento 2003, pp. 182–207",
+     "Flores D'Arcais, Francesca, Le stoffe di pietra: la decorazione della sala baronale nel castello di Sabbionara d'Avio, in I paesaggi dell'arte, 2002, pp. 122–133"
+    ],
+    "extra": [],
+    "motivo": "stoffe"
+   }
+  ],
+  "tipo": "castello"
+ },
+ {
+  "id": "castello-arco",
+  "nome": "Castello di Arco",
+  "comune": "Arco",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.9252,
+  "lon": 10.8857,
+  "approx": false,
+  "kq": "Arco castello affreschi",
+  "ambienti": [
+   {
+    "nome": "Sala dei Giochi",
+    "collocazione": "Arco, Castello, Sala dei Giochi (via Castello 10).",
+    "autore": "Anonimo, in stile gotico internazionale.",
+    "committenza": "Conti d'Arco (presumibilmente).",
+    "soggetto": "Giochi e vita di corte, cavalleria.",
+    "iconografia": "Dame e gentiluomini impegnati nel gioco degli scacchi e dei dadi; san Giorgio che uccide il drago; investitura di un cavaliere; una dama che compone ghirlande di rose.",
+    "cronologia": "Fine XIV – inizio XV secolo",
+    "da": 1380,
+    "a": 1410,
+    "fonti": "Soggetti e restauro (1986, Servizio Beni Culturali PAT): trentino.com. Sala e cronologia: dolomiti.it. Committenza: ipotesi, non documentata nelle fonti consultate.",
+    "bib": [
+     "Ferretto, Gian Maria, Partita a scacchi con Dante Alighieri. L'esegesi del gioco degli scacchi e la lettura degli affreschi del Castello di Arco, Treviso 2009"
+    ],
+    "extra": [
+     "Il ciclo di giochi e di cavalleria del Castello di Arco, in Il castello di Arco, a cura di U. Raffaelli, Trento 2006, pp. 161–186 (non trovato in Kubikat; autore da verificare)"
+    ],
+    "motivo": "scacchi"
+   }
+  ],
+  "tipo": "castello"
+ },
+ {
+  "id": "castel-pietra",
+  "nome": "Castel Pietra",
+  "comune": "Calliano",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.9327,
+  "lon": 11.0937,
+  "approx": false,
+  "kq": "\"Castel Pietra\"",
+  "ambienti": [
+   {
+    "nome": "Sala del Giudizio",
+    "collocazione": "Calliano, Castel Pietra (via Castel Pietra 1), Sala del Giudizio, ambiente gotico con finestre guelfe.",
+    "autore": "Anonimo.",
+    "committenza": "Non indicata nelle fonti consultate.",
+    "soggetto": "Scene di vita cortese. Wolter-von dem Knesebeck chiama l'ambiente \"Sala di amore\".",
+    "iconografia": "Ciclo di vita cortese studiato in rapporto alla disposizione della sala (erker, sala, angolo della stufa) e alla \"topografia dei contrasti\" della pittura murale tirolese e trentina del Quattrocento.",
+    "cronologia": "1468–1478",
+    "da": 1468,
+    "a": 1478,
+    "fonti": "Cronologia e soggetto: trentino.com; finestre guelfe: museionline.info. Lettura spaziale: titoli di Wolter-von dem Knesebeck 2007 e 2013.",
+    "bib": [
+     "Wolter-von dem Knesebeck, Harald, Erker, Saal und Ofenecke: Raumordnungen am Beispiel der 'Sala di amore' von Schloss Stein (Castel Pietra) bei Calliano im Trentino, in Burgen Perspektiven. 50 Jahre Südtiroler Burgeninstitut 1963–2013, Innsbruck 2013, pp. 249–278",
+     "Azzolini, Annamaria, Castel Pietra, in I cavalieri dell'imperatore. Tornei, battaglie e castelli, a cura di F. Marzatico, J. Ramharter, Trento 2012, pp. 270–271",
+     "Wolter-von dem Knesebeck, Harald, \"Hûsêre\" and the \"topography of contrasts\" in 15th century mural paintings from Tyrol and Trentino, in Out of the stream, 2007, pp. 22–41",
+     "Toffol, Marco, Castel Pietra, in Arx, 25, 2003, 2, pp. 41–45"
+    ],
+    "extra": [],
+    "motivo": "corte"
+   }
+  ],
+  "tipo": "castello"
+ },
+ {
+  "id": "palazzo-nero",
+  "nome": "Palazzo Nero",
+  "comune": "Coredo (Predaia)",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 46.3489,
+  "lon": 11.0893,
+  "approx": false,
+  "kq": "\"Palazzo Nero\" Coredo",
+  "ambienti": [
+   {
+    "nome": "Sala del Giudizio",
+    "collocazione": "Coredo (Predaia), Palazzo Nero (via Venezia 41), grande sala al primo piano.",
+    "autore": "Anonimo.",
+    "committenza": "Ambito dell'amministrazione vescovile: l'edificio fu adibito a sede giudiziaria della Val di Non sotto il vescovo Georg Hack (1446–1465).",
+    "soggetto": "Racconto cavalleresco tradizionalmente letto come storia di santa Genoveffa; accostato alla novella di Schondoch \"Die Königin von Frankreich und der ungetreue Marschall\" e alla materia carolingia.",
+    "iconografia": "Ciclo narrativo di ispirazione arturiana e carolingia; Beato vi legge anche immagini di intento antivillano, tra modello morale e celebrazione politica.",
+    "cronologia": "Ca. 1450",
+    "da": 1446,
+    "a": 1465,
+    "fonti": "Datazione, sala, Georg Hack, immagini antivillane: Beato 2022 (cap. sul XV secolo). Lettura tradizionale (Genoveffa): visitvaldinon.it. Schondoch: titolo di Jefferis 2004. Materia carolingia: Piccat 2003.",
+    "bib": [
+     "Leporesi, Eleonora, Le pitture della Sala del Giudizio nel Palazzo Nero di Coredo (TN), in Arte medievale nelle Alpi, a cura di L. Giarelli, Tricase 2023, pp. 213–220",
+     "Leporesi, Eleonora, Le pitture della Sala del Giudizio nel Palazzo Nero di Coredo, in Rivista d'arte, s. 5, 11, 2021 (2022), pp. 33–54",
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022",
+     "Jefferis, Sibylle, Das Bildprogramm für Schondochs Novelle \"Die Königin von Frankreich und der ungetreue Marschall\" (c. 1400), in Fifteenth century studies, 29, 2003 (2004), pp. 111–132",
+     "Piccat, Marco, La fortuna e la rilettura della \"matière\" carolingia: percorsi dalla Germania agli affreschi trentini di Coredo, in Le vie del Gotico, a cura di L. Dal Prà, E. Chini, M. Botteri, Trento 2003, pp. 164–181"
+    ],
+    "extra": [],
+    "motivo": "racconto"
+   }
+  ],
+  "tipo": "palazzo"
+ },
+ {
+  "id": "palazzo-noriller",
+  "nome": "Palazzo Noriller",
+  "comune": "Rovereto",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.8896,
+  "lon": 11.0432,
+  "approx": false,
+  "kq": "\"Palazzo Noriller\"",
+  "ambienti": [
+   {
+    "nome": "Sala al piano terra (camera picta)",
+    "collocazione": "Rovereto, Palazzo Noriller, via della Terra 48, sala al piano terra (oggi in uso al Comune).",
+    "autore": "Anonimo, di maniera fortemente grafica, isolata nella produzione roveretana del secondo Trecento.",
+    "committenza": "Ignota: storia, proprietà e funzioni dell'edificio non sono documentate.",
+    "soggetto": "Dibattuto: l'Eneasroman di Heinrich von Veldeke (Beato, Postinger) oppure le avventure di Marco Polo (Piccat).",
+    "iconografia": "Ciclo narrativo a carattere letterario, da leggere nel corpus dei dipinti profani tirolesi accanto a Rodengo, Roncolo, Lichtenberg, Moos, Palazzo Nero e Castel Pietra.",
+    "cronologia": "Discussa: anni Settanta–Ottanta del Trecento su base dei costumi (Beato 2020); prima metà del XV secolo (Piccat 2012)",
+    "da": 1370,
+    "a": 1450,
+    "fonti": "Indirizzo, sala e datazione al XV secolo: Piccat 2012. Datazione e stile: abstract di Beato 2020 (iris.unitn.it). Corpus di confronto: abstract di Beato 2015 (academia.edu). Proprietà ignota: l'Adige.",
+    "bib": [
+     "Antolini, Roberto, La \"camera picta\" di Palazzo Noriller e la cultura signorile della Rovereto pre-veneziana, in Arte trentina, 3, n. 10, gennaio 2022, pp. 52–57",
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022",
+     "Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020",
+     "Beato, Marcello, Gli affreschi di palazzo Noriller: nuove considerazioni su stile e cronologia, ivi, pp. 25–39",
+     "Cova, Matteo, Circolazione di manoscritti medievali in ambito trentino-tirolese: poemi epici, canzoni di gesta, Minnesang, ivi, pp. 41–53",
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, ivi, pp. 55–67",
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, ivi, pp. 105–123",
+     "Beato, Marcello; Postinger, Carlo Andrea, L'Eneide di Heinrich von Veldeke a Rovereto: per una rilettura degli affreschi di Palazzo Noriller, in Studi trentini. Arte, 94, 2015, n. 2, pp. 225–248",
+     "Piccat, Marco, \"Meravigliosa salamandra\": le avventure di Marco Polo negli affreschi di Palazzo Noriller (Rovereto), in Studi trentini. Arte, 91, 2012, 2, pp. 219–239"
+    ],
+    "extra": [],
+    "motivo": "nave"
+   }
+  ],
+  "tipo": "palazzo"
+ },
+ {
+  "id": "casa-pandolfi",
+  "nome": "Casa Pandolfi",
+  "comune": "Ala",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.7588,
+  "lon": 11.0021,
+  "approx": true,
+  "kq": "\"casa Pandolfi\"",
+  "ambienti": [
+   {
+    "nome": "Ambiente affrescato",
+    "collocazione": "Ala, Casa Pandolfi. Indirizzo e ambiente da precisare: il segnaposto indica il centro storico.",
+    "autore": "Anonimo.",
+    "committenza": "Da precisare; l'araldica rimanda a famiglie nobili e forse alla Lega del Falco.",
+    "soggetto": "Araldica nobiliare e animali moralizzati.",
+    "iconografia": "Stemmi nobiliari e animali con valore morale; Dellantonio vi ipotizza una testimonianza della Lega del Falco e della precoce fortuna dei \"Die Blumen der Tugend\".",
+    "cronologia": "Intorno al 1400",
+    "da": 1390,
+    "a": 1410,
+    "fonti": "Titolo del saggio di Dellantonio 2020 (dati in Kubikat). Ubicazione puntuale non trovata nelle fonti consultate.",
+    "bib": [
+     "Dellantonio, Giovanni, Araldica nobiliare e animali moralizzati negli affreschi di casa Pandolfi ad Ala intorno al 1400: una testimonianza della Lega del Falco e della precoce fortuna de \"Die Blumen der Tugend\"?, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 69–84"
+    ],
+    "extra": [],
+    "motivo": "araldica"
+   }
+  ],
+  "tipo": "palazzo"
+ }
+]

@@ -1,7 +1,20 @@
 # Prophane
 
-Atlante dei cicli di affreschi a soggetto profano dell'Italia settentrionale, 1200–1499.
+Atlante delle decorazioni profane del medioevo: cicli di affreschi a soggetto profano dell'Italia settentrionale, 1200–1499.
 
-Il sito è un unico file, `index.html`, che contiene pagina, mappa e dati. È pubblicato con GitHub Pages.
+## File
 
-Crediti cartografici: confini amministrativi ISTAT 2026 via openpolis/geojson-italy (CC-BY); laghi, fiumi e paesi confinanti da Natural Earth (pubblico dominio); mappa realizzata con Leaflet.
+- `index.html`: la pagina (interfaccia, mappa, redazione).
+- `siti.json`: i siti e le schede degli ambienti.
+- `testi.json`: i testi della pagina modificati dalla redazione.
+- `base.json`: la base cartografica.
+
+## Redazione
+
+Il pulsante "Accedi" in basso a destra apre l'area di modifica. Si entra con l'utente GitHub e una chiave di accesso personale (fine-grained token) limitata a questo archivio, con permesso "Contents: Read and write". La chiave resta solo nel browser del dispositivo usato; "Esci" la cancella.
+
+In modalità modifica i testi della pagina si correggono direttamente, le schede si modificano dal pulsante "Modifica la scheda" e i nuovi siti si aggiungono da "Nuovo sito". "Pubblica le modifiche" salva `siti.json` e `testi.json` nell'archivio; il sito pubblico si aggiorna dopo qualche minuto.
+
+## Crediti
+
+Confini amministrativi ISTAT 2026 via openpolis/geojson-italy (CC-BY); laghi, fiumi e paesi confinanti da Natural Earth (pubblico dominio); carattere UnifrakturMaguntia (SIL Open Font License); mappa realizzata con Leaflet.
