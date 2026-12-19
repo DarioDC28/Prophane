@@ -108,6 +108,15 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 .mleg .grad{display:block;height:9px;border-radius:5px;background:linear-gradient(90deg,#3d5fd0 0%,#3d5fd0 8%,#4a72c8 16%,#6a8bc4 31%,#9493bd 47%,#bfa5ab 62%,#dcc6a8 78%,#f1ede6 100%)}
 .mleg .sc{display:flex;justify-content:space-between;font-weight:500;opacity:.85}.mleg em{font-style:normal}
 .mleg .urb{display:flex;align-items:center;gap:7px;font-weight:500}.mleg .urb i{width:16px;height:10px;border-radius:2px;background:#e9d08e;box-shadow:inset 0 0 0 1px #c9962e}
+.pin.lost{background:#9aa0b4!important;box-shadow:0 0 0 3px #d9dbe3,0 6px 18px rgba(0,0,0,.45)}
+.lostb{position:absolute;left:12px;bottom:12px;z-index:2;background:#4a5068;color:#fff;font:700 12px/1 "Hanken Grotesk",sans-serif;letter-spacing:.02em;padding:6px 10px;border-radius:99px}
+.site.lost .art>:not(.lostb):not(.n),.room.lost .art>:not(.lostb):not(.yr),#rooms .lost .art>:not(.lostb){filter:grayscale(1) contrast(.85) brightness(1.08);opacity:.75}
+.site.lost h3{color:#4a5068}
+#rooms .lost .lostb{left:8px;bottom:8px;font-size:10.5px;padding:4px 7px}
+.warn.lostw{color:#4a5068;background:#e7e8ee;padding:8px 12px;border-radius:10px}
+#dhead.lost>.art,#dhead.lost>svg,#dhead.lost>img,#dhead.lost>.ph{filter:grayscale(1) contrast(.85) brightness(1.08)}
+.tl .ev.lost{--c:#8c91a6!important;background:repeating-linear-gradient(135deg,#eef0f4 0 8px,#e2e4ea 8px 16px);color:#4a5068}
+.mleg .lostl i{width:12px!important;height:12px!important;border-radius:50%!important;background:#9aa0b4!important;box-shadow:0 0 0 2px #d9dbe3!important}
 .mleg .road i{height:4px;border-radius:2px;background:#f4ecd8;box-shadow:0 0 0 1.5px #1b2a6b}
 @media (max-width:560px){.mleg{width:140px;padding:7px 10px 8px}}
 .mfull{position:absolute;left:14px;bottom:14px;z-index:5;display:flex;align-items:center;gap:8px;border:0;border-radius:99px;background:var(--vel);color:#1b2a6b;font:700 14px "Hanken Grotesk",sans-serif;padding:9px 16px 9px 11px;min-height:44px;cursor:pointer;box-shadow:0 0 0 1.5px #b8322a,0 0 0 3px var(--vel),0 6px 18px rgba(0,0,0,.25)}
@@ -133,7 +142,7 @@ html.mapfull,html.mapfull body{overflow:hidden}
 </style>
 <section class="band" id="mappa" aria-labelledby="h-map">
  <div class="wrap hd"><div><h2 id="h-map" data-k="map.titolo">Sulla mappa</h2><p data-k="map.testo">Il colore del segnaposto indica il secolo; due colori se la datazione scavalca il 1400. Bordo tratteggiato: posizione da verificare. Per ingrandire usa i pulsanti, due dita o Ctrl + rotellina.</p></div></div>
- <div class="wrap"><div class="mapbox"><div id="map" role="application" aria-label="Mappa dei siti"></div><div class="mleg" aria-hidden="true"><b>Altitudine</b><i class="grad"></i><span class="sc"><em>0</em><em>1000</em><em>2000</em><em>3000 m</em></span><span class="urb"><i></i>Edifici</span><span class="urb road"><i></i>Strade statali e autostrada</span></div><button class="mfull" id="mfull" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="c" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg><span>Ingrandisci</span></button></div></div>
+ <div class="wrap"><div class="mapbox"><div id="map" role="application" aria-label="Mappa dei siti"></div><div class="mleg" aria-hidden="true"><b>Altitudine</b><i class="grad"></i><span class="sc"><em>0</em><em>1000</em><em>2000</em><em>3000 m</em></span><span class="urb"><i></i>Edifici</span><span class="urb road"><i></i>Strade statali e autostrada</span><span class="urb lostl"><i></i>Dipinti perduti</span></div><button class="mfull" id="mfull" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="c" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg><span>Ingrandisci</span></button></div></div>
 </section>
 
 <style>
@@ -475,6 +484,8 @@ const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const hay=(s,a)=>qf==='autore'?a.autore:qf==='soggetto'?a.soggetto+' '+a.nome:qf==='citta'?s.comune+' '+s.nome:qf==='iconografia'?a.iconografia:[s.nome,s.comune,a.nome,a.autore,a.committenza,a.soggetto,a.iconografia,a.cronologia,a.collocazione].join(' ');
 const roomOk=(s,a)=>vis(a)&&(!q||norm(hay(s,a)).includes(q));
 const okS=s=>s.ambienti.some(a=>roomOk(s,a));
+const lostS=s=>s.ambienti.length>0&&s.ambienti.every(a=>a.perduto);
+const LOSTB='<span class="lostb">Perduto</span>';
 
 function renderChips(){$('chips').innerHTML=[13,14,15].map(c=>`<button data-c="${c}" aria-pressed="${on[c]}" style="--c:${C[c]}"><i></i>${CN[c]}</button>`).join('')}
 
@@ -490,7 +501,7 @@ function renderHero(){
 function renderCards(){
  const ok=S.filter(okS);
   const EMPTY='<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
- const card=s=>{const cs=sc(s);return `<button class="site" data-open="${esc(s.id)}"><div class="art">${pic(s.ambienti[0],cs,s.tipo,true)}<span class="n">${s.ambienti.length} ${s.ambienti.length>1?'ambienti':'ambiente'}</span></div><div class="b"><h3>${esc(s.nome)}</h3><small>${esc(s.comune)}</small><div class="cs">${cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join('')}</div></div></button>`};
+ const card=s=>{const cs=sc(s);return `<button class="site${lostS(s)?' lost':''}" data-open="${esc(s.id)}"><div class="art">${pic(s.ambienti[0],cs,s.tipo,true)}${lostS(s)?LOSTB:''}<span class="n">${s.ambienti.length} ${s.ambienti.length>1?'ambienti':'ambiente'}</span></div><div class="b"><h3>${esc(s.nome)}</h3><small>${esc(s.comune)}</small><div class="cs">${cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join('')}</div></div></button>`};
  const REG=['Alto Adige','Tirolo (Austria)','Lombardia','Veneto','Friuli-Venezia Giulia','Emilia-Romagna','Piemonte','Liguria',"Valle d'Aosta"];
  const RT={'Alto Adige':["Siti dell'Alto Adige","Castelli, residenze e case cittadine dell'Alto Adige, dal catalogo di Marcello Beato (2022). Il numero indica gli ambienti affrescati schedati."],'Tirolo (Austria)':['Siti del Tirolo',"Le testimonianze del Tirolo austriaco schedate nel catalogo di Marcello Beato (2022), parte dello stesso spazio storico."],'Lombardia':['Siti della Lombardia',"Dimore e castelli lombardi, conservati o noti dai documenti. Il numero indica gli ambienti schedati."]};
  const slugR=r=>r.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,'');
@@ -499,7 +510,7 @@ function renderCards(){
  $('regioni').innerHTML=REG.filter(r=>S.some(s=>s.regione===r)).map(r=>{const k=slugR(r),[t,d]=RT[r]||['Siti: '+r,'Il numero indica gli ambienti affrescati schedati.'],list=ok.filter(s=>s.regione===r);
   return `<section class="band" id="siti-${k}" aria-labelledby="h-${k}"><div class="wrap hd"><div><h2 id="h-${k}" data-k="reg.${k}.titolo">${esc(T['reg.'+k+'.titolo']||t)}</h2><p data-k="reg.${k}.testo">${esc(T['reg.'+k+'.testo']||d)}</p></div><div class="arrows"><button data-car="car-${k}" data-d="-1" aria-label="Indietro">‹</button><button data-car="car-${k}" data-d="1" aria-label="Avanti">›</button></div></div><div class="car" id="car-${k}">${list.length?list.map(card).join(''):EMPTY}</div></section>`}).join('');
  const rooms=ok.flatMap(s=>s.ambienti.map((a,i)=>({s,a,i}))).filter(r=>roomOk(r.s,r.a)).sort((x,y)=>x.a.da-y.a.da);
- $('carAmb').innerHTML=rooms.map(({s,a,i})=>`<button class="room" data-open="${esc(s.id)}" data-t="${i}"><div class="art">${pic(a,cents(a.da,a.a),null,true)}<span class="yr">${a.da===a.a?a.da:a.da+'–'+a.a}</span></div><div class="b"><h3>${esc(a.nome)}</h3><small>${esc(s.nome)}, ${esc(s.comune)}</small></div></button>`).join('');
+ $('carAmb').innerHTML=rooms.map(({s,a,i})=>`<button class="room${a.perduto?' lost':''}" data-open="${esc(s.id)}" data-t="${i}"><div class="art">${pic(a,cents(a.da,a.a),null,true)}${a.perduto?LOSTB:''}<span class="yr">${a.da===a.a?a.da:a.da+'–'+a.a}</span></div><div class="b"><h3>${esc(a.nome)}</h3><small>${esc(s.nome)}, ${esc(s.comune)}</small></div></button>`).join('');
  $('count').textContent=`${ok.length} siti · ${rooms.length} ambienti`;
  S.forEach(s=>{const el=markers[s.id]?.getElement()?.querySelector('.pin');if(el){el.classList.toggle('dim',!okS(s));el.classList.toggle('on',cur===s.id)}});
  renderTL();
@@ -513,7 +524,7 @@ function renderTL(){
  [1300,1400].filter(y=>y>y0).forEach(y=>h+=`<div class="cen" style="left:${X(y)}px"></div>`);
  const sites=S.filter(s=>s.ambienti.length).map(s=>({s,list:s.ambienti.map((a,i)=>({a,i})).sort((x,y)=>x.a.da-y.a.da||x.a.a-y.a.a)})).sort((x,y)=>x.list[0].a.da-y.list[0].a.da||x.s.nome.localeCompare(y.s.nome));
  h+=sites.map(({s,list})=>{let end=-1e9;const items=list.map(o=>{const t=X(o.a.da),w=Math.max(190,X(o.a.a)-t),x=Math.max(t,end+6);end=x+w;return{...o,t,x,w}});
-  return `<div class="sband"><div class="slab"><b>${esc(s.nome)}</b> · ${esc(s.comune)}</div><div class="row">${items.map(({a,i,t,x,w})=>`${x>t+1?`<i class="lead" style="left:${t}px;width:${x-t}px;--c:${C[cents(a.da,a.a)[0]]}"></i>`:''}<button class="ev ${roomOk(s,a)?'':'off'}" data-open="${esc(s.id)}" data-t="${i}" style="left:${x}px;width:${w}px;--c:${C[cents(a.da,a.a)[0]]}" title="${esc(a.nome)}"><b>${esc(a.nome)}</b><small>${a.da===a.a?a.da:a.da+'–'+a.a}</small></button>`).join('')}</div></div>`}).join('');
+  return `<div class="sband"><div class="slab"><b>${esc(s.nome)}</b> · ${esc(s.comune)}</div><div class="row">${items.map(({a,i,t,x,w})=>`${x>t+1?`<i class="lead" style="left:${t}px;width:${x-t}px;--c:${C[cents(a.da,a.a)[0]]}"></i>`:''}<button class="ev ${roomOk(s,a)?'':'off'}${a.perduto?' lost':''}" data-open="${esc(s.id)}" data-t="${i}" style="left:${x}px;width:${w}px;--c:${C[cents(a.da,a.a)[0]]}" title="${esc(a.nome)}"><b>${esc(a.nome)}</b><small>${a.da===a.a?a.da:a.da+'–'+a.a}${a.perduto?' · perduto':''}</small></button>`).join('')}</div></div>`}).join('');
  $('tlin').innerHTML=h;
 }
 
@@ -571,7 +582,7 @@ function initMap(B){
 
 function pins(){
  Object.values(markers).forEach(m=>m.remove());markers={};
- S.forEach(s=>{const cs=sc(s);const el=document.createElement('div');el.innerHTML=`<button class="pin${s.approx?' approx':''}" style="--p:${grad(cs)}" aria-label="${esc(s.nome)}, ${esc(s.comune)}"><span>${s.ambienti.length}</span></button>`;
+ S.forEach(s=>{const cs=sc(s);const el=document.createElement('div');el.innerHTML=`<button class="pin${s.approx?' approx':''}${lostS(s)?' lost':''}" style="--p:${grad(cs)}" aria-label="${esc(s.nome)}, ${esc(s.comune)}"><span>${s.ambienti.length}</span></button>`;
   const pop=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:22,className:'ptip'}).setHTML(`${esc(s.nome)}<br><span style="opacity:.7">${esc(s.comune)}</span>`);
   const m=new maplibregl.Marker({element:el,draggable:document.body.classList.contains('adm')}).setLngLat([s.lon,s.lat]).addTo(map);
   let moved=0;
@@ -588,8 +599,9 @@ function pins(){
 function open(id,t=0){
  const s=S.find(x=>x.id===id);if(!s)return;cur=id;tab=+t||0;const cs=sc(s);
  $('dhead').innerHTML=`${pic(s.ambienti[tab],cs,s.tipo,true)}<div class="dnav"><button id="dprev" aria-label="Sito precedente">‹</button><button id="dnext" aria-label="Sito successivo">›</button><button id="dclose" aria-label="Chiudi la scheda">×</button></div><div class="t"><p>${esc(s.comune)}${s.prov?` (${esc(s.prov)})`:''} · ${esc(s.regione)}</p><h2>${esc(s.nome)}</h2></div>`;
+ $('dhead').classList.toggle('lost',!!s.ambienti[tab].perduto);
  $('dcs').innerHTML=cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join(' ');
- $('rooms').innerHTML=s.ambienti.map((a,i)=>`<button role="tab" aria-selected="${i===tab}" data-t="${i}"><div class="art">${pic(a,cents(a.da,a.a),null,true)}</div><b>${esc(a.nome)}</b><small>${esc(a.cronologia.split('(')[0])}</small></button>`).join('');
+ $('rooms').innerHTML=s.ambienti.map((a,i)=>`<button role="tab" class="${a.perduto?'lost':''}" aria-selected="${i===tab}" data-t="${i}"><div class="art">${pic(a,cents(a.da,a.a),null,true)}${a.perduto?LOSTB:''}</div><b>${esc(a.nome)}</b><small>${esc(a.cronologia.split('(')[0])}</small></button>`).join('');
  sheet(s);$('dscroll').scrollTop=0;
  $('drawer').classList.add('open');$('drawer').setAttribute('aria-hidden','false');$('veil').classList.add('on');document.body.style.overflow='hidden';
  if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
@@ -603,6 +615,7 @@ function sheet(s){
  const vv=a.visitabile||'Da verificare',vc={'Sì':'#1f8a5b','Su prenotazione':'#b7791f','No':'#b8322a'}[vv]||'#6b7394';
  $('sheet').innerHTML=`<h3>${esc(a.nome)}</h3><p class="chron">${esc(a.cronologia)}</p>
  ${(a.foto||[]).length?`<div class="gal">${a.foto.map((f,j)=>`<figure><button data-lb="${j}" aria-label="Ingrandisci la fotografia"><img src="${esc(fsrc(f))}" alt="${esc(f.didascalia||a.nome)}" loading="lazy"></button><figcaption>${esc(f.didascalia||'')}${f.crediti?` <span>© ${esc(f.crediti)}</span>`:''}</figcaption></figure>`).join('')}</div>`:''}
+ ${a.perduto?'<p class="warn lostw">Dipinto perduto: noto da documenti, fotografie, disegni o descrizioni.</p>':''}
  ${s.approx?'<p class="warn">Posizione del segnaposto approssimativa: ubicazione da verificare.</p>':''}
  <dl>${F.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}<dt>Visitabile</dt><dd><span class="vis" style="--v:${vc}">${esc(vv)}</span>${a.visita?`<span class="visn">${esc(a.visita)}</span>`:''}</dd></dl>
  <div class="bib"><h4>Bibliografia specifica<small>In ordine cronologico, dal più recente</small></h4>${a.bib.length?`<ol>${bibSort(a.bib).map(b=>`<li>${esc(b)}</li>`).join('')}</ol>`:''}${a.extra.length?`<ol class="ext">${a.extra.map(b=>`<li>${esc(b)}</li>`).join('')}</ol>`:''}</div>
@@ -718,7 +731,7 @@ function edRender(){
  </fieldset>
  ${s.ambienti.map((a,i)=>`<fieldset><legend>Ambiente ${i+1}</legend><div class="amb-h"><span></span>${s.ambienti.length>1?`<button type="button" data-delamb="${i}">Elimina ambiente</button>`:''}</div>
   ${AF.map(([k,l,t])=>`<label class="fld"><span>${l}</span>${t==='i'?`<input name="a${i}.${k}" value="${esc(a[k])}">`:`<textarea name="a${i}.${k}">${esc(a[k])}</textarea>`}</label>`).join('')}
-  <div class="row2"><label class="fld"><span>Visitabile</span><select name="a${i}.visitabile">${o(a.visitabile||'Da verificare',['Sì','Su prenotazione','No','Da verificare'])}</select></label></div>
+  <div class="row2"><label class="fld"><span>Visitabile</span><select name="a${i}.visitabile">${o(a.visitabile||'Da verificare',['Sì','Su prenotazione','No','Da verificare'])}</select></label><label class="fld" style="align-self:end"><span><input type="checkbox" name="a${i}.perduto"${a.perduto?' checked':''}> Dipinto perduto</span></label></div>
   <label class="fld"><span>Informazioni per la visita (gestore, orari, prenotazione, fonte)</span><textarea name="a${i}.visita">${esc(a.visita||'')}</textarea></label>
   <div class="row2"><label class="fld"><span>Dall'anno</span><input name="a${i}.da" type="number" min="1000" max="1600" value="${a.da}"></label><label class="fld"><span>All'anno</span><input name="a${i}.a" type="number" min="1000" max="1600" value="${a.a}"></label><label class="fld"><span>Illustrazione</span><select name="a${i}.motivo">${o(a.motivo,Object.keys(M))}</select></label></div>
   <p class="hint">Gli anni servono per i colori dei secoli e per la cronologia.</p>
@@ -737,7 +750,7 @@ const bibSort=a=>a.map((b,i)=>[bibYear(b),i,b]).sort((x,y)=>y[0]-x[0]||x[1]-y[1]
 function edRead(){
  const f=new FormData($('edf')),g=k=>(f.get(k)??'').toString().trim(),s=edDraft;
  Object.assign(s,{nome:g('nome'),comune:g('comune'),prov:g('prov'),regione:g('regione')||'Trentino',lat:parseFloat(g('lat').replace(',','.')),lon:parseFloat(g('lon').replace(',','.')),tipo:g('tipo'),kq:g('kq')||g('nome'),approx:f.has('approx')});
- s.ambienti.forEach((a,i)=>{AF.forEach(([k])=>a[k]=g(`a${i}.${k}`));a.da=parseInt(g(`a${i}.da`))||a.da;a.a=parseInt(g(`a${i}.a`))||a.a;a.motivo=g(`a${i}.motivo`);a.visitabile=g(`a${i}.visitabile`)||'Da verificare';a.visita=g(`a${i}.visita`);a.bib=bibSort(g(`a${i}.bib`).split('\n').map(x=>x.trim()).filter(Boolean));a.extra=g(`a${i}.extra`).split('\n').map(x=>x.trim()).filter(Boolean);a.foto=(a.foto||[]).map((ph,j)=>({...ph,didascalia:g(`a${i}.f${j}.did`),crediti:g(`a${i}.f${j}.cred`)}))});
+ s.ambienti.forEach((a,i)=>{AF.forEach(([k])=>a[k]=g(`a${i}.${k}`));a.da=parseInt(g(`a${i}.da`))||a.da;a.a=parseInt(g(`a${i}.a`))||a.a;a.motivo=g(`a${i}.motivo`);a.perduto=f.has(`a${i}.perduto`);a.visitabile=g(`a${i}.visitabile`)||'Da verificare';a.visita=g(`a${i}.visita`);a.bib=bibSort(g(`a${i}.bib`).split('\n').map(x=>x.trim()).filter(Boolean));a.extra=g(`a${i}.extra`).split('\n').map(x=>x.trim()).filter(Boolean);a.foto=(a.foto||[]).map((ph,j)=>({...ph,didascalia:g(`a${i}.f${j}.did`),crediti:g(`a${i}.f${j}.cred`)}))});
 }
 function edOpen(id){
  edNew=!id;edId=id;const src=id?S.find(s=>s.id===id):{id:'',nome:'',comune:'',prov:'TN',regione:'Trentino',lat:46.07,lon:11.12,approx:true,kq:'',tipo:'castello',ambienti:[newAmb()]};
