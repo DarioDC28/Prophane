@@ -3320,9 +3320,9 @@
   "comune": "Padova",
   "prov": "PD",
   "regione": "Veneto",
-  "lat": 45.4021,
-  "lon": 11.8739,
-  "approx": true,
+  "lat": 45.40253,
+  "lon": 11.86951,
+  "approx": false,
   "kq": "Padova castello carrarese affreschi",
   "tipo": "castello",
   "ambienti": [
