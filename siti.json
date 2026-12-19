@@ -12,16 +12,18 @@
   "ambienti": [
    {
     "nome": "Torre Aquila, Sala dei Mesi",
-    "collocazione": "Trento, Castello del Buonconsiglio, Torre Aquila: sala principale della torre, raggiunta dal camminamento di ronda lungo le mura orientali del castello. Il ciclo corre nella parte alta delle pareti e comincia sulla parete est con gennaio e febbraio.",
-    "autore": "Maestro Venceslao (attribuzione), pittore forse di formazione boema, documentato a Trento nel 1397 a colloquio con il principe vescovo.",
-    "committenza": "Principe vescovo Giorgio di Liechtenstein (1390–1419).",
+    "collocazione": "Trento, Castello del Buonconsiglio, Torre Aquila: la torre costruita sopra porta all'Aquila, a ridosso della cinta muraria orientale della città. Il ciclo decora il secondo piano (l'ambiente mediano della torre) e prosegue in parte al terzo; corre nella parte alta delle pareti e comincia sulla parete est con gennaio e febbraio.",
+    "autore": "Maestro Venceslao (?) e bottega. L'attribuzione a Magister Venceslao, pittore boemo documentato al servizio di Georg von Liechtenstein negli anni a cavallo del 1400 (documento del 1397), è oggi accolta con pochi dubbi ma resta l'unico punto su cui gli studi non concordano del tutto.",
+    "committenza": "Principe vescovo Giorgio di Liechtenstein (1390–1419), che a fine Trecento requisì la torre adattandola a una funzione non più civica ma principesca.",
     "soggetto": "Ciclo dei Mesi: l'anno scandito dalla vita di corte e dai lavori dei campi.",
-    "iconografia": "Undici mesi conservati (marzo è perduto). Gennaio: nobili in battaglia a palle di neve e caccia alla lepre nella neve; febbraio: torneo; aprile: aratura e semina, villaggio presso il bosco e pellegrino; ottobre: vendemmia e torchio. Per maggio è discussa la lettura della figura come uomo selvatico o scimmia; la scena del torneo è stata confrontata con quella di Castel Roncolo; Rasmo ha identificato il castello dipinto con Stenico. Nel Cinquecento Marcello Fogolino intervenne sul ciclo come restauratore.",
-    "cronologia": "Fine XIV – inizio XV secolo (ca. 1397–1407; alcune schede indicano 1391–1407)",
+    "iconografia": "Undici mesi conservati (marzo è perduto). Gennaio: battaglia a palle di neve tra dame e gentiluomini e caccia nella neve; sullo sfondo un ritratto di Castel Stenico, identificato da Alberto Gozzaldi nel 1931 (Fogolari aveva già intuito che si trattasse di un castello reale). Febbraio: torneo, con un gruppo di dame affacciate dalle mura. Aprile: aratura e semina. Giugno: corteo di cinque coppie preceduto da cinque musici con due trombe, due flauti e un tamburello. Luglio: il lago con pescatori e due castelli, letto da Bugna come lago di Caldaro con Castelchiaro/Leuchtenburg e Castel Varco/Laimburg. Ottobre: vendemmia e torchio, con scambio rispetto al raccolto delle rape di settembre (inversione attestata anche nell'Aula gotica dei Santi Quattro Coronati a Roma). Novembre e dicembre: Trento e il suo castello, con il mastio (torre d'Augusto) e la garitta nord (identificazione di Rasmo). Le vedute di luoghi controllati dal vescovo vanno lette come autorappresentazione del principe. Per maggio è discussa la lettura della figura come uomo selvatico o scimmia; il torneo è stato confrontato con quello di Castel Roncolo. Kurth (1911) propose la dipendenza dal Tacuinum sanitatis di Vienna (Cod. Vindob. ser. nov. 2644, con lo stemma Liechtenstein), legame ridimensionato da De Cristofaro. Marcello Fogolino intervenne sul ciclo come restauratore tra il 1533 e il 1535 (ad esempio l'impresa dell'Unitas sulla divisa di un suonatore di giugno).",
+    "cronologia": "1400 circa (fine XIV – inizio XV secolo; documento su Venceslao del 1397)",
     "da": 1391,
     "a": 1407,
-    "fonti": "Attribuzione e documento del 1397: cultura.trentino.it e Curzel 2000/2002. Disposizione dei mesi e lettura di Rasmo: finestresullarte.info. Descrizione delle scene: didascalie Dagli Orti. Maggio: Groff 2007. Torneo: Stampfer 2014, De Gramatica 2012, Paulmichl 2023. Fogolino: Camerlengo, Perini, Volpin 2017.",
+    "fonti": "Collocazione su porta all'Aquila, secondo e terzo piano, requisizione della torre, Gozzaldi/Stenico, Fogolari, Rasmo (novembre–dicembre), Bugna (luglio), inversione settembre–ottobre, Tacuinum: De Cristofaro, Tempo e potere (in corso di stampa). Giugno, Fogolino 1533–1535, Venceslao: De Cristofaro, La musica negli affreschi delle dimore signorili (in corso di stampa). Datazione 1400 circa e attribuzione dubitativa: didascalie degli stessi saggi. Documento del 1397: Curzel 2000/2002. Maggio: Groff 2007. Torneo: Stampfer 2014, De Gramatica 2012, Paulmichl 2023. Fogolino: Camerlengo, Perini, Volpin 2017.",
     "bib": [
+     "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa",
+     "De Cristofaro, Dario, Tempo e potere nei Mesi di torre Aquila. Un ciclo atemporale per un principe temporale, in atti del convegno a cura di L. Cavazzini, in corso di stampa",
      "Giarelli, Fabio, Il ciclo dei mesi di Torre Aquila nel castello del Buonconsiglio, in Arte medievale nelle Alpi. Pittura, scultura e architettura fra Trecento e Quattrocento, a cura di L. Giarelli, Tricase 2023, pp. 237–263",
      "Paulmichl, Stefanie, Eine Turnierdarstellung am Hofe des Fürstbischofs von Trient, in Turniere im Spätmittelalter und in der Frühen Neuzeit, hrsg. von W. Augustyn, R. Beuing, Passau 2023, pp. 401–427",
      "Bugna, Serena, Trento prima della rivolta: gli affreschi di torre Aquila come specchio del governo di Giorgio di Liechtenstein, in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, 2023, pp. 275–297",
@@ -35,9 +37,24 @@
      "Šebesta, Giuseppe, Il lavoro dell'uomo nel ciclo dei Mesi di Torre Aquila, Trento 1996",
      "Booton, Diane E., Pictorial seasons: a cultural study of the cycle of calendar paintings in the Torre dell'Aquila, tesi di dottorato, 1994",
      "Castelnuovo, Enrico, Il ciclo dei mesi di Torre Aquila a Trento, Trento 1987",
-     "Castelnuovo, Enrico, I mesi di Trento. Gli affreschi di torre Aquila e il gotico internazionale, Trento 1986"
+     "Castelnuovo, Enrico, I mesi di Trento. Gli affreschi di torre Aquila e il gotico internazionale, Trento 1986",
+     "Wolter-von dem Knesebeck, Harald, Die Wandmalereien des Adlerturms der bischöflichen Burg von Trento, in Macht und Herrschaft als transkulturelle Phänomene, a cura di M. Becher, E. Brüggen, S. Conermann, Göttingen 2021, pp. 285–307",
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400, Heidelberg 2022, scheda n. 30, pp. 283–284",
+     "Rasmo, Nicolò, L'età cavalleresca in val d'Adige, Trento 1980, pp. 121–128",
+     "Rasmo, Nicolò, Il castello del Buonconsiglio, Trento 1975, pp. 16–25",
+     "Rasmo, Nicolò, Venceslao da Trento e Venceslao da Merano, in Cultura atesina, XI, 1957, 1–4, pp. 21–34",
+     "Morassi, Antonio, Storia della pittura nella Venezia Tridentina dalle origini alla fine del Quattrocento, Roma 1934, pp. 273–295",
+     "Gozzaldi, Alberto, Il Castello di Stenico e un affresco nella Torre dell'Aquila a Trento, in Trentino. Rivista della Legione trentina, VII, 1931, pp. 55–58",
+     "Morassi, Antonio, Come il Fogolino restaurò gli affreschi di torre Aquila, in Bollettino d'Arte, XXI, 1929, pp. 337–367",
+     "Weingartner, Josef, Die profane Wandmalerei Tirols im Mittelalter, in Münchner Jahrbuch der bildenden Kunst, V, 1928, pp. 1–63",
+     "Gerola, Giuseppe, Il castello del Buonconsiglio, Trento 1926, pp. 96–101",
+     "Kurth, Betty, Ein Freskenzyklus im Adlerturm zu Trient, in Jahrbuch des Kunsthistorischen Institutes, V, 1911, pp. 9–104",
+     "Fogolari, Gino, Il ciclo dei Mesi, in Tridentum, IV, 1905, pp. 173–186",
+     "Wozl, Alois, Il castello del Buon Consiglio, trad. a cura di C.T. Postinger, in Atti dell'imperial regia Accademia roveretana degli Agiati, s. 3, III–IV, 1898, pp. 209–310 (pp. 301–304)"
     ],
-    "extra": [],
+    "extra": [
+     "De Gramatica, scheda di catalogo n. 21, in Le vie del Gotico, Trento 2002, pp. 600–607 (citata da De Cristofaro, Tempo e potere)."
+    ],
     "motivo": "mesi",
     "foto": [
      {
@@ -50,24 +67,27 @@
     "visita": "Visitabile con il biglietto del Castello del Buonconsiglio più un supplemento di 2,50 €. Ingressi a orario ogni 45 minuti, accompagnati dal personale del museo, per circa 20 persone alla volta: prenotazione consigliata. Fonte: buonconsiglio.it."
    },
    {
-    "nome": "Torre Aquila, Ultimo piano (lacerti)",
-    "collocazione": "Trento, Castello del Buonconsiglio, Torre Aquila, ultimo piano.",
-    "autore": "Riferiti alla stessa mano del ciclo dei Mesi.",
+    "nome": "Torre Aquila, terzo piano (lacerti)",
+    "collocazione": "Trento, Castello del Buonconsiglio, Torre Aquila, terzo piano, sopra la Sala dei Mesi.",
+    "autore": "Databili agli stessi anni del ciclo della sala inferiore (Maestro Venceslao (?) e bottega).",
     "committenza": "Principe vescovo Giorgio di Liechtenstein (presumibilmente, come per la sala sottostante).",
-    "soggetto": "Lacerti di decorazione pittorica.",
-    "iconografia": "Frammenti superstiti; uno reca un'iscrizione che tramanda la memoria del pittore.",
-    "cronologia": "Fine XIV – inizio XV secolo",
+    "soggetto": "Lacerti di decorazione pittorica, tra cui una veduta del castello del Buonconsiglio.",
+    "iconografia": "Tra i frammenti si riconosce una veduta del castello del Buonconsiglio, leggermente più dettagliata di quella dipinta in dicembre al piano sottostante, ma non dirimente per considerazioni storico-architettoniche. Pubblicati da Castelnuovo nel 1986.",
+    "cronologia": "1400 circa, come la Sala dei Mesi",
     "da": 1391,
     "a": 1407,
-    "fonti": "finestresullarte.info (scheda sul ciclo dei Mesi). Soggetto e lettura dell'iscrizione da verificare sulla bibliografia della Sala dei Mesi.",
-    "bib": [],
+    "fonti": "Collocazione, datazione, veduta del castello e pubblicazione: De Cristofaro, Tempo e potere (in corso di stampa), nota 31, con rimando a Castelnuovo 1986, pp. 32–33.",
+    "bib": [
+     "De Cristofaro, Dario, Tempo e potere nei Mesi di torre Aquila. Un ciclo atemporale per un principe temporale, in atti del convegno a cura di L. Cavazzini, in corso di stampa, nota 31",
+     "Castelnuovo, Enrico, I mesi di Trento. Gli affreschi di torre Aquila e il gotico internazionale, Trento 1986, pp. 32–33"
+    ],
     "extra": [
-     "Per la bibliografia vedi la scheda Sala dei Mesi, in particolare Curzel 2000/2002 e De Gramatica 2002."
+     "Per la bibliografia generale vedi la scheda Sala dei Mesi."
     ],
     "motivo": "frammenti",
     "foto": [],
-    "visitabile": "Da verificare",
-    "visita": ""
+    "visitabile": "No",
+    "visita": "Il terzo piano della torre è inaccessibile al pubblico per motivi di sicurezza. Fonte: De Cristofaro, Tempo e potere, nota 31."
    }
   ],
   "tipo": "torre"
@@ -93,8 +113,9 @@
     "cronologia": "1335–1345",
     "da": 1335,
     "a": 1345,
-    "fonti": "Collocazione, committenza, cronologia e scene: FAI, fondoambiente.it (2026). Bolzano: museionline.info. Cupido \"ferino\": Beato 2023.",
+    "fonti": "Collocazione, committenza, cronologia e scene: FAI, fondoambiente.it (2026). Bolzano: museionline.info. Cupido \"ferino\": Beato 2023. Storia critica: De Cristofaro, «Pittura cavalleresca» (relazione 2026).",
     "bib": [
+     "De Cristofaro, Dario, Le decorazioni pittoriche del castello, in Il castello di Avio e la Vallagarina dai Castelbarco alla Serenissima, a cura di D. De Cristofaro, Mori 2023, pp. 33–62",
      "Beato, Marcello, Il Cupido \"ferino\" di Sabbionara d'Avio e le personificazioni amorose nell'arte tardomedievale in Europa occidentale, in Il castello di Avio e la Vallagarina. Dai Castelbarco alla Serenissima, a cura di D. De Cristofaro, Mori 2023, pp. 153–185",
      "De Cristofaro, Dario, La pittura in Vallagarina tra Tre e Quattrocento, in Il castello di Avio e la Vallagarina, a cura di D. De Cristofaro, Mori 2023, pp. 111–151",
      "Moiola, Cristiano, L'amore impossibile di Sabbionara d'Avio, in Arte trentina, 2, n. 5, ottobre 2020, pp. 28–33",
@@ -102,9 +123,12 @@
      "Meneghetti, Maria Luisa, Storie al muro. Temi e personaggi della letteratura profana nell'arte medievale, Torino 2015",
      "Sommerer, Sabine, Die Camera d'Amore in Avio. Wahrnehmung und Wirkung profaner Wandmalereien des Trecento, Zürich 2012",
      "Castellum Ava. Il castello di Avio e la sua decorazione pittorica, con testi di E. Castelnuovo, G.M. Varanini, Trento 1987",
-     "Morassi, Antonio, Una \"camera d'amore\" nel Castello di Avio, in Festschrift für Julius Schlosser zum 60. Geburtstage, Leipzig-Zürich 1927, pp. 99–103"
+     "Morassi, Antonio, Una \"camera d'amore\" nel Castello di Avio, in Festschrift für Julius Schlosser zum 60. Geburtstage, Leipzig-Zürich 1927, pp. 99–103",
+     "Morassi, Antonio, Storia della pittura nella Venezia Tridentina dalle origini alla fine del Quattrocento, Roma 1934"
     ],
-    "extra": [],
+    "extra": [
+     "Storia critica: Morassi (1927, 1934) ne studiò l'iconografia e la datò al 1370–1380, più tardi della cronologia oggi accolta, con un riferimento pisano che lui stesso riformulò (De Cristofaro, «Pittura cavalleresca», 2026)."
+    ],
     "motivo": "amore",
     "foto": [
      {
@@ -117,22 +141,26 @@
     "visita": "Castello di proprietà del FAI, visitabile in autonomia o con visita accompagnata. Orari e biglietti su fondoambiente.it (Castello di Avio)."
    },
    {
-    "nome": "Casa delle Guardie, stanza delle battaglie",
-    "collocazione": "Avio, Castello di Sabbionara, Casa delle Guardie (gestita dalla Provincia autonoma di Trento). L'anticamera conserva altra decorazione, da schedare a parte.",
-    "autore": "Anonimo, probabilmente artista locale, di vena più semplice e popolare rispetto al maestro della Camera d'Amore.",
+    "nome": "Casa del Capitano (o delle Guardie), sala delle Battaglie",
+    "collocazione": "Avio, Castello di Sabbionara, Casa del Capitano, detta anche Casa delle Guardie, sala delle Battaglie (edificio gestito dalla Provincia autonoma di Trento). L'anticamera conserva altra decorazione, da schedare a parte.",
+    "autore": "Ignoto pittore veronese (De Cristofaro); per altri un artista locale, di vena più semplice e popolare del maestro della Camera d'Amore.",
     "committenza": "Castelbarco (non documentata nel dettaglio).",
-    "soggetto": "Scene di battaglia.",
-    "iconografia": "Scontri di cavalieri e armati, assedi: un compendio della vita militare di metà Trecento.",
-    "cronologia": "Metà del XIV secolo; per alcuni studi due o tre decenni dopo la Camera d'Amore (datazione discussa)",
-    "da": 1345,
-    "a": 1375,
-    "fonti": "FAI, fondoambiente.it (restauro 2023: datazione alla metà del Trecento, artista locale); museionline.info (scarto di due o tre decenni); dolomiti.it (gestione PAT). Restauri: primi anni Novanta e 2022–2023.",
+    "soggetto": "Scene di battaglia: scontro tra cavalieri e assedio al castello di Sabbionara.",
+    "iconografia": "Su una parete lo scontro tra cavalieri, su quella di fronte l'assalto a un castello, che riproduce in modo realistico il castello di Avio stesso. Entrambe le scene sono accompagnate da trombettieri con lunghe trombe; il tema torna nella Battaglia di cavalieri di Castel Romano (oggi al Museo Diocesano Tridentino).",
+    "cronologia": "1350–1360; 1360 circa (De Cristofaro). Morassi la riteneva del primo Trecento.",
+    "da": 1350,
+    "a": 1360,
+    "fonti": "Nome Casa del Capitano, autore, datazione 1360 circa e veduta del castello: De Cristofaro, Tempo e potere (didascalia, in corso di stampa). Datazione 1350–1360, trombettieri, Castel Romano: De Cristofaro, La musica negli affreschi (in corso di stampa), nota 39, con rimando a De Cristofaro 2023a. Lettura di Morassi: De Cristofaro, «Pittura cavalleresca» (2026). Artista locale e restauro 2022–2023: FAI, fondoambiente.it. Gestione PAT: dolomiti.it.",
     "bib": [
+     "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa, nota 39",
+     "De Cristofaro, Dario, Le decorazioni pittoriche del castello, in Il castello di Avio e la Vallagarina dai Castelbarco alla Serenissima, a cura di D. De Cristofaro, Mori 2023, pp. 33–62",
      "De Cristofaro, Dario, La pittura in Vallagarina tra Tre e Quattrocento, in Il castello di Avio e la Vallagarina, a cura di D. De Cristofaro, Mori 2023, pp. 111–151",
      "Großmann, G. Ulrich, Das Castello di Avio bei Sabbionara, in In situ, 10, 2018, Heft 1, pp. 37–50",
      "Boccia, Lionello Giorgio, I guerrieri di Avio, Milano 1991",
      "Castellum Ava. Il castello di Avio e la sua decorazione pittorica, con testi di E. Castelnuovo, G.M. Varanini, Trento 1987",
-     "Gerola, Giuseppe, Il castello di Avio, in Emporium, 43, 1916, pp. 68–74"
+     "Gerola, Giuseppe, Il castello di Avio, in Emporium, 43, 1916, pp. 68–74",
+     "De Cristofaro, Dario, Nuove indagini sulla quattrocentesca Battaglia di cavalieri di Castel Romano, Valle del Chiese, Trentino Occidentale, in Arte medievale nelle Alpi, a cura di I.S.T.A., Tricase 2023, pp. 221–236 (per il confronto)",
+     "Morassi, Antonio, Storia della pittura nella Venezia Tridentina dalle origini alla fine del Quattrocento, Roma 1934"
     ],
     "extra": [],
     "motivo": "battaglia",
@@ -142,7 +170,7 @@
    },
    {
     "nome": "Palazzo baronale, sala baronale",
-    "collocazione": "Avio, Castello di Sabbionara, Palazzo baronale.",
+    "collocazione": "Avio, Castello di Sabbionara, Palazzo baronale, sala maggiore.",
     "autore": "Anonimo.",
     "committenza": "Castelbarco.",
     "soggetto": "Decorazione ornamentale a finti tessuti.",
@@ -150,8 +178,9 @@
     "cronologia": "XIV secolo (da precisare)",
     "da": 1300,
     "a": 1399,
-    "fonti": "Titoli di Flores D'Arcais 2002 e Frattaroli 2003. Cronologia e collocazione puntuale da verificare sui testi.",
+    "fonti": "Titoli di Flores D'Arcais 2002 e Frattaroli 2003. Cronologia e collocazione puntuale da verificare sui testi. Denominazione «sala maggiore del Palazzo Baronale»: De Cristofaro, «Pittura cavalleresca» (2026).",
     "bib": [
+     "De Cristofaro, Dario, Le decorazioni pittoriche del castello, in Il castello di Avio e la Vallagarina dai Castelbarco alla Serenissima, a cura di D. De Cristofaro, Mori 2023, pp. 33–62",
      "Frattaroli, Paola, Affreschi ornamentali: Trento, Castello di Avio, Castello di Stenico, Rocca di Riva del Garda, in Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, a cura di L. Dal Prà, E. Chini, M. Botteri, Trento 2003, pp. 182–207",
      "Flores D'Arcais, Francesca, Le stoffe di pietra: la decorazione della sala baronale nel castello di Sabbionara d'Avio, in I paesaggi dell'arte, 2002, pp. 122–133"
     ],
@@ -176,22 +205,23 @@
   "kq": "Arco castello affreschi",
   "ambienti": [
    {
-    "nome": "Sala dei Giochi",
+    "nome": "Sala dei Giochi (camera picta)",
     "collocazione": "Arco, Castello, Sala dei Giochi (via Castello 10).",
     "autore": "Anonimo, in stile gotico internazionale.",
     "committenza": "Conti d'Arco (presumibilmente).",
     "soggetto": "Giochi e vita di corte, cavalleria.",
-    "iconografia": "Dame e gentiluomini impegnati nel gioco degli scacchi e dei dadi; san Giorgio che uccide il drago; investitura di un cavaliere; una dama che compone ghirlande di rose.",
-    "cronologia": "Fine XIV – inizio XV secolo",
-    "da": 1380,
-    "a": 1410,
-    "fonti": "Soggetti e restauro (1986, Servizio Beni Culturali PAT): trentino.com. Sala e cronologia: dolomiti.it. Committenza: ipotesi, non documentata nelle fonti consultate.",
+    "iconografia": "Dame e gentiluomini impegnati nel gioco degli scacchi e dei dadi; san Giorgio che uccide il drago; investitura di un cavaliere; una dama che compone ghirlande di rose. Nel repertorio si intravede un solo suonatore di tromba.",
+    "cronologia": "1330 circa (De Cristofaro); le schede divulgative indicano fine XIV – inizio XV secolo",
+    "da": 1325,
+    "a": 1335,
+    "fonti": "Datazione al 1330 circa e suonatore di tromba: De Cristofaro, La musica negli affreschi (in corso di stampa), nota 44, con rimando a Rovetta 2006 e Castellani 2017, p. 57, cat. 14. Soggetti e restauro (1986, PAT): trentino.com. Datazione alternativa: dolomiti.it. Committenza: ipotesi non documentata.",
     "bib": [
+     "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa, nota 44",
+     "Castellani, Marco, Picta sonora: percorso iconografico musicale ad Arco e a Riva del Garda, Arco 2017, p. 57, cat. 14",
+     "Rovetta, Alessandro, Il ciclo di giochi e cavalleria del castello di Arco, in Il castello di Arco, a cura di U. Raffaelli, Trento 2006, pp. 161–186",
      "Ferretto, Gian Maria, Partita a scacchi con Dante Alighieri. L'esegesi del gioco degli scacchi e la lettura degli affreschi del Castello di Arco, Treviso 2009"
     ],
-    "extra": [
-     "Il ciclo di giochi e di cavalleria del Castello di Arco, in Il castello di Arco, a cura di U. Raffaelli, Trento 2006, pp. 161–186 (non trovato in Kubikat; autore da verificare)"
-    ],
+    "extra": [],
     "motivo": "scacchi",
     "visitabile": "Sì",
     "visita": "La visita al castello comprende la sala affrescata. Apertura stagionale: da aprile a settembre tutti i giorni 10–19, a ottobre 10–17. Dal centro di Arco circa 20 minuti a piedi in salita. Fonte: iltrentinodeibambini.it, trentino.com."
@@ -211,17 +241,20 @@
   "kq": "\"Castel Pietra\"",
   "ambienti": [
    {
-    "nome": "Sala del Giudizio",
+    "nome": "Camera d'Amore o del Giudizio",
     "collocazione": "Calliano, Castel Pietra (via Castel Pietra 1), Sala del Giudizio, ambiente gotico con finestre guelfe.",
     "autore": "Anonimo.",
     "committenza": "Non indicata nelle fonti consultate.",
-    "soggetto": "Scene di vita cortese. Wolter-von dem Knesebeck chiama l'ambiente \"Sala di amore\".",
-    "iconografia": "Ciclo di vita cortese studiato in rapporto alla disposizione della sala (erker, sala, angolo della stufa) e alla \"topografia dei contrasti\" della pittura murale tirolese e trentina del Quattrocento.",
+    "soggetto": "Scene di vita cortese a tema amoroso (detta Camera d'Amore, o del Giudizio; «Sala di amore» per Wolter-von dem Knesebeck).",
+    "iconografia": "Ciclo di vita cortese di tema erotico, con musicanti dal carattere performativo legato alle figurazioni amorose; tra i soggetti, Aristotele e Fillide. Studiato in rapporto alla disposizione della sala (erker, sala, angolo della stufa) e alla «topografia dei contrasti» della pittura murale tirolese e trentina del Quattrocento.",
     "cronologia": "1468–1478",
     "da": 1468,
     "a": 1478,
-    "fonti": "Cronologia e soggetto: trentino.com; finestre guelfe: museionline.info. Lettura spaziale: titoli di Wolter-von dem Knesebeck 2007 e 2013.",
+    "fonti": "Denominazione e musicanti: De Cristofaro, La musica negli affreschi (in corso di stampa), nota 46, con rimando a Tiella 2002 e Spada Pintarelli, Mura 2002. Aristotele e Fillide: titolo di una cartella di lavoro di D. De Cristofaro (da confermare sulla bibliografia). Cronologia: trentino.com; finestre guelfe: museionline.info. Lettura spaziale: Wolter-von dem Knesebeck 2007 e 2013.",
     "bib": [
+     "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa, nota 46",
+     "Tiella, Marco, Strumenti musicali nell'iconografia trentina, in Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, Trento 2002",
+     "Spada Pintarelli, Silvia; Mura, A., scheda n. 24, in Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, a cura di L. Dal Prà, E. Chini, M. Botteri Ottaviani, Trento 2002, pp. 628–635",
      "Wolter-von dem Knesebeck, Harald, Erker, Saal und Ofenecke: Raumordnungen am Beispiel der 'Sala di amore' von Schloss Stein (Castel Pietra) bei Calliano im Trentino, in Burgen Perspektiven. 50 Jahre Südtiroler Burgeninstitut 1963–2013, Innsbruck 2013, pp. 249–278",
      "Azzolini, Annamaria, Castel Pietra, in I cavalieri dell'imperatore. Tornei, battaglie e castelli, a cura di F. Marzatico, J. Ramharter, Trento 2012, pp. 270–271",
      "Wolter-von dem Knesebeck, Harald, \"Hûsêre\" and the \"topography of contrasts\" in 15th century mural paintings from Tyrol and Trentino, in Out of the stream, 2007, pp. 22–41",
@@ -250,19 +283,22 @@
     "nome": "Sala del Giudizio",
     "collocazione": "Coredo (Predaia), Palazzo Nero (via Venezia 41), grande sala al primo piano.",
     "autore": "Anonimo.",
-    "committenza": "Ambito dell'amministrazione vescovile: l'edificio fu adibito a sede giudiziaria della Val di Non sotto il vescovo Georg Hack (1446–1465).",
-    "soggetto": "Racconto cavalleresco tradizionalmente letto come storia di santa Genoveffa; accostato alla novella di Schondoch \"Die Königin von Frankreich und der ungetreue Marschall\" e alla materia carolingia.",
+    "committenza": "Vescovo Georg Hack (1446–1465): l'edificio fu sede giudiziaria della Val di Non, e già Morassi lesse il ciclo in rapporto alla destinazione a tribunale.",
+    "soggetto": "Racconto cavalleresco: nel 1925 Morassi vi lesse la storia di Genoveffa, del marito Sigfrido e del cortigiano Golo che l'aveva calunniata, in chiave di vera giustizia; nel 1934 corresse la lettura nella leggenda della Regina di Francia elaborata da Schondoch («Die Königin von Frankreich und der ungetreue Marschall»). Accostato anche alla materia carolingia.",
     "iconografia": "Ciclo narrativo di ispirazione arturiana e carolingia; Beato vi legge anche immagini di intento antivillano, tra modello morale e celebrazione politica.",
-    "cronologia": "Ca. 1450",
+    "cronologia": "Ca. 1450 (Beato); 1460–1469 secondo Morassi 1934",
     "da": 1446,
     "a": 1465,
-    "fonti": "Datazione, sala, Georg Hack, immagini antivillane: Beato 2022 (cap. sul XV secolo). Lettura tradizionale (Genoveffa): visitvaldinon.it. Schondoch: titolo di Jefferis 2004. Materia carolingia: Piccat 2003.",
+    "fonti": "Datazione ca. 1450, Georg Hack, immagini antivillane: Beato 2022. Letture di Morassi 1925 e 1934, datazione 1460–1469 e funzione di tribunale: De Cristofaro, «Pittura cavalleresca» (2026). Schondoch: Jefferis 2004. Materia carolingia: Piccat 2003. Lettura tradizionale: visitvaldinon.it.",
     "bib": [
+     "De Cristofaro, Dario, «Pittura cavalleresca». Antonio Morassi e l'avvio degli studi sulla pittura profana medievale in Italia (1925–1934), relazione al convegno Antonio Morassi storico dell'arte. Metodo e modernità 1976–2026 (Venezia, Fondazione Giorgio Cini, 26–27 novembre 2026)",
      "Leporesi, Eleonora, Le pitture della Sala del Giudizio nel Palazzo Nero di Coredo (TN), in Arte medievale nelle Alpi, a cura di L. Giarelli, Tricase 2023, pp. 213–220",
      "Leporesi, Eleonora, Le pitture della Sala del Giudizio nel Palazzo Nero di Coredo, in Rivista d'arte, s. 5, 11, 2021 (2022), pp. 33–54",
      "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022",
      "Jefferis, Sibylle, Das Bildprogramm für Schondochs Novelle \"Die Königin von Frankreich und der ungetreue Marschall\" (c. 1400), in Fifteenth century studies, 29, 2003 (2004), pp. 111–132",
-     "Piccat, Marco, La fortuna e la rilettura della \"matière\" carolingia: percorsi dalla Germania agli affreschi trentini di Coredo, in Le vie del Gotico, a cura di L. Dal Prà, E. Chini, M. Botteri, Trento 2003, pp. 164–181"
+     "Piccat, Marco, La fortuna e la rilettura della \"matière\" carolingia: percorsi dalla Germania agli affreschi trentini di Coredo, in Le vie del Gotico, a cura di L. Dal Prà, E. Chini, M. Botteri, Trento 2003, pp. 164–181",
+     "Morassi, Antonio, Storia della pittura nella Venezia Tridentina dalle origini alla fine del Quattrocento, Roma 1934",
+     "Morassi, Antonio, Un nuovo ciclo di pittura profana nel Trentino, in Bollettino d'arte, 19, 1925, pp. 449–467"
     ],
     "extra": [],
     "motivo": "racconto",
@@ -289,12 +325,13 @@
     "autore": "Anonimo, di maniera fortemente grafica, isolata nella produzione roveretana del secondo Trecento.",
     "committenza": "Ignota: storia, proprietà e funzioni dell'edificio non sono documentate.",
     "soggetto": "Dibattuto: l'Eneasroman di Heinrich von Veldeke (Beato, Postinger) oppure le avventure di Marco Polo (Piccat).",
-    "iconografia": "Ciclo narrativo a carattere letterario, da leggere nel corpus dei dipinti profani tirolesi accanto a Rodengo, Roncolo, Lichtenberg, Moos, Palazzo Nero e Castel Pietra.",
-    "cronologia": "Discussa: anni Settanta–Ottanta del Trecento su base dei costumi (Beato 2020); prima metà del XV secolo (Piccat 2012)",
+    "iconografia": "Ciclo narrativo a carattere letterario, con trombettieri che accolgono ospiti illustri; da leggere nel corpus dei dipinti profani tirolesi accanto a Rodengo, Roncolo, Lichtenberg, Moos, Palazzo Nero e Castel Pietra.",
+    "cronologia": "Ultimo quarto del XIV secolo (De Cristofaro); anni Settanta–Ottanta del Trecento su base dei costumi (Beato 2020); prima metà del XV secolo (Piccat 2012)",
     "da": 1370,
     "a": 1450,
-    "fonti": "Indirizzo, sala e datazione al XV secolo: Piccat 2012. Datazione e stile: abstract di Beato 2020 (iris.unitn.it). Corpus di confronto: abstract di Beato 2015 (academia.edu). Proprietà ignota: l'Adige.",
+    "fonti": "Indirizzo, sala e datazione al XV secolo: Piccat 2012. Datazione e stile: abstract di Beato 2020 (iris.unitn.it). Corpus di confronto: abstract di Beato 2015 (academia.edu). Proprietà ignota: l'Adige. Trombettieri e datazione all'ultimo quarto del Trecento: De Cristofaro, La musica negli affreschi (in corso di stampa), nota 36.",
     "bib": [
+     "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa, nota 36",
      "Antolini, Roberto, La \"camera picta\" di Palazzo Noriller e la cultura signorile della Rovereto pre-veneziana, in Arte trentina, 3, n. 10, gennaio 2022, pp. 52–57",
      "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022",
      "Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020",
