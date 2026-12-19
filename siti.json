@@ -45,7 +45,9 @@
       "didascalia": "",
       "crediti": ""
      }
-    ]
+    ],
+    "visitabile": "Sì",
+    "visita": "Visitabile con il biglietto del Castello del Buonconsiglio più un supplemento di 2,50 €. Ingressi a orario ogni 45 minuti, accompagnati dal personale del museo, per circa 20 persone alla volta: prenotazione consigliata. Fonte: buonconsiglio.it."
    },
    {
     "nome": "Torre Aquila, Ultimo piano (lacerti)",
@@ -63,7 +65,9 @@
      "Per la bibliografia vedi la scheda Sala dei Mesi, in particolare Curzel 2000/2002 e De Gramatica 2002."
     ],
     "motivo": "frammenti",
-    "foto": []
+    "foto": [],
+    "visitabile": "Da verificare",
+    "visita": ""
    }
   ],
   "tipo": "torre"
@@ -108,7 +112,9 @@
       "didascalia": "",
       "crediti": "https://it.wikipedia.org/wiki/Castello_di_Avio#/media/File:Il_Castello_di_Avio,_Bene_FAI_in_Trentino_in_una_giornata_di_sole.jpg"
      }
-    ]
+    ],
+    "visitabile": "Sì",
+    "visita": "Castello di proprietà del FAI, visitabile in autonomia o con visita accompagnata. Orari e biglietti su fondoambiente.it (Castello di Avio)."
    },
    {
     "nome": "Casa delle Guardie, stanza delle battaglie",
@@ -130,7 +136,9 @@
     ],
     "extra": [],
     "motivo": "battaglia",
-    "foto": []
+    "foto": [],
+    "visitabile": "Da verificare",
+    "visita": "La Casa delle Guardie è gestita dalla Provincia autonoma di Trento: verificare se rientra nel percorso di visita del castello."
    },
    {
     "nome": "Palazzo baronale, sala baronale",
@@ -149,7 +157,9 @@
     ],
     "extra": [],
     "motivo": "stoffe",
-    "foto": []
+    "foto": [],
+    "visitabile": "Sì",
+    "visita": "Nel percorso di visita del Castello di Avio (FAI). Orari e biglietti su fondoambiente.it."
    }
   ],
   "tipo": "castello"
@@ -182,7 +192,9 @@
     "extra": [
      "Il ciclo di giochi e di cavalleria del Castello di Arco, in Il castello di Arco, a cura di U. Raffaelli, Trento 2006, pp. 161–186 (non trovato in Kubikat; autore da verificare)"
     ],
-    "motivo": "scacchi"
+    "motivo": "scacchi",
+    "visitabile": "Sì",
+    "visita": "La visita al castello comprende la sala affrescata. Apertura stagionale: da aprile a settembre tutti i giorni 10–19, a ottobre 10–17. Dal centro di Arco circa 20 minuti a piedi in salita. Fonte: iltrentinodeibambini.it, trentino.com."
    }
   ],
   "tipo": "castello"
@@ -216,7 +228,9 @@
      "Toffol, Marco, Castel Pietra, in Arx, 25, 2003, 2, pp. 41–45"
     ],
     "extra": [],
-    "motivo": "corte"
+    "motivo": "corte",
+    "visitabile": "Su prenotazione",
+    "visita": "Proprietà privata, abitata. Visite guidate per gruppi di almeno 25 persone, con prenotazione obbligatoria. Fonte: trentino.com."
    }
   ],
   "tipo": "castello"
@@ -251,7 +265,9 @@
      "Piccat, Marco, La fortuna e la rilettura della \"matière\" carolingia: percorsi dalla Germania agli affreschi trentini di Coredo, in Le vie del Gotico, a cura di L. Dal Prà, E. Chini, M. Botteri, Trento 2003, pp. 164–181"
     ],
     "extra": [],
-    "motivo": "racconto"
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Proprietà privata; la Sala del Giudizio è visitabile solo con visita guidata, da primavera ad autunno, insieme a Castel Coredo (durata circa 1 ora e mezza). Partenza dall'ufficio turistico di Coredo, piazza Cigni 2. Fonte: visitvaldinon.it."
    }
   ],
   "tipo": "palazzo"
@@ -290,7 +306,9 @@
      "Piccat, Marco, \"Meravigliosa salamandra\": le avventure di Marco Polo negli affreschi di Palazzo Noriller (Rovereto), in Studi trentini. Arte, 91, 2012, 2, pp. 219–239"
     ],
     "extra": [],
-    "motivo": "nave"
+    "motivo": "nave",
+    "visitabile": "Da verificare",
+    "visita": ""
    }
   ],
   "tipo": "palazzo"
@@ -321,7 +339,9 @@
      "Dellantonio, Giovanni, Araldica nobiliare e animali moralizzati negli affreschi di casa Pandolfi ad Ala intorno al 1400: una testimonianza della Lega del Falco e della precoce fortuna de \"Die Blumen der Tugend\"?, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 69–84"
     ],
     "extra": [],
-    "motivo": "araldica"
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": ""
    }
   ],
   "tipo": "palazzo"
