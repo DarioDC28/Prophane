@@ -133,7 +133,7 @@ html.mapfull,html.mapfull body{overflow:hidden}
 </style>
 <section class="band" id="mappa" aria-labelledby="h-map">
  <div class="wrap hd"><div><h2 id="h-map" data-k="map.titolo">Sulla mappa</h2><p data-k="map.testo">Il colore del segnaposto indica il secolo; due colori se la datazione scavalca il 1400. Bordo tratteggiato: posizione da verificare. Per ingrandire usa i pulsanti, due dita o Ctrl + rotellina.</p></div></div>
- <div class="wrap"><div class="mapbox"><div id="map" role="application" aria-label="Mappa dei siti"></div><div class="mleg" aria-hidden="true"><b>Altitudine</b><i class="grad"></i><span class="sc"><em>0</em><em>1000</em><em>2000</em><em>3000 m</em></span><span class="urb"><i></i>Centri abitati</span><span class="urb road"><i></i>Strade statali e autostrada</span></div><button class="mfull" id="mfull" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="c" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg><span>Ingrandisci</span></button></div></div>
+ <div class="wrap"><div class="mapbox"><div id="map" role="application" aria-label="Mappa dei siti"></div><div class="mleg" aria-hidden="true"><b>Altitudine</b><i class="grad"></i><span class="sc"><em>0</em><em>1000</em><em>2000</em><em>3000 m</em></span><span class="urb"><i></i>Edifici</span><span class="urb road"><i></i>Strade statali e autostrada</span></div><button class="mfull" id="mfull" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="c" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg><span>Ingrandisci</span></button></div></div>
 </section>
 
 <style>
@@ -519,7 +519,6 @@ function initMap(B){
    ...(window.ML5?[{id:'relief',type:'color-relief',source:'dem',paint:{'color-relief-opacity':.78,'color-relief-color':['interpolate',['linear'],['elevation'],0,'rgba(61,95,208,0)',250,'rgba(61,95,208,0)',500,'#4a72c8',1000,'#6a8bc4',1500,'#9493bd',2000,'#bfa5ab',2500,'#dcc6a8',3200,'#f1ede6']}}]:[]),
    {id:'shade',type:'hillshade',source:'dem',paint:{'hillshade-exaggeration':.35,'hillshade-shadow-color':'#0b1640','hillshade-highlight-color':'rgba(244,236,216,.3)','hillshade-accent-color':'#0b1640'}},
    {id:'countries',type:'fill',source:'countries',paint:{'fill-color':'#101b44'}},
-   {id:'urban',type:'fill',source:'omt','source-layer':'landuse',minzoom:7,maxzoom:13.6,filter:['in',['get','class'],['literal',['residential','commercial','retail','industrial','suburb','quarter','neighbourhood','garages','railway']]],paint:{'fill-color':'#e9d08e','fill-opacity':['interpolate',['linear'],['zoom'],7,.8,11,.9,12.6,.9,13.5,0]}},
    {id:'bldg',type:'fill',source:'omt','source-layer':'building',minzoom:12.5,paint:{'fill-color':'#e9d08e','fill-opacity':['interpolate',['linear'],['zoom'],12.5,0,13.5,.95],'fill-outline-color':'#c9962e'}},
    {id:'water',type:'fill',source:'omt','source-layer':'water',paint:{'fill-color':WATER}},
    {id:'rivers',type:'line',source:'omt','source-layer':'waterway',filter:['in',['get','class'],['literal',['river','canal']]],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':WATER,'line-width':['interpolate',['linear'],['zoom'],6,.7,9,1.4,12,2.6,15,5]}},
