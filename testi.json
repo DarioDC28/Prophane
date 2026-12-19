@@ -2,5 +2,8 @@
  "home.riga": "Italia settentrionale, 1200–1499",
  "map.titolo": "La mappa",
  "map.testo": "Il colore del segnaposto indica il secolo; due colori se la datazione scavalca il secolo. Bordo tratteggiato: posizione da verificare.",
- "_form": "https://formspree.io/f/xrpkadzp"
+ "_form": "https://formspree.io/f/xrpkadzp",
+ "prog.1.titolo": "Che cosa si intende per \"profano\"?",
+ "prog.1.testo": "Della pittura profana non esiste una definizione in positivo: la si può dare solo in negativo, come tutto ciò che non ha attinenza con la sfera sacra, e il confine tra sacro e profano resta comunque labile. Il termine, generico ma per questo comodo, è più ampio di \"cortese\" o \"cavalleresco\" e comprende soggetti diversi:",
+ "prog.2.titolo": "A quale scopo?"
 }
