@@ -467,9 +467,9 @@
   "comune": "Ala",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 45.7593,
-  "lon": 11.0009,
-  "approx": true,
+  "lat": 45.75769,
+  "lon": 11.00344,
+  "approx": false,
   "kq": "\"Torre Burri\"",
   "tipo": "torre",
   "ambienti": [
