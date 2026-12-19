@@ -898,5 +898,44 @@
     "visita": "Casa Bertelli ospita mostre ed eventi del Comune di Cavalese: verificare l'accesso all'ambiente dipinto."
    }
   ]
+ },
+ {
+  "id": "casa-affreschi-ossana",
+  "nome": "Casa degli Affreschi",
+  "comune": "Ossana",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 46.3072,
+  "lon": 10.7377,
+  "approx": true,
+  "kq": "Ossana \"casa degli affreschi\"",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Salone del primo piano (camera picta)",
+    "collocazione": "Ossana (alta val di Sole), centro storico, a metà strada tra la pieve di San Vigilio e il castello di San Michele. Gli affreschi sono nel corpo a due piani aggiunto nel Quattrocento a un edificio medievale più antico, forse una torre, e decorano il primo piano. Tra Cinque e Seicento una tramezza ha diviso il salone in due stanze, tagliando a metà il ciclo.",
+    "autore": "Anonimo.",
+    "committenza": "Famiglia Migazzi, probabilmente piccola nobiltà locale: il suo stemma è nel fregio sopra le scene. La nobilitazione del 1459 fornisce il termine post quem.",
+    "soggetto": "Ciclo cortese con scene di caccia, un corteo di musicanti e danzatori, Virtù cardinali e teologali e teorie di santi.",
+    "iconografia": "Temi profani e sacri accostati. Le scene di caccia e di vita cortese comprendono un corteo di musicanti e danzatori, molto simile alle danzatrici del Buon governo di Ambrogio Lorenzetti a Siena. Si aggiungono le figure allegoriche delle Virtù cardinali e teologali e le teorie di santi. Sopra le scene corre un fregio con lo stemma Migazzi. Temi profani di questo tipo sono rari in Trentino fuori da castelli e residenze aristocratiche.",
+    "cronologia": "Dopo il 1459 (nobilitazione dei Migazzi), seconda metà del XV secolo",
+    "da": 1459,
+    "a": 1499,
+    "fonti": "Corteo di musicanti e danzatori e confronto con Lorenzetti: De Cristofaro, La musica negli affreschi (in corso di stampa), nota 20, con rimando a Beato 2022, p. 292. Due particolari riprodotti come «sec. XV, Ossana, Casa degli affreschi»: Carlini 2012, figg. 4–5, pp. 198–199. Struttura dell'edificio, tramezza, stemma Migazzi, post quem 1459, riscoperta nel 2000, acquisto comunale (2001), restauri e visita virtuale: FAI, schede I Luoghi del Cuore (2018, 2019, 2024). Virtù cardinali e teologali, teorie di santi, collocazione al primo piano: FAI 2018. Nella tesi di dottorato (2023) l'edificio non è trattato; la cartella degli appunti di dottorato registra «Ossana, casa degli affreschi» dal catalogo I cavalieri dell'imperatore.",
+    "bib": [
+     "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa, nota 20",
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 292",
+     "Carlini, Antonio, Cavalieri e diavoli: musiche dal Medioevo nel Principato vescovile di Trento, in I cavalieri dell'imperatore. Tornei, battaglie e castelli, a cura di F. Marzatico, J. Ramharter, Trento 2012, pp. 196–203 (figg. 4–5, pp. 198–199)"
+    ],
+    "extra": [
+     "FAI, Casa degli Affreschi di Ossana, schede e notizie de I Luoghi del Cuore (2018, 2019, 2021, 2024): fondoambiente.it.",
+     "Ricostruzione 3D dell'evoluzione dell'edificio: tesi di laurea di Chiara Giarolli (estremi da completare).",
+     "Posizione approssimativa nel centro di Ossana: da precisare."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Edificio di proprietà comunale, inagibile e in restauro: nel 2023 la Provincia ha finanziato il primo lotto (consolidamento, coperture, intonaci). Gli affreschi si possono vedere nel percorso multimediale «Il mistero svelato» allestito nel castello di San Michele di Ossana."
+   }
+  ]
  }
 ]
