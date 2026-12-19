@@ -107,7 +107,7 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 .gl1 .mleg b,.gl1 .mleg .grad,.gl1 .mleg .sc{display:none}
 .mleg .grad{display:block;height:9px;border-radius:5px;background:linear-gradient(90deg,#3d5fd0 0%,#3d5fd0 8%,#4a72c8 16%,#6a8bc4 31%,#9493bd 47%,#bfa5ab 62%,#dcc6a8 78%,#f1ede6 100%)}
 .mleg .sc{display:flex;justify-content:space-between;font-weight:500;opacity:.85}.mleg em{font-style:normal}
-.mleg .urb{display:flex;align-items:center;gap:7px;font-weight:500}.mleg .urb i{width:16px;height:10px;border-radius:2px;background:rgba(246,223,160,.85);box-shadow:inset 0 0 0 1px #e3b54a}
+.mleg .urb{display:flex;align-items:center;gap:7px;font-weight:500}.mleg .urb i{width:16px;height:10px;border-radius:2px;background:#e9d08e;box-shadow:inset 0 0 0 1px #c9962e}
 @media (max-width:560px){.mleg{width:140px;padding:7px 10px 8px}}
 .mfull{position:absolute;left:14px;bottom:14px;z-index:5;display:flex;align-items:center;gap:8px;border:0;border-radius:99px;background:var(--vel);color:#1b2a6b;font:700 14px "Hanken Grotesk",sans-serif;padding:9px 16px 9px 11px;min-height:44px;cursor:pointer;box-shadow:0 0 0 1.5px #b8322a,0 0 0 3px var(--vel),0 6px 18px rgba(0,0,0,.25)}
 .mfull svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
@@ -518,8 +518,9 @@ function initMap(B){
    ...(window.ML5?[{id:'relief',type:'color-relief',source:'dem',paint:{'color-relief-opacity':.78,'color-relief-color':['interpolate',['linear'],['elevation'],0,'rgba(61,95,208,0)',250,'rgba(61,95,208,0)',500,'#4a72c8',1000,'#6a8bc4',1500,'#9493bd',2000,'#bfa5ab',2500,'#dcc6a8',3200,'#f1ede6']}}]:[]),
    {id:'shade',type:'hillshade',source:'dem',paint:{'hillshade-exaggeration':.35,'hillshade-shadow-color':'#0b1640','hillshade-highlight-color':'rgba(244,236,216,.3)','hillshade-accent-color':'#0b1640'}},
    {id:'countries',type:'fill',source:'countries',paint:{'fill-color':'#101b44'}},
-   {id:'urban',type:'fill',source:'omt','source-layer':'landuse',minzoom:7,filter:['in',['get','class'],['literal',['residential','commercial','retail','suburb','quarter','neighbourhood']]],paint:{'fill-color':'#f6dfa0','fill-opacity':['interpolate',['linear'],['zoom'],7,.45,12,.55,15,.4]}},
-   {id:'urban-line',type:'line',source:'omt','source-layer':'landuse',minzoom:9,filter:['in',['get','class'],['literal',['residential','commercial','retail','suburb','quarter','neighbourhood']]],paint:{'line-color':'#e3b54a','line-opacity':.7,'line-width':.7}},
+   {id:'urban',type:'fill',source:'omt','source-layer':'landuse',minzoom:7,filter:['in',['get','class'],['literal',['residential','commercial','retail','industrial','suburb','quarter','neighbourhood','garages','railway']]],paint:{'fill-color':'#e9d08e','fill-opacity':['interpolate',['linear'],['zoom'],7,.8,11,.92],'fill-antialias':true}},
+   {id:'urban-line',type:'line',source:'omt','source-layer':'landuse',minzoom:9,filter:['in',['get','class'],['literal',['residential','commercial','retail','industrial','suburb','quarter','neighbourhood','garages','railway']]],paint:{'line-color':'#c9962e','line-opacity':['interpolate',['linear'],['zoom'],9,.5,14,.9],'line-width':['interpolate',['linear'],['zoom'],9,.6,15,1.4]}},
+   {id:'bldg',type:'fill',source:'omt','source-layer':'building',minzoom:13,paint:{'fill-color':'#c9962e','fill-opacity':['interpolate',['linear'],['zoom'],13,0,14,.55,16,.7]}},
    {id:'water',type:'fill',source:'omt','source-layer':'water',paint:{'fill-color':WATER}},
    {id:'rivers',type:'line',source:'omt','source-layer':'waterway',filter:['in',['get','class'],['literal',['river','canal']]],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':WATER,'line-width':['interpolate',['linear'],['zoom'],6,.7,9,1.4,12,2.6,15,5]}},
    {id:'streams',type:'line',source:'omt','source-layer':'waterway',minzoom:10,filter:['in',['get','class'],['literal',['stream']]],layout:{'line-cap':'round'},paint:{'line-color':WATER,'line-opacity':.8,'line-width':['interpolate',['linear'],['zoom'],10,.5,14,1.6]}},
