@@ -623,7 +623,7 @@ const ADM={
  },
  async putRaw(p,b64,msg){const r=await fetch(API+'/contents/'+p,{method:'PUT',headers:this.hdr(),body:JSON.stringify({message:msg,content:b64,branch:'main'})});if(!r.ok){const j=await r.json().catch(()=>({}));throw new Error(j.message||('errore '+r.status))}},
  draft(){try{return JSON.parse(localStorage.getItem('prophane-bozza')||'null')}catch(e){return null}},
- keep(){try{localStorage.setItem('prophane-bozza',JSON.stringify({S,T,ts:Date.now()}))}catch(e){}},
+ keep(){try{localStorage.setItem('prophane-bozza',JSON.stringify({S,T,B:this.base,BT:this.baseT,ts:Date.now()}))}catch(e){}},
  touch(){this.dirty=true;this.keep();$('aPub').disabled=false;$('amsg').textContent='Modifiche non ancora pubblicate.'},
  init(){
   if(this.tok)this.on();
@@ -646,12 +646,21 @@ const ADM={
   const j=await r.json();
   if(!j.permissions||!j.permissions.push||j.owner.login.toLowerCase()!==u.trim().toLowerCase()&&!j.permissions.admin){this.tok=null;throw new Error('Questo utente non può modificare l\'atlante.')}
   this.user=u.trim();try{localStorage.setItem('prophane-tok',p);localStorage.setItem('prophane-user',this.user)}catch(e){}
-  try{const [ds,dt]=await Promise.all([this.load('siti.json'),this.load('testi.json').catch(()=>({}))]);if(!this.dirty){S=ds;T=dt||{};applyT();pins();renderCards()}}catch(e){}
+  try{const [ds,dt]=await Promise.all([this.load('siti.json'),this.load('testi.json').catch(()=>({}))]);if(!this.dirty){S=ds;T=dt||{};this.snap();applyT();pins();renderCards()}}catch(e){}
   this.on();
  },
+ base:null,baseT:null,
+ snap(){this.base=JSON.parse(JSON.stringify(S));this.baseT=JSON.parse(JSON.stringify(T))},
+ mergeS(R,L,B){const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),m=a=>Object.fromEntries((a||[]).map(s=>[s.id,s])),r=m(R),b=B?m(B):null,out=[],seen=new Set;
+  for(const l of L){seen.add(l.id);const x=r[l.id],o=b&&b[l.id];if(x){out.push(o&&eq(l,o)?x:l)}else if(!(o&&eq(l,o)))out.push(l)}
+  for(const x of R)if(!seen.has(x.id)&&!(b&&b[x.id]))out.push(x);return out},
+ mergeT(R,L,B){const o={...R};for(const k in L)if(!B||L[k]!==B[k])o[k]=L[k];return o},
  async publish(){
   $('aPub').disabled=true;$('amsg').textContent='Pubblicazione in corso…';
-  try{await this.put('siti.json',S,'Aggiornamento schede dei siti');await this.put('testi.json',T,'Aggiornamento testi');
+  try{const [rs,rt]=await Promise.all([this.load('siti.json'),this.load('testi.json').catch(()=>({}))]);
+   const ms=this.mergeS(rs,S,this.base),mt=this.mergeT(rt||{},T,this.baseT);
+   await this.put('siti.json',ms,'Aggiornamento schede dei siti');await this.put('testi.json',mt,'Aggiornamento testi');
+   S=ms;T=mt;this.snap();applyT();pins();renderCards();
    this.dirty=false;try{localStorage.removeItem('prophane-bozza')}catch(e){}
    $('amsg').textContent='Pubblicato. Il sito pubblico si aggiorna entro pochi minuti.';
   }catch(e){$('aPub').disabled=false;$('amsg').textContent='Pubblicazione non riuscita: '+e.message+'. Le modifiche restano salvate su questo dispositivo.'}
@@ -774,7 +783,7 @@ document.addEventListener('click',e=>{if(e.target.id==='edit'&&cur)edOpen(cur)})
  try{
   const nc=p=>fetch(p+'?v='+Date.now(),{cache:'no-store'});
   const [B,D,TX]=await Promise.all([nc('base.json').then(r=>r.json()),ADM.tok?ADM.load('siti.json').catch(()=>nc('siti.json').then(r=>r.json())):nc('siti.json').then(r=>r.json()),(ADM.tok?ADM.load('testi.json'):nc('testi.json').then(r=>r.ok?r.json():{})).catch(()=>({}))]);
-  T=TX||{};const dr=ADM.draft();if(ADM.tok&&dr){S=dr.S;T=dr.T;ADM.dirty=true}else S=D;applyT();
+  T=TX||{};const dr=ADM.draft();if(ADM.tok&&dr){S=dr.S;T=dr.T;ADM.base=dr.B||null;ADM.baseT=dr.BT||null;ADM.dirty=true}else{S=D;ADM.snap()}applyT();
   renderChips();renderHero();renderNext();try{initMap(B)}catch(e){console.error(e);$('map').innerHTML='<p class="empty" style="color:#f4ecd8;padding:24px">La mappa non si è caricata su questo browser.</p>'}renderCards();
   const h=location.hash.slice(1);if(S.some(s=>s.id===h))open(h);
   ADM.init();
