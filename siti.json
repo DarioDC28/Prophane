@@ -2498,5 +2498,374 @@
     "foto": []
    }
   ]
+ },
+ {
+  "id": "palazzo-salvadori-zanatta",
+  "nome": "Palazzo Salvadori-Zanatta (frammento)",
+  "comune": "Trento",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 46.0688,
+  "lon": 11.1209,
+  "approx": true,
+  "kq": "Trento \"Salvadori\" frammento dama",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Frammento con busto di dama (staccato)",
+    "collocazione": "Trento, palazzo Salvadori-Zanatta in via Belenzani: frammento staccato, donato nel 1931 dalla società telefonica Telve, che aveva appena acquistato l'area per la sua nuova sede, al Museo Nazionale di Trento; oggi al Castello del Buonconsiglio (47 × 28 cm, inv. 1556). Lo stacco non è documentato.",
+    "autore": "Anonimo, vicino al linguaggio cortese della corte viscontea di Pavia e Milano (Camerlengo).",
+    "committenza": "Ignota: la storia del palazzo è documentata solo dal 1532.",
+    "soggetto": "Busto di dama con un garofano.",
+    "iconografia": "Busto di dama su fondo azzurro entro una cornice semplice, forse un quadrilobo di cui resta il lato superiore; acconciatura raffinata, abito con profonda scollatura; nella mano velata da un polsino di pizzo tiene un fiore rosso, probabilmente un garofano, simbolo amoroso per Camerlengo. Dimensioni e cornice fanno pensare a un tratto di fregio, come nella stanza da bagno di Castel Roncolo.",
+    "cronologia": "Ultimo decennio del XIV secolo (confronto con la «camera da li roxe e damisele» viscontea)",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 27, p. 278, con Camerlengo 2002 e 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 27, p. 278",
+     "Rasmo, Nicolò, Note sui rapporti tra Verona e l’Alto Adige nella pittura del tardo Trecento, in Cultura Atesina – Kultur des Etschlandes 6 (1952), pp. 57–82 (80, tav. LVI)",
+     "Rasmo, Nicolò, Affreschi medioevali atesini. Milano 1971 (p. 221)",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (p. 207)",
+     "Rasmo, Nicolò, Storia dell’arte nel Trentino. Trento 1982 (p. 144)",
+     "Marsilli, Pietro, Tridentum urbis picta, in Luochi della luna. Le facciate affrescate a Trento, a cura di Enrico Castelnuovo. Trento 1988, pp. 63–117 (p. 68)",
+     "Cozzi, Enrica, Per la diffusione dei temi cavallereschi e profani nella pittura tardogotica. Breve viaggio nelle Venezie tra scoperte e restauri recenti, in Le stanze di Artù. Gli affreschi di Frugarolo e l’immaginario cavalleresco nell’autunno del Medioevo, catalogo della mostra Alessandria 1999, a cura di Enrico Castelnuovo. Milano 1999, pp. 116–127 (p. 118)",
+     "Quazza, Ada, Il mese di Maggio. Affresco strappato, Trento, Castello del Buonconsiglio, Museo Provinciale d’Arte, in Le stanze di Artù. Gli affreschi di Frugarolo e l’immaginario cavalleresco nell’autunno del Medioevo, catalogo della mostra Alessandria 1999, a cura di Enrico Castelnuovo. Milano 1999, Kat.-Nr. 15, p. 174",
+     "Camerlengo, Lia, Testa di giovane donna, in Il Gotico nelle Alpi. 1350–1450, catalogo della mostra Trento 2002, a cura di Enrico Castelnuovo und Francesca de Gramatica. Trento 2002, Kat.-Nr. 7, pp. 420–421 (cat. 7, S. 416)",
+     "Camerlengo, Lia, II.10. Pittore lombardo. Dama con fiore rosso, in Doni preziosi. Immagini ed oggetti dalle collezioni museali, catalogo della mostra Trento 2014, a cura di. Laura Dal Prà und Francesca de Gramatica. Trento 2014, pp. 76–77 (cat. II.10, S. 76–77)"
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "Il frammento è esposto al Castello del Buonconsiglio.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "rocca-riva",
+  "nome": "Rocca di Riva del Garda",
+  "comune": "Riva del Garda",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.8853,
+  "lon": 10.8425,
+  "approx": true,
+  "kq": "Rocca Riva del Garda affreschi",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Frammento con finti marmi",
+    "collocazione": "Riva del Garda, rocca sull'acqua menzionata dal XIV secolo e ristrutturata nell'Ottocento, oggi sede del MAG Museo Alto Garda: frammento emerso nei restauri dei primi anni Novanta.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota.",
+    "soggetto": "Finto rivestimento in marmi policromi.",
+    "iconografia": "Due lastre di finto marmo policromo, ciascuna con al centro un motivo traforato in arenaria che allude a un rosone. Frattaroli lo confronta con le decorazioni ornamentali del palazzo scaligero di Verona, rispetto alle quali sarebbe più tardo.",
+    "cronologia": "Metà del XV secolo (Frattaroli)",
+    "da": 1440,
+    "a": 1460,
+    "fonti": "Tutti i campi: Beato 2022, cat. 40, p. 291, con Frattaroli 2002.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 40, p. 291",
+     "Carlini, Lamberto, Il ritrovamento di affreschi cinquecenteschi nella Rocca di Riva del Garda, in Studi Trentini di Scienze Storiche. Sezione seconda 70, 2 (1991), pp. 275–289 (p. 283)",
+     "Frattaroli, Paola, Affreschi ornamentali: Trento, Castello di Avio, Castello di Stenico, Rocca di riva del Garda, in Le vie del Gotico. Il Trentino fra Trecento e Quattrocento (Beni Artistici e Storici del Trentino. Quaderni, 8). Trento 2002, pp. 183–208 (pp. 206–207)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "La rocca ospita il MAG Museo Alto Garda: verificare se il frammento è nel percorso.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "casa-bontadi",
+  "nome": "Casa Bontadi",
+  "comune": "Rovereto",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.8903,
+  "lon": 11.0428,
+  "approx": true,
+  "kq": "Rovereto \"casa Bontadi\" via della Terra",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Disegno murale al primo piano",
+    "collocazione": "Rovereto, via della Terra 27: ambiente al primo piano; disegno emerso nei restauri dei primi anni Duemila. Funzione e contesto originari ignoti.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota.",
+    "soggetto": "Musici e danza di figure nude.",
+    "iconografia": "Tre figure nude suonano strumenti a fiato: una cornamusa al centro e due ciaramelle rinascimentali ai lati. Sulla parete contigua tre uomini nudi seduti su una panca osservano una danza in tondo di uomini e donne nudi; l'uomo al centro appoggia un fallo alato sulla spalla della vicina. Le figure sono schematiche, solo i volti più definiti; alcuni dettagli, come il contorno delle scarpe, suggeriscono uno schizzo preparatorio, poi coperto dalla decorazione definitiva.",
+    "cronologia": "Terzo quarto del XV secolo (acconciature)",
+    "da": 1450,
+    "a": 1475,
+    "fonti": "Tutti i campi: Beato 2022, cat. 41, pp. 291–292. Il catalogo non registra bibliografia precedente.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 41, pp. 291–292"
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "No",
+    "visita": "Casa privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-belasi",
+  "nome": "Castel Belasi",
+  "comune": "Campodenno",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 46.2596,
+  "lon": 11.0365,
+  "approx": true,
+  "kq": "\"Castel Belasi\" affreschi torneo",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Corridoio: torneo, musici e iscrizione",
+    "collocazione": "Castel Belasi presso Campodenno (val di Non), menzionato dal 1291: stretto corridoio nella parte più antica del castello; pitture a nerofumo scoperte all'inizio degli anni Duemila.",
+    "autore": "Forse Wolfgang Rothensteiner, se l'iscrizione è una firma (Spada Pintarelli).",
+    "committenza": "Forse Georg von Firmian, per la datazione proposta.",
+    "soggetto": "Torneo, coppia di musici, castello con coppia al balcone, veduta di città.",
+    "iconografia": "Un torneo, con un membro della famiglia Fuchs riconoscibile da stemma e cimiero; a destra un uomo e una donna in houppelande rossa suonano viella e lira ai lati di un albero stilizzato; un'altra coppia si affaccia al balcone di un castello; più a destra un'architettura simile a una città. Un'iscrizione recita «Do ich vor. ich do hin / Wolfgang Ratenstain(er) / ...ch / P(inxit)». Il segno molto grafico e l'esecuzione rozza richiamano la stanza della caccia di Moos-Schulthaus.",
+    "cronologia": "1470 circa (Spada Pintarelli)",
+    "da": 1465,
+    "a": 1475,
+    "fonti": "Tutti i campi: Beato 2022, cat. 44, pp. 294–295, con Bartolini 2010 e Bartolini/Spada Pintarelli 2021.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 44, pp. 294–295",
+     "Turrini, Mariano, Castel Belasi e i conti Khuen. Cles 2005 (p. 62)",
+     "Bartolini, Fabio, Castel Belasi: gli affreschi nascosti, in Strenna Trentina (2010), pp. 180–181",
+     "Bartolini, Fabio/Spada Pintarelli, Silvia, Castel Belasi: costruzione e decorazione di una grande residenza nobiliare della prima età moderna, in Studi Trentini. Arte 100 (2021), pp. 576–647"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Castel Belasi è aperto al pubblico con mostre e visite: verificare orari.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "aquila-rossa-san-michele",
+  "nome": "Osteria dell'Aquila Rossa (Aquila Nera)",
+  "comune": "San Michele all'Adige",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 46.1919,
+  "lon": 11.1347,
+  "approx": true,
+  "kq": "\"Aquila rossa\" San Michele all'Adige affreschi",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Facciate ovest e sud",
+    "collocazione": "San Michele all'Adige, antica osteria «Aquila Rossa», oggi «Aquila Nera»: facciate ovest e sud; pitture in parte note dagli anni Sessanta, in parte liberate nel restauro concluso nel 2016.",
+    "autore": "Anonimo, orientato su modelli grafici d'Oltralpe come a Castel Pietra.",
+    "committenza": "Per Dellantonio e Longo Simeone V Thun, signore di Castel Firmiano (Königsberg) almeno dal 1463 al 1505; Beato ritiene la lettura poco convincente.",
+    "soggetto": "Insegne e scene di un'osteria: fontana della giovinezza, coppia con cartigli, figure legate al pellegrinaggio per san Vigilio, uomo e donna selvatici.",
+    "iconografia": "Sulla facciata ovest un giovane biondo seduto con spada e asta, tre corvi e cartigli; una fontana della giovinezza, con vecchi nudi che entrano in una vasca e ne escono ringiovaniti, come a La Manta; una coppia con cartigli in italiano e tedesco sull'osteria («ala aquila rossa se chiama quest hostaria...»), con una donna seminuda letta da Longo come addetta al bagno degli ospiti. Accanto una grande figura in nero: per Dellantonio il capostipite dei Thun con lo stemma; per Beato il cartiglio di una piccola figura armata parla del «tumler» portato con san Vigilio, il vaso d'argento della Passio, e collega l'immagine al pellegrinaggio annuale da Bolzano a Trento, regolato intorno al 1470. Sulla facciata sud un uomo e una donna selvatici.",
+    "cronologia": "1470 circa",
+    "da": 1465,
+    "a": 1475,
+    "fonti": "Tutti i campi: Beato 2022, cat. 45, pp. 295–296, con Dellantonio 2016, Landi 2018 e Longo 2020.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 45, pp. 295–296",
+     "Zeni, Marco, Nobile comunità del borgo di Santo Michele giurisdizione di Königsberg: la possidenza immobiliare nel corso dei secoli. Mezzocorona 2014",
+     "Dellantonio, Giovanni, Aquila rossa all’Aquila nera. Note sui dipinti murali restaurati dell’ex locanda Aquila nera di San Michele all’Adige in Trentino. Mezzocorona 2016",
+     "Landi, Walter, Der Brennerweg von der Antike bis zur Frühen Neuzeit, in Die Brennerroute. Eine europäische Verbindung zwischen Mittelalter und Neuzeit, catalogo della mostra Bolzano 2018. Bolzano 2018, pp. 11–31 (pp. 25–31)",
+     "Longo, Lucia, Note di buon costume negli affreschi di un’osteria di confine. I dipinti all’Aquila Nera di San Michele all’Adige nel Quattrocento, in Artisti e mercanti in viaggio. Oltre le Alpi, attraverso il Tirolo, atti del convegno Trento 2018, a cura di Lucia Longo. Bologna 2020, pp. 167–186"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Facciate visibili dalla strada.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "axams-widum",
+  "nome": "Canonica di Axams",
+  "comune": "Axams",
+  "prov": "",
+  "regione": "Tirolo (Austria)",
+  "lat": 47.2306,
+  "lon": 11.2796,
+  "approx": true,
+  "kq": "Axams Widum Wandmalerei",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Ambiente voltato al piano terra",
+    "collocazione": "Axams (Tirolo, Austria), Innsbrucker Straße 1, oggi canonica: ambiente di 7,10 × 4,90 m a due campate con volta a crociera ogivale, al piano terra; pitture a calce secco scoperte e restaurate nel 1998–2002. La funzione è incerta: tipologia e finestra est rialzata fanno pensare a un ambiente sacro con altare.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota; per Hauser forse una fondazione votiva o commemorativa legata alle famiglie citate in un documento del 1331 sulla cappella di San Michele; nello stemma frammentario forse il pievano Konrad von Mehrnstein (1313–1334).",
+    "soggetto": "Temi sacri e profani: giostra e serie di stemmi.",
+    "iconografia": "Volta a cielo stellato; a est san Cristoforo e santa Dorotea. A ovest due cavalieri in giostra, riconoscibili dai cimieri come un Freundsberg e uno Starkenberg, sotto gli stemmi Vellenberg e uno non identificato. Sulle pareti nord e sud serie di stemmi: Alberto I re dei Romani (1298–1308) con Austria e Stiria; arcivescovado di Salisburgo, contea del Tirolo e ducato di Carinzia; nella campata ovest famiglie della valle dell'Inn (Matrei, Liebenberg, Rottenburg, Katzenstein). Accanto alla porta un uomo selvatico con clava fa da guardiano.",
+    "cronologia": "1298–1308 per Hye; intorno al 1330 per Hauser (preferita da Beato)",
+    "da": 1300,
+    "a": 1335,
+    "fonti": "Tutti i campi: Beato 2022, cat. 6, pp. 258–260, con Hye 2000 e 2004 e Hauser 2005.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 6, pp. 258–260",
+     "Hye, Franz-Heinz von, Neuentdeckung in Axams. Nordtirols älteste Wappenfresken, verbunden mit der ältesten Farbdarstellung des Landeswappens von Salzburg, in Tiroler Heimatblätter 75 (2000), pp. 81–84",
+     "Hauser, Walter, Die Widumskapelle in Axams, Tirol. Ein adeliger Memorialbau? Bauhistorische Analyse und Deutung, in Beachten und Bewahren, a cura di Michaela Frick und Gabriele Neumann. Innsbruck 2005, pp. 115–127",
+     "Hye, Franz-Heinz von, Wappen in Tirol – Zeugen der Geschichte. Handbuch der Tiroler Heraldik (Schlern-Schriften, 321). Innsbruck 2004 (pp. 22, 58, 152)",
+     "Hye, Franz-Heinz von, Nordtirols älteste Wappenfresken im Pfarrhaus von Axams – zugleich ein heraldisch-politisches Denkmal der Sozialstruktur – Kirche, Reich und Adel – im Tiroler Inntal um 1300, in Veröffentlichungen des Tiroler Landesmuseums Ferdinandeums 85 (2005), pp. 97–108",
+     "Kofler-Engl, Waltraud, Malerei von 1270 bis 1430, in Kunst in Tirol, vol. 2: Von den Anfängen bis zur Renaissance, a cura di Lukas Madersbacher und Paul Naredi-Rainer. Innsbruck 2007, pp. 295–338 (p. 298)",
+     "Hye, Franz-Heinz von, Tirol und die Adlerwappen seiner Länder. Tirol – Südtirol – Trento – Bressanone. Bolzano 2009 (p. 31)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Canonica: verificare l'accesso.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "burg-trautson",
+  "nome": "Castello di Trautson",
+  "comune": "Mühlbachl",
+  "prov": "",
+  "regione": "Tirolo (Austria)",
+  "lat": 47.1218,
+  "lon": 11.4383,
+  "approx": true,
+  "kq": "Trautson Neidhart Fresko",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Bastelkammer: storie di Neidhart (staccate)",
+    "collocazione": "Castello di Trautson presso Mühlbachl (Tirolo, Austria), in gran parte distrutto dai bombardamenti sulla linea del Brennero a fine guerra: metà della parete est (in origine larga 6 m) della cosiddetta Bastelkammer al piano terra. Il frammento staccato (122 × 314 cm) è oggi al santuario di Maria Waldrast.",
+    "autore": "Anonimo.",
+    "committenza": "Viktor Trautson, per la datazione (Lanc).",
+    "soggetto": "Facezie di Neidhart: la violetta e la botte.",
+    "iconografia": "Figure su una fascia continua di paesaggio verde e fondo bianco, simile alla grafica. A sinistra la facezia della violetta: Neidhart solleva il cappello per mostrare al duca e alla duchessa la prima violetta, con cartiglio. A destra la facezia della botte: Neidhart esce da una botte su ruote e aizza le api contro un contadino, mentre un altro spilla il vino; un contadino gigantesco trascina una spada su un carrello. È la più antica delle otto raffigurazioni note della botte e anticipa motivi del Neithart Fuchs (1491). In fondo un gruppo di musici, forse di una danza finale. Sulla parete sud c'era una caccia all'orso, non staccata.",
+    "cronologia": "1440–1450 circa (abbigliamento, Lanc)",
+    "da": 1440,
+    "a": 1450,
+    "fonti": "Tutti i campi: Beato 2022, cat. 37, pp. 288–289, con Lanc 2000, Matter 2005, Wachinger 2011, Vavra 2018.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 37, pp. 288–289",
+     "Trapp, Oswald, Die Kunstdenkmäler Tirols in Not und Gefahr. Bericht des Literaturverzeichnis 399 Landeskonservators über die Geschehnisse in den Jahren 1938–1945. Innsbruck 1947 (p. 137)",
+     "Simon, Eckehard, The rustic muse. Neidhartschwänke in murals, stone carvings, and woodcuts, in The Germanic Review 46 (1971), pp. 243–256 (p. 256)",
+     "Trapp, Oswald, Matrei-Trautson, in Tiroler Burgenbuch. vol. 3: Wipptal, a cura di Oswald Trapp. Bolzano 1974, pp. 22–41 (22ff)",
+     "Gasser, Christoph/ Stampfer, Helmut, Die Jagd in der Kunst Alttirols. Bolzano 1994 (p. 86)",
+     "Koller, Manfred, Untersuchung und Restaurierung von Bildwerken Literaturverzeichnis 381 des Neidhartkreises in Vienna und Tirol, in Neidhartrezeption in Wort und Bild (Medium Aevum Quotidianum, 10). Krems 2000, pp. 278–293",
+     "Lanc, Elga, Neidhart-Schwänke in Bild und Wort aus der Burg Trautson bei Matrei, in Neidhartrezeption in Wort und Bild (Medium Aevum Quotidianum, 10). Krems 2000, pp. 71–83",
+     "Matter, Stefan, Neidhart und die Bienen. Überlegungen zu Textund Bildtradition des Faßschwankes, in Literatur und Wandmalerei II. Konventionalität und Konversation, Burgdorfer Colloquium 2001, a cura di Eckart Conrad Lutz, Johanna Thali und René Wetzel. Tübingen 2005, pp. 435–455 (pp. 440–443)",
+     "Wachinger, Burghart, Lieder und Liederbücher. Gesammelte Aufsätze zur mittelhochdeutschen Lyrik. Berlin, New York 2011 (pp. 137–161)",
+     "Vavra, Elisabeth, Zur Neidhart- Ikonographie, in Neidhart und die Neidhart-Lieder. Ein Handbuch, a cura di Margarete Springeth und Franz-Viktor Spechtler. Berlin, Boston 2018, pp. 375–390 (pp. 283–284)"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Il frammento è al santuario di Maria Waldrast: verificare l'accesso.",
+    "foto": []
+   },
+   {
+    "nome": "Stanza dei conti: torneo e caccia al camoscio (perduti)",
+    "collocazione": "Castello di Trautson, piano superiore, stanza dei conti.",
+    "autore": "Anonimo.",
+    "committenza": "Famiglia Trautson.",
+    "soggetto": "Stemma Trautson, torneo e caccia al camoscio.",
+    "iconografia": "Accanto a uno stemma Trautson tra girali, un torneo scoperto nel 1920 e non salvato e una caccia al camoscio, noti da vecchie fotografie.",
+    "cronologia": "Età di Massimiliano I (fotografie)",
+    "da": 1490,
+    "a": 1499,
+    "fonti": "Tutti i campi: Beato 2022, cat. 37, pp. 288–289.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 37, pp. 288–289"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della Bastelkammer."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Perduti.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "freundsberg",
+  "nome": "Castello di Freundsberg",
+  "comune": "Schwaz",
+  "prov": "",
+  "regione": "Tirolo (Austria)",
+  "lat": 47.3428,
+  "lon": 11.7128,
+  "approx": true,
+  "kq": "Freundsberg Schwaz Turmstube Ranken",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Stanza della torre",
+    "collocazione": "Castello di Freundsberg presso Schwaz (Tirolo, Austria), sede dei Freundsberg dal 1122, acquistato nel 1467 da Sigismondo il Danaroso e trasformato in casino di caccia nel 1472–1475: stanza all'ultimo piano del mastio.",
+    "autore": "Jobst Weninger (attribuito).",
+    "committenza": "Arciduca Sigismondo d'Austria.",
+    "soggetto": "Girali con cacce e stemmi principeschi.",
+    "iconografia": "Girali colorati con piccole scene di caccia (una battuta, una caccia al cervo, due dame eleganti che partono per la caccia col falcone) e gli stemmi di Austria e Tirolo. Per Stampfer la posizione e le molte iscrizioni a sanguigna dei visitatori indicano una stanza per bere in compagnia.",
+    "cronologia": "1475 circa",
+    "da": 1472,
+    "a": 1478,
+    "fonti": "Tutti i campi: Beato 2022, cat. 48, p. 299, con Gasser/Stampfer 1994.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 48, p. 299",
+     "Weingartner, Josef, Die profane Wandmalerei Tirols im Mittelalter, in Münchner Jahrbuch der bildenden Kunst N.F. 5 (1928), pp. 1–63 (p. 56)",
+     "Gasser, Christoph/ Stampfer, Helmut, Die Jagd in der Kunst Alttirols. Bolzano 1994 (p. 87)",
+     "Hye, Franz-Heinz von, Tirol und die Adlerwappen seiner Länder. Tirol – Südtirol – Trento – Bressanone. Bolzano 2009 (p. 78)"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Il castello ospita un museo: verificare orari e accesso alla torre.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "hall-rosengasse",
+  "nome": "Casa in Rosengasse 54",
+  "comune": "Hall in Tirol",
+  "prov": "",
+  "regione": "Tirolo (Austria)",
+  "lat": 47.2816,
+  "lon": 11.5075,
+  "approx": true,
+  "kq": "Hall in Tirol Rosengasse Wandmalerei Ferdinandeum",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Stanza al secondo piano (staccata)",
+    "collocazione": "Hall in Tirol (Austria), Rosengasse 54: stanza al secondo piano; riquadri staccati nel 1909 e trasferiti al Tiroler Landesmuseum Ferdinandeum di Innsbruck.",
+    "autore": "Anonimo; analogie con Castel Pietra per l'uso di modelli comuni.",
+    "committenza": "Ignota.",
+    "soggetto": "Lode del matrimonio legittimo, giudizio di Salomone, nudo femminile.",
+    "iconografia": "Davanti a un muro di mattoni due uomini e due donne, ciascuna con un bambino nudo su un cavalluccio, dialogano con cartigli: «sagend uns ir frawen zart wes send die Kinder von hocher art» – «das kumpt als von rechte Ee», lode della discendenza legittima. Seguono il giudizio di Salomone, esempio di giustizia, e una donna seduta nuda con solo fazzoletto e pantofole e la scritta «Du liebe[st] mi[n] vir alle», per Bacher le gioie del matrimonio, per Opitz una «pin-up avant la lettre». Staccati anche un unicorno tra girali e una cornice di porta.",
+    "cronologia": "1475 circa (moda e confronto con Castel Pietra)",
+    "da": 1470,
+    "a": 1480,
+    "fonti": "Tutti i campi: Beato 2022, cat. 49, pp. 299–300, con Weingartner 1928, Bacher 1970, Opitz 2008.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 49, pp. 299–300",
+     "Hammer, Heinrich, Mittelalterliche Wandgemälde in der Umgebung Innsbrucks, in Wiener Jahrbuch für Kunstgeschichte 19 (1928), pp. 115–141 (pp. 135–137)",
+     "Weingartner, Josef, Die profane Wandmalerei Tirols im Mittelalter, in Münchner Jahrbuch der bildenden Kunst N.F. 5 (1928), pp. 1–63 (pp. 58–59)",
+     "Bacher, Ernst (a cura di), Mittelalterliche Wandmalerei in Österreich. Originale, Kopien, Dokumentation (Wechselausstellung der Österreichischen Galerie Belvedere, Vienna, 64). Vienna 1970 (pp. 51–52)",
+     "Opitz, Christian Nikolaus, „Imagines provocativas ad libidinem?“: Der nackte (Frauen-) Körper der profanen Wandmalerei des späten Mittelalters, in „Und sie erkannten, dass sie nackt waren“, atti del convegno Bamberg 2006, a cura di Stefan Bießenecker. Bamberg 2008, pp. 211–268 (pp. 262–263)",
+     "Obleitner, Alena, Die Wandmalereien im Rittersaal von Schloss Friedberg bei Volders in Tirol. Diplomarbeit Universität Vienna 2012 (pp. 20–21)"
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Da verificare",
+    "visita": "I riquadri sono al Ferdinandeum di Innsbruck: verificare se esposti.",
+    "foto": []
+   }
+  ]
  }
 ]

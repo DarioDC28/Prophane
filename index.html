@@ -226,6 +226,11 @@ html.mapfull,html.mapfull body{overflow:hidden}
  <div class="car" id="carSitiAA"><p class="empty">Caricamento dei dati…</p></div>
 </section>
 
+<section class="band" id="sitiTI" aria-labelledby="h-sitiTI">
+ <div class="wrap hd"><div><h2 id="h-sitiTI" data-k="sititi.titolo">Siti del Tirolo</h2><p data-k="sititi.testo">Le testimonianze del Tirolo austriaco schedate nel catalogo di Marcello Beato (2022), parte dello stesso spazio storico.</p></div><div class="arrows"><button data-car="carSitiTI" data-d="-1" aria-label="Indietro">‹</button><button data-car="carSitiTI" data-d="1" aria-label="Avanti">›</button></div></div>
+ <div class="car" id="carSitiTI"><p class="empty">Caricamento dei dati…</p></div>
+</section>
+
 <section class="band" id="ambienti" aria-labelledby="h-amb">
  <div class="wrap hd"><div><h2 id="h-amb" data-k="amb.titolo">Ambienti affrescati</h2><p data-k="amb.testo">Ogni sala ha la sua scheda. Ordinati per data, dal più antico.</p></div><div class="arrows"><button data-car="carAmb" data-d="-1" aria-label="Indietro">‹</button><button data-car="carAmb" data-d="1" aria-label="Avanti">›</button></div></div>
  <div class="car" id="carAmb"></div>
@@ -493,9 +498,10 @@ function renderHero(){
 function renderCards(){
  const ok=S.filter(okS);
   const card=s=>{const cs=sc(s);return `<button class="site" data-open="${esc(s.id)}"><div class="art">${pic(s.ambienti[0],cs,s.tipo,true)}<span class="n">${s.ambienti.length} ${s.ambienti.length>1?'ambienti':'ambiente'}</span></div><div class="b"><h3>${esc(s.nome)}</h3><small>${esc(s.comune)}</small><div class="cs">${cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join('')}</div></div></button>`};
- const okT=ok.filter(s=>(s.regione||'Trentino')!=='Alto Adige'),okA=ok.filter(s=>s.regione==='Alto Adige');
+ const okT=ok.filter(s=>!['Alto Adige','Tirolo (Austria)'].includes(s.regione)),okA=ok.filter(s=>s.regione==='Alto Adige'),okI=ok.filter(s=>s.regione==='Tirolo (Austria)');
  $('carSiti').innerHTML=okT.length?okT.map(card).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
  $('carSitiAA').innerHTML=okA.length?okA.map(card).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
+ $('carSitiTI').innerHTML=okI.length?okI.map(card).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
  const rooms=ok.flatMap(s=>s.ambienti.map((a,i)=>({s,a,i}))).filter(r=>roomOk(r.s,r.a)).sort((x,y)=>x.a.da-y.a.da);
  $('carAmb').innerHTML=rooms.map(({s,a,i})=>`<button class="room" data-open="${esc(s.id)}" data-t="${i}"><div class="art">${pic(a,cents(a.da,a.a),null,true)}<span class="yr">${a.da===a.a?a.da:a.da+'–'+a.a}</span></div><div class="b"><h3>${esc(a.nome)}</h3><small>${esc(s.nome)}, ${esc(s.comune)}</small></div></button>`).join('');
  $('count').textContent=`${ok.length} siti · ${rooms.length} ambienti`;
@@ -547,7 +553,7 @@ function initMap(B){
    {id:'towns',type:'symbol',source:'omt','source-layer':'place',minzoom:8,filter:['==',['get','class'],'town'],layout:{'text-field':nm,'text-font':['Noto Sans Regular'],'text-size':['interpolate',['linear'],['zoom'],8,11,13,15],'text-anchor':'top','text-offset':[0,.9]},paint:{'text-color':'#f4ecd8','text-halo-color':INKW,'text-halo-width':1.4}},
    {id:'cities',type:'symbol',source:'omt','source-layer':'place',minzoom:5,filter:['==',['get','class'],'city'],layout:{'text-field':nm,'text-font':['Noto Sans Bold'],'text-size':['interpolate',['linear'],['zoom'],6,12,12,18],'text-anchor':'top','text-offset':[0,1.1]},paint:{'text-color':'#fff','text-halo-color':INKW,'text-halo-width':1.6}}
   ]};
- map=new maplibregl.Map({container:'map',style,bounds:[[10.38,45.67],[12.48,47.09]],fitBoundsOptions:{padding:20},maxBounds:[[4.5,42.5],[16,48.5]],minZoom:5,maxZoom:17,cooperativeGestures:true,attributionControl:false,dragRotate:false,pitchWithRotate:false,locale:{'CooperativeGesturesHandler.WindowsHelpText':'Usa Ctrl + rotellina per ingrandire la mappa','CooperativeGesturesHandler.MacHelpText':'Usa ⌘ + rotellina per ingrandire la mappa','CooperativeGesturesHandler.MobileHelpText':'Usa due dita per spostare la mappa','NavigationControl.ZoomIn':'Ingrandisci','NavigationControl.ZoomOut':'Riduci'}});
+ map=new maplibregl.Map({container:'map',style,bounds:[[10.38,45.67],[12.48,47.36]],fitBoundsOptions:{padding:20},maxBounds:[[4.5,42.5],[16,48.5]],minZoom:5,maxZoom:17,cooperativeGestures:true,attributionControl:false,dragRotate:false,pitchWithRotate:false,locale:{'CooperativeGesturesHandler.WindowsHelpText':'Usa Ctrl + rotellina per ingrandire la mappa','CooperativeGesturesHandler.MacHelpText':'Usa ⌘ + rotellina per ingrandire la mappa','CooperativeGesturesHandler.MobileHelpText':'Usa due dita per spostare la mappa','NavigationControl.ZoomIn':'Ingrandisci','NavigationControl.ZoomOut':'Riduci'}});
  map.touchZoomRotate.disableRotation();
  map.addControl(new maplibregl.NavigationControl({showCompass:false}),'bottom-right');
  map.addControl(new maplibregl.AttributionControl({compact:true,customAttribution:'Confini ISTAT 2026 via openpolis (CC-BY) · Natural Earth · Rilievo: Terrain Tiles (Mapzen, AWS Open Data) · Strade © OpenStreetMap'}));
@@ -585,7 +591,7 @@ function pins(){
 /* ---------- scheda ---------- */
 function open(id,t=0){
  const s=S.find(x=>x.id===id);if(!s)return;cur=id;tab=+t||0;const cs=sc(s);
- $('dhead').innerHTML=`${pic(s.ambienti[tab],cs,s.tipo,true)}<div class="dnav"><button id="dprev" aria-label="Sito precedente">‹</button><button id="dnext" aria-label="Sito successivo">›</button><button id="dclose" aria-label="Chiudi la scheda">×</button></div><div class="t"><p>${esc(s.comune)} (${esc(s.prov)}) · ${esc(s.regione)}</p><h2>${esc(s.nome)}</h2></div>`;
+ $('dhead').innerHTML=`${pic(s.ambienti[tab],cs,s.tipo,true)}<div class="dnav"><button id="dprev" aria-label="Sito precedente">‹</button><button id="dnext" aria-label="Sito successivo">›</button><button id="dclose" aria-label="Chiudi la scheda">×</button></div><div class="t"><p>${esc(s.comune)}${s.prov?` (${esc(s.prov)})`:''} · ${esc(s.regione)}</p><h2>${esc(s.nome)}</h2></div>`;
  $('dcs').innerHTML=cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join(' ');
  $('rooms').innerHTML=s.ambienti.map((a,i)=>`<button role="tab" aria-selected="${i===tab}" data-t="${i}"><div class="art">${pic(a,cents(a.da,a.a),null,true)}</div><b>${esc(a.nome)}</b><small>${esc(a.cronologia.split('(')[0])}</small></button>`).join('');
  sheet(s);$('dscroll').scrollTop=0;
