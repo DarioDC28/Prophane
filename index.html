@@ -49,6 +49,7 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 .rail svg{width:100%;height:100%;display:block}
 .rail span{position:absolute;right:calc(100% + 16px);top:50%;transform:translate(6px,-50%);opacity:0;pointer-events:none;white-space:nowrap;background:var(--vel);color:#1b2a6b;font:600 14px "Hanken Grotesk",sans-serif;padding:7px 12px;border-radius:8px;transition:opacity .2s,transform .2s}
 .rail:not(.mini) span{opacity:1;transform:translate(0,-50%)}
+.rail:not(.mini) span{background:radial-gradient(ellipse closest-side at 50% 50%,rgba(244,236,216,.96) 0%,rgba(244,236,216,.9) 42%,rgba(244,236,216,.45) 75%,rgba(244,236,216,0) 100%);padding:14px 34px;border-radius:0;box-shadow:none;right:calc(100% + 4px)}
 .rail a:hover span,.rail a:focus-visible span{opacity:1;transform:translate(0,-50%)}
 @media(max-width:640px){.rail{gap:10px}.rail a{width:46px;height:46px}}
 .rail.mini{position:static;flex-direction:row;gap:10px;margin-left:clamp(0px,1vw,8px)}
@@ -101,6 +102,12 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 <style>
 .mapbox{position:relative;height:min(620px,72vh);border-radius:32px;overflow:hidden;background:var(--az)}
 #map{position:absolute;inset:0;background:var(--az)}
+.mfull{position:absolute;left:14px;bottom:14px;z-index:5;display:flex;align-items:center;gap:8px;border:0;border-radius:99px;background:var(--vel);color:#1b2a6b;font:700 14px "Hanken Grotesk",sans-serif;padding:9px 16px 9px 11px;min-height:44px;cursor:pointer;box-shadow:0 0 0 1.5px #b8322a,0 0 0 3px var(--vel),0 6px 18px rgba(0,0,0,.25)}
+.mfull svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.mfull .c,.mapbox.full .mfull .o{display:none}.mapbox.full .mfull .c{display:inline}
+.mfull:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.mapbox.full{position:fixed;inset:0;z-index:870;height:auto;border-radius:0}
+html.mapfull,html.mapfull body{overflow:hidden}
 .maplibregl-map{font:inherit}
 .maplibregl-ctrl-attrib{background:rgba(10,17,48,.6)!important;color:#cdd4ee!important;font-size:11px}
 .maplibregl-ctrl-attrib a{color:#fff!important}
@@ -118,7 +125,7 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 </style>
 <section class="band" id="mappa" aria-labelledby="h-map">
  <div class="wrap hd"><div><h2 id="h-map" data-k="map.titolo">Sulla mappa</h2><p data-k="map.testo">Il colore del segnaposto indica il secolo; due colori se la datazione scavalca il 1400. Bordo tratteggiato: posizione da verificare. Per ingrandire usa i pulsanti, due dita o Ctrl + rotellina.</p></div></div>
- <div class="wrap"><div class="mapbox"><div id="map" role="application" aria-label="Mappa dei siti"></div></div></div>
+ <div class="wrap"><div class="mapbox"><div id="map" role="application" aria-label="Mappa dei siti"></div><button class="mfull" id="mfull" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="o" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="c" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg><span>Ingrandisci</span></button></div></div>
 </section>
 
 <style>
@@ -514,6 +521,15 @@ function initMap(B){
  const labels=[lab([46.17,11.32],'Trentino',7),lab([46.62,11.45],'Alto Adige',7),lab([45.62,11.62],'Veneto',7),lab([45.85,10.1],'Lombardia',7)];
  const upd=()=>{const z=map.getZoom();labels.forEach(m=>m.getElement().style.display=z>=m._z&&z<9.5?'':'none')};
  map.on('zoom',upd);upd();
+ (function(){const box=document.querySelector('.mapbox'),b=$('mfull'),t=b.querySelector('span'),de=document.documentElement;
+  const set=on=>{box.classList.toggle('full',on);de.classList.toggle('mapfull',on);b.setAttribute('aria-pressed',on);t.textContent=on?'Riduci':'Ingrandisci';b.setAttribute('aria-label',on?'Esci dalla mappa a tutto schermo':'Mostra la mappa a tutto schermo');
+   try{on?map.cooperativeGestures.disable():map.cooperativeGestures.enable()}catch(e){}setTimeout(()=>map.resize(),60)};
+  b.addEventListener('click',()=>{const on=!box.classList.contains('full');set(on);
+   try{if(on&&de.requestFullscreen&&!document.fullscreenElement)de.requestFullscreen().catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}});
+  document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&box.classList.contains('full'))set(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('full')&&!document.querySelector('dialog[open]')&&!$('drawer').classList.contains('open'))set(false)});
+ })();
+
  pins();
 }
 
