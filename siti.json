@@ -1,7 +1,7 @@
 [
  {
   "id": "torre-aquila",
-  "nome": "Castello del Buonconsiglio, Torre Aquila",
+  "nome": "Castello del Buonconsiglio",
   "comune": "Trento",
   "prov": "TN",
   "regione": "Trentino",
@@ -11,7 +11,7 @@
   "kq": "\"Torre Aquila\"",
   "ambienti": [
    {
-    "nome": "Sala dei Mesi",
+    "nome": "Torre Aquila, Sala dei Mesi",
     "collocazione": "Trento, Castello del Buonconsiglio, Torre Aquila: sala principale della torre, raggiunta dal camminamento di ronda lungo le mura orientali del castello. Il ciclo corre nella parte alta delle pareti e comincia sulla parete est con gennaio e febbraio.",
     "autore": "Maestro Venceslao (attribuzione), pittore forse di formazione boema, documentato a Trento nel 1397 a colloquio con il principe vescovo.",
     "committenza": "Principe vescovo Giorgio di Liechtenstein (1390–1419).",
@@ -38,10 +38,17 @@
      "Castelnuovo, Enrico, I mesi di Trento. Gli affreschi di torre Aquila e il gotico internazionale, Trento 1986"
     ],
     "extra": [],
-    "motivo": "mesi"
+    "motivo": "mesi",
+    "foto": [
+     {
+      "src": "img/torre-aquila/1797672478274-20110727-trento-buonconsiglio-castle-6609.jpg",
+      "didascalia": "",
+      "crediti": ""
+     }
+    ]
    },
    {
-    "nome": "Ultimo piano (lacerti)",
+    "nome": "Torre Aquila, Ultimo piano (lacerti)",
     "collocazione": "Trento, Castello del Buonconsiglio, Torre Aquila, ultimo piano.",
     "autore": "Riferiti alla stessa mano del ciclo dei Mesi.",
     "committenza": "Principe vescovo Giorgio di Liechtenstein (presumibilmente, come per la sala sottostante).",
@@ -55,7 +62,8 @@
     "extra": [
      "Per la bibliografia vedi la scheda Sala dei Mesi, in particolare Curzel 2000/2002 e De Gramatica 2002."
     ],
-    "motivo": "frammenti"
+    "motivo": "frammenti",
+    "foto": []
    }
   ],
   "tipo": "torre"
@@ -93,7 +101,14 @@
      "Morassi, Antonio, Una \"camera d'amore\" nel Castello di Avio, in Festschrift für Julius Schlosser zum 60. Geburtstage, Leipzig-Zürich 1927, pp. 99–103"
     ],
     "extra": [],
-    "motivo": "amore"
+    "motivo": "amore",
+    "foto": [
+     {
+      "src": "img/castello-avio/1797672353969-il-castello-di-avio-bene-fai-in-trentino-in-una-giornata-di-.jpg",
+      "didascalia": "",
+      "crediti": "https://it.wikipedia.org/wiki/Castello_di_Avio#/media/File:Il_Castello_di_Avio,_Bene_FAI_in_Trentino_in_una_giornata_di_sole.jpg"
+     }
+    ]
    },
    {
     "nome": "Casa delle Guardie, stanza delle battaglie",
@@ -114,7 +129,8 @@
      "Gerola, Giuseppe, Il castello di Avio, in Emporium, 43, 1916, pp. 68–74"
     ],
     "extra": [],
-    "motivo": "battaglia"
+    "motivo": "battaglia",
+    "foto": []
    },
    {
     "nome": "Palazzo baronale, sala baronale",
@@ -132,7 +148,8 @@
      "Flores D'Arcais, Francesca, Le stoffe di pietra: la decorazione della sala baronale nel castello di Sabbionara d'Avio, in I paesaggi dell'arte, 2002, pp. 122–133"
     ],
     "extra": [],
-    "motivo": "stoffe"
+    "motivo": "stoffe",
+    "foto": []
    }
   ],
   "tipo": "castello"
