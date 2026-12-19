@@ -132,7 +132,7 @@
     "soggetto": "Contrapposizione tra Virtù e Passioni: le Virtù cardinali nella volta, le sofferenze provocate da Amore sulle pareti. Un ciclo morale, completato da terzine in volgare oggi perdute.",
     "iconografia": "Volta: quattro vele divise da arconi iridati, con personificazioni in trono su un cielo stellato. Restano la Fortezza nella vela sud (lunga guarnacca con manicottoli, lancia e spada inguainata, due uomini inginocchiati ai suoi piedi) e il braccio della Giustizia rivolto a un uomo con le mani legate; Prudenza e Temperanza sono perdute. Una doppia fascia con mensoline in scorcio e una banda color mattone recava il testo che narrava le vicende. Pareti: un tendaggio di vaio con perle e pietre si apre come un sipario su Amore, dalle zampe di rapace, ali rosse, arco, lancia e benda; il cavaliere biondo trafitto al petto; la dama con il cagnolino che scansa la freccia (amore non corrisposto); una gamba nuda tra le pieghe della tenda; il bacio d'addio tra il cavaliere a cavallo e l'amata, preceduto da un paggio. Decorazioni accessorie: esseri ibridi negli sguanci, caccia al cinghiale, grisaille, un drago verde in cima alle scale, coppie di colombe che bevono da una coppa nelle lunette del tendaggio. Beato legge il cavaliere caduto in ginocchio (posa che riprende le Stimmate giottesche di san Francesco) come immagine del vassallaggio amoroso, e la dama in sola gonnella nel bacio d'addio come segno di un amore già consumato (con Flores d'Arcais); un disegno di de' Pizzini mostra la freccia confitta nel petto della dama. Rasmo vi aveva visto un'immagine della Morte; Panofsky collegò l'Amore bendato ai Documenti d'Amore di Francesco da Barberino.",
     "cronologia": "1340–1350: anni Quaranta del Trecento, in base ai costumi (De Cristofaro 2015, 2023); 1330–1340 circa, tra quarto e quinto decennio (Beato 2023)",
-    "da": 1330,
+    "da": 1340,
     "a": 1350,
     "fonti": "Collocazione, autore, committenza, iconografia, datazione, rifiuto delle ipotesi Flores d'Arcais e Moiola, storia delle attribuzioni: De Cristofaro, Le decorazioni pittoriche, 2023, e didascalie del volume (figg. 18–29). Cupido \"ferino\": Beato 2023. Visita: FAI, fondoambiente.it. Datazione 1330–1340, bottega veronese, vassallaggio amoroso, de' Pizzini, Rasmo, Panofsky: Beato, Il Cupido \"ferino\", 2023. Ipotesi di finanziamento con le 12.000 libre pagate nel 1343 dal vescovo Nicolò per castel Penede: De Cristofaro 2020, nota 60.",
     "bib": [
@@ -168,6 +168,11 @@
       "src": "img/castello-avio/1797672353969-il-castello-di-avio-bene-fai-in-trentino-in-una-giornata-di-.jpg",
       "didascalia": "",
       "crediti": "https://it.wikipedia.org/wiki/Castello_di_Avio#/media/File:Il_Castello_di_Avio,_Bene_FAI_in_Trentino_in_una_giornata_di_sole.jpg"
+     },
+     {
+      "src": "img/castello-avio/1797691013180-castello-di-avio-affreschi-camera-da-letto-01.jpg",
+      "didascalia": "",
+      "crediti": ""
      }
     ],
     "visitabile": "Sì",
@@ -176,7 +181,7 @@
    {
     "nome": "Casa delle Guardie o del Capitano, sala delle Battaglie (anticamera)",
     "collocazione": "Avio, Castello di Sabbionara, casa delle Guardie o del Capitano: edificio ampliato verso ovest, con al primo piano due ambienti secondo la formula camera-anticamera. Questa è la stanza più piccola, con affaccio diretto all'esterno e senza camino: l'anticamera. L'edificio, acquistato nel 1910 dallo Stato austro-ungarico, è oggi della Provincia autonoma di Trento.",
-    "autore": "Anonimo veronese (didascalie del volume 2023); lo stesso cantiere del Gigante guardaporta presso il mastio.",
+    "autore": "Anonimo veronese; lo stesso cantiere del Gigante guardaporta presso il mastio.",
     "committenza": "Forse i figli di Guglielmo III, Alberto e Aldrighetto Castelbarco, in vista del loro trasferimento ad Avio, poco prima o poco dopo la morte del padre (1357).",
     "soggetto": "Scene di battaglia: scontro tra cavalieri e assedio al castello di Sabbionara.",
     "iconografia": "Sopra uno zoccolo a finto vaio, scene belliche su due livelli separati da cornici. Parete d'ingresso, in alto: nemici di diversa provenienza assaltano il castello di Avio, difeso da guerrieri con lo scudo castrobarcense. Parete sud, con la finestra: lotta corpo a corpo, allenamenti e un cavaliere contro un drago a più teste. Terza parete: fanti e, in alto, due schiere di cavalieri pesantemente armati. Quarta parete: fanti con archi, cappelli frigi, sciabole orientali e lunghe barbe. Araldica: il leone d'argento rampante con coda trifida su rosso dei Castelbarco sui palvesi dei difensori e l'aquila imperiale sul cavaliere in posizione preminente della terza parete; gli altri stemmi sono d'invenzione (già Fogolari). Sulle vesti e sugli scudi lettere ricorrenti (M A, F, P A, D, R E) e il motto «Siachepo'», da un sonetto di Petrarca. Trombettieri accompagnano le battaglie.",
@@ -207,7 +212,13 @@
     ],
     "extra": [],
     "motivo": "battaglia",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/castello-avio/1797691160574-castello-di-avio-affreschi-sala-delle-guardie-01.jpg",
+      "didascalia": "",
+      "crediti": ""
+     }
+    ],
     "visitabile": "Da verificare",
     "visita": "La Casa delle Guardie è gestita dalla Provincia autonoma di Trento: verificare se rientra nel percorso di visita del castello."
    },
@@ -236,7 +247,13 @@
     "motivo": "stoffe",
     "visitabile": "Da verificare",
     "visita": "La Casa delle Guardie è gestita dalla Provincia autonoma di Trento: verificare se rientra nel percorso di visita del castello.",
-    "foto": []
+    "foto": [
+     {
+      "src": "img/castello-avio/1797691185647-frescoes-in-castello-di-avio-7.jpg",
+      "didascalia": "",
+      "crediti": ""
+     }
+    ]
    },
    {
     "nome": "Palazzo baronale, sala dei Polilobi",
@@ -604,9 +621,9 @@
   "comune": "Avio",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 45.7335,
-  "lon": 10.942,
-  "approx": true,
+  "lat": 45.73675,
+  "lon": 10.94209,
+  "approx": false,
   "kq": "Avio \"casa del Vicario\"",
   "tipo": "palazzo",
   "ambienti": [
@@ -630,9 +647,20 @@
      "Posizione sulla mappa approssimativa: da precisare l'indirizzo."
     ],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "",
-    "foto": []
+    "visitabile": "Su prenotazione",
+    "visita": "Comune di Avio",
+    "foto": [
+     {
+      "src": "img/casa-vicario-avio/1797690891220-casa-del-vicario-di-avio.jpg",
+      "didascalia": "",
+      "crediti": ""
+     },
+     {
+      "src": "img/casa-vicario-avio/1797690777681-affresco-il-leone-di-san-marco.jpg",
+      "didascalia": "",
+      "crediti": ""
+     }
+    ]
    }
   ]
  },
