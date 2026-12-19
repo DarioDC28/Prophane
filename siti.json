@@ -3212,6 +3212,30 @@
     "visita": "Ala distrutta nel 1527; il castello ospita i Musei Civici.",
     "foto": [],
     "perduto": true
+   },
+   {
+    "nome": "Sala azzurra",
+    "collocazione": "Pavia, castello visconteo, costruito da Galeazzo II tra il 1360 e il 1366 (nel 1366 chiese pittori al signore di Mantova, non trovandone abbastanza in Lombardia).",
+    "autore": "Anonimo.",
+    "committenza": "Galeazzo II Visconti.",
+    "soggetto": "Specchiature e figure araldiche viscontee.",
+    "iconografia": "La grande Sala azzurra è decorata da riquadri alternati chiari e scuri che fanno da sfondo alle figure araldiche dei Visconti; rosoni traforati segnano le grandi superfici a riquadri. Perduta invece la «salla grande dale caze» (Delmoro 2006).",
+    "cronologia": "Dal 1366",
+    "da": 1366,
+    "a": 1380,
+    "fonti": "Rota 2019, pp. 56, 59; Valenzano 2019, p. 20 e nota 56.",
+    "bib": [
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (pp. 56, 59)",
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 20)",
+     "Albertini Ottolenghi, Maria Grazia, La decorazione del Castello di Pavia dal 1366 alla fine del Quattrocento, in Storia di Pavia, III, 3, Pavia 1996, pp. 549–578",
+     "Delmoro, Roberta, Per gli affreschi perduti della «salla grande dale caze» del Castello Visconteo di Pavia: modelli decorativi del tardo Trecento, in «Arte Lombarda», 2006, 1–3, pp. 63–72"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Il castello ospita i Musei Civici: verificare l'accesso alla sala.",
+    "foto": [],
+    "perduto": false
    }
   ]
  },
@@ -3287,6 +3311,723 @@
     "visita": "Palazzo privato: verificare le visite.",
     "foto": [],
     "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "padova-castello-carrarese",
+  "nome": "Castello carrarese",
+  "comune": "Padova",
+  "prov": "PD",
+  "regione": "Veneto",
+  "lat": 45.4021,
+  "lon": 11.8739,
+  "approx": true,
+  "kq": "Padova castello carrarese affreschi",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Ala nord, piano terra: Sala degli ottagoni",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala settentrionale, piano terra: due vani comunicanti (anteriore verso il cortile maggiore e posteriore), con il tramezzo abbattuto nel primo Ottocento da tre arcate. Descialbata nel 2000–2001 e restaurata entro il 2004; nel 2014 lo scavo ha recuperato la fascia inferiore al livello del pavimento carrarese.",
+    "autore": "Anonimo. Per Pregnolato e Majoli un progetto decorativo unitario, concepito da un unico magister vicino alla corte.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Finto rivestimento marmoreo a rombi e ottagoni con fregio araldico.",
+    "iconografia": "Rombi e ottagoni che imitano lastre sagomate di marmi policromi, entro cornici a intarsio, con rosoni a finto traforo al centro delle lastre; alto fregio bipartito con le insegne carraresi (anche il cimiero tra finti marmi a stelle e losanghe e lo stemma in una cornice a stella a otto punte), segmenti a foglie chiaroscurate bianco-rosate su fondo rosso e clipei polilobati a finto traforo, vicini alle cornici del Battistero. Nella fascia inferiore il motivo a fiori gialli di sei petali su esagoni neri entro stelle bianche e losanghe rosse, ricostruito da Rota sul confronto con Pandino; motivi cosmateschi agli incroci.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Descrizione, scoperta e restauri: Pregnolato/Majoli 2019, pp. 47–48. Motivi, confronti con Pandino e Pavia: Rota 2019, pp. 58–60. Progetto unitario: Pregnolato/Majoli 2019, p. 46. Datazione della prima campagna: Baradel 2019, pp. 61–68.",
+    "bib": [
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (pp. 46–48)",
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (pp. 58–60)",
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (pp. 19, 21)",
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (p. 68)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 22–34."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala nord, piano terra: Sala a maglia di cerchi intrecciati",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Primo ambiente a est del corpo settentrionale, oggi androne tra il cortile maggiore e l'esterno.",
+    "autore": "Anonimo. Per Pregnolato e Majoli un progetto decorativo unitario, concepito da un unico magister vicino alla corte.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Intarsio a cerchi intrecciati.",
+    "iconografia": "Resti di un raffinato motivo a intarsio formato dall'intreccio di ampi compassi, che richiama i decori in oro sulle dalmatiche degli angeli di Giovanni Pisano agli Scrovegni e sulla veste di san Prosdocimo di Giusto de' Menabuoi al Battistero.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Pregnolato/Majoli 2019, p. 49; Rota 2019, p. 56.",
+    "bib": [
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (p. 49)",
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 56)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 20–21."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala nord, piano terra: Sala del velario a pelte (vano 109)",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala settentrionale, piano terra, vano 109; e ambiente a est con un fregio di tondi concentrici. Pitture della parte bassa delle pareti, emerse con lo scavo del 2014.",
+    "autore": "Anonimo. Per Pregnolato e Majoli un progetto decorativo unitario, concepito da un unico magister vicino alla corte.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Finti velari orlati di vaio.",
+    "iconografia": "Sulla parete est un finto velario orlato di vaio bianco, decorato a maglie di catene dorate in giallo carico; sulle pareti sud e nord un drappo con motivo geometrico a pelte, chiaro su fondo scuro, con le linee guida incise. Per Rota in origine un unico grande salone. Nell'ambiente precedente verso est restano tracce di un fregio inferiore di tondi incisi a compasso, a fasce giallo-oro e bianche.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Rota 2019, p. 57; Valenzano 2019, p. 23; scavo 2014: Pregnolato/Majoli 2019, p. 48.",
+    "bib": [
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 57)",
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 23)",
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (p. 48)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 37–45."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala nord, piano terra: Sala del velario con rose e triangoli (vano 108)",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala settentrionale, piano terra, vano 108, con tracce del camino sulla parete sud; resti dei muretti emersi negli scavi del 2014. Nello stesso vano una decorazione geometrica a oculi.",
+    "autore": "Anonimo. Per Pregnolato e Majoli un progetto decorativo unitario, concepito da un unico magister vicino alla corte.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Velario con rose; decorazione a oculi.",
+    "iconografia": "Rose dipinte da più punti di vista, pienamente aperte o con i petali visti da sotto, con un naturalismo da erbario che Valenzano collega agli studi botanici dello Studium padovano; sulla parete orientale una decorazione geometrica a oculi.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Valenzano 2019, p. 23; Pregnolato/Majoli 2019, p. 48; didascalie degli Apparati, figg. 50–56.",
+    "bib": [
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 23)",
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (p. 48)",
+     "Apparati, a cura di V. Baradel, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 117–162 (figg. 50–56)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala nord, piano terra: velario a racemi",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ultimi ambienti a ovest del corpo settentrionale, dove erano le docce del carcere: pareti molto alterate.",
+    "autore": "Anonimo. Per Pregnolato e Majoli un progetto decorativo unitario, concepito da un unico magister vicino alla corte.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Velario a racemi.",
+    "iconografia": "Sulla fascia inferiore di una parete il bordo di un drappo a fondo bianco con raffinati racemi giallo-oro di gusto gotico.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Rota 2019, p. 58.",
+    "bib": [
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 58)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 57–59."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala nord, primo piano: Sala di Luigi d'Ungheria con gli stemmi",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala settentrionale, primo piano: sala con due balconi verso sud e camino al centro (catasto); con la vicina sala con velario forma un sistema di sala principale e vano minore. Scoperta nel 2006 durante il rifacimento delle coperture, liberata nel 2007.",
+    "autore": "Giusto de' Menabuoi, secondo la proposta di Baradel basata sui volti di profilo (confronto con il Battistero e con la Vestizione di san Ludovico già in San Benedetto Vecchio); prima accostati al Maestro di Casa Minerbi.",
+    "committenza": "Francesco il Vecchio, in onore di Luigi I il Grande d'Angiò, re d'Ungheria (1342–1382) e di Polonia, alleato dei Carraresi contro Venezia.",
+    "soggetto": "Stemmi e cimieri di Luigi d'Ungheria.",
+    "iconografia": "Tre registri: in basso un drappo verde orlato di vaio; al centro grandi cornici polilobate entro una trama di compassi, con scudi bipartiti a fasce rosse e bianche e gigli angioini d'oro in campo blu, alternati ai cimieri con elmo coronato, piume e testa di struzzo coronata che tiene nel becco un ferro di cavallo; in alto un fregio con tralci su fondo rosso, intarsi marmorei, rosoni, un nastro spiraliforme e una teoria di archetti, e tabelle con volti di profilo, per ora le sole figure emerse nel castello. Per Baradel la sala celebrava l'alleanza alla vigilia della guerra di Chioggia (1378).",
+    "cronologia": "Fine degli anni Settanta del Trecento, comunque entro il 1382 (morte di Luigi)",
+    "da": 1376,
+    "a": 1382,
+    "fonti": "Descrizione e scoperta: Pregnolato/Majoli 2019, p. 48. Cimiero, committenza, datazione, funzione, attribuzione: Baradel 2019, pp. 66–71.",
+    "bib": [
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (pp. 61–71)",
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (pp. 48–49)",
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 59)",
+     "Murat, Zuleika, Padova e Aquileia. Per un riesame dei cicli dipinti nella reggia carrarese all'epoca di Francesco Novello, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 79–90 (p. 86)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 63–75."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala nord, primo piano: Sala di Luigi d'Ungheria con velario",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala settentrionale, primo piano: vano minore accanto alla sala con gli stemmi.",
+    "autore": "Come la sala con gli stemmi.",
+    "committenza": "Francesco il Vecchio.",
+    "soggetto": "Velario verde orlato di vaio e registro a dadi prospettici.",
+    "iconografia": "Il paramento verde orlato di vaio collega i due ambienti; vi compare il registro a parallelepipedi sfalsati in prospettiva, ripreso identico nella Sala del roseto con velario.",
+    "cronologia": "Fine degli anni Settanta del Trecento, entro il 1382",
+    "da": 1376,
+    "a": 1382,
+    "fonti": "Pregnolato/Majoli 2019, p. 48; Baradel 2019, p. 68; Valenzano 2019, p. 21.",
+    "bib": [
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (p. 48)",
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (p. 68)",
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 21)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 61–62, 76–79."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala est, piano terra: loggia",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala orientale, piano terra: antica loggia con quattro arcate a tutto sesto verso il cortile maggiore, oggi tamponate; spazio tagliato da solai in cemento armato. Consolidata e pulita nel 2009.",
+    "autore": "Anonimo. Per Pregnolato e Majoli un progetto decorativo unitario, concepito da un unico magister vicino alla corte.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Pilastri a finti marmi; pareti araldiche con il monogramma del signore.",
+    "iconografia": "Pilastri poligonali rivestiti di crustae marmoree entro cornici prospettiche; sulle pareti grandi campiture polilobate delimitate da un nastro continuo giallo e avorio, su fondo carminio con racemi verdi lumeggiati, con le insegne carraresi alternate al monogramma di Francesco il Vecchio, piegate agli angoli per dare continuità alla visione; in alto un fregio continuo con le insegne. Sugli esterni dei pilastri resti di una finitura a «regalzier». Per Pregnolato e Majoli era l'ambiente di prima accoglienza.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Pregnolato/Majoli 2019, pp. 45, 49; Rota 2019, p. 59; Baradel 2019, p. 68.",
+    "bib": [
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (pp. 45, 49)",
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 59)",
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (p. 68)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 83–97."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala est, primo piano: Sala a specchiature marmoree",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala orientale, primo piano.",
+    "autore": "Anonimo. Per Pregnolato e Majoli un progetto decorativo unitario, concepito da un unico magister vicino alla corte.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Finto rivestimento di marmi policromi.",
+    "iconografia": "L'intero ambiente appare rivestito di lastre di marmi colorati resi con forte mimetismo, entro cornici e listelli con elementi vegetali e motivi cosmateschi; in basso corre il nastro spiraliforme che, prima della modifica dei solai, coronava la loggia sottostante.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Rota 2019, p. 56; Baradel 2019, p. 68.",
+    "bib": [
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 56)",
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (p. 68)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 98–104."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Torre est, primo piano: Sala del roseto con velario (Sala del carro)",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Primo piano della torre orientale (torre minore). Il carro sulla volta fu notato nel 1954, quando il Genio Civile sospese la nuova intonacatura; Michelangelo Muraro la descrisse per la Soprintendenza. Interventi conservativi nel 2000–2004.",
+    "autore": "Anonimo. Per Valenzano forse di una fase successiva, sotto Francesco Novello; per Pregnolato e Majoli parte del progetto unitario.",
+    "committenza": "Francesco il Vecchio (Pregnolato/Majoli); forse Francesco Novello dopo la riconquista del 1390 (ipotesi di Valenzano).",
+    "soggetto": "Padiglione di stoffa in un roseto; carro carrarese sulla volta.",
+    "iconografia": "Un prezioso tessuto, probabilmente un broccato a racemi su due registri con fiori e foglie, forse in oro su fondo rosso, con elementi simili ad ali spiegate di gusto orientale, foderato di vaio, delimita un padiglione in un giardino; oltre il panneggio un roseto descritto come in un erbario, con faccine che emergono dai petali. Il velario si scosta in corrispondenza delle finestre; una fascia a parallelepipedi sfalsati e un fregio vegetale con polilobi; sulla volta il grande carro dipinto di rosso tra le insegne. Disegni ricostruttivi su acetato della Soprintendenza.",
+    "cronologia": "Ultimo quarto del XIV secolo: età di Francesco il Vecchio (1374–1388) oppure di Francesco Novello (dopo il 1390)",
+    "da": 1374,
+    "a": 1405,
+    "fonti": "Scoperta e descrizione: Pregnolato/Majoli 2019, pp. 45–47. Ipotesi Novello, scala precedente alla pittura, ali come cimiero: Valenzano 2019, pp. 23–24. Dadi prospettici: Baradel 2019, p. 68.",
+    "bib": [
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (pp. 45–47)",
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (pp. 19, 23–24)",
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (p. 68)",
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 59)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 115–139."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Torlonga, primo piano: Camera delle polveri (Camera dell'iscrizione)",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Primo piano della Torlonga, nell'area ovest; sala voltata restaurata e molto reintegrata da Tiozzo.",
+    "autore": "Anonimo. Per Pregnolato e Majoli un progetto decorativo unitario, concepito da un unico magister vicino alla corte.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Finti marmi; carro carrarese sulla volta.",
+    "iconografia": "L'intero spazio è rivestito di lastre di marmi policromi dipinti, entro cornici e listelli con elementi vegetali e motivi cosmateschi; sulla volta la stessa grande insegna del carro della Sala del roseto.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Rota 2019, p. 56; Pregnolato/Majoli 2019, p. 46; restauro di Tiozzo: Valenzano 2019, p. 19.",
+    "bib": [
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 56)",
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (p. 46)",
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 19)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 156–160."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Casa del Munizioniere, piano terra",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala occidentale, edificio detto Casa del Munizioniere, in uso all'Osservatorio dal 1997: due ambienti del piano terra, forse in origine un'unica sala; frammenti nella zona alta, tagliati dal soffitto attuale. Sugli esterni resti a «regalzier».",
+    "autore": "Anonimo, affine alle sale dei corpi nord ed est.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Tabelle con racemi; trama a compassi.",
+    "iconografia": "Tabelle rettangolari in cornici dipinte a rilievo, su fondo rosso scuro, con racemi dal rosa pallido al bianco; sotto, forse un ordito a compassi come nella loggia est.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Baradel 2019, pp. 68, 78 (nota); Pregnolato/Majoli 2019, p. 45.",
+    "bib": [
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (pp. 68, 78)",
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (p. 45)",
+     "Apparati, a cura di V. Baradel, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 117–162 (figg. 140–142)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Casa dell'Astronomo, primo piano: Camera dei pappagalli",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala meridionale, edificio detto Casa dell'Astronomo, primo piano: la «camera superiori» del documento del 21 novembre 1388, di 13,6 × 9,2 m, divisa nel Settecento in uffici (oggi studio del direttore dell'Osservatorio); citata nei documenti come camera «a pappagallis», dove il Novello pranzava.",
+    "autore": "Anonimo.",
+    "committenza": "Francesco Novello da Carrara, signore di Padova (1390–1405).",
+    "soggetto": "Tessuto con coppie di pappagalli.",
+    "iconografia": "Un ricco tessuto orlato di vaio con racemi giallo oro su fondo avorio e coppie di pappagalli verdi con code incrociate e teste affrontate, che scendeva fino a un volume prospettico coperto da un tessuto rosso bruno a fasce policrome.",
+    "cronologia": "Dopo il 1388: anni Novanta del Trecento o primi del Quattrocento (Spiazzi, Baradel)",
+    "da": 1388,
+    "a": 1405,
+    "fonti": "Descrizione: Pregnolato/Majoli 2019, pp. 49–50. Identificazione con la camera del 1388, datazione e committenza: Baradel 2019, p. 71.",
+    "bib": [
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (p. 71)",
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (pp. 49–50)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 148–149."
+    ],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Ufficio dell'Osservatorio Astronomico: verificare l'accesso.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Casa dell'Astronomo, primo piano: guardacamera con il monogramma F",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Ala meridionale, Casa dell'Astronomo, primo piano: guardacamera della Camera dei pappagalli (9,2 × 5,4 m).",
+    "autore": "Anonimo.",
+    "committenza": "Francesco Novello da Carrara, signore di Padova (1390–1405).",
+    "soggetto": "Ghirlande fiorite con l'iniziale F.",
+    "iconografia": "Festoni vegetali e ghirlande fiorite con il monogramma F(ranciscus), in un velario che si apre a seguire la forma di un camino scomparso; il tessuto scendeva fino a terra con una fascia gialla.",
+    "cronologia": "Anni Novanta del Trecento o primi del Quattrocento",
+    "da": 1388,
+    "a": 1405,
+    "fonti": "Valenzano 2019, pp. 19, 24; Baradel 2019, pp. 68, 71.",
+    "bib": [
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (pp. 19, 24)",
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (pp. 68, 71)"
+    ],
+    "extra": [
+     "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 150–153."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Uffici dell'Osservatorio: verificare l'accesso.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Esterni: scacchi bianchi e rossi",
+    "collocazione": "Padova, castello carrarese (oggi in parte Osservatorio Astronomico – INAF; dal 1807 al 1991 casa di pena). Pareti esterne e merlature: decorazione ritrovata nel vano sopra l'androne est.",
+    "autore": "Anonimo.",
+    "committenza": "Francesco il Vecchio da Carrara, signore di Padova (1350–1388), che avviò il castello il 9 maggio 1374 affidandolo all'ingegnere Nicolò della Bellanda.",
+    "soggetto": "Scacchiera bianca e rossa.",
+    "iconografia": "Frammenti di una decorazione a scacchi bianchi e rossi, che conferma la veduta del castello dipinta da Giusto de' Menabuoi nella cappella del beato Luca Belludi al Santo.",
+    "cronologia": "1374–1388 circa (prima campagna, Francesco il Vecchio: nel 1378 la cappella è «in castro noviter constructo»)",
+    "da": 1374,
+    "a": 1388,
+    "fonti": "Pregnolato/Majoli 2019, p. 45; Valenzano 2019, p. 19.",
+    "bib": [
+     "Pregnolato, Monica, Majoli, Luca, «salarum magnificarum atque camerarum ornatarum copia»: appunti di storia conservativa per la lettura degli apparati pittorici del castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 43–52 (p. 45)",
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 19)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "padova-reggia-carrarese",
+  "nome": "Reggia carrarese",
+  "comune": "Padova",
+  "prov": "PD",
+  "regione": "Veneto",
+  "lat": 45.4074,
+  "lon": 11.8737,
+  "approx": true,
+  "kq": "reggia carrarese Padova affreschi",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Anticamera dei cimieri",
+    "collocazione": "Padova, reggia carrarese (curia dei da Carrara), oggi in parte sede dell'Accademia Galileiana. Oggi sala di lettura della Biblioteca dell'Accademia Galileiana.",
+    "autore": "Anonimo.",
+    "committenza": "Signori da Carrara.",
+    "soggetto": "Lacerti decorativi con testine di leone.",
+    "iconografia": "Tra i lacerti, testine di leone dall'espressione minacciosa che imitano bronzi applicati alla parete, motivo presente anche a Pandino.",
+    "cronologia": "Seconda metà del XIV secolo",
+    "da": 1350,
+    "a": 1405,
+    "fonti": "Rota 2019, p. 60.",
+    "bib": [
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 60)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Accademia Galileiana: verificare l'accesso.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ambiente sotto la cappella",
+    "collocazione": "Padova, reggia carrarese (curia dei da Carrara), oggi in parte sede dell'Accademia Galileiana. Ambiente sotto la cappella.",
+    "autore": "Anonimo.",
+    "committenza": "Signori da Carrara.",
+    "soggetto": "Rosoni illusionistici tra grandi arconi.",
+    "iconografia": "Tra grandi arconi resi in profondità una serie di rosoni in cui colonnine tortili e archetti gotici disposti a raggera formano un fiore a sei petali.",
+    "cronologia": "Seconda metà del XIV secolo",
+    "da": 1350,
+    "a": 1405,
+    "fonti": "Rota 2019, p. 60.",
+    "bib": [
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 60)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Verificare l'accesso.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Sala delle Brentelle",
+    "collocazione": "Padova, reggia carrarese (curia dei da Carrara), oggi in parte sede dell'Accademia Galileiana. Camera degli appartamenti del signore, documentata nel 1401 («in camera a Brentellis») e nel 1405 (anche il 19 novembre, pochi giorni prima della fine della signoria).",
+    "autore": "Ignoto.",
+    "committenza": "Francesco Novello da Carrara, signore di Padova (1390–1405).",
+    "soggetto": "Battaglia delle Brentelle (1386).",
+    "iconografia": "Per Gasparotto lo scavo del canale Brentella (1314); per Richards, seguito da Murat, la vittoria carrarese sugli Scaligeri alle Brentelle del 25 giugno 1386, celebrata ogni anno con un trionfo a Francesco Novello. Ambiente di rappresentanza dove si accoglievano ospiti illustri.",
+    "cronologia": "Fine del XIV secolo, prima del 1401",
+    "da": 1386,
+    "a": 1401,
+    "fonti": "Murat 2019, pp. 81–86, con Gloria 1878, Gasparotto 1966–1967 e Richards 2007.",
+    "bib": [
+     "Murat, Zuleika, Padova e Aquileia. Per un riesame dei cicli dipinti nella reggia carrarese all'epoca di Francesco Novello, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 79–90 (pp. 81–86)"
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "No",
+    "visita": "Perduta.",
+    "foto": [],
+    "perduto": true
+   },
+   {
+    "nome": "Camera a navibus",
+    "collocazione": "Padova, reggia carrarese (curia dei da Carrara), oggi in parte sede dell'Accademia Galileiana. Citata per la prima volta nel 1401.",
+    "autore": "Ignoto.",
+    "committenza": "Francesco Novello da Carrara, signore di Padova (1390–1405).",
+    "soggetto": "Battaglia navale.",
+    "iconografia": "Per Gasparotto la vittoria navale dei Patavini sugli Spartani di Cleonimo (Tito Livio); per Richards la battaglia navale di Governolo del 28 agosto 1397 contro i Visconti, con le truppe del Novello in soccorso dei Gonzaga.",
+    "cronologia": "Fine del XIV secolo, prima del 1401",
+    "da": 1390,
+    "a": 1401,
+    "fonti": "Murat 2019, p. 83.",
+    "bib": [
+     "Murat, Zuleika, Padova e Aquileia. Per un riesame dei cicli dipinti nella reggia carrarese all'epoca di Francesco Novello, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 79–90 (p. 83)"
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "No",
+    "visita": "Perduta.",
+    "foto": [],
+    "perduto": true
+   },
+   {
+    "nome": "Sala verde",
+    "collocazione": "Padova, reggia carrarese (curia dei da Carrara), oggi in parte sede dell'Accademia Galileiana.",
+    "autore": "Ignoto.",
+    "committenza": "Francesco Novello da Carrara, signore di Padova (1390–1405). Murat lega il ciclo alla committenza del Novello.",
+    "soggetto": "Fatti d'arme dei Carraresi, a chiaroscuro.",
+    "iconografia": "Marcantonio Michiel ricorda «pitture a fresco di chiaro e scuro che contengono li fatti d'arme delli Carraresi e loro ordinanze»; per Mariani Canova riflesse nelle miniature della Chronica de Carrariensibus.",
+    "cronologia": "Fine del XIV secolo",
+    "da": 1390,
+    "a": 1405,
+    "fonti": "Murat 2019, pp. 83, 90 (note 18, 34), con Michiel.",
+    "bib": [
+     "Murat, Zuleika, Padova e Aquileia. Per un riesame dei cicli dipinti nella reggia carrarese all'epoca di Francesco Novello, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 79–90 (pp. 83, 90)"
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "No",
+    "visita": "Perduta.",
+    "foto": [],
+    "perduto": true
+   },
+   {
+    "nome": "Sala di Tebe",
+    "collocazione": "Padova, reggia carrarese (curia dei da Carrara), oggi in parte sede dell'Accademia Galileiana. La «sala nova superiori, ubi depicta est ystoria Thebana», documentata da Gloria.",
+    "autore": "Ignoto.",
+    "committenza": "Signori da Carrara.",
+    "soggetto": "Storia tebana, a chiaroscuro.",
+    "iconografia": "Gli studiosi vi legano le immagini in chiaroscuro della Tebaide della Chester Beatty Library di Dublino (ms. W 76).",
+    "cronologia": "XIV secolo",
+    "da": 1350,
+    "a": 1400,
+    "fonti": "Murat 2019, p. 84 e nota 6 (Gloria 1878, p. 35).",
+    "bib": [
+     "Murat, Zuleika, Padova e Aquileia. Per un riesame dei cicli dipinti nella reggia carrarese all'epoca di Francesco Novello, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 79–90 (pp. 84, 88)"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "Perduta.",
+    "foto": [],
+    "perduto": true
+   },
+   {
+    "nome": "Pozzuolo con i ritratti dei signori",
+    "collocazione": "Padova, reggia carrarese (curia dei da Carrara), oggi in parte sede dell'Accademia Galileiana. Ambiente accanto alla Sala degli Uomini Illustri.",
+    "autore": "Ignoto.",
+    "committenza": "Signori da Carrara.",
+    "soggetto": "Ritratti dei signori di Padova.",
+    "iconografia": "Il «pozuolo da driedo […] ove sono li Signori de Padoa ritratti al naturale de verde» (Michiel): effigi a grandezza naturale e a monocromo, da cui deriverebbero i ritratti del codice di Vergerio.",
+    "cronologia": "Seconda metà del XIV secolo",
+    "da": 1350,
+    "a": 1405,
+    "fonti": "Murat 2019, p. 84.",
+    "bib": [
+     "Murat, Zuleika, Padova e Aquileia. Per un riesame dei cicli dipinti nella reggia carrarese all'epoca di Francesco Novello, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 79–90 (p. 84)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Perduto.",
+    "foto": [],
+    "perduto": true
+   },
+   {
+    "nome": "Camera dei carri di Ubertino",
+    "collocazione": "Padova, reggia carrarese (curia dei da Carrara), oggi in parte sede dell'Accademia Galileiana.",
+    "autore": "Ignoto.",
+    "committenza": "Ubertino da Carrara (signore 1338–1345).",
+    "soggetto": "Camera «fatta tutta a chari».",
+    "iconografia": "Secondo i Gatari, Ubertino minacciato di guerra da Venezia vi ricevette alcuni nemici, che si trovarono in una camera «fatta tutta a chari»: esempio dell'uso politico anche della decorazione araldica.",
+    "cronologia": "1338–1345",
+    "da": 1338,
+    "a": 1345,
+    "fonti": "Murat 2019, p. 86, dai Gatari.",
+    "bib": [
+     "Murat, Zuleika, Padova e Aquileia. Per un riesame dei cicli dipinti nella reggia carrarese all'epoca di Francesco Novello, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 79–90 (p. 86)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Perduta.",
+    "foto": [],
+    "perduto": true
+   }
+  ]
+ },
+ {
+  "id": "castello-pandino",
+  "nome": "Castello visconteo di Pandino",
+  "comune": "Pandino",
+  "prov": "CR",
+  "regione": "Lombardia",
+  "lat": 45.4054,
+  "lon": 9.5531,
+  "approx": true,
+  "kq": "Pandino castello visconteo affreschi",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Decorazione degli ambienti e del portico",
+    "collocazione": "Pandino, castello visconteo: residenza di caccia di Bernabò Visconti e Regina della Scala.",
+    "autore": "Anonimo. Cuppini ipotizzava una partecipazione di Altichiero.",
+    "committenza": "Bernabò Visconti e Regina della Scala (sposi nel 1350).",
+    "soggetto": "Finti marmi, stemmi viscontei e scaligeri, rosoni.",
+    "iconografia": "Pareti interamente decorate con finti marmi, cornici architettoniche e prospettiche, stemmi di Bernabò e di Regina in cornici polilobate o mistilinee anche monumentali, rosette, motivi a ruota e grandi rosoni traforati, alternando rosso e verde-azzurro anche sui pilastri delle logge; colonne del portico a finti marmi; testine di leone che imitano il bronzo; il motivo a fiori gialli di sei petali ritrovato anche a Padova. Sotto la loggia, al piano terra, l'arma del ghepardo con il motto nel cartiglio, alta oltre due metri.",
+    "cronologia": "1355–1361 (Bernabò vi soggiorna nel 1361); Toesca proponeva il 1379 circa",
+    "da": 1355,
+    "a": 1361,
+    "fonti": "Valenzano 2019, pp. 19–21; Rota 2019, pp. 54, 56, 59–60.",
+    "bib": [
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (pp. 19–21)",
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (pp. 54, 59–60)",
+     "Albini, G., Cavalieri, F., Il Castello di Pandino: una residenza signorile nella campagna lombarda, Cremona 1986",
+     "Romano, Serena, Palazzi e castelli dipinti. Nuovi dati sulla pittura lombarda attorno alla metà del Trecento, in Arte di corte in Italia del Nord. Programmi, modelli, artisti, a cura di S. Romano, D. Zaru, Roma 2013, pp. 251–274",
+     "Romano, Serena, Visconti Painting at Pandino Castle. Antique and Modern in Fourteenth-Century Lombardy, in The Antique Memory and the Middle Ages, a cura di I. Foletti, Z. Frantovà, Roma 2015, pp. 125–147"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Castello di proprietà comunale, visitabile: verificare orari.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Primo piano: Sala delle prospettive",
+    "collocazione": "Pandino, castello visconteo, sala al primo piano (nome dato da Albini e Cavalieri 1986).",
+    "autore": "Anonimo.",
+    "committenza": "Bernabò Visconti e Regina della Scala.",
+    "soggetto": "Loggia dipinta in scorcio.",
+    "iconografia": "Il registro centrale finge una loggia in leggero scorcio, sostenuta da esilissime colonnine su cui poggiano archi inflessi cuspidati, motivo raro nella pittura e diffuso nell'architettura veneziana; tra rosoncini traforati e cornici polilobate o mistilinee con gli stemmi.",
+    "cronologia": "1355–1361",
+    "da": 1355,
+    "a": 1361,
+    "fonti": "Valenzano 2019, pp. 21–22 e nota 57; Rota 2019, p. 54.",
+    "bib": [
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (pp. 21–22)",
+     "Rota, Valentina, Tracce della tradizione decorativa lombarda negli affreschi del castello carrarese di Padova, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 53–60 (p. 54)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Castello visitabile: verificare orari.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "campomorto-rocchetta",
+  "nome": "Rocchetta di Campomorto",
+  "comune": "Siziano",
+  "prov": "PV",
+  "regione": "Lombardia",
+  "lat": 45.305,
+  "lon": 9.201,
+  "approx": true,
+  "kq": "Campomorto affreschi animali esotici",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Affreschi con animali esotici",
+    "collocazione": "Campomorto (Siziano), nel Pavese, Rocchetta.",
+    "autore": "Ambito di Giovannino de' Grassi (confronto con il Taccuino di Bergamo).",
+    "committenza": "Famiglie Visconti e Mantegazza (stemmi).",
+    "soggetto": "Animali esotici.",
+    "iconografia": "Affreschi con animali esotici, legati per alcune soluzioni ai frammenti di San Giovanni in Conca e al Taccuino di Giovannino de' Grassi.",
+    "cronologia": "Fine degli anni Ottanta del Trecento (stemmi Visconti-Mantegazza)",
+    "da": 1385,
+    "a": 1390,
+    "fonti": "Valenzano 2019, p. 20 e nota 55 (Mazzilli Savini 1991).",
+    "bib": [
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 20)",
+     "Mazzilli Savini, M.T., Un inedito ciclo di affreschi tardogotici a Campomorto: il contesto storico e architettonico e il programma decorativo, in «Arte lombarda», XCVI–XCVII, 1991, pp. 77–84"
+    ],
+    "extra": [
+     "Scheda da completare con Mazzilli Savini 1991."
+    ],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Verificare l'accesso.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "verona-palazzo-scaligero",
+  "nome": "Palazzo scaligero (di Cangrande)",
+  "comune": "Verona",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.4433,
+  "lon": 10.9983,
+  "approx": true,
+  "kq": "Verona palazzo Cangrande Altichiero sala",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Sala grande di Altichiero e Avanzi",
+    "collocazione": "Verona, palazzo scaligero, Sala grande.",
+    "autore": "Altichiero e Jacopo Avanzi.",
+    "committenza": "Signori della Scala.",
+    "soggetto": "Storia giudaica, ritratti dei Cesari e di Petrarca.",
+    "iconografia": "Lodata da Campagnola e descritta minutamente da Vasari: episodi della storia giudaica, i ritratti dei Cesari e quello di Petrarca; gravemente danneggiata.",
+    "cronologia": "Ottavo decennio del XIV secolo (età di Altichiero a Verona)",
+    "da": 1364,
+    "a": 1379,
+    "fonti": "Valenzano 2019, p. 25 e nota 97 (Piccoli 2010, p. 67).",
+    "bib": [
+     "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 25)",
+     "Piccoli, Fausta, Altichiero e la pittura a Verona nella tarda età scaligera, Sommacampagna 2010 (p. 67)"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "Perduta.",
+    "foto": [],
+    "perduto": true
+   },
+   {
+    "nome": "Sale per gli ospiti di Cangrande",
+    "collocazione": "Verona, palazzo scaligero, sale per gli ospiti di Cangrande della Scala, ricordate dalle fonti.",
+    "autore": "Ignoto.",
+    "committenza": "Cangrande I della Scala.",
+    "soggetto": "Soggetti adatti alla condizione degli ospiti.",
+    "iconografia": "Secondo le fonti, Fortuna e Trionfi per i vincitori, la buona Speranza per gli esuli, la sicura Confidenza per i profughi, le Muse per i poeti, Mercurio per gli artefici e il Paradiso per i predicatori.",
+    "cronologia": "Età di Cangrande (1311–1329)",
+    "da": 1311,
+    "a": 1329,
+    "fonti": "Baradel 2019, pp. 67–68, dalle fonti.",
+    "bib": [
+     "Baradel, Valentina, A fianco di Luigi il Grande d'Ungheria: la celebrazione del potere e delle alleanze politiche nel castello carrarese, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 61–78 (pp. 67–68)"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "Perdute.",
+    "foto": [],
+    "perduto": true
    }
   ]
  }
