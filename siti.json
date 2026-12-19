@@ -646,7 +646,8 @@
     ],
     "motivo": "frammenti",
     "visitabile": "Sì",
-    "visita": "Castel Beseno fa parte della rete del Castello del Buonconsiglio ed è visitabile nella stagione di apertura: le tracce sono nei cortili. Orari su buonconsiglio.it."
+    "visita": "Castel Beseno fa parte della rete del Castello del Buonconsiglio ed è visitabile nella stagione di apertura: le tracce sono nei cortili. Orari su buonconsiglio.it.",
+    "foto": []
    },
    {
     "nome": "Palazzo di mezzo (o di Marcabruno), sala sud-ovest",
@@ -656,8 +657,8 @@
     "soggetto": "Decorazione geometrica di finestre.",
     "iconografia": "Fasce ocra e verdi su intradossi e stipiti delle aperture più antiche, arricchite da riquadri geometrici, riemerse con i restauri.",
     "cronologia": "XIV secolo",
-    "da": 1300,
-    "a": 1399,
+    "da": 1380,
+    "a": 1388,
     "fonti": "Descrizione, datazione, ipotesi sulla domus nova del 1388: De Cristofaro, Tracce di antichi affreschi in castel Beseno (testo inedito).",
     "bib": [
      "De Cristofaro, Dario, Tracce di antichi affreschi in castel Beseno, testo inedito"
@@ -665,7 +666,8 @@
     "extra": [],
     "motivo": "stoffe",
     "visitabile": "Sì",
-    "visita": "Nel percorso di visita di Castel Beseno. Orari su buonconsiglio.it."
+    "visita": "Nel percorso di visita di Castel Beseno. Orari su buonconsiglio.it.",
+    "foto": []
    }
   ]
  }
