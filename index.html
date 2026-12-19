@@ -221,15 +221,7 @@ html.mapfull,html.mapfull body{overflow:hidden}
  <div class="car" id="carSiti"><p class="empty">Caricamento dei dati…</p></div>
 </section>
 
-<section class="band" id="sitiAA" aria-labelledby="h-sitiAA">
- <div class="wrap hd"><div><h2 id="h-sitiAA" data-k="sitiaa.titolo">Siti dell'Alto Adige</h2><p data-k="sitiaa.testo">Castelli, residenze e case cittadine dell'Alto Adige, dal catalogo di Marcello Beato (2022). Il numero indica gli ambienti affrescati schedati.</p></div><div class="arrows"><button data-car="carSitiAA" data-d="-1" aria-label="Indietro">‹</button><button data-car="carSitiAA" data-d="1" aria-label="Avanti">›</button></div></div>
- <div class="car" id="carSitiAA"><p class="empty">Caricamento dei dati…</p></div>
-</section>
-
-<section class="band" id="sitiTI" aria-labelledby="h-sitiTI">
- <div class="wrap hd"><div><h2 id="h-sitiTI" data-k="sititi.titolo">Siti del Tirolo</h2><p data-k="sititi.testo">Le testimonianze del Tirolo austriaco schedate nel catalogo di Marcello Beato (2022), parte dello stesso spazio storico.</p></div><div class="arrows"><button data-car="carSitiTI" data-d="-1" aria-label="Indietro">‹</button><button data-car="carSitiTI" data-d="1" aria-label="Avanti">›</button></div></div>
- <div class="car" id="carSitiTI"><p class="empty">Caricamento dei dati…</p></div>
-</section>
+<div id="regioni"></div>
 
 <section class="band" id="ambienti" aria-labelledby="h-amb">
  <div class="wrap hd"><div><h2 id="h-amb" data-k="amb.titolo">Ambienti affrescati</h2><p data-k="amb.testo">Ogni sala ha la sua scheda. Ordinati per data, dal più antico.</p></div><div class="arrows"><button data-car="carAmb" data-d="-1" aria-label="Indietro">‹</button><button data-car="carAmb" data-d="1" aria-label="Avanti">›</button></div></div>
@@ -497,11 +489,15 @@ function renderHero(){
 
 function renderCards(){
  const ok=S.filter(okS);
-  const card=s=>{const cs=sc(s);return `<button class="site" data-open="${esc(s.id)}"><div class="art">${pic(s.ambienti[0],cs,s.tipo,true)}<span class="n">${s.ambienti.length} ${s.ambienti.length>1?'ambienti':'ambiente'}</span></div><div class="b"><h3>${esc(s.nome)}</h3><small>${esc(s.comune)}</small><div class="cs">${cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join('')}</div></div></button>`};
- const okT=ok.filter(s=>!['Alto Adige','Tirolo (Austria)'].includes(s.regione)),okA=ok.filter(s=>s.regione==='Alto Adige'),okI=ok.filter(s=>s.regione==='Tirolo (Austria)');
- $('carSiti').innerHTML=okT.length?okT.map(card).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
- $('carSitiAA').innerHTML=okA.length?okA.map(card).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
- $('carSitiTI').innerHTML=okI.length?okI.map(card).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
+  const EMPTY='<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
+ const card=s=>{const cs=sc(s);return `<button class="site" data-open="${esc(s.id)}"><div class="art">${pic(s.ambienti[0],cs,s.tipo,true)}<span class="n">${s.ambienti.length} ${s.ambienti.length>1?'ambienti':'ambiente'}</span></div><div class="b"><h3>${esc(s.nome)}</h3><small>${esc(s.comune)}</small><div class="cs">${cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join('')}</div></div></button>`};
+ const REG=['Alto Adige','Tirolo (Austria)','Lombardia','Veneto','Friuli-Venezia Giulia','Emilia-Romagna','Piemonte','Liguria',"Valle d'Aosta"];
+ const RT={'Alto Adige':["Siti dell'Alto Adige","Castelli, residenze e case cittadine dell'Alto Adige, dal catalogo di Marcello Beato (2022). Il numero indica gli ambienti affrescati schedati."],'Tirolo (Austria)':['Siti del Tirolo',"Le testimonianze del Tirolo austriaco schedate nel catalogo di Marcello Beato (2022), parte dello stesso spazio storico."],'Lombardia':['Siti della Lombardia',"Dimore e castelli lombardi, conservati o noti dai documenti. Il numero indica gli ambienti schedati."]};
+ const slugR=r=>r.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,'');
+ const okT=ok.filter(s=>!REG.includes(s.regione));
+ $('carSiti').innerHTML=okT.length?okT.map(card).join(''):EMPTY;
+ $('regioni').innerHTML=REG.filter(r=>S.some(s=>s.regione===r)).map(r=>{const k=slugR(r),[t,d]=RT[r]||['Siti: '+r,'Il numero indica gli ambienti affrescati schedati.'],list=ok.filter(s=>s.regione===r);
+  return `<section class="band" id="siti-${k}" aria-labelledby="h-${k}"><div class="wrap hd"><div><h2 id="h-${k}" data-k="reg.${k}.titolo">${esc(T['reg.'+k+'.titolo']||t)}</h2><p data-k="reg.${k}.testo">${esc(T['reg.'+k+'.testo']||d)}</p></div><div class="arrows"><button data-car="car-${k}" data-d="-1" aria-label="Indietro">‹</button><button data-car="car-${k}" data-d="1" aria-label="Avanti">›</button></div></div><div class="car" id="car-${k}">${list.length?list.map(card).join(''):EMPTY}</div></section>`}).join('');
  const rooms=ok.flatMap(s=>s.ambienti.map((a,i)=>({s,a,i}))).filter(r=>roomOk(r.s,r.a)).sort((x,y)=>x.a.da-y.a.da);
  $('carAmb').innerHTML=rooms.map(({s,a,i})=>`<button class="room" data-open="${esc(s.id)}" data-t="${i}"><div class="art">${pic(a,cents(a.da,a.a),null,true)}<span class="yr">${a.da===a.a?a.da:a.da+'–'+a.a}</span></div><div class="b"><h3>${esc(a.nome)}</h3><small>${esc(s.nome)}, ${esc(s.comune)}</small></div></button>`).join('');
  $('count').textContent=`${ok.length} siti · ${rooms.length} ambienti`;
@@ -521,7 +517,7 @@ function renderTL(){
  $('tlin').innerHTML=h;
 }
 
-function renderNext(){$('carNext').innerHTML=['Lombardia','Veneto','Friuli-Venezia Giulia','Emilia-Romagna','Piemonte','Liguria',"Valle d'Aosta"].map(r=>`<div class="soon"><b>${r}</b>In preparazione</div>`).join('')}
+function renderNext(){$('carNext').innerHTML=['Lombardia','Veneto','Friuli-Venezia Giulia','Emilia-Romagna','Piemonte','Liguria',"Valle d'Aosta"].filter(r=>!S.some(s=>s.regione===r)).map(r=>`<div class="soon"><b>${r}</b>In preparazione</div>`).join('')}
 
 /* ---------- mappa ---------- */
 function initMap(B){

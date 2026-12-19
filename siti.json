@@ -2895,5 +2895,309 @@
     "foto": []
    }
   ]
+ },
+ {
+  "id": "milano-castello-visconteo",
+  "nome": "Castello di Porta Giovia (fase viscontea)",
+  "comune": "Milano",
+  "prov": "MI",
+  "regione": "Lombardia",
+  "lat": 45.4705,
+  "lon": 9.1793,
+  "approx": true,
+  "kq": "castello Milano Filippo Maria Visconti decorazione",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Sala verde (perduta)",
+    "collocazione": "Milano, castello di Porta Giovia (oggi Castello Sforzesco), appartamenti ducali della cosiddetta domus viridis, aperta verso porta Cumana e Santa Maria del Carmine. Il castello fu depauperato e in parte distrutto pochi giorni dopo la morte del duca (1447); della fase viscontea resta poco.",
+    "autore": "Domenico Calcanei di Parma; lo stesso, con Pietro da Molgora, dipinse anche le pareti esterne degli appartamenti ducali.",
+    "committenza": "Filippo Maria Visconti, duca di Milano (1412–1447).",
+    "soggetto": "Sala dipinta, forse a monocromo verde.",
+    "iconografia": "Una sala detta verde, costruita e decorata per il duca: il nome fa pensare a monocromi in terra verde. Abramo da Montorfano dipinse di verde un'altra sala.",
+    "cronologia": "Dal 1437 (registro del 1438)",
+    "da": 1437,
+    "a": 1438,
+    "fonti": "Ambienti, pittori, sovrintendente e date: Buganza 2015, p. 251 e nota 14, da Fossati 1929, pp. 71–87. Distruzioni dopo il 1447: Buganza 2015, p. 247.",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (pp. 247, 249–251)",
+     "Fossati, Felice, Lavori e lavoratori a Milano nel 1438, in «Archivio storico lombardo», 55 (1928), pp. 225–258, 496–525; 56 (1929), pp. 71–95 (56, 1929, pp. 71–87)",
+     "Milano, Biblioteca Ambrosiana, ms. L 163 suss. (registro delle spese dei cantieri ducali, 1438)"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Decorazione perduta, nota solo dai documenti.",
+    "foto": []
+   },
+   {
+    "nome": "Camera con le imprese ducali (perduta)",
+    "collocazione": "Milano, castello di Porta Giovia (oggi Castello Sforzesco), appartamenti ducali della cosiddetta domus viridis, aperta verso porta Cumana e Santa Maria del Carmine. Il castello fu depauperato e in parte distrutto pochi giorni dopo la morte del duca (1447); della fase viscontea resta poco.",
+    "autore": "Stefano de Magistris, figlio di Bassanolo, attivo nel 1437 a Gallarate per Antonio Visconti di Giannotto.",
+    "committenza": "Filippo Maria Visconti, duca di Milano (1412–1447).",
+    "soggetto": "Imprese ducali e iscrizione celebrativa.",
+    "iconografia": "In una camera degli appartamenti ducali Stefano de Magistris affrescò una vipera e un fazzoletto («fazolo») incoronato con palma e alloro, imprese di Filippo Maria, e «certe lettere pro victoriis», evidentemente un'iscrizione celebrativa.",
+    "cronologia": "1437–1438",
+    "da": 1437,
+    "a": 1438,
+    "fonti": "Buganza 2015, pp. 251–252 e note 14, 22, da Fossati 1929. Su Stefano de Magistris: Spinelli 2012 e Rossetti 2013, citati ivi.",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (pp. 251–252)",
+     "Fossati, Felice, Lavori e lavoratori a Milano nel 1438, in «Archivio storico lombardo», 55 (1928), pp. 225–258, 496–525; 56 (1929), pp. 71–95 (56, 1929, pp. 71–87)",
+     "Milano, Biblioteca Ambrosiana, ms. L 163 suss. (registro delle spese dei cantieri ducali, 1438)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Decorazione perduta.",
+    "foto": []
+   },
+   {
+    "nome": "Camera del duca: fregio con le armi (perduto)",
+    "collocazione": "Milano, castello di Porta Giovia (oggi Castello Sforzesco), appartamenti ducali della cosiddetta domus viridis, aperta verso porta Cumana e Santa Maria del Carmine. Il castello fu depauperato e in parte distrutto pochi giorni dopo la morte del duca (1447); della fase viscontea resta poco.",
+    "autore": "Giovanni da Vaprio, forse identificabile con il Maestro dei Giochi Borromeo.",
+    "committenza": "Filippo Maria Visconti, duca di Milano (1412–1447).",
+    "soggetto": "Fregio con armi e divise ducali.",
+    "iconografia": "Per il fregio della camera del duca Giovanni da Vaprio dipinse e dorò diciassette scudi in legno di pioppo con le armi e le divise ducali, «deauratis et inarigentatis et pictis de coloribus finis», da collocare «circumcirca frixum camere».",
+    "cronologia": "1438",
+    "da": 1438,
+    "a": 1438,
+    "fonti": "Buganza 2015, pp. 251–252 e nota 15, che trascrive il ms. L 163 suss., cc. 6 e 19v.",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (pp. 251–252, nota 15)",
+     "Milano, Biblioteca Ambrosiana, ms. L 163 suss. (registro delle spese dei cantieri ducali, 1438), cc. 6, 19v"
+    ],
+    "extra": [
+     "Gli scudi erano lignei, applicati al fregio: decorazione non a fresco."
+    ],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Perduto.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castello-cusago",
+  "nome": "Castello di Cusago",
+  "comune": "Cusago",
+  "prov": "MI",
+  "regione": "Lombardia",
+  "lat": 45.4486,
+  "lon": 9.036,
+  "approx": true,
+  "kq": "Cusago castello visconteo",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Camera regis e sala dei camini (perdute)",
+    "collocazione": "Cusago, castello prediletto da Filippo Maria per la caccia, a sette miglia da Milano; oggi noto nella versione rinascimentale dell'età di Ludovico il Moro.",
+    "autore": "Stefano de Magistris e Cristoforo Moroni.",
+    "committenza": "Filippo Maria Visconti, duca di Milano (1412–1447).",
+    "soggetto": "Fregio con fogliami, armi e divise ducali; cappe dei camini.",
+    "iconografia": "Negli anni Trenta del Quattrocento Stefano de Magistris e Cristoforo Moroni affrescarono la camera regis con un fregio a fogliami, armi e divise ducali e decorarono le cappe dei due camini della sala con fregi a fiori e foglie lavorati con oro, azzurro, lacca e cinabro.",
+    "cronologia": "Anni Trenta del XV secolo (1438)",
+    "da": 1430,
+    "a": 1439,
+    "fonti": "Buganza 2015, pp. 248–249 (Decembrio) e 253 e nota 25, da Fossati 1929, pp. 453–462.",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (pp. 248–249, 253)",
+     "Fossati, Felice, Lavori nel Ducato Milanese (1438), in «Archivio storico lombardo», 56 (1929), pp. 447–483 (pp. 453–462)",
+     "Decembrio, Pier Candido, Vita Philippi Mariae tertii ligurum ducis, a cura di A. Butti, F. Fossati, G. Petraglione, in Rerum italicarum scriptores, 2a ed., XX, 1, Bologna 1925–1928"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Decorazione perduta: il castello attuale è di età sforzesca.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castello-abbiategrasso",
+  "nome": "Castello di Abbiategrasso",
+  "comune": "Abbiategrasso",
+  "prov": "MI",
+  "regione": "Lombardia",
+  "lat": 45.3984,
+  "lon": 8.9188,
+  "approx": true,
+  "kq": "castello visconteo Abbiategrasso pitture",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Corte e ambienti interni: decorazione araldica",
+    "collocazione": "Abbiategrasso, castello visconteo, in origine un quadrilatero con quattro torri; ne sopravvive l'ala est con la torre mozzata e bifore in cotto. Pitture nella corte e in alcuni ambienti interni.",
+    "autore": "Nel 1438 vi lavorano i pittori Giuseppe Pessina e Giovanni da Monza; il saggio non attribuisce loro le pitture superstiti.",
+    "committenza": "Filippo Maria Visconti, duca di Milano (1412–1447). Il castello era la residenza privilegiata di Agnese Del Maino, madre di Bianca Maria.",
+    "soggetto": "Cassettoni con il motto «a bon droit», paramenti geometrici e finti marmi.",
+    "iconografia": "Pitture decorative di carattere araldico con cassettoni recanti il motto «a bon droit», paramenti a motivi geometrici e finti marmi.",
+    "cronologia": "Anni di Filippo Maria Visconti (lavori documentati nel 1438)",
+    "da": 1412,
+    "a": 1447,
+    "fonti": "Buganza 2015, p. 253 e note 26–27, con rinvio a Comincini 1998, Basile 2007–2008, Ambrosini/Bandera/Sannazzaro 2005.",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (p. 253)",
+     "Comincini, Mario, Il castello di Abbiategrasso, in M. Comincini, A. Kluzer, Castelli. Dal Ticino a Milano, Abbiategrasso 1998, pp. 51–88",
+     "Basile, S., Sul castello di Abbiategrasso, in «Palladio», 20 (2007–2008), pp. 87–102",
+     "Ambrosini, A., Bandera, S., Sannazzaro, G.B., Gli inizi del Castello Visconteo di Abbiategrasso, dalla storiografia ottocentesca agli studi recenti, in «Castellum», 47 (2005), pp. 11–24",
+     "Fossati, Felice, Lavori nel Ducato Milanese (1438), in «Archivio storico lombardo», 56 (1929), pp. 447–483"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Castello di proprietà comunale: verificare l'accesso.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castello-bereguardo",
+  "nome": "Castello di Bereguardo",
+  "comune": "Bereguardo",
+  "prov": "PV",
+  "regione": "Lombardia",
+  "lat": 45.2583,
+  "lon": 9.0274,
+  "approx": true,
+  "kq": "castello Bereguardo visconteo",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Mura del castello: divise ducali (perdute)",
+    "collocazione": "Bereguardo, castello visconteo: pitture sulle murature del castello.",
+    "autore": "Cristoforo Moretti e Giacomo Biffi (prima attestazione di Moretti); attivo per il duca anche Abramo da Montorfano.",
+    "committenza": "Filippo Maria Visconti, duca di Milano (1412–1447).",
+    "soggetto": "Divise ducali.",
+    "iconografia": "Pagamento dell'11 agosto 1438 a Cristoforo Moretti e Giacomo Biffi «pro ratione picturarum reficiendarum super muraliis castri ... cum divixis ducalis»; il registro ricorda diverse altre spese per il castello e la presenza di Abramo da Montorfano.",
+    "cronologia": "1438",
+    "da": 1438,
+    "a": 1438,
+    "fonti": "Buganza 2015, p. 252, nota 20, da Fossati 1929, pp. 470–472, e Delmoro 2014, p. 35 (ms. L 163 suss., c. 69r).",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (p. 252, nota 20)",
+     "Fossati, Felice, Lavori nel Ducato Milanese (1438), in «Archivio storico lombardo», 56 (1929), pp. 447–483 (pp. 470–472)",
+     "Delmoro, Roberta, Per la committenza artistica di Filippo Maria Visconti: precisazioni e ipotesi, in Monza illustrata 2014, a cura di R. Delmoro, Milano 2014, pp. 13–53 (p. 35)",
+     "Milano, Biblioteca Ambrosiana, ms. L 163 suss. (registro delle spese dei cantieri ducali, 1438), c. 69r"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Decorazione perduta, nota dai documenti.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castello-pavia",
+  "nome": "Castello Visconteo di Pavia",
+  "comune": "Pavia",
+  "prov": "PV",
+  "regione": "Lombardia",
+  "lat": 45.1925,
+  "lon": 9.1567,
+  "approx": true,
+  "kq": "castello visconteo Pavia Pisanello",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Appartamenti ducali: pitture di Pisanello (perdute)",
+    "collocazione": "Pavia, castello visconteo, residenza più celebre dei Visconti, dove il duca alloggiò Martino V e l'imperatore d'Oriente. L'ala degli appartamenti ducali fu rasa al suolo dai francesi nel 1527; le pitture superstiti delle campagne di Galeazzo II e Gian Galeazzo sono in condizioni disastrose.",
+    "autore": "Pisanello, secondo Cesare Cesariano (1521: «in Papia & precipue in epso castello (...) il nobile Pisano depinse») e Marcantonio Michiel.",
+    "committenza": "Filippo Maria Visconti, duca di Milano (1412–1447). Il duca non amava risiedere a Pavia.",
+    "soggetto": "Non noto.",
+    "iconografia": "Il soggetto delle pitture di Pisanello non è documentato. Il passaggio del pittore a Milano e Pavia si colloca intorno al 1440, quando è testimone a un atto nel palazzo dell'Arengo; le novità pisanelliane compaiono nei pittori lombardi dai primi anni Quaranta.",
+    "cronologia": "Intorno al 1440",
+    "da": 1438,
+    "a": 1442,
+    "fonti": "Buganza 2015, p. 254 e note 30–36, con Cesariano 1521, c. CXVr, Michiel (ed. 1884), p. 121, Biscaro 1911.",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (p. 254)",
+     "Cesariano, Cesare, Di Lucio Vitruvio Pollione De Architectura libri decem traducti in vulgare, Como 1521, c. CXVr",
+     "[Michiel, Marcantonio], Notizie d'opere di disegno [1521–1543], a cura di G. Frizzoni, Bologna 1884, p. 121",
+     "Biscaro, G., “Pisanus pictor” alla corte di Filippo Maria Visconti nel 1440, in «Archivio storico lombardo», 38 (1911), pp. 172–173",
+     "Albertini Ottolenghi, Maria Grazia, La decorazione del Castello di Pavia dal 1366 alla fine del Quattrocento, in Storia di Pavia, III, 3, pp. 549–578",
+     "Magenta, Carlo, I Visconti e gli Sforza nel Castello di Pavia e loro attinenze con la Certosa e la storia cittadina, 2 voll., Milano 1883"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Ala distrutta nel 1527; il castello ospita i Musei Civici.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castello-brescia",
+  "nome": "Castello di Brescia",
+  "comune": "Brescia",
+  "prov": "BS",
+  "regione": "Lombardia",
+  "lat": 45.5434,
+  "lon": 10.2275,
+  "approx": true,
+  "kq": "castello Brescia Bembo 1421 stemmi",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Stemmi ducali (perduti)",
+    "collocazione": "Brescia, castello, e alcune fortezze del territorio, al momento dell'effimera riconquista viscontea.",
+    "autore": "Giovanni Bembo, capostipite della famiglia di pittori cremonesi, e Antonino de Ferraris, autore degli affreschi della cappella di Aghinoro d'Acqualonga in San Luca a Cremona.",
+    "committenza": "Filippo Maria Visconti, duca di Milano (1412–1447).",
+    "soggetto": "Stemmi del duca di Milano.",
+    "iconografia": "Gli stemmi del duca di Milano affrescati nel castello e nelle fortezze vicine.",
+    "cronologia": "1421",
+    "da": 1421,
+    "a": 1421,
+    "fonti": "Buganza 2015, pp. 255–256 e nota 43, con Lonati 1935, p. 160, e Buganza 2012, p. 76.",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (pp. 255–256)",
+     "Lonati, G., Cremonesi a Brescia nel sec. XV (note tratte da documenti inediti), in «Bollettino storico cremonese», 5 (1935), pp. 157–172 (p. 160)",
+     "Buganza, Stefania, Pandolfo III Malatesta tra Brescia e Fano. La committenza artistica, in Nell'età di Pandolfo Malatesta, a cura di G. Chittolini, E. Conti, N. Covini, Brescia 2012, pp. 59–82 (p. 76)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Decorazione perduta.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "milano-palazzo-borromeo",
+  "nome": "Palazzo Borromeo",
+  "comune": "Milano",
+  "prov": "MI",
+  "regione": "Lombardia",
+  "lat": 45.4637,
+  "lon": 9.1823,
+  "approx": true,
+  "kq": "Palazzo Borromeo Milano Giochi Borromeo affreschi",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Decorazione del palazzo (Giochi Borromeo e altri ambienti)",
+    "collocazione": "Milano, palazzo Borromeo presso Santa Maria Podone.",
+    "autore": "Michelino da Besozzo, attivo per Vitaliano Borromeo nella decorazione del palazzo; il Maestro dei Giochi Borromeo, forse Giovanni da Vaprio.",
+    "committenza": "Vitaliano Borromeo.",
+    "soggetto": "Da completare.",
+    "iconografia": "Scheda provvisoria: il saggio cita il palazzo solo per il contesto dei pittori attivi per il duca e rinvia alla monografia della stessa autrice (Buganza 2008).",
+    "cronologia": "Anni Quaranta del XV secolo (da precisare)",
+    "da": 1440,
+    "a": 1450,
+    "fonti": "Pittori e committente: Buganza 2015, pp. 252, 254 e nota 36.",
+    "bib": [
+     "Buganza, Stefania, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, pp. 247–284 (pp. 252, 254)",
+     "Buganza, Stefania, Palazzo Borromeo. La decorazione di una dimora signorile milanese al tramonto del gotico, Milano 2008"
+    ],
+    "extra": [
+     "Scheda da completare con Buganza 2008."
+    ],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Palazzo privato: verificare le visite.",
+    "foto": []
+   }
+  ]
  }
 ]
