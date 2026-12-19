@@ -362,6 +362,9 @@ img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display
 .fab{position:fixed;right:clamp(16px,2.4vw,28px);bottom:clamp(16px,2.4vw,28px);z-index:850;display:flex;align-items:center;gap:8px;border:0;border-radius:99px;background:var(--vel);color:#1b2a6b;font-weight:700;font-size:15px;padding:10px 18px 10px 12px;min-height:48px;box-shadow:0 0 0 1.5px #b8322a,0 0 0 4px var(--vel),0 0 0 5px rgba(227,181,74,.8),0 8px 22px rgba(0,0,0,.25)}
 .fab[hidden]{display:none}
 .fab svg{width:26px;height:26px}
+#amsg .undo{border:0;border-radius:99px;background:#f4ecd8;color:#1b2a6b;font-weight:700;padding:4px 10px;margin-left:6px;cursor:pointer}
+body.adm .maplibregl-marker .pin{cursor:grab}
+body.adm .maplibregl-marker-dragging .pin,body.adm .maplibregl-marker.maplibregl-marker-dragging .pin{cursor:grabbing;transform:scale(1.15)}
 #abar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:950;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;background:#1b2a6b;color:#fff;border-radius:18px;padding:8px;box-shadow:0 12px 34px rgba(0,0,0,.35);max-width:calc(100vw - 24px)}
 #abar[hidden]{display:none}
 #abar b{font-weight:600;font-size:14px;padding:0 10px}
@@ -560,9 +563,15 @@ function pins(){
  Object.values(markers).forEach(m=>m.remove());markers={};
  S.forEach(s=>{const cs=sc(s);const el=document.createElement('div');el.innerHTML=`<button class="pin${s.approx?' approx':''}" style="--p:${grad(cs)}" aria-label="${esc(s.nome)}, ${esc(s.comune)}"><span>${s.ambienti.length}</span></button>`;
   const pop=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:22,className:'ptip'}).setHTML(`${esc(s.nome)}<br><span style="opacity:.7">${esc(s.comune)}</span>`);
-  const m=new maplibregl.Marker({element:el}).setLngLat([s.lon,s.lat]).addTo(map);
-  el.addEventListener('mouseenter',()=>pop.setLngLat([s.lon,s.lat]).addTo(map));el.addEventListener('mouseleave',()=>pop.remove());
-  el.addEventListener('click',e=>{e.stopPropagation();pop.remove();open(s.id)});markers[s.id]=m});
+  const m=new maplibregl.Marker({element:el,draggable:document.body.classList.contains('adm')}).setLngLat([s.lon,s.lat]).addTo(map);
+  let moved=0;
+  m.on('dragstart',()=>{pop.remove();moved=1});
+  m.on('dragend',()=>{const ll=m.getLngLat(),prev={lat:s.lat,lon:s.lon,approx:s.approx};s.lat=+ll.lat.toFixed(5);s.lon=+ll.lng.toFixed(5);s.approx=false;el.querySelector('.pin').classList.remove('approx');ADM.touch();
+   $('amsg').innerHTML=`Nuova posizione di ${esc(s.nome)} (${s.lat}, ${s.lon}). Pubblica per salvarla. <button type="button" class="undo">Annulla</button>`;
+   $('amsg').querySelector('.undo').onclick=()=>{Object.assign(s,prev);m.setLngLat([s.lon,s.lat]);el.querySelector('.pin').classList.toggle('approx',!!s.approx);ADM.touch();$('amsg').textContent='Posizione ripristinata.'};
+   setTimeout(()=>moved=0,50)});
+  el.addEventListener('mouseenter',()=>{if(!moved)pop.setLngLat([s.lon,s.lat]).addTo(map)});el.addEventListener('mouseleave',()=>pop.remove());
+  el.addEventListener('click',e=>{e.stopPropagation();pop.remove();if(moved)return;open(s.id)});markers[s.id]=m});
 }
 
 /* ---------- scheda ---------- */
@@ -643,12 +652,14 @@ const ADM={
  },
  on(){
   document.body.classList.add('adm');$('fab').hidden=true;$('abar').hidden=false;
+  Object.values(markers).forEach(m=>m.setDraggable(true));if(!this.dirty)$('amsg').textContent='Puoi trascinare i segnaposto sulla mappa per correggerne la posizione.';
   document.querySelectorAll('[data-k]').forEach(el=>{try{el.contentEditable='plaintext-only'}catch(e){el.contentEditable='true'}if(el.contentEditable!=='plaintext-only')el.contentEditable='true';el.spellcheck=true});
   if(cur)open(cur,tab);
  },
  off(){
   try{localStorage.removeItem('prophane-tok');localStorage.removeItem('prophane-user')}catch(e){}
   this.tok=null;document.body.classList.remove('adm');$('fab').hidden=false;$('abar').hidden=true;
+  Object.values(markers).forEach(m=>m.setDraggable(false));
   document.querySelectorAll('[data-k]').forEach(el=>el.removeAttribute('contenteditable'));if(cur)open(cur,tab);
  },
  async login(u,p){
