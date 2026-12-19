@@ -235,7 +235,8 @@
     ],
     "motivo": "stoffe",
     "visitabile": "Da verificare",
-    "visita": "La Casa delle Guardie è gestita dalla Provincia autonoma di Trento: verificare se rientra nel percorso di visita del castello."
+    "visita": "La Casa delle Guardie è gestita dalla Provincia autonoma di Trento: verificare se rientra nel percorso di visita del castello.",
+    "foto": []
    },
    {
     "nome": "Palazzo baronale, sala dei Polilobi",
@@ -283,7 +284,8 @@
     ],
     "motivo": "corte",
     "visitabile": "Sì",
-    "visita": "Nel percorso di visita del Castello di Avio (FAI): le tracce sono visibili nel cortile. Orari e biglietti su fondoambiente.it."
+    "visita": "Nel percorso di visita del Castello di Avio (FAI): le tracce sono visibili nel cortile. Orari e biglietti su fondoambiente.it.",
+    "foto": []
    }
   ],
   "tipo": "castello"
@@ -321,7 +323,8 @@
     "extra": [],
     "motivo": "scacchi",
     "visitabile": "Sì",
-    "visita": "La visita al castello comprende la sala affrescata. Apertura stagionale: da aprile a settembre tutti i giorni 10–19, a ottobre 10–17. Dal centro di Arco circa 20 minuti a piedi in salita. Fonte: iltrentinodeibambini.it, trentino.com."
+    "visita": "La visita al castello comprende la sala affrescata. Apertura stagionale: da aprile a settembre tutti i giorni 10–19, a ottobre 10–17. Dal centro di Arco circa 20 minuti a piedi in salita. Fonte: iltrentinodeibambini.it, trentino.com.",
+    "foto": []
    }
   ],
   "tipo": "castello"
@@ -367,7 +370,8 @@
     "extra": [],
     "motivo": "corte",
     "visitabile": "Su prenotazione",
-    "visita": "Proprietà privata, abitata. Visite guidate per gruppi di almeno 25 persone, con prenotazione obbligatoria. Fonte: trentino.com."
+    "visita": "Proprietà privata, abitata. Visite guidate per gruppi di almeno 25 persone, con prenotazione obbligatoria. Fonte: trentino.com.",
+    "foto": []
    }
   ],
   "tipo": "castello"
@@ -407,7 +411,8 @@
     "extra": [],
     "motivo": "racconto",
     "visitabile": "Sì",
-    "visita": "Proprietà privata; la Sala del Giudizio è visitabile solo con visita guidata, da primavera ad autunno, insieme a Castel Coredo (durata circa 1 ora e mezza). Partenza dall'ufficio turistico di Coredo, piazza Cigni 2. Fonte: visitvaldinon.it."
+    "visita": "Proprietà privata; la Sala del Giudizio è visitabile solo con visita guidata, da primavera ad autunno, insieme a Castel Coredo (durata circa 1 ora e mezza). Partenza dall'ufficio turistico di Coredo, piazza Cigni 2. Fonte: visitvaldinon.it.",
+    "foto": []
    }
   ],
   "tipo": "palazzo"
@@ -456,7 +461,8 @@
     ],
     "motivo": "nave",
     "visitabile": "Da verificare",
-    "visita": ""
+    "visita": "",
+    "foto": []
    }
   ],
   "tipo": "palazzo"
@@ -496,7 +502,8 @@
     ],
     "motivo": "araldica",
     "visitabile": "No",
-    "visita": "Il bene non è di norma accessibile (Azzolini 2018). Il complesso appartiene in parte al Comune di Ala."
+    "visita": "Il bene non è di norma accessibile (Azzolini 2018). Il complesso appartiene in parte al Comune di Ala.",
+    "foto": []
    }
   ]
  },
@@ -540,7 +547,8 @@
     ],
     "motivo": "battaglia",
     "visitabile": "Sì",
-    "visita": "Il lacerto staccato è esposto al Castello del Buonconsiglio di Trento (Castelvecchio, primo piano), nel percorso del museo. Castel Madruzzo è proprietà privata."
+    "visita": "Il lacerto staccato è esposto al Castello del Buonconsiglio di Trento (Castelvecchio, primo piano), nel percorso del museo. Castel Madruzzo è proprietà privata.",
+    "foto": []
    }
   ]
  },
@@ -585,7 +593,8 @@
     ],
     "motivo": "battaglia",
     "visitabile": "Sì",
-    "visita": "Il lacerto è esposto al Museo Diocesano Tridentino, Trento. Castel Romano è di proprietà del Comune di Pieve di Bono dal 1971."
+    "visita": "Il lacerto è esposto al Museo Diocesano Tridentino, Trento. Castel Romano è di proprietà del Comune di Pieve di Bono dal 1971.",
+    "foto": []
    }
   ]
  },
@@ -622,7 +631,8 @@
     ],
     "motivo": "araldica",
     "visitabile": "Da verificare",
-    "visita": ""
+    "visita": "",
+    "foto": []
    }
   ]
  },
@@ -714,7 +724,8 @@
     "extra": [],
     "motivo": "stoffe",
     "visitabile": "Sì",
-    "visita": "La torre ospita il locale Roccaforte (ingressi da piazza Garzetti e via Santa Trinità): verificare l'accesso alla sala con i gestori."
+    "visita": "La torre ospita il locale Roccaforte (ingressi da piazza Garzetti e via Santa Trinità): verificare l'accesso alla sala con i gestori.",
+    "foto": []
    }
   ]
  },
@@ -750,7 +761,8 @@
     ],
     "motivo": "stoffe",
     "visitabile": "Da verificare",
-    "visita": ""
+    "visita": "",
+    "foto": []
    }
   ]
  },
@@ -785,7 +797,8 @@
     ],
     "motivo": "stoffe",
     "visitabile": "Da verificare",
-    "visita": ""
+    "visita": "",
+    "foto": []
    }
   ]
  },
@@ -825,7 +838,8 @@
     ],
     "motivo": "mesi",
     "visitabile": "Da verificare",
-    "visita": "I riquadri sono nelle collezioni del Castello del Buonconsiglio: verificare se sono esposti."
+    "visita": "I riquadri sono nelle collezioni del Castello del Buonconsiglio: verificare se sono esposti.",
+    "foto": []
    }
   ]
  },
@@ -859,7 +873,8 @@
     "extra": [],
     "motivo": "stoffe",
     "visitabile": "Sì",
-    "visita": "Castel Stenico fa parte della rete del Castello del Buonconsiglio ed è visitabile nella stagione di apertura. Orari su buonconsiglio.it."
+    "visita": "Castel Stenico fa parte della rete del Castello del Buonconsiglio ed è visitabile nella stagione di apertura. Orari su buonconsiglio.it.",
+    "foto": []
    }
   ]
  },
@@ -895,7 +910,8 @@
     ],
     "motivo": "racconto",
     "visitabile": "Da verificare",
-    "visita": "Casa Bertelli ospita mostre ed eventi del Comune di Cavalese: verificare l'accesso all'ambiente dipinto."
+    "visita": "Casa Bertelli ospita mostre ed eventi del Comune di Cavalese: verificare l'accesso all'ambiente dipinto.",
+    "foto": []
    }
   ]
  },
@@ -912,20 +928,24 @@
   "tipo": "palazzo",
   "ambienti": [
    {
-    "nome": "Salone del primo piano (camera picta)",
-    "collocazione": "Ossana (alta val di Sole), centro storico, a metà strada tra la pieve di San Vigilio e il castello di San Michele. Gli affreschi sono nel corpo a due piani aggiunto nel Quattrocento a un edificio medievale più antico, forse una torre, e decorano il primo piano. Tra Cinque e Seicento una tramezza ha diviso il salone in due stanze, tagliando a metà il ciclo.",
-    "autore": "Anonimo.",
-    "committenza": "Famiglia Migazzi, probabilmente piccola nobiltà locale: il suo stemma è nel fregio sopra le scene. La nobilitazione del 1459 fornisce il termine post quem.",
-    "soggetto": "Ciclo cortese con scene di caccia, un corteo di musicanti e danzatori, Virtù cardinali e teologali e teorie di santi.",
-    "iconografia": "Temi profani e sacri accostati. Le scene di caccia e di vita cortese comprendono un corteo di musicanti e danzatori, molto simile alle danzatrici del Buon governo di Ambrogio Lorenzetti a Siena. Si aggiungono le figure allegoriche delle Virtù cardinali e teologali e le teorie di santi. Sopra le scene corre un fregio con lo stemma Migazzi. Temi profani di questo tipo sono rari in Trentino fuori da castelli e residenze aristocratiche.",
-    "cronologia": "Dopo il 1459 (nobilitazione dei Migazzi), seconda metà del XV secolo",
-    "da": 1459,
-    "a": 1499,
-    "fonti": "Corteo di musicanti e danzatori e confronto con Lorenzetti: De Cristofaro, La musica negli affreschi (in corso di stampa), nota 20, con rimando a Beato 2022, p. 292. Due particolari riprodotti come «sec. XV, Ossana, Casa degli affreschi»: Carlini 2012, figg. 4–5, pp. 198–199. Struttura dell'edificio, tramezza, stemma Migazzi, post quem 1459, riscoperta nel 2000, acquisto comunale (2001), restauri e visita virtuale: FAI, schede I Luoghi del Cuore (2018, 2019, 2024). Virtù cardinali e teologali, teorie di santi, collocazione al primo piano: FAI 2018. Nella tesi di dottorato (2023) l'edificio non è trattato; la cartella degli appunti di dottorato registra «Ossana, casa degli affreschi» dal catalogo I cavalieri dell'imperatore.",
+    "nome": "Sala sud: danza, caccia e Fortuna",
+    "collocazione": "Ossana (alta val di Sole), centro storico, a metà strada tra la pieve di San Vigilio e il castello di San Michele. Pitture scoperte nel 2000 sotto intonaco e rivestimenti lignei in due ambienti comunicanti del primo piano, appartenenti a corpi di fabbrica di età diversa (indagine stratigrafica di Brogiolo e Faccio). Stanza nella parte sud, nel corpo più antico.",
+    "autore": "Scene sacre attribuibili all'ambito dei Baschenis; scene cortesi di esecuzione più rozza, forse di altra mano o da modelli diversi, probabilmente stampe d'Oltralpe come a Castel Pietra.",
+    "committenza": "Forse la famiglia Migazzi, imparentata con i Fedrizzi, allora signori del castello: lo stemma frammentario sopra la porta potrebbe essere il loro (Zeni 2003–2004). Per il FAI lo stemma è nel fregio e la nobilitazione dei Migazzi (1459) è il termine post quem.",
+    "soggetto": "Scene di intrattenimento cortese tra immagini sacre.",
+    "iconografia": "Accanto a immagini sacre (Trono di Grazia, Madonna con il Bambino e santa Barbara sulla parete ovest), una danza in tondo sulla parete sud, il corteo di musicanti e danzatori accostato da De Cristofaro alle danzatrici del Buon governo di Lorenzetti, e una caccia frammentaria sulla parete nord. Sulla parete ovest un volto femminile bendato, personificazione della Fortuna; poi un uomo che lotta con un leone (Sansone?) e un altro che suona il corno. In alto un fregio di medaglioni tra girali con animali, forse legati alle scene sottostanti; sopra la porta uno scudo frammentario, forse Migazzi.",
+    "cronologia": "Poco dopo la metà del XV secolo, intorno al 1460 (abbigliamento)",
+    "da": 1455,
+    "a": 1470,
+    "fonti": "Descrizione, attribuzione, committenza e datazione: Beato 2022, cat. 42, p. 292, con Zeni 2003–2004 e Brogiolo/Faccio 2015. Struttura dell'edificio, tramezza, riscoperta, acquisto comunale (2001) e restauri: FAI, I Luoghi del Cuore (2018, 2019, 2024). Corteo di musicanti e danzatori e confronto con Lorenzetti: De Cristofaro, La musica negli affreschi (in corso di stampa), nota 20.",
     "bib": [
-     "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa, nota 20",
-     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 292",
-     "Carlini, Antonio, Cavalieri e diavoli: musiche dal Medioevo nel Principato vescovile di Trento, in I cavalieri dell'imperatore. Tornei, battaglie e castelli, a cura di F. Marzatico, J. Ramharter, Trento 2012, figg. 4–5, pp. 198–199 (estremi del saggio da completare)"
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 42, p. 292",
+     "Zeni, Elisa, “La casa degli Affreschi” di Ossana in Val di Sole: Ciclo pittorico conservazione e proposta di intervento. tesi di laurea Università degli Studi di Trento 2003–2004",
+     "Botteri Ottaviani, Marina, Testimonianze di pittura murale nel Trecento e Quattrocento, in Storia del Trentino, vol. 3: L’età medievale, a cura di Andrea Castagnetti und Gian Maria Varanini. Bologna 2004, pp. 667–690 (pp. 675–677)",
+     "Ferrari, Salvatore, La “casa degli affreschi”, in Val di Sole. Storia, arte e paesaggio (Guide del Trentino). Trento 2004, pp. 179–180 (pp. 179, 180)",
+     "Carlini, Antonio, Cavalieri e diavoli: Musiche dal Medioevo nel Principato vescovile di Trento, in I cavalieri dell’imperatore. Tornei, battaglie e castelli, catalogo della mostra Trento, Besenello 2012, a cura di Franco Marzatico und Johannes Ramharter. Trento 2012, pp. 197–213 (p. 200)",
+     "Brogiolo, Gian Pietro/Faccio, Paolo, La casa degli Affreschi ad Ossana: dalla lettura stratigrafica alla messa in sicurezza, in Monumenti. Conoscenza, restauro, valorizzazione. 2009–2013, a cura di Provincia Autonoma di Trento, Soprintendenza per i Beni culturali. Trento 2015 (pp. 479–481)",
+     "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa, nota 20"
     ],
     "extra": [
      "FAI, Casa degli Affreschi di Ossana, schede e notizie de I Luoghi del Cuore (2018, 2019, 2021, 2024): fondoambiente.it.",
@@ -934,7 +954,1548 @@
     ],
     "motivo": "corte",
     "visitabile": "No",
-    "visita": "Edificio di proprietà comunale, inagibile e in restauro: nel 2023 la Provincia ha finanziato il primo lotto (consolidamento, coperture, intonaci). Gli affreschi si possono vedere nel percorso multimediale «Il mistero svelato» allestito nel castello di San Michele di Ossana."
+    "visita": "Edificio di proprietà comunale, inagibile e in restauro: nel 2023 la Provincia ha finanziato il primo lotto (consolidamento, coperture, intonaci). Gli affreschi si possono vedere nel percorso multimediale «Il mistero svelato» allestito nel castello di San Michele di Ossana.",
+    "foto": []
+   },
+   {
+    "nome": "Sala nord: Virtù, peccato originale e uomo selvatico",
+    "collocazione": "Ossana (alta val di Sole), centro storico, a metà strada tra la pieve di San Vigilio e il castello di San Michele. Pitture scoperte nel 2000 sotto intonaco e rivestimenti lignei in due ambienti comunicanti del primo piano, appartenenti a corpi di fabbrica di età diversa (indagine stratigrafica di Brogiolo e Faccio). Sala nella parte nord, nel corpo più recente; in età moderna una tramezza ha tagliato il ciclo.",
+    "autore": "Scene sacre attribuibili all'ambito dei Baschenis; scene cortesi di esecuzione più rozza, forse di altra mano o da modelli diversi, probabilmente stampe d'Oltralpe come a Castel Pietra.",
+    "committenza": "Forse la famiglia Migazzi, imparentata con i Fedrizzi, allora signori del castello: lo stemma frammentario sopra la porta potrebbe essere il loro (Zeni 2003–2004). Per il FAI lo stemma è nel fregio e la nobilitazione dei Migazzi (1459) è il termine post quem.",
+    "soggetto": "Virtù teologali e cardinali, peccato originale, ruota della Fortuna, uomo selvatico.",
+    "iconografia": "Sulla parete sud le personificazioni delle Virtù teologali e cardinali, il peccato originale, una ruota della Fortuna frammentaria e una torre con cinque figure dietro le grate. Sotto il peccato originale, accanto alla porta verso l'altra stanza, un uomo selvatico fa da guardiano; sopra di lui un cartiglio con la lettura «[M]cccxxvii iu[ni(?)]». Sulle pareti ovest e nord una Madonna con il Bambino e le sante Lucia e Apollonia.",
+    "cronologia": "Poco dopo la metà del XV secolo, intorno al 1460",
+    "da": 1455,
+    "a": 1470,
+    "fonti": "Descrizione, attribuzione, committenza e datazione: Beato 2022, cat. 42, p. 292, con Zeni 2003–2004 e Brogiolo/Faccio 2015. Struttura dell'edificio, tramezza, riscoperta, acquisto comunale (2001) e restauri: FAI, I Luoghi del Cuore (2018, 2019, 2024). Corteo di musicanti e danzatori e confronto con Lorenzetti: De Cristofaro, La musica negli affreschi (in corso di stampa), nota 20.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 42, p. 292"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala sud."
+    ],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Edificio di proprietà comunale, inagibile e in restauro: nel 2023 la Provincia ha finanziato il primo lotto (consolidamento, coperture, intonaci). Gli affreschi si possono vedere nel percorso multimediale «Il mistero svelato» allestito nel castello di San Michele di Ossana.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-rodengo",
+  "nome": "Castel Rodengo (Rodenegg)",
+  "comune": "Rodengo",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.7787,
+  "lon": 11.6889,
+  "approx": true,
+  "kq": "Rodenegg Iwein Wandmalerei",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Sala di Iwein",
+    "collocazione": "Castel Rodengo, presso Rodengo (val d'Isarco): ambiente al secondo piano di un corpo a torre nel lato sud-est del castello, a lungo ritenuto la cappella; per il dislivello del terreno è al piano del cortile.",
+    "autore": "Anonimo. Rasmo lo identificò con l'Hugo pictor attestato nel 1214 al seguito del vescovo di Bressanone Corrado di Rodank e lo legò agli affreschi di Frauenchiemsee e delle chiese di San Giovanni e di Santa Maria a Bressanone.",
+    "committenza": "Il vescovo di Bressanone Corrado di Rodank (†1216) e/o il cugino Arnoldo II di Rodank (†1220), che aveva sposato la vedova Matilde di Hohenburg: per Siller un legame anche personale con la storia di Laudine, vedova.",
+    "soggetto": "Undici episodi della prima parte dell'Iwein di Hartmann von Aue, composto poco dopo il 1200.",
+    "iconografia": "Il ciclo, a fresco su fondo bianco sopra uno zoccolo non dipinto alto 1,50 m, parte dalla parete est d'ingresso e si legge in senso antiorario: congedo di Iwein dalla corte nella foresta di Breziljan; il signore degli animali, un uomo selvatico, gli indica la fonte magica; Iwein versa l'acqua sulla pietra e scatena la tempesta; due momenti del duello con Askalon, custode della fonte; inseguimento fino al castello, con la saracinesca che colpisce il cavallo; Askalon morto tra le braccia di Laudine, composto come un Compianto; l'ancella Lunete dà a Iwein l'anello che lo rende invisibile; funerale di Askalon, le cui ferite tornano a sanguinare; ricerca di Iwein da parte di armati che non lo colpiscono; Iwein inginocchiato davanti a Laudine sotto un arco. L'angolo sud-est, dove era probabilmente un camino, è privo di pitture: forse vi stavano le nozze o la corte di Artù. Il fondo bianco e i confronti con miniature fanno pensare a un manoscritto illustrato perduto, usato forse anche per il ciclo di Iwein nell'Hessenhof di Schmalkalden.",
+    "cronologia": "Intorno al 1215 (dopo gli affreschi di Santa Maria a Bressanone, datati dendrocronologicamente al 1215/16)",
+    "da": 1210,
+    "a": 1220,
+    "fonti": "Tutti i campi: Beato 2022, cat. 1, pp. 253–256, che riassume Rasmo (scoperta 1972–73, attribuzione, committenza), Siller 1987, Stampfer/Emmenegger 2016 (datazione dendrocronologica, lettura antioraria, camino) e Bonnet, Curschmann, Schupp, Masser sulla scena finale.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 1, pp. 253–256",
+     "Piper 1904, Bd. 3, p. 193",
+     "Weingartner, Josef, Die Kunstdenkmäler Südtirols, vol. 1: Eisacktal, Pustertal, Ladinien. Bolzano u.a. 7 1985 (pp. 454–456)",
+     "Garber, Josef, Die romanischen Wandgemälde Tirols. Vienna 1928 (p. 109)",
+     "Rasmo, Nicolò, Wandmalereien in Südtirol. Bolzano 1973 (pp. 7–13)",
+     "Rasmo, Nicolò, Der Iwein- Zyklus auf Schloß Rodeneck, Kalender der Sparkasse der Provinz Bolzano. Bolzano 1974",
+     "Rasmo, Nicolò, Kunst in Südtirol. Eine Auswahl der schönsten Werke. Bolzano 1975",
+     "Schupp, Volker, Kritische Anmerkungen zur Rezeption des deutschen Artusromans anhand von Hartmanns Iwein. Theorie – Text – Bildmaterial, in Frühmittelalterliche Studien 9 (1975), pp. 405–442",
+     "Szklenar, Hans, Iwein-Fresken auf Schloß Rodeneck in Südtirol, in Bibliographical Bulletin of the International Arthurian Society 25 (1975), pp. 172–180 (175ff)",
+     "Rasmo, Nicolò, Der Iwein-Zyklus auf Schloß Rodeneck, in Burgen und Schlösser in Österreich 13 (1977–78), pp. 22–27",
+     "Masser, Achim, Wege der Darbietung und der zeitgenössischen Rezeption höfischer Literatur, in Deutsche Heldenepik in Tirol, a cura di Egon Kühebacher. Bolzano 1979, pp. 382–406",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (p. 76)",
+     "Schupp, Volker, Die Yvain- Erzählung von Schloß Rodenegg, in Literatur und bildende Kunst im Tiroler Mittelalter. Die Iwein-Fresken von Rodenegg und andere Zeugnisse der Wechselwirkung von Literatur und bildender Kunst (Innsbrucker Beiträge zur Kulturwissenschaft, Germanistische Reihe, 15). Innsbruck 1982, pp. 1–27",
+     "Masser, Achim, Die Iwein-Fresken von Burg Rodenegg in Südtirol und der zeitgenössische Ritterhelm, in Zeitschrift für deutsches Altertum und deutsche Literatur 112 (1983), pp. 177–198",
+     "Bonnet, Anne-Marie, Rodenegg und Schmalkalden. Untersuchungen zur Illustration einer ritterlich-höfischen Erzählung und zur Entstehung profaner Epenillustrationen in den ersten Jahrzehnten des 13. Jahrhunderts. Monaco di Baviera 1986",
+     "Masser, Achim, Die Iwein Fresken von Rodenegg, in Heimatbuch Rodenegg. Geschichte und Gegenwart, a cura di Alois Rastner und Ernst Delmonego. Rodeneck 1986, pp. 127–142",
+     "Masser, Achim, Ir habt den künec Ascalon erslagen, in Uf der mâze pfat, Festschrift für Werner Hoffman zum 60. Geburtstag, a cura di Waltraud Fritsch-Rössler. Göppingen 1991, pp. 183–204",
+     "Curschmann, Michael, Der aventiure bilde nehmen: The intellectual and Social Environment of the Iwein Murals at Rodenegg Castle, in Chrétien de Troyes and the German Middle Ages, a cura di Martin H. Jones. Cambridge 1993, pp. 219–227",
+     "Mackowitz 1993",
+     "Rushing, James A, Images of adventure. Ywain in the visual arts. Philadelphia 1995. Literaturverzeichnis 393",
+     "Szklenar/Schupp 1996",
+     "Curschmann, Michael, Vom Wandel im bildlichen Umgang mit literarischen Gegenständen. Rodenegg, Wildenstein und das Flaarsche Haus in Stein am Rhein. Freiburg i.Ü. 1997 (pp. 12–19)",
+     "Stampfer, Helmut, Schloß Rodenegg. Geschichte und Kunst. Bolzano 1998",
+     "Greub, Thierry, Die Tafelrunde der Ritter zu Rodenegg. Überlegungen zu einem mittelalterlichen Freskenzyklus nach Hartmann von Aues „Iwein“, in Der Schlern 74 (2000), pp. 796–818",
+     "Mühlemann, Joanna, Erec auf dem Krakauer Kronenkreuz – Iwein auf Rodenegg. Zur Rezeption des Artusromans in Goldschmiedekunst und Wandmalerei, in Literatur und Wandmalerei I. Erscheinungsformen höfischer Kultur und ihre Träger im Mittelalter, Freiburger Colloquium 1998, a cura di Eckart Conrad Lutz, Johanna Thali und René Wetzel. Tübingen 2002, pp. 199–254 (p. 240)",
+     "Ott, Norbert H., Literatur in Bildern. Eine Vorbemerkung und sieben Stichworte, in Literatur und Wandmalerei I., Erscheinungsformen höfischer Kultur und ihre Träger im Mittelalter, Freiburger Colloqui-um 1998, a cura di Eckart Conrad Lutz, Johanna Thali und René Wetzel. Tübingen 2002, pp. 153–197 (p. 178)",
+     "Hörmann-Weingartner, Magdalena, Der Iwein Zyklus, in Tiroler Burgenbuch, vol. 9: Pustertal, a cura di Magdalena Hörmann-Weingartner. Bolzano 2003, pp. 37–40",
+     "Hafner, Susanne, Maskulinität in der höfischen Erzählliteratur (Hamburger Beiträge zur Germanistik, 40). Frankfurt a.M. 2004 (p. 129)",
+     "Steppan, Thomas, Ywein-Zyklus, in Kunst in Tirol. Von den Anfängen bis zur Renaissance, a cura di Paul von Naredi-Rainer und Lukas Madersbacher. Innsbruck 2007, Kat.-Nr. 94, pp. 144–145",
+     "Stampfer, Helmut, Ywein-Saal in Burg Rodenegg, in Die romanischen Wandmalereien in Tirol, a cura di Helmut Stampfer und Thomas Steppan. Regensburg 2008, pp. 248–250",
+     "Ackermann, Horst, Iwein der Löwenritter. Ein romanischer Bilderzyklus auf Schloss Rodenegg (Südtirol) im Lichte alter Mythen. Innsbruck 2014",
+     "Müller, Matthias, Artusritter im Zwiespalt. Die Ambiguität mittelalterlichen Heldentums als räumlich disponierte Bilderzählung und Argumentationsstruktur im Iwein-Zyklus auf Schloss Rodenegg, in Ambiguität im Mittelalter. Formen zeitgenössischer Reflexion und interdisziplinärer Reflexion, a cura di Oliver Auge und Christiane Witthöft (Trends in Medieval Philology, 30), Berlin, Boston 2016, pp. 241–272",
+     "Stampfer, Helmut/ Emmenegger, Oskar, Die Ywein-Fresken von Schloss Rodenegg. Bolzano 2016",
+     "Wolter-von dem Knesebeck, Harald, Secular iconography, in The Routledge companion to medieval iconography, a cura di Colum Hourihane. London, New York 2017, pp. 251–266 (pp. 255–256)"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Il castello è visitabile con visita guidata nella stagione estiva: verificare orari presso la proprietà.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-tirolo",
+  "nome": "Castel Tirolo",
+  "comune": "Tirolo",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.6934,
+  "lon": 11.1567,
+  "approx": true,
+  "kq": "\"Schloss Tirol\" Wappen Wandmalerei",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Palazzo est e palazzo sud: frammenti araldici",
+    "collocazione": "Castel Tirolo, presso il paese di Tirolo (Merano): primo piano del palazzo orientale e piano superiore del palazzo meridionale.",
+    "autore": "Anonimo.",
+    "committenza": "Famiglie al servizio dei principi tirolesi: lo stemma Vilanders è riferito da Mittermair a Engelmar di Vilanders, capitano all'Adige tra il 1341 e il 1347.",
+    "soggetto": "Stemmi e fregio araldico.",
+    "iconografia": "Nel palazzo est, accanto a resti di finto paramento a conci (forse XIII secolo), lo stemma dei Freundsberg sopra una porta murata verso l'antico cammino di ronda, parte di una decorazione trecentesca più ampia; sulla parete ovest un fregio di stemmi alto 40 cm chiudeva la parete sotto il soffitto a travi, sopra una fascia figurata di cui restano solo tracce di colore. Nell'intradosso nord della bifora meridionale lo stemma sbiadito dei Vilanders. Nel palazzo sud altri resti di conci dipinti e un frammento con scudo del XIV secolo.",
+    "cronologia": "XIII–XIV secolo (stemma Vilanders 1341–1347?)",
+    "da": 1250,
+    "a": 1360,
+    "fonti": "Tutti i campi: Beato 2022, cat. 2, p. 256, con Mittermair 2017 per lo stemma Vilanders.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 2, p. 256",
+     "Hörmann-Thurn und Taxis, Julia, Schloss Tirol. Lana 2 2004 (pp. 46–47)",
+     "Mittermair, Martin (a cura di), Schloss Tirol. vol. 2: Raumbuch. Die bauhistorischen und archäologischen Befunde. Bolzano 2017 (p. 83)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Castel Tirolo ospita il Museo storico-culturale della Provincia di Bolzano: verificare se i frammenti sono nel percorso.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "bolzano-portici-65",
+  "nome": "Casa di commercio, Portici 65–67",
+  "comune": "Bolzano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.4985,
+  "lon": 11.3528,
+  "approx": true,
+  "kq": "Bozen Laubengasse 65 Wandmalerei",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Ambiente voltato al mezzanino",
+    "collocazione": "Bolzano, via Portici 65–67 / via Argentieri 24–26: ambiente con volta a botte nel mezzanino tra piano terra e primo piano di un negozio di abbigliamento; scoperto negli anni Cinquanta del Novecento.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota; probabilmente un esponente dell'élite mercantile insediata lungo i Portici.",
+    "soggetto": "Due fasce con sei medaglioni ciascuna, con animali e figure umane.",
+    "iconografia": "Sulle pareti est e ovest due fasce chiuse da un fregio a palmette contengono sei medaglioni ciascuna, incorniciati da iscrizioni latine in capitale oggi frammentarie. Una figura tiene un leone per la coda, come le allegorie della Fortezza; in altri medaglioni le figure sembrano misurare o contare, una ha una bilancia, e nelle iscrizioni ricorre «solidum», termine dei documenti finanziari: indizi di un ambiente di abitazione o di affari. Lo schema a medaglioni è diffuso intorno al 1300 (case «Zur Kunkel» a Costanza e «Zum langen Keller» a Zurigo). Pesanti ridipinture dopo la scoperta; nel 2005 sono state liberate solo piccole superfici di prova.",
+    "cronologia": "Primo quarto del XIV secolo (paleografia e forme delle figure)",
+    "da": 1300,
+    "a": 1325,
+    "fonti": "Tutti i campi: Beato 2022, cat. 4, pp. 257–258, con Obermair/Stampfer 2000 sul ruolo dei Portici.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 4, pp. 257–258",
+     "Stampfer, Helmut/ Kofler, Oswald, Wohnkultur in Südtirol. Vom Mittelalter bis zur Gegenwart. Bolzano 1982 (p. 9)",
+     "Stampfer, Helmut/ Mathieu, Klaus Michael, Lauben 65–67/ Silbergasse 24 – Via Portici 65–67/Via Argentieri 24, in Denkmalpflege in Südtirol 2000 – Tutela dei Beni Culturali in Alto Adige 2002. Bolzano 2004, p. 35 (p. 35)",
+     "Meier, Hans Rudolf, Dekorationssysteme profaner Raumausstattungen im ausgehenden Mittelalter, in Literatur und Wandmalerei II. Konventionalität und Konversation, Burgdorfer Colloquium 2001, a cura di Eckart Conrad Lutz, Johanna Thali und René Wetzel. Tübingen 2005, pp. 393–418 (406, nota 34)",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 167–198 (p. 177)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Ambiente in un esercizio commerciale privato.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-caldiff",
+  "nome": "Castel Caldiff",
+  "comune": "Egna",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.3236,
+  "lon": 11.2838,
+  "approx": true,
+  "kq": "Kaldiff Burg Neumarkt",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Due ambienti sovrapposti del palazzo nord-ovest",
+    "collocazione": "Castel Caldiff presso Egna, oggi in rovina: due ambienti sovrapposti nella parte nord-occidentale del palazzo.",
+    "autore": "Anonimo.",
+    "committenza": "I signori di Enn, che costruirono il castello come sede amministrativa del giudizio di Enn-Caldiff (prima menzione 1295).",
+    "soggetto": "Fregio decorativo.",
+    "iconografia": "Fotografie degli anni Sessanta mostrano un fregio con fogliame stilizzato, tralci ondulati e finti tendaggi di pelliccia; i resti erano visibili fino a pochi anni fa.",
+    "cronologia": "Primo quarto del XIV secolo (stile)",
+    "da": 1300,
+    "a": 1325,
+    "fonti": "Tutti i campi: Beato 2022, cat. 5, p. 258.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 5, p. 258",
+     "Piper 1907, p. 95",
+     "Weingartner, Josef, Die profane Wandmalerei Tirols im Mittelalter, in Münchner Jahrbuch der bildenden Kunst N.F. 5 (1928), pp. 1–63 (p. 10)",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 167–198 (p. 177)",
+     "Landi, Walter/Hörmann-Weingartner, Magdalena, Caldiff, in Tiroler Burgenbuch, vol. 10: Überetsch und Südtiroler Unterland, a cura di Magdalena Hörmann-Weingartner. Bolzano 2011, pp. 363–386"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Rudere; decorazione oggi documentata soprattutto da fotografie.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "san-candido-fennerhaus",
+  "nome": "Casa Fenner (Biblioteca Peter Paul Rainer)",
+  "comune": "San Candido",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.7326,
+  "lon": 12.2806,
+  "approx": true,
+  "kq": "Innichen Fennerhaus Gastmahl",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Scena di banchetto al primo piano",
+    "collocazione": "San Candido, via dei Canonici 1/A, oggi Biblioteca Peter Paul Rainer: parete ovest di un ambiente al primo piano di un'antica casa canonicale dei canonici agostiniani, detta Fennerhaus dal canonico Fenner.",
+    "autore": "Anonimo; per Kofler-Engl tarda testimonianza dello stile lineare, forse bottega dell'ambito di Bressanone.",
+    "committenza": "Canonici agostiniani di San Candido (proprietari).",
+    "soggetto": "Scena di banchetto, frammentaria.",
+    "iconografia": "Dietro una lunga tavola, su fondo verde bordato d'azzurro, siedono quattro figure; al centro un uomo frontale con un bicchiere nella destra; davanti alla tavola un servitore si inginocchia; a destra un'architettura a torre da cui si affaccia un uomo. Nessuna figura ha il nimbo: il carattere profano è certo, il significato no. La scena faceva probabilmente parte di un registro continuo alto 120 cm, chiuso da una bordura a rosette.",
+    "cronologia": "Metà del XIV secolo (Kofler-Engl)",
+    "da": 1340,
+    "a": 1360,
+    "fonti": "Tutti i campi: Beato 2022, cat. 9, p. 263, con Kofler-Engl 1995 per stile e datazione.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 9, p. 263",
+     "Weingartner, Josef, Die frühgotische Malerei Deutschtirols, in Jahrbuch des Kunsthistorischen Instituts der k.k. Zentral-Kommission für Denkmalpflege 10 (1916), pp. 1–60. Literaturverzeichnis 401 (p. 2)",
+     "Morassi, Antonio, Storia della pittura nella Venezia tridentina. Roma 1934 (pp. 179–180)",
+     "Weingartner, Josef, Gotische Wandmalerei in Südtirol. Vienna 1948 (pp. 30, 72)",
+     "Rasmo, Nicolò, Affreschi medioevali atesini. Milano 1971 (p. 117)",
+     "Kofler-Engl, Waltraud, Die frühgotische Wandmalerei in Tirol. Stilgeschichtliche Untersuchung zur „Linearität“ in der Wandmalerei. Bolzano 1995 (pp. 184–185, 201)",
+     "Conta, Gioia, Val Pusteria, valli ladine (Alto Adige. I luoghi dell’Arte, 5). Bolzano 1999 (p. 304)"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "La scena è inglobata nella biblioteca: verificare l'accesso negli orari di apertura.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-leuchtenburg",
+  "nome": "Castel Leuchtenburg",
+  "comune": "Caldaro sulla Strada del Vino",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.3893,
+  "lon": 11.2783,
+  "approx": true,
+  "kq": "Leuchtenburg Kaltern Wandmalerei",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Stanza al secondo piano del palazzo",
+    "collocazione": "Castel Leuchtenburg sopra il lago di Caldaro, oggi rudere: stanza d'abitazione al secondo piano del cosiddetto palazzo.",
+    "autore": "Anonimo.",
+    "committenza": "Signori di Rottenburg, feudatari dalla metà del XIV secolo al 1411; Rasmo pensava a Enrico di Rottenburg, capo dell'opposizione nobiliare a Federico IV.",
+    "soggetto": "Tendaggio dipinto con medaglioni di coppie cortesi; fregio con storie cavalleresche (Rasmo).",
+    "iconografia": "Fotografie in bianco e nero dell'Ufficio beni culturali di Bolzano mostrano un tendaggio dipinto, appeso a un'asta lignea, con bordura e medaglioni figurati; per Rasmo vi erano coppie cortesi di cavalieri e dame e sopra correva un «fregio con storie cavalleresche». Oggi ne restano solo tracce.",
+    "cronologia": "Seconda metà del XIV secolo (Beato); intorno al 1400 per Rasmo",
+    "da": 1350,
+    "a": 1411,
+    "fonti": "Tutti i campi: Beato 2022, cat. 12, p. 267, con Rasmo 1980 per lettura e datazione alternativa.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 12, p. 267",
+     "Piper 1903, Bd. 2, p. 121",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (p. 176)",
+     "Mittermair, Martin, Leuchtenburg, in Tiroler Burgenbuch, vol. 10: Überetsch und Südtiroler Unterland, a cura di Magdalena Hörmann-Weingartner. Bolzano 2011, pp. 281–300 (p. 290)"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Rudere: la decorazione è quasi perduta.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "bolzano-streiter-53",
+  "nome": "Casa privata, via Dr. Streiter 53",
+  "comune": "Bolzano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.4991,
+  "lon": 11.3523,
+  "approx": true,
+  "kq": "Bozen Streitergasse 53",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Ambiente al primo piano",
+    "collocazione": "Bolzano, via Dr. Streiter 53, parallela ai Portici: ambiente al primo piano, con originario soffitto a travi, all'estremità nord della casa.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota.",
+    "soggetto": "Finte architetture marmoree.",
+    "iconografia": "Sulla parete est una nicchia rettangolare con coronamento triangolare in finti conci marmorei policromi, con un ornamento vegetale e un giglio agli angoli; sulla parete ovest una fascia marmorizzata gialla sotto il soffitto. La marmorizzazione corrisponde all'incorniciatura di una finestra di Castel Varda presso Appiano.",
+    "cronologia": "Tardo XIV secolo (Stampfer)",
+    "da": 1350,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 13, p. 268, con Obermair/Stampfer 2000.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 13, p. 268",
+     "Obermair, Hannes/ Stampfer, Helmut, Urbane Wohnkultur im spätmittelalterlichen Bolzano, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 397–409 (pp. 400–402)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Casa privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "merano-thalguter",
+  "nome": "Ex casa Thalguter (Schiltenburg)",
+  "comune": "Merano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.6707,
+  "lon": 11.1597,
+  "approx": true,
+  "kq": "Meran Thalguterhaus Wappen",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Due sale con fregi araldici (staccati)",
+    "collocazione": "Merano, via Portici: la cosiddetta Schiltenburg, poi casa Thalguter, demolita nel 1912/13; i frammenti furono staccati durante la demolizione. Due ambienti, secondo Moeser.",
+    "autore": "Anonimo.",
+    "committenza": "Proprietari non identificati; dalla metà del Quattrocento la casa è feudo dei principi tirolesi e ha funzione di rappresentanza (fino al 1802 vi si tenevano i balli cittadini).",
+    "soggetto": "File di stemmi su due registri.",
+    "iconografia": "Gli stemmi correvano in due file sovrapposte sulle pareti principali, senza scene sottostanti, come nella sala sopra la loggia della Gozzoburg a Krems. Vi si riconoscono famiglie tirolesi (Vintler, Schlandersberg, Niedertor, Vilanders, Arco); alcune coppie di stemmi unite da una catena all'altezza degli elmi sono interpretate da Hye come stemmi coniugali. Le iscrizioni gotiche nominano tra gli altri «ioerge von liech(t)enstein» (morto intorno al 1364), «Peter Torer» e «Fridrich von potzheim». Wolter-von dem Knesebeck, per l'umorismo araldico di alcuni cimieri, pensa a una Trinkstube.",
+    "cronologia": "Tre fasi: prima del 1364, intorno al 1380 (stemma Vintler dopo il 1376), metà del XV secolo",
+    "da": 1355,
+    "a": 1460,
+    "fonti": "Tutti i campi: Beato 2022, cat. 14, pp. 268–269, con Moeser 1913, Pfeifer 1995 e 2011, Hye 2004, Wolter-von dem Knesebeck 2020.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 14, pp. 268–269",
+     "Stampfer, Cölestin, Geschichte von Merano, der alten Hauptstadt des Landes Tirol, von der ältesten Zeit bis zur Gegenwart. Innsbruck 1889 (p. 330)",
+     "Moeser, Karl, Aufdeckung heraldischer Fresken des 14. Jahrhunderts in Merano, in Forschungen und Mitteilungen zur Geschichte Tirols und Vorarlbergs 10 (1913), pp. 289–293 (pp. 289–293)",
+     "Pfeifer, Gustav, Wappenfresken aus einem Meraner Laubenhaus, in Eines Fürsten Traum. Meinhard II, catalogo della mostra Dorf Tirol – Stams 1995, a cura di Josef Riedmann. Innsbruck 1995, Kat.- Nr. 6.2, p. 189 (p. 189)",
+     "Hye, Franz-Heinz von, Wappen in Tirol – Zeugen der Geschichte. Handbuch der Tiroler Heraldik (Schlern-Schriften, 321). Innsbruck 2004 (pp. 30, 45)",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 167–198 (p. 169)",
+     "Pfeifer, Gustav, Sozialer Aufstieg und visuelle Strategien im späten Mittelalter, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 71–114 (100, nota 76)",
+     "Andergassen, Leo, Mittelalterliche Kunst in Merano zwischen Repräsentation und Frömmigkeit. Themen und Auftraggeber, in 1317 – Eine Stadt und ihr Recht. Merano im Mittelalter (Veröffentlichungen des Südtiroler Landesarchivs, 43). Bolzano 2018, pp. 357–400 (p. 380)",
+     "Grebe, Anja, Runkelstein als „Bilderburg“, in Die Bilderburg Runkelstein (Runkelsteiner Schriften zur Kulturgeschichte, 12). Bolzano 2018, pp. 197–369 (p. 226)",
+     "Wolter-von dem Knesebeck, Harald, Trinkstuben des Alpenraums als Ort zerimonieller Gastfreundschaft im Spiegel ihrer Wandmalereien, in Artisti e mercanti in viaggio. Oltre le Alpi, attraverso il Tirolo, atti del convegno Trento 2018, a cura di Lucia Longo. Bologna 2020, pp. 267–292. Wolter-von dem Knesebeck 2021: Wolter-von dem Knesebeck, Harald: Die Wandmalereien des Adlerturms der Literaturverzeichnis 403 bischöflichen Burg von Trento/Trento als Beispiel für den Umgang mit Zentrum und Peripherie in auf einen (königlichen) Gast bezogenen bzw. beziehbaren Wandmalereien, in Macht und Herrschaft als transkulturelle Phänomene. Texte – Bilder – Artefakte (Schriftenreihe des SFB 1167), Göttingen 2021, pp. 285–307 (pp. 280–281)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Frammenti staccati nel 1912/13: verificare il luogo di conservazione.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "brunico-amthaus-novacella",
+  "nome": "Ex sede amministrativa di Novacella",
+  "comune": "Brunico",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.7961,
+  "lon": 11.9369,
+  "approx": true,
+  "kq": "Bruneck Neustifter Amthaus",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Piano superiore: conci dipinti con stemmi",
+    "collocazione": "Brunico, via Centrale 63: edificio a due piani, sede amministrativa dell'abbazia di Novacella, oggi Facoltà di turismo della Libera Università di Bolzano; resti scoperti nel 2006 al piano superiore.",
+    "autore": "Anonimo.",
+    "committenza": "Abbazia di Novacella (proprietaria).",
+    "soggetto": "Finto paramento a conci con scudi araldici.",
+    "iconografia": "Resti di una decorazione gotica a conci dipinti con scudi araldici.",
+    "cronologia": "Seconda metà del XIV secolo",
+    "da": 1350,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 15, p. 269.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 15, p. 269",
+     "Ausserhofer, Klaus, Stadtgasse 63 (Brunico) – Via Centrale 2 (Brunico), in Denkmalpflege in Südtirol 2005–2006 – Tutela dei Beni Culturali in Alto Adige 2005–2006. Bolzano 2007, pp. 97–99. Ausst. Kat. Bolzano 2000a: Schloss Runkelstein. Die Bilderburg, catalogo della mostra Bolzano 2000, a cura di der Stadt Bolzano. Bolzano 2000. Ausst. Kat. Bolzano 2000b: Tr3cento. Pittori gotici a Bolzano, catalogo della mostra Bolzano 2000, a cura di Andrea De Marchi, Tiziana Franco und Silvia Spada Pintarelli, 2 voll. Trento 2000. Auss. Kat. Innsbruck 1950: Gotik in Tirol. Malerei und Plastik des Mittelalters, catalogo della mostra Innsbruck 1950, hrsg. vom Tiroler Landesmuseum Ferdinandeum. Innsbruck 1950. Auss. Kat. Firenze 1999: La seta islamica. Temi ed influenze culturali, Austellungs katalog Firenze 1999, a cura di Carlo Maria Suriano und Stefano Carboni. Firenze 1999. Ausst. Kat. Mainz 2000: Gutenberg, aventur und kunst. Vom Geheimunternehmen zur ersten Medienrevolution, catalogo della mostra Mainz 2000, a cura di der Stadt Mainz. Mainz 2000. Ausst. Kat. Schloss Tirol – Stams 1995: Eines Fürsten Traum. Meinhard II, a cura di Josef Riedmann. Innsbruck 1995. Ausst. Kat. Trento 2002: Il Gotico nelle Alpi. 1350–1450, catalogo della mostra Trento 2002, a cura di Enrico Castelnuovo und Francesca de Gramatica. Trento 2002. Ausst. Kat. Trento 2012: I cavalieri dell’imperatore. Tornei, battaglie e castelli, catalogo della mostra Trento 2012, Besenello 2012, a cura di Franco Marzatico und Johannes Ramharter. Trento 2012 (p. 98)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Sede universitaria.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-dornsberg",
+  "nome": "Castel Dornsberg",
+  "comune": "Naturno",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.6449,
+  "lon": 11.0181,
+  "approx": true,
+  "kq": "Dornsberg Naturns",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Resti di decorazione",
+    "collocazione": "Castel Dornsberg presso Naturno, costruito dai nobili di Tarant nel 1217.",
+    "autore": "Anonimo.",
+    "committenza": "Signori del castello; Rasmo ricorda che la camera da letto di Ulrico e Uta di Tarasp era dipinta con la storia della loro famiglia.",
+    "soggetto": "Frammenti; ciclo di storia familiare documentato.",
+    "iconografia": "Restano scarsi frammenti di fine Trecento. Secondo Rasmo la camera da letto di Ulrico e Uta di Tarasp era dipinta con la storia della famiglia; la coppia avrebbe donato al monastero di Monte Maria un tessuto con scene profane («velum de quibusdam gestis, curis ac laboribus secularibus»).",
+    "cronologia": "XIV secolo (resti di fine secolo)",
+    "da": 1350,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 16, p. 270, con Rasmo 1980.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 16, p. 270",
+     "Trapp, Oswald, Dornsberg (Tarantsberg), in Tiroler Burgenbuch. vol. 2: Burggrafenamt, a cura di Oswald Trapp unter Mitarbeit von Magdalena Hörmann-Weingartner. Bolzano 1973, pp. 28–48 (p. 43)",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (pp. 60–61)"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "bolzano-schrofenstein",
+  "nome": "Residenza Schrofenstein",
+  "comune": "Bolzano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.4976,
+  "lon": 11.3563,
+  "approx": true,
+  "kq": "Bozen Schrofenstein Vintlergasse Wandmalerei",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Sala est: ciclo cavalleresco con stemma Vintler",
+    "collocazione": "Bolzano, via Vintler 2, primo piano: sala oggi di 8,10 × 4,35 m, in origine probabilmente quadrata di 8 × 8 m e poi ridotta da un tramezzo; pitture scoperte nel 2005–2006. Oggi in un alloggio della Fondazione Franz de Paula von Mayrl.",
+    "autore": "Anonimo. Kofler-Engl vede affinità con il palazzo ovest di Castel Roncolo; per Beato manca una stretta parentela stilistica.",
+    "committenza": "Niklaus Vintler, che acquistò la casa nel 1368 e la tenne fino alla morte (1413).",
+    "soggetto": "Fascia con scene cavalleresche sopra un tendaggio con lo stemma Vintler.",
+    "iconografia": "Sulle pareti ovest e nord, sopra un tendaggio dipinto con lo stemma Vintler, corre una fascia con una scena di caccia, una giostra tra due cavalieri, un'assemblea di dame e una fucina dei cuori di Frau Minne. Non è chiaro se le scene formino un racconto continuo.",
+    "cronologia": "1370–1380 circa, poco dopo l'acquisto di Niklaus Vintler e prima del palazzo ovest di Roncolo (abbigliamento)",
+    "da": 1368,
+    "a": 1385,
+    "fonti": "Tutti i campi: Beato 2022, cat. 17, pp. 270–271, con Kofler-Engl 2007 e 2011 e Stampfer sulle relazioni con Roncolo.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 17, pp. 270–271",
+     "Atz/Madein 1885, p. 71–72",
+     "Höffinger, Carl, Gries-Bolzano in Deutsch-Südtirol als klimatischer Terrain-Kurort und Touristenstation. Innsbruck 1887 (pp. 41, 161)",
+     "Waldstein, Ernst Karl von, Nachlese aus Runkelstein, in Mitteilungen der k.k. Zentral-Kommission zur Erforschung und Erhaltung der Kunstund historischen Denkmale N.F. 20 (1894), pp. 1–7 (p. 2)",
+     "Weingartner, Josef, Die Kunstdenkmäler Südtirols, vol. 2: Bolzano und Umgebung, Unterland, Burggrafenamt, Vinschgau. Bolzano u.a. 7 1991 (p. 89)",
+     "Weingartner, Josef, Die profane Wandmalerei Tirols im Mittelalter, in Münchner Jahrbuch der bildenden Kunst N.F. 5 (1928), pp. 1–63 (p. 33)",
+     "Rasmo, Nicolò, Affreschi medioevali atesini. Milano 1971 (pp. 210, 246)",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (p. 170)",
+     "Cozzi, Enrica, Per la diffusione dei temi cavallereschi e profani nella pittura tardogotica. Breve viaggio nelle Venezie tra scoperte e restauri recenti, in Le stanze di Artù. Gli affreschi di Frugarolo e l’immaginario cavalleresco nell’autunno del Medioevo, catalogo della mostra Alessandria 1999, a cura di Enrico Castelnuovo. Milano 1999, pp. 116–127 (p. 118)",
+     "Obermair, Hannes/ Stampfer, Helmut, Urbane Wohnkultur im spätmittelalterlichen Bolzano, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 397–409 (pp. 397–409)",
+     "Kofler-Engl, Waltraud, Malerei von 1270 bis 1430, in Kunst in Tirol, vol. 2: Von den Anfängen bis zur Renaissance, a cura di Lukas Madersbacher und Paul Naredi-Rainer. Innsbruck 2007, pp. 295–338 (pp. 304–305)",
+     "Kofler-Engl, Waltraud, Vintlergasse 2 (Ansitz Schrofenstein) – Via Vintola 2 (Residenza Schrofenstein), in Denkmalpflege in Südtirol 2005–2006 – Tutela dei Beni Culturali in Alto Adige 2005–2006. Bolzano 2007, pp. 59–62",
+     "Wörndle-Vegni, Johanna, Christine, Neu entdeckte Fresken in der Altstadt von Bolzano, in Südtirol in Wort und Bild 51, 4 (2007), pp. 26–27",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 167–198 (pp. 182–183)",
+     "Stampfer, Helmut, Das Bild des Adels zur Zeit Oswalds von Wolkenstein, in Oswald von Wolkenstein. Leben – Werk – Rezeption, atti del convegno Schloss Tirol, a cura di Ulrich Müller und Margarete Springeth. Berlin 2011, pp. 109–119 (p. 113)",
+     "Beato, Marcello, Castel Roncolo dopo Niklaus Vintler. Alcune considerazioni sulla cronologia della Casa d’Estate, in Paragone. Arte 131 (2017), pp. 35–56, Taf. 30–46 (55, nota 51)",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Südtirol in Wort und Bild 62, 1 (2018), pp. 16–26 (pp. 24–25)",
+     "Beato, Marcello, Der Ansitz Schrofenstein. Ein freskierter Sitz vor dem Vintlertor, in Die Bilderburg Runkelstein (Runkelsteiner Schriften zur Kulturgeschichte, 12), Bolzano 2018, pp. 431–460"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Abitazione privata.",
+    "foto": []
+   },
+   {
+    "nome": "Stanza nord-ovest: cavalieri in combattimento (Tristano?)",
+    "collocazione": "Bolzano, via Vintler 2, primo piano: stanza nell'angolo nord-ovest, in un corpo di fabbrica diverso dalla sala est.",
+    "autore": "Anonimo.",
+    "committenza": "Forse Enrico di Schrofenstein, burgravio di Tirolo nel 1403, che acquistò la casa nel 1415; l'assenza dello stemma Vintler non esclude una data successiva alla morte di Niklaus Vintler.",
+    "soggetto": "Cavalieri in combattimento in paesaggi.",
+    "iconografia": "Scene molto ridotte di cavalieri che combattono davanti a paesaggi, separate da bordure verticali rosse; mensole dipinte sotto il soffitto a travi. Una notizia del 1885 ricorda il nome Tristano e Tristano che taglia la lingua al drago sulla parete nord: oggi si intuiscono una testa d'animale e il profilo di un cavaliere, ma nessuna iscrizione.",
+    "cronologia": "Dopo il 1415 (?)",
+    "da": 1415,
+    "a": 1430,
+    "fonti": "Tutti i campi: Beato 2022, cat. 17, pp. 270–271, con la notizia di Atz/Madein 1885.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 17, pp. 270–271"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala est."
+    ],
+    "motivo": "battaglia",
+    "visitabile": "No",
+    "visita": "Abitazione privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "bolzano-portici-62",
+  "nome": "Casa Goldenstern, Portici 62",
+  "comune": "Bolzano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.4987,
+  "lon": 11.3536,
+  "approx": true,
+  "kq": "Bozen Laubenhaus 62 Wandmalerei",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Stanza con soffitto dipinto",
+    "collocazione": "Bolzano, via Portici 62 (oggi Goldenstern Townhouse): stanza quasi intatta con soffitto ligneo dipinto, scoperta durante il risanamento del 2017–2019 e restaurata con l'Ufficio beni culturali.",
+    "autore": "Anonimo.",
+    "committenza": "Probabilmente il notaio Johannes Hasler, attestato nel 1396 nella casa («Czumphen haws»); il figlio Christof vi fu notaio tra il 1417 e il 1456.",
+    "soggetto": "Finti tessuti con medaglioni e una santa.",
+    "iconografia": "Dal basso: un tendaggio rosso appeso a un'asta; una fascia di girali, anch'essa imitazione tessile; sotto il soffitto un fregio di mensole dipinte e un nastro avvolto a un bastone. Sulla parete est, vicino all'ingresso, una nicchia trilobata con una santa con calice e ostia (santa Barbara); sulle pareti lunghe medaglioni con i simboli degli evangelisti e un'aquila nera in un quadrilobo. Il soffitto a travi originale ha decorazione vegetale.",
+    "cronologia": "Ultimi decenni del XIV secolo",
+    "da": 1380,
+    "a": 1396,
+    "fonti": "Tutti i campi: Beato 2022, cat. 20, p. 273, che riprende Beato/Rizzolli 2022.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 20, p. 273",
+     "Beato, Marcello/Rizzolli, Helmut, Ein mittelalterlicher Profanraum erzählt. Bedeutende Neuentdeckung in einem Bozner Laubenhaus, in Entwerfen und Verwerfen. Planwechsel in Kunst und Architektur des Mittelalters und der Frühen Neuzeit. Festschrift für Matthias Untermann zum 65. Geburtstag, a cura di Andreas Diener, Marlene Kleiner, Charlotte Lagemann und Christa Syrer. Heidelberg 2022, pp. 483–498"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "L'edificio ospita una struttura ricettiva: verificare l'accesso alla stanza.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "bolzano-wendelstein",
+  "nome": "Castel Wendelstein (Cappuccini)",
+  "comune": "Bolzano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.4963,
+  "lon": 11.3546,
+  "approx": true,
+  "kq": "Bozen Wendelstein Kapuziner Wandmalerei",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Sala del primo piano: corteo e torneo",
+    "collocazione": "Bolzano, castello principesco di Wendelstein, trasformato intorno al 1600 nel convento dei Cappuccini; oggi Scuola professionale provinciale Hannah Arendt e chiesa dei Cappuccini. Pitture coperte da una muratura barocca fino agli anni Novanta e recuperate in parte nel 1995–2000. Grande sala del primo piano del corpo nord, in origine di circa 7 × 20 m.",
+    "autore": "Anonimo di alta qualità grafica; Stampfer lo lega a Lichtenberg, Franco alla tradizione di Altichiero, Rizzolli, Andergassen e Grebe a Roncolo.",
+    "committenza": "Duchi d'Austria (Leopoldo III, †1386; Alberto III, †1395; Leopoldo IV, †1411), secondo Rasmo come espressione del loro potere; per Wetzel anche i banchieri attivi nel castello, sede del banco dei pegni (ad esempio Bernhard Pantaleon da Firenze, 1380). Niklaus Vintler, dal 1392 massimo funzionario finanziario del Tirolo, vi aveva forse il suo ufficio.",
+    "soggetto": "Corteo e torneo.",
+    "iconografia": "Sulla parete sud, sopra finti conci, un corteo e un torneo: a sinistra cavalca, annunciata da trombettieri e accompagnata da una dama, una figura con elmo da giostra coronato e piume di pavone, forse un duca d'Austria (per Rasmo/Hörmann-Weingartner Leopoldo III); a destra un edificio con spettatori alle finestre e due cavalieri in giostra. Sulla parete opposta restano una testa femminile e due trombettieri davanti a un castello.",
+    "cronologia": "1380–1390 circa (abbigliamento)",
+    "da": 1380,
+    "a": 1395,
+    "fonti": "Tutti i campi: Beato 2022, cat. 22, pp. 274–275, con Rasmo 1980, Rasmo/Hörmann-Weingartner 1989, Stampfer, Franco 2000, Wetzel 1999.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 22, pp. 274–275",
+     "Marsoner, Rudolf, Wendelstein, in Der Schlern 9 (1928), pp. 280–282",
+     "Thaler, Zelerin, Die Erbauung des Bozner Kapuzinerklosters (Wendelstein), in Der Schlern 9 (1928), pp. 172–176",
+     "Rasmo, Nicolò, Note sulla costruzione trecentesca della parrocchiale di Bolzano, in Cultura Atesina – Kultur des Etschlandes 4 (1950), pp. 6–25 (pp. 18–22)",
+     "Rasmo, Nicolò, La basilica paleocristiana sotto al duomo di Bolzano, in Cultura atesina – Kultur des Etschlandes 11 (1957), pp. 7–20 (18, nota 33)",
+     "Rasmo, Nicolò, Affreschi medioevali atesini. Milano 1971 (pp. 210, 246)",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (pp. 176, 191–197)",
+     "Rasmo/Hörmann-Weingartner 1989",
+     "Cozzi, Enrica, Per la diffusione dei temi cavallereschi e profani nella pittura tardogotica. Breve viaggio nelle Venezie tra scoperte e restauri recenti, in Le stanze di Artù. Gli affreschi di Frugarolo e l’immaginario cavalleresco nell’autunno del Medioevo, catalogo della mostra Alessandria 1999, a cura di Enrico Castelnuovo. Milano 1999, pp. 116–127 (p. 118)",
+     "Wetzel, René, Die Wandmalereien von Schloß Runkelstein und das Bozner Geschlecht der Vintler. Literatur und Kunst im Lebenskontext einer Tiroler Aufsteigerfamilie des 14./15. Jahrhunderts. Habilitationsschrift Freiburg i.Ü. 1999 (pp. 388–389)",
+     "Franco, Tiziana, Tra Padova, Verona e le Alpi: sviluppi della pittura nel secondo Trecento, in Tr3cento. Pittori gotici a Bolzano, catalogo della mostra Bolzano 2000, a cura di Andrea De Marchi, Tiziana Franco und Silvia Spada Pintarelli, italienischsprachige Auflage. Trento 2000, pp. 149–193 (p. 160)",
+     "Hörmann-Weingartner, Magdalena, Die Burg Wendelstein und der Maierhof von St. Afra als Vorgängerbauten des Kapuzinerklosters, in Der Schlern 74, 4–5 (2000), pp. 273–280",
+     "Rizzolli, Helmut, Ein Gotteshaus an der Stelle des ehemaligen Wucherhauses, in Der Schlern 74, 4–5 (2000), pp. 255–272 (p. 262)",
+     "Obermair, Hannes/ Stampfer, Helmut, Urbane Wohnkultur im spätmittelalterlichen Bolzano, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 397–409 (pp. 402–403)",
+     "Stampfer, Helmut, Neufunde höfischer Wandmalerei im Kapuzinerkloster in Bolzano und im Ansitz Massauer in St. Michael/Eppan, in Paroles de murs. Peinture murale, littérature et histoire au Moyen Age, a cura di Eckart Conrad Lutz und Dominique Rigaux. Grenoble 2007, pp. 183–192",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 167–198 (pp. 180–181)",
+     "Stampfer, Helmut, Das Bild des Adels zur Zeit Oswalds von Wolkenstein, in Oswald von Wolkenstein. Leben – Werk – Rezeption, atti del convegno Schloss Tirol, a cura di Ulrich Müller und Margarete Springeth. Berlin 2011, pp. 109–119 (pp. 113–114)",
+     "Andergassen 2015, p. 163",
+     "Grebe, Anja, Runkelstein als „Bilderburg“, in Die Bilderburg Runkelstein (Runkelsteiner Schriften zur Kulturgeschichte, 12). Bolzano 2018, pp. 197–369 (p. 362)"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Gli ambienti sono nella scuola Hannah Arendt e nel sottotetto della chiesa dei Cappuccini: verificare l'accesso.",
+    "foto": []
+   },
+   {
+    "nome": "Sala del secondo piano: riquadri con mezze figure",
+    "collocazione": "Bolzano, castello principesco di Wendelstein, trasformato intorno al 1600 nel convento dei Cappuccini; oggi Scuola professionale provinciale Hannah Arendt e chiesa dei Cappuccini. Pitture coperte da una muratura barocca fino agli anni Novanta e recuperate in parte nel 1995–2000. Frammenti della sala del secondo piano, oggi nel sottotetto del coro della chiesa.",
+    "autore": "Anonimo, coevo alla sala del primo piano.",
+    "committenza": "Duchi d'Austria (Leopoldo III, †1386; Alberto III, †1395; Leopoldo IV, †1411), secondo Rasmo come espressione del loro potere; per Wetzel anche i banchieri attivi nel castello, sede del banco dei pegni (ad esempio Bernhard Pantaleon da Firenze, 1380). Niklaus Vintler, dal 1392 massimo funzionario finanziario del Tirolo, vi aveva forse il suo ufficio.",
+    "soggetto": "Riquadri con mezze figure e animali.",
+    "iconografia": "Riquadri quadrati incorniciati da bordure a traforo e quadrilobi, con mezze figure umane, tra cui un musico, e animali.",
+    "cronologia": "1380–1390 circa",
+    "da": 1380,
+    "a": 1395,
+    "fonti": "Tutti i campi: Beato 2022, cat. 22, pp. 274–275, con Rasmo 1980, Rasmo/Hörmann-Weingartner 1989, Stampfer, Franco 2000, Wetzel 1999.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 22, pp. 274–275"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Sottotetto della chiesa: accesso da verificare.",
+    "foto": []
+   },
+   {
+    "nome": "Stanza della torre: decorazione geometrica",
+    "collocazione": "Bolzano, castello principesco di Wendelstein, trasformato intorno al 1600 nel convento dei Cappuccini; oggi Scuola professionale provinciale Hannah Arendt e chiesa dei Cappuccini. Pitture coperte da una muratura barocca fino agli anni Novanta e recuperate in parte nel 1995–2000. Torre annessa, oggi inglobata nella scuola: parete nord di una stanza in origine di circa 5,5 × 5,5 m.",
+    "autore": "Anonimo, coevo.",
+    "committenza": "Duchi d'Austria (Leopoldo III, †1386; Alberto III, †1395; Leopoldo IV, †1411), secondo Rasmo come espressione del loro potere; per Wetzel anche i banchieri attivi nel castello, sede del banco dei pegni (ad esempio Bernhard Pantaleon da Firenze, 1380). Niklaus Vintler, dal 1392 massimo funzionario finanziario del Tirolo, vi aveva forse il suo ufficio.",
+    "soggetto": "Finti conci a punta di diamante e pietre ottagonali.",
+    "iconografia": "Decorazione geometrica con conci a punta di diamante e finte pietre ottagonali.",
+    "cronologia": "1380–1390 circa",
+    "da": 1380,
+    "a": 1395,
+    "fonti": "Tutti i campi: Beato 2022, cat. 22, pp. 274–275, con Rasmo 1980, Rasmo/Hörmann-Weingartner 1989, Stampfer, Franco 2000, Wetzel 1999.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 22, pp. 274–275"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Interno della scuola: accesso da verificare.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-sprechenstein",
+  "nome": "Castel Sprechenstein",
+  "comune": "Campo di Trens",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.8826,
+  "lon": 11.457,
+  "approx": true,
+  "kq": "Sprechenstein Sterzing Wandmalerei",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Sala dell'ala est",
+    "collocazione": "Castel Sprechenstein presso Vipiteno (menzionato nel 1241): sala dell'ala orientale.",
+    "autore": "Anonimo.",
+    "committenza": "Per Stampfer i fratelli Trautson, dopo il patto di famiglia del 1394.",
+    "soggetto": "Tendaggio e motivi decorativi; busto femminile.",
+    "iconografia": "Nella metà inferiore delle pareti un tendaggio rosso con orlo ondulato, appeso a un'asta; sopra, riquadri con rosette a cinque petali e stelle a sei punte su fondo alternato bianco e rosso; finestre incorniciate da finti marmi e girali. Sul parapetto dipinto della parete sud si appoggia un busto di dama: per Kofler-Engl l'evidenza data ai seni allude all'eros e alla Minne.",
+    "cronologia": "1390–1400 circa (dopo il 1394, Stampfer)",
+    "da": 1394,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 23, p. 275, con Stampfer 1982 e Kofler-Engl 2011.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 23, p. 275",
+     "Weingartner, Josef, Die profane Wandmalerei Tirols im Mittelalter, in Münchner Jahrbuch der bildenden Kunst N.F. 5 (1928), pp. 1–63 (p. 9)",
+     "Zallinger, Adelheid, Sprechen stein, in Tiroler Burgenbuch, vol. 3: Wipptal, a cura di Oswald Trapp. Bolzano 1974, pp. 101–140 (123ff)",
+     "Stampfer, Helmut, Wohnkultur in Südtirol. Vom Mittelalter bis zur Gegenwart, in Adelige Sachkultur des Spätmittelalters. Internationaler Kongreß, Krems an der Donau (Österreichische Akademie der Wissenschaften. Philosophisch-Historische klasse, Sitzungsbereiche, 400). Vienna 1982, pp. 365–376 (p. 368)",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 167–198 (p. 177)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-varda",
+  "nome": "Castel Varda (Warth)",
+  "comune": "Appiano sulla Strada del Vino",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.4818,
+  "lon": 11.2555,
+  "approx": true,
+  "kq": "Burg Warth Eppan",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Primo piano del mastio",
+    "collocazione": "Castel Varda presso San Paolo (Appiano), costruito nel terzo quarto del XIII secolo: primo piano del mastio; pitture scoperte alla fine degli anni Settanta.",
+    "autore": "Anonimo.",
+    "committenza": "Per Stampfer i Goldegger, acquirenti nel 1390; per Hohenbühel anche i signori di Weineck (1423–1536), il cui stemma ha merli a coda di rondine.",
+    "soggetto": "Finto paramento murario.",
+    "iconografia": "Finti conci tracciati in nero, rosso e giallo sull'intonaco bianco; sotto il soffitto a travi un fregio di merli rossi a coda di rondine; finestre e nicchie incorniciate da finti marmi policromi; la porta romanica verso la torre abitativa sormontata da un timpano dipinto.",
+    "cronologia": "1390–1400 circa (dopo il 1390, Stampfer)",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 24, p. 275, con Stampfer 1982 e Hohenbühel 2011.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 24, p. 275",
+     "Stampfer, Helmut, Wohnkultur in Südtirol. Vom Mittelalter bis zur Gegenwart, in Adelige Sachkultur des Spätmittelalters. Internationaler Kongreß, Krems an der Donau (Österreichische Akademie der Wissenschaften. Philosophisch-Historische klasse, Sitzungsbereiche, 400). Vienna 1982, pp. 365–376 (pp. 369, 371)",
+     "Kofler-Engl, Waltraud, Die gotischen Wandmalereien der Burg Lichtenberg, in Rittertum in Tirol (Runkelsteiner Schriften zur Kulturgeschichte, 1). Bolzano 2008, pp. 85–106 (p. 177)",
+     "Hohenbühel, Alexander von, Warth, in Tiroler Burgenbuch, vol. 10: Überetsch und Südtiroler Unterland, a cura di Magdalena Hörmann-Weingartner. Bolzano 2011, pp. 199–218 (pp. 213–214)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-lichtenberg",
+  "nome": "Castel Lichtenberg",
+  "comune": "Prato allo Stelvio",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.6198,
+  "lon": 10.6015,
+  "approx": true,
+  "kq": "Lichtenberg Fresken Ferdinandeum",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Sala ovest: Genesi, rose, torneo e Laurino",
+    "collocazione": "Castel Lichtenberg presso Prato allo Stelvio (val Venosta), passato ai Khuen nel 1513 e poi in rovina: due ambienti al piano superiore del palazzo, collegati da un passaggio ad arco. Nel 1908 undici riquadri furono staccati e portati al Tiroler Landesmuseum Ferdinandeum di Innsbruck; altri frammenti trovati nel 1991. Sala ovest, addossata alla cinta, di circa 6,5 × 8,5 m.",
+    "autore": "Anonimo: per Schlosser e Weingartner un modesto pittore locale guidato da un modello miniato; per Trapp, Rasmo e Kofler-Engl una bottega di Merano e della val Venosta, vicina a San Giorgio di Scena.",
+    "committenza": "Signori di Lichtenberg (non documentata in dettaglio).",
+    "soggetto": "Storie della Genesi, raccolta delle rose, caccia, torneo a mazza e storie di Laurino.",
+    "iconografia": "Due registri sovrapposti, separati da bordure ornamentali, occupano le pareti senza zoccolo, all'altezza degli occhi. Parete ovest: in alto cinque scene della Genesi (tentazione, peccato, cacciata, vita terrena di Adamo ed Eva, creazione); in basso la scena cortese della raccolta delle rose. Parete est: in alto una caccia e un torneo a mazza con partecipanti identificabili come nobili locali dagli stemmi; in basso storie dall'epopea di Laurino e il duello di Teodorico con Dietleib.",
+    "cronologia": "1390–1400 circa (Rasmo, Kofler-Engl); per Schlosser ultimo decennio del XV secolo",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 25, pp. 276–277, con Zingerle 1859 (iscrizioni), Clemen 1889, Schlosser 1916, Weingartner 1928, Trapp 1972, Rasmo 1980, Kofler-Engl 2011.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 25, pp. 276–277",
+     "Zingerle, Ignaz Vinzenz, in Die Dioskuren. Deutsche Kunstzeitung, Hauptorgan d. dt. Kunstvereine, Red. Schasler, Max, Jg. 4, Nr. 71. Berlin 1859, p. 202",
+     "Clemen, Paul, Beiträge zur Kenntnis älterer Wandmalereien in Tyrol, in Mittheilungen der k.k. Central-Commission zur Erforschung und Erhaltung der Kunstund Historischen Denkmale N.F. 15, 3 (1889), pp. 11–18, 82–88, 185–192, 237–244 (pp. 187–188)",
+     "Piper 1908, Bd. 6, p. 106–112",
+     "Schlosser, Julius von, Die Wandgemälde aus Schloß Lichtenberg in Tirol. Vienna 1916 (in part. S. 25)",
+     "Weingartner, Josef, Die profane Wandmalerei Tirols im Mittelalter, in Münchner Jahrbuch der bildenden Kunst N.F. 5 (1928), pp. 1–63 (pp. 27–28)",
+     "Morassi, Antonio, Storia della pittura nella Venezia tridentina. Roma 1934 (pp. 266, 273)",
+     "Oberhammer, Vinzenz, Gotik in Tirol. Malerei und Plastik des Mittelalters, Asstellungskatalog. Innsbruck 1950 (p. 20)",
+     "Lutterotti, Otto von, Große Kunstwerke Tirols. Innsbruck 1951 (pp. 28–36)",
+     "Sauter, Lilly von, Die Wandgemälde von Schloss Lichtenberg, in Der Obere Weg von Landeck über den Reschen nach Merano (Jahrbuch des Südtiroler Kulturinstituts, 5–7). Bolzano 1965–1967, pp. 446–457",
+     "Lutterotti, Otto von, Profane Wandmalerei des Mittelalters in Südtirol, in Alte und moderne Kunst 8 (1963), pp. 5–11 (pp. 5–7)",
+     "Trapp, Oswald, Lichtenberg, in Tiroler Burgenbuch, vol. 1: Vinschgau, a cura di Oswald Trapp. Bolzano 1972, pp. 119–134",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (pp. 183, 186, 191)",
+     "Ott, Norbert H., Die Heldenbuch-Holzschnitte und die Ikonografie des helden epischen Stoffkreises, in Heldenbuch, Ed. von Joachim Heinzle. Göppingen 1987, pp. 245–296 (pp. 248, 260, 277)",
+     "Nothdurfter, Hans, Die Ruine Lichtenberg. Lana 1995",
+     "Curschmann, Michael, Wort – Schrift – Bild. Zum Verhältnis von volksprachigem Schrifttum und bildender Kunst vom 12. bis zum 16. Jahrhundert, in Mittelalter und frühe Neuzeit. Übergänge, Umbrüche und Neuansätze, Reisensburger Gespräch 1997, a cura di Walter Haug. Tübingen 1999, pp. 378–470 (p. 432)",
+     "Stampfer, Helmut, Entdeckt! Jüngste Freskenfunde auf der Burgruine Lichtenberg, in Arx 23, 2 (2001), pp. 16–17",
+     "Stampfer, Helmut, Dodici frammenti di pittura murale proveniente da Castel Lichtenberg (Montechiaro), in Il Gotico nelle Alpi. 1350–1450, catalogo della mostra Trento 2002, a cura di Enrico Castelnuovo und Francesca de Gramatica. Trento 2002, p. 408",
+     "Wielander, Hans, Der Wunderbaum, in Arx 25, 1 (2003), pp. 25–27",
+     "Wolter-von dem Knesebeck, Harald, Zahm und wild. Thematische Spannungsverhältnisse und ihre (topographische) Organisation; die Wandmalereien des Jagdzimmers von Schloß Moos in Eppan, in Literatur und Wandmalerei II. Konventionalität und Konversation, Burgdorfer Colloquium 2001, a cura di Eckart Conrad Lutz, Johanna Thali und René Wetzel. Tübingen 2005, pp. 479–519 (504ff)",
+     "Thali, Johanna, Schrift als Bild. Literatur als Teil adeliger Selbstdarstellung im Wandmalereizyklus der Burg Lichtenberg (um 1400), in Wolfram Studien XIX. Text und Text in lateinischer und volkssprachlicher Überlieferung des Mittelalters, Freiburger Kolloquim 2004, a cura di Eckhart Conrad Lutz. Berlin 2006, pp. 269–300",
+     "Cocco, Chiara, Arte di corte nella regione atesina. I dipinti murali del castello di Lichtenberg, in Studi Trentini di Scienze Storiche. Sezione seconda 86 (2007), pp. 9–43",
+     "Kofler-Engl, Waltraud, Malereien aus Burg Lichtenberg (Prad), in Ebenda. Innsbruck 2007, Kat.-Nr. 206, pp. 324–325 (cat. 206, S. 305, 324–325)",
+     "Kofler-Engl, Waltraud, Die gotischen Wandmalereien der Burg Lichtenberg, in Kunstschätze des Mittelalters, catalogo della mostra Innsbruck 2011–2012, a cura di Eleonore Gürtler und Claudia Mark. Innsbruck 2011, pp. 124–149",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 167–198",
+     "Thali, Johanna, Schauliteratur. Formen und Funktionen literarischer Kommunikation in Text und Bild (Medienwandel – Medienwechsel – Medienwissen, 20). Zurigo 2019 (pp. 67–184)"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "I riquadri staccati sono al Tiroler Landesmuseum Ferdinandeum di Innsbruck: verificare se esposti. Il castello è un rudere.",
+    "foto": []
+   },
+   {
+    "nome": "Sala est: danza, giostra, ruota della Fortuna",
+    "collocazione": "Castel Lichtenberg presso Prato allo Stelvio (val Venosta), passato ai Khuen nel 1513 e poi in rovina: due ambienti al piano superiore del palazzo, collegati da un passaggio ad arco. Nel 1908 undici riquadri furono staccati e portati al Tiroler Landesmuseum Ferdinandeum di Innsbruck; altri frammenti trovati nel 1991. Sala est, verso valle, di pianta quasi triangolare con lati lunghi 16 m.",
+    "autore": "Anonimo: per Schlosser e Weingartner un modesto pittore locale guidato da un modello miniato; per Trapp, Rasmo e Kofler-Engl una bottega di Merano e della val Venosta, vicina a San Giorgio di Scena.",
+    "committenza": "Signori di Lichtenberg (non documentata in dettaglio).",
+    "soggetto": "Danza, giostra, albero dei falli, ruota della Fortuna con Frau Minne, caccia al cinghiale, favole di animali.",
+    "iconografia": "Parete ovest: una danza in tondo, una giostra con figure identificabili dagli stemmi (un duca d'Austria, un Lichtenberg), un albero dei falli e una ruota della Fortuna con quattro re che salgono e scendono, accanto a una Frau Minne in trono. Parete est: una caccia al cinghiale (staccata nel 1940), due favole di animali ancora in situ ma illeggibili (predica alle oche; la volpe e la cicogna) e, in uno strombo, le sante Barbara e Agata.",
+    "cronologia": "1390–1400 circa (Rasmo, Kofler-Engl); per Schlosser ultimo decennio del XV secolo",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 25, pp. 276–277, con Zingerle 1859 (iscrizioni), Clemen 1889, Schlosser 1916, Weingartner 1928, Trapp 1972, Rasmo 1980, Kofler-Engl 2011.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 25, pp. 276–277"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala ovest."
+    ],
+    "motivo": "amore",
+    "visitabile": "Da verificare",
+    "visita": "Al Ferdinandeum di Innsbruck: verificare se esposti.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-roncolo",
+  "nome": "Castel Roncolo (Runkelstein)",
+  "comune": "Bolzano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.5206,
+  "lon": 11.3577,
+  "approx": true,
+  "kq": "Runkelstein Wandmalerei",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Palazzo ovest, sala del primo piano",
+    "collocazione": "Castel Roncolo presso Bolzano, palazzo occidentale, sala del primo piano.",
+    "autore": "Pittori di formazione diversa (Beato); per Rasmo una bottega bolzanina con elementi veronesi, padovani e nordici.",
+    "committenza": "Niklaus Vintler e il fratello Franz, acquirenti del castello nel 1385.",
+    "soggetto": "Coppie cortesi con stemmi di fantasia.",
+    "iconografia": "Restano pochi frammenti; il meglio conservato, sulla parete nord, mostra due coppie cortesi con stemmi di fantasia.",
+    "cronologia": "Anni Novanta del Trecento (intorno al 1395 per Rasmo)",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282",
+     "Messmer, Aloys, Alte Kunstdenkmale in Botzen und seiner Umgebung, in Mittheilungen der k.k. Central-Commission zur Erforschung und Erhaltung der Baudenkmale 2 (1857), pp. 57–62 und 120–123 (p. 121)",
+     "Zingerle, Ignaz Vinzenz, Die Fresken im Schlosse Runkelstein, in Germania 2 (1857), pp. 467–469",
+     "Zingerle, Ignaz Vinzenz/Seelos, Ignaz, Fresken-Cyclus des Schlosses Runkelstein bei Bolzano. Innsbruck 1857",
+     "Zingerle, Ignaz Vinzenz, in Die Dioskuren. Deutsche Kunstzeitung, Hauptorgan d. dt. Kunstvereine, Red. Schasler, Max, Jg. 4, Nr. 71. Berlin 1859, p. 202",
+     "Ladurner, P. Justinian, Das Schloß Runkelstein, in Archiv für Geschichte und Alterthumskunde Tirols 1 (1964), pp. 292–304",
+     "Schönherr, David, Das Schloss Runkelstein bei Bolzano. Mit einem Inventar des Schlosses von 1493. Innsbruck 1874",
+     "Höffinger, Carl, Burg Runkel stein. Vienna 1888",
+     "Waldstein, Ernst Karl von, Die Bildreste des Wigalois-Cyclus zu Runkelstein, in Mitteilungen der k.k. Zentral-Kommission zur Erforschung und Erhaltung der Kunstund historischen Denkmale N.F. 18 (1892), pp. 34–38, 83–98",
+     "Waldstein, Ernst Karl von, Nachlese aus Runkelstein, in Mitteilungen der k.k. Zentral-Kommission zur Erforschung und Erhaltung der Kunstund historischen Denkmale N.F. 20 (1894), pp. 1–7",
+     "Weingartner, Josef, Die Wandmalerei Deutsch-Tirols am Ausgange des 14. und zu Beginn des 15. Jahrhunderts, in Jahrbuch des Kunsthistorischen Institutes der K.K. Zentral-Kommission für Denkmalpflege 6 (1912), pp. 1–60 (32ff)",
+     "Weingartner, Josef, Die profane Wandmalerei Tirols im Mittelalter, in Münchner Jahrbuch der bildenden Kunst N.F. 5 (1928), pp. 1–63 (pp. 23–27)",
+     "Weingartner, Josef, Gotische Wandmalerei in Südtirol. Vienna 1948 (pp. 28–29)",
+     "Lutterotti, Otto von, Profane Wandmalerei des Mittelalters in Südtirol, in Alte und moderne Kunst 8 (1963), pp. 5–11",
+     "Lutterotti, Otto von, Schloß Runkelstein und seine Wandgemälde. Innsbruck 1964",
+     "Rasmo, Nicolò, Gli affreschi medioevali di Castel Roncolo, in Cultura atesina – Kultur des Etschlandes 18 (1964), pp. 1–24 (pp. 1–24)",
+     "Rasmo, Nicolò, Runkelstein (Kultur des Etschlandes VI). Bolzano 1975. Literaturverzeichnis 391 (p. 40)",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (pp. 126–170)",
+     "Rasmo, Nicolò, Runkelstein, in Tiroler Burgenbuch, vol. 5: Sarntal, a cura di Oswald Trapp. Bolzano 1981, pp. 109–176",
+     "Haug 1982",
+     "Spada Pintarelli, Silvia, Fresken in Südtirol. Venezia 1997 (pp. 162–175)",
+     "Domanski, Kristina/Krenn, Margit, Die profanen Wandmalereien im Westpalas, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 51–98",
+     "Domanski, Kristina/ Krenn, Margit, Die profanen Wandmalereien im Sommerhaus, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 99–154",
+     "Gräber, Antonia Irene, Der Wigalois-Zyklus auf Runkelstein, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 155–171",
+     "Hye, Franz-Heinz von, Das „Heilige Römische Reich“ auf Runkelstein – Frühe Zeugnisse europäischen Bewusstseins im alten Tirol, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 381–396",
+     "Kenner, Christine, Maltechniken und Arbeitsprozesse bei der Ausführung der Wandmalereien, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 217–233",
+     "Schupp, Volker, Der Bilderzyklus von Tristan und Isolde im Sommerhaus, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 331–350",
+     "Wetzel, René, Runkelsteiner Kaiserreihe (Burghof), in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 173–184",
+     "Gräber, Antonia Irene, Bild und Text bei Wirnts von Grafenberg Wigalois. tesi di laurea Albert-Ludwigs- Universität zu Freiburg i.Br. 2000–2001",
+     "Gottdang, Andrea, „Tristan“ im Sommerhaus der Burg Runkelstein. Der Zyklus, die Texte und der Betrachter, in Literatur und Wandmalerei I. Erscheinungsformen höfischer Kultur und ihre Träger im Mittelalter, Freiburger Colloquium 1998, a cura di Eckart Conrad Lutz, Johanna Thali und René Wetzel. Tübingen 2002, pp. 435–460. Gottfried von Strassburg [Ed. 1980]: Gottfried von Straßburg: Tristan, a cura di Rüdiger Krohn. Stuttgart 1980. Gottfried von Strassburg [Ed. 2013]: Gottfried von Straßburg: Tristan, a cura di Christoph Huber. Berlin 3 2013",
+     "Opitz, Christian Nikolaus, Eine „chambre aux enfants“ auf Burg Runkelstein? Ein neuer Vorschlag zur Deutung der sogenannten „Badestube“, in Zeitschrift für Kunstgeschichte 71, 4 (2008), pp. 467–480",
+     "Opitz, Christian Nikolaus, „Imagines provocativas ad libidinem?“: Der nackte (Frauen-) Körper der profanen Wandmalerei des späten Mittelalters, in „Und sie erkannten, dass sie nackt waren“, atti del convegno Bamberg 2006, a cura di Stefan Bießenecker. Bamberg 2008, pp. 211–268",
+     "Grebe, Anja, Die Burg Runkelstein – Kunstgeschichte als Restaurierungsgeschichte, in Burgenbau im späten Mittelalter II (Forschungen zu Burgen und Schlössern, 12). Berlin, Monaco di Baviera 2009, pp. 163–174",
+     "Mylek, Joana, Tristan und die Plumen der Tugend, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 199–216",
+     "Pfeifer, Gustav, Sozialer Aufstieg und visuelle Strategien im späten Mittelalter, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 71–114",
+     "Beato, Marcello, König Artus und die drei frumsten Ritter der Tafelrunde, in Artus auf Runkelstein: Der Traum vom Guten Herrscher (Runkelsteiner Schriften zur Kulturgeschichte, 6). Bolzano 2014, pp. 159–176",
+     "Schedl, Michaela, Der Wigalois-Zyklus auf Schloss Runkelstein, in Artus auf Runkelstein. Der Traum vom guten Herrscher (Runkelsteiner Schriften zur Kulturgeschichte, 6). Bolzano 2014, pp. 175–201",
+     "Stampfer, Helmut, Die Turnierbilder im Adlerturm zu Trento und auf Runkelstein, in Artus auf Runkelstein. Der Traum vom Guten Herrscher (Runkelsteiner Schriften zur Kulturgeschichte, 6). Bolzano 2014, pp. 85–94",
+     "Torggler, Armin, Das Runkelsteiner Sommerhaus – ein Artushof? in Artus auf Runkelstein: Der Traum vom Guten Herrscher (Runkelsteiner Schriften zur Kulturgeschichte, 6). Bolzano 2014, pp. 137–158",
+     "Wiehn, Diana, Der Garel-Zyklus auf Schloss Runkelstein – Ein rekonstruktionsversuch, in Artus auf Runkelstein. Der Traum vom Guten Herrscher (Runkelsteiner Schriften zur Kulturgeschichte, 6). Bolzano 2014, pp. 203–242",
+     "Van D’Elden, Stephanie Cain, Tristan and Isolde. Medieval illustrations of the verse romances. Turnhout 2016. van Raemdonck 2015: van Raemdonck, Mieke (a cura di): En harmonie. Art du monde islamique au Musée du Cinquantenaire. Brüssel 2015 (pp. 37–40)",
+     "Beato, Marcello, Castel Roncolo dopo Niklaus Vintler. Alcune considerazioni sulla cronologia della Casa d’Estate, in Paragone. Arte 131 (2017), pp. 35–56, Taf. 30–46",
+     "Grebe, Anja, Runkelstein als „Bilderburg“, in Die Bilderburg Runkelstein (Runkelsteiner Schriften zur Kulturgeschichte, 12). Bolzano 2018, pp. 197–369",
+     "Beato, Marcello/Hofer, Florian, Liebe für die Jagd oder Liebesjagd? Die Jagddarstellungen im Runkelsteiner Turniersaal, in Mensch und Jagd in Alttirol (Runkelsteiner Schriften zur Kulturgeschichte, 15), Bolzano 2020, pp. 93–116"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Palazzo ovest, stanza dei giochi cavallereschi",
+    "collocazione": "Castel Roncolo presso Bolzano, palazzo occidentale, secondo piano, angolo nord-est; pareti ovest e sud demolite.",
+    "autore": "Pittori di formazione diversa (Beato); per Rasmo una bottega bolzanina con elementi veronesi, padovani e nordici.",
+    "committenza": "Niklaus Vintler e il fratello Franz, acquirenti del castello nel 1385.",
+    "soggetto": "Giochi cortesi e veduta del castello.",
+    "iconografia": "Scene di giochi cortesi e una veduta precisa di Roncolo, senza la casa d'estate costruita dopo l'acquisto dei Vintler: indizio importante per la datazione.",
+    "cronologia": "Anni Novanta del Trecento",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Palazzo ovest, stanza degli stemmi",
+    "collocazione": "Castel Roncolo presso Bolzano, palazzo occidentale, secondo piano, accanto alla stanza dei giochi.",
+    "autore": "Pittori di formazione diversa (Beato); per Rasmo una bottega bolzanina con elementi veronesi, padovani e nordici.",
+    "committenza": "Niklaus Vintler e il fratello Franz, acquirenti del castello nel 1385.",
+    "soggetto": "Fregio di stemmi e tendaggio in terra verde.",
+    "iconografia": "Un fregio frammentario con gli stemmi delle famiglie tirolesi più influenti, tra cui quello dei Vintler, sopra un tendaggio in terra verde con girali e animali, che sopra la porta interrompe il fregio.",
+    "cronologia": "Anni Novanta del Trecento",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Palazzo ovest, stanza da bagno",
+    "collocazione": "Castel Roncolo presso Bolzano, palazzo occidentale, secondo piano, lato sud; conserva il soffitto ligneo originale dipinto a cielo stellato.",
+    "autore": "Pittori di formazione diversa (Beato); per Rasmo una bottega bolzanina con elementi veronesi, padovani e nordici.",
+    "committenza": "Niklaus Vintler e il fratello Franz, acquirenti del castello nel 1385.",
+    "soggetto": "Galleria ad arcate con figure; stemma Vintler.",
+    "iconografia": "Il nome deriva dalle figure della parete ovest ritenute nude, che i restauri mostrano invece incompiute. Sopra la porta della parete nord due uomini reggono lo stemma Vintler; ai lati corre una galleria ad arcate con nicchie a cassettoni, ciascuna con un uomo, una donna o un animale; dalla balaustra pende un tendaggio rosso con aquile e cervi a stampino.",
+    "cronologia": "Anni Novanta del Trecento (intorno al 1395)",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014. Figure incompiute: Kenner 2000.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Palazzo ovest, sala del torneo",
+    "collocazione": "Castel Roncolo presso Bolzano, palazzo occidentale, terzo piano: grande sala di rappresentanza con soffitto a travi trilobato (ricostruito nel 1966/67).",
+    "autore": "Pittori di formazione diversa (Beato); per Rasmo una bottega bolzanina con elementi veronesi, padovani e nordici.",
+    "committenza": "Niklaus Vintler e il fratello Franz, acquirenti del castello nel 1385.",
+    "soggetto": "Giostra, svaghi cortesi, stemmi delle case regnanti.",
+    "iconografia": "Sotto il soffitto un fregio di medaglioni trilobati con gli stemmi di case regnanti europee. Nella lunetta della parete sud una monumentale giostra, con partecipanti riconoscibili dagli stemmi, tra cui un Vintler e un duca d'Austria. Sotto corre una fascia di svaghi cortesi: gioco della palla, danza in tondo, caccia e pesca.",
+    "cronologia": "Anni Novanta del Trecento",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Palazzo ovest, stanza delle coppie",
+    "collocazione": "Castel Roncolo presso Bolzano, palazzo occidentale, terzo piano, accanto alla sala del torneo, anch'essa con soffitto trilobato.",
+    "autore": "Pittori di formazione diversa (Beato); per Rasmo una bottega bolzanina con elementi veronesi, padovani e nordici.",
+    "committenza": "Niklaus Vintler e il fratello Franz, acquirenti del castello nel 1385.",
+    "soggetto": "Torneo a mazza e coppie in conversazione.",
+    "iconografia": "Nella lunetta nord un torneo a mazza; sotto, una galleria continua con coppie che conversano.",
+    "cronologia": "Anni Novanta del Trecento",
+    "da": 1390,
+    "a": 1400,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Casa d'estate, ballatoio: ciclo delle Triadi",
+    "collocazione": "Castel Roncolo presso Bolzano, casa d'estate (Sommerhaus), costruita a nord dopo il 1390; pitture ridipinte all'inizio del Cinquecento per Massimiliano I; nel 1868 il crollo del muro nord e della roccia sottostante ha distrutto diverse scene, note da disegni ottocenteschi; parete del ballatoio verso il cortile.",
+    "autore": "Diverse mani di impronta nordica (Rasmo); Lutterotti accosta imperatori e arti liberali agli affreschi di maestro Wenzel a Rifiano (1415).",
+    "committenza": "Forse Niklaus Vintler, non documentato come committente; i cicli in terra verde potrebbero essere successivi alla sua morte (1413).",
+    "soggetto": "Nove Prodi e sei triadi di eroi e figure della letteratura cortese.",
+    "iconografia": "Nove riquadri di diversa grandezza con gruppi di tre figure. I primi tre sono i Nove Prodi (Ettore, Alessandro, Cesare; Giosuè, Davide, Giuda Maccabeo; Artù, Carlo Magno, Goffredo di Buglione); seguono cavalieri della Tavola Rotonda (Parzival, Gawein, Iwein?), coppie di amanti (Guglielmo d'Austria e Aglei, Guglielmo d'Orléans e Amelei, Tristano e Isotta), eroi germanici (Teodorico da Verona, Sigfrido, Dietleib), giganti, gigantesse e nani. L'ampliamento del tema dei Nove Prodi è finora un unicum.",
+    "cronologia": "1400–1405 circa (Rasmo; non certo)",
+    "da": 1400,
+    "a": 1410,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Casa d'estate, sala di Garel",
+    "collocazione": "Castel Roncolo presso Bolzano, casa d'estate (Sommerhaus), costruita a nord dopo il 1390; pitture ridipinte all'inizio del Cinquecento per Massimiliano I; nel 1868 il crollo del muro nord e della roccia sottostante ha distrutto diverse scene, note da disegni ottocenteschi; grande sala nella parte ovest del piano superiore, molto più ampia prima del 1868.",
+    "autore": "Diverse mani di impronta nordica (Rasmo); Lutterotti accosta imperatori e arti liberali agli affreschi di maestro Wenzel a Rifiano (1415).",
+    "committenza": "Forse Niklaus Vintler, non documentato come committente; i cicli in terra verde potrebbero essere successivi alla sua morte (1413).",
+    "soggetto": "Garel von dem blühenden Tal del Pleier.",
+    "iconografia": "Ventidue riquadri a cornice bianca, dal rapimento di Ginevra al ritorno di Garel a Muntrogin, sopra un fregio di arcatelle con coppie di mezze figure di uomini e donne celebri (come Adamo ed Eva); alcune scene sono note solo da disegni. Struttura originaria e sequenza ricostruite da Wiehn 2014 su fonti ottocentesche (disegni di Seelos).",
+    "cronologia": "1400–1405 circa (Rasmo; non certo)",
+    "da": 1400,
+    "a": 1410,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Casa d'estate, stanza di Tristano",
+    "collocazione": "Castel Roncolo presso Bolzano, casa d'estate (Sommerhaus), costruita a nord dopo il 1390; pitture ridipinte all'inizio del Cinquecento per Massimiliano I; nel 1868 il crollo del muro nord e della roccia sottostante ha distrutto diverse scene, note da disegni ottocenteschi; stanza accanto alla sala di Garel, ridotta dopo il 1868.",
+    "autore": "Diverse mani di impronta nordica (Rasmo); Lutterotti accosta imperatori e arti liberali agli affreschi di maestro Wenzel a Rifiano (1415).",
+    "committenza": "Forse Niklaus Vintler, non documentato come committente; i cicli in terra verde potrebbero essere successivi alla sua morte (1413).",
+    "soggetto": "Tristano di Gottfried von Straßburg, in terra verde.",
+    "iconografia": "Fascia continua in terra verde sopra un alto zoccolo, ricostruibile in parte dai disegni di Seelos del 1857: dal duello con Morolt al giudizio di Dio, con l'uccisione del drago, il bagno di Tristano, il filtro, le nozze, Marco che spia gli amanti nel giardino e il salto di Tristano. Inizio e fine del ciclo sono incerti.",
+    "cronologia": "Inizio del XV secolo; i cicli in terra verde forse dopo il 1413",
+    "da": 1400,
+    "a": 1425,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014. Sequenza: Schupp 2000.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Casa d'estate, loggia: Wigalois",
+    "collocazione": "Castel Roncolo presso Bolzano, casa d'estate (Sommerhaus), costruita a nord dopo il 1390; pitture ridipinte all'inizio del Cinquecento per Massimiliano I; nel 1868 il crollo del muro nord e della roccia sottostante ha distrutto diverse scene, note da disegni ottocenteschi; loggia aperta sul cortile al piano inferiore, in origine divisa in due ambienti.",
+    "autore": "Diverse mani di impronta nordica (Rasmo); Lutterotti accosta imperatori e arti liberali agli affreschi di maestro Wenzel a Rifiano (1415).",
+    "committenza": "Forse Niklaus Vintler, non documentato come committente; i cicli in terra verde potrebbero essere successivi alla sua morte (1413).",
+    "soggetto": "Wigalois di Wirnt von Grafenberg, in terra verde.",
+    "iconografia": "Delle circa quaranta scene resta, in condizioni precarie, circa la metà; la sequenza si ricostruisce in parte dalle litografie del 1892 tratte dai disegni di Ernst Karl Waldstein: Joram e la cintura magica, il duello con Gawein, le avventure di Wigalois con l'animale meraviglioso, i cavalieri spettrali, il drago, la gigantessa Ruel e il mostro Marrien.",
+    "cronologia": "Inizio del XV secolo; forse dopo il 1413",
+    "da": 1400,
+    "a": 1425,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014. Sequenza: Gräber 2000–2001.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Serie degli imperatori e Arti liberali",
+    "collocazione": "Castel Roncolo: dalla parete nord del palazzo ovest lungo la cinta occidentale e le quattro arcate della loggia della casa d'estate fino alla cucina; Arti liberali negli archivolti della loggia.",
+    "autore": "Diverse mani di impronta nordica (Rasmo); Lutterotti accosta imperatori e arti liberali agli affreschi di maestro Wenzel a Rifiano (1415).",
+    "committenza": "Forse Niklaus Vintler, non documentato come committente; i cicli in terra verde potrebbero essere successivi alla sua morte (1413).",
+    "soggetto": "Serie di cento sovrani; sette Arti liberali e Filosofia.",
+    "iconografia": "Dei cento ritratti di sovrani dall'antichità al tardo medioevo entro quadrilobi in terra verde resta quasi un terzo, con iscrizioni latine su nomi e anni di regno; un elenco analogo è nella Weltchronik di Heinrich von München copiata da Heinz Sentlinger nel 1394 per Niklaus Vintler. Negli archivolti le allegorie delle sette Arti liberali e della Filosofia, oggi poco leggibili.",
+    "cronologia": "Inizio del XV secolo; forse dopo il 1413",
+    "da": 1400,
+    "a": 1425,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014. Weltchronik: Wetzel 2000.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   },
+   {
+    "nome": "Palazzo est: frammenti (Neidhart)",
+    "collocazione": "Castel Roncolo, palazzo orientale, devastato da un incendio nel 1672.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota.",
+    "soggetto": "Frammenti di figure tra fogliame; ciclo di Neidhart perduto.",
+    "iconografia": "Restano scarsi frammenti di figure tra il fogliame. Gli inventari del 1465 e 1493 ricordano una «hertzog Wilhalm chamer», una «Niethartkammer», un «gemach genant das Swietal» e un «Parentzis sal», forse dipinti con temi letterari. Un disegno a Vienna tra gli schizzi di restauro di Friedrich von Schmidt documenta una scena perduta, probabilmente Neidhart che scopre la prima violetta.",
+    "cronologia": "Prima metà del XV secolo (scena di Neidhart)",
+    "da": 1400,
+    "a": 1450,
+    "fonti": "Tutti i campi: Beato 2022, cat. 28, pp. 278–282, con Weingartner 1928, Rasmo 1980, Haug 1982, Domanski/Krenn 2000, Hye 2000, Pfeifer 2011, Wiehn 2014.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 28, pp. 278–282"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda della sala del primo piano."
+    ],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "magre-stetten",
+  "nome": "Residenza Stetten",
+  "comune": "Magrè sulla Strada del Vino",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.2849,
+  "lon": 11.2101,
+  "approx": true,
+  "kq": "Ansitz Stetten Margreid",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Sala centrale del secondo piano",
+    "collocazione": "Magrè, residenza Stetten: sala centrale del secondo piano; resti scoperti e liberati nel 1962.",
+    "autore": "Anonimo.",
+    "committenza": "Forse i signori ab der Platen, imparentati con i Vintler e attestati nel Trecento come proprietari.",
+    "soggetto": "Galleria illusionistica ad archi con tendaggio di pelliccia.",
+    "iconografia": "Resti di una galleria illusionistica ad archi che correva tutto intorno, con pilastri decorati da cui pende un naturalistico tendaggio di pelliccia; il motivo richiama la galleria della stanza da bagno di Castel Roncolo (intorno al 1395), ma l'ornato dei pilastri guarda già al primo Rinascimento.",
+    "cronologia": "Primo quarto del XV secolo",
+    "da": 1400,
+    "a": 1425,
+    "fonti": "Tutti i campi: Beato 2022, cat. 31, p. 284, con Stampfer 1980 e 1982.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 31, p. 284",
+     "Stampfer, Helmut, Adelige Ansitze im Unterland, in Das Südtiroler Unterland, hrsg. vom Südtiroler Kulturinstitut. Bolzano 1980, pp. 335–356 (p. 338)",
+     "Stampfer, Helmut, Wohnkultur in Südtirol. Vom Mittelalter bis zur Gegenwart, in Adelige Sachkultur des Spätmittelalters. Internationaler Kongreß, Krems an der Donau (Österreichische Akademie der Wissenschaften. Philosophisch-Historische klasse, Sitzungsbereiche, 400). Vienna 1982, pp. 365–376 (p. 369)",
+     "Wetzel, René, Die Wandmalereien von Schloß Runkelstein und das Bozner Geschlecht der Vintler. Literatur und Kunst im Lebenskontext einer Tiroler Aufsteigerfamilie des 14./15. Jahrhunderts. Habilitationsschrift Freiburg i.Ü. 1999 (p. 393)"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "castel-hauenstein",
+  "nome": "Castel Hauenstein",
+  "comune": "Castelrotto",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.5379,
+  "lon": 11.5791,
+  "approx": true,
+  "kq": "Hauenstein Seis Wolkenstein Fresken",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Mastio: frammenti",
+    "collocazione": "Castel Hauenstein presso Siusi allo Sciliar: centinaia di frammenti trovati nel 1976/77 nella zona del mastio a sud, da un ambiente al secondo o terzo piano.",
+    "autore": "Anonimo.",
+    "committenza": "Il castello è legato a Oswald von Wolkenstein; la committenza non è documentata.",
+    "soggetto": "Frammenti decorativi e teste maschili.",
+    "iconografia": "Per lo più frammenti di decorazione ornamentale, dalle dimensioni di un'unghia a quelle di una mano; tra i figurati alcune teste maschili, anche di monaci, e frammenti di vesti. Per Andergassen scene della biografia di Oswald von Wolkenstein (l'uomo con il berretto rosso somiglierebbe al ritratto del poeta nel manoscritto B); Lorandi pensa a una Madonna della Misericordia e a una cappella, ipotesi ritenuta da Beato poco probabile per la posizione.",
+    "cronologia": "Prima metà del XV secolo",
+    "da": 1400,
+    "a": 1450,
+    "fonti": "Tutti i campi: Beato 2022, cat. 32, pp. 284–285, con Stampfer 1977, Andergassen 2011 e Lorandi 2011.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 32, pp. 284–285",
+     "Stampfer, Helmut, Restaurierung der Ruine Hauenstein, in Der Schlern 51, 7 (1977), pp. 356–362",
+     "Andergassen, Leo, Oswald von Wolkenstein und die Kunst: Selbstdarstellung und Repräsentation, in Oswald von Wolkenstein. Leben – Werk – Rezeption, atti del convegno Schloss Tirol 2009, a cura di Ulrich Müller und Margarete Springeth. Berlin 2011, pp. 77–88 (pp. 81–82)",
+     "Lorandi, Stefania, Eine Neubewertung der Fresken von Burg Hauenstein, in Ich Wolkenstein, Begleitbuch zur Ausstellung Schloss Tirol 2011, vol. 2. Bolzano 2011, pp. 195–197"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Rudere; frammenti staccati.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "bolzano-niederhaus",
+  "nome": "Residenza Niederhaus (Thun)",
+  "comune": "Bolzano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.4831,
+  "lon": 11.3741,
+  "approx": true,
+  "kq": "Ansitz Niederhaus Thun Bozen",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Piano terra: giardino cortese",
+    "collocazione": "Bolzano, Oltrisarco-Aslago, residenza Niederhaus (Thun); pitture liberate nel 1967 su tre piani. Stanza rettangolare al piano terra.",
+    "autore": "Anonimo.",
+    "committenza": "Probabilmente Hans von Niederhaus, giudice provinciale di Bolzano nel 1407.",
+    "soggetto": "Giovani in un giardino ideale.",
+    "iconografia": "Una fascia alta, incorniciata da una bordura a quadrilobi e in origine su tutte le pareti, conserva sulla parete ovest e su quella nord: una dama che suona l'organo portativo, un giovane inginocchiato davanti a una dama, una coppia abbracciata, una dama che coglie un frutto, una figura maschile e una coppia che conversa.",
+    "cronologia": "1420 circa (abbigliamento)",
+    "da": 1415,
+    "a": 1425,
+    "fonti": "Tutti i campi: Beato 2022, cat. 33, pp. 285–286, con Rasmo 1980 e Thun-Rauch 2016.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 33, pp. 285–286",
+     "Atz, Karl, Die alten Wandgemälde in der Capelle der Burgruine Hoch-Eppan, in Mitteilungen der k.k. Central-Commission zur Erforschung und Erhaltung der Kunstund historischen Denkmale 18 (1873), p. 277 (p. 277)",
+     "Ausserer, Carl, Der Adel des Nonsberges. Sein Verhältnis zu den Bischöfen und zu den Landesfürsten, seine Schlösser, Burgen und Edelsitze, seine Organisation, Freiheiten und Rechte. Die „Nobili rurali“, in Jahrbuch der k.k. heraldischen Gesellschaft „Adler“ IX (1899), pp. 13–252",
+     "Weingartner, Josef, Die Kunstdenkmäler Südtirols, vol. 2: Bolzano und Umgebung, Unterland, Burggrafenamt, Vinschgau. Bolzano u.a. 7 1991 (p. 89)",
+     "Rasmo, Nicolò, Affreschi medioevali atesini. Milano 1971 (p. 221)",
+     "Thun, Othmar, Geschichte eines Bozner Hauses: Das Weisshaus und die St. Getrudkapelle zu Haslach und deren Besitzer im Laufe von acht Jahrhunderten. Bolzano 1976",
+     "Rasmo, Nicolò, L’età cavalleresca in Val d’Adige. Milano 1980 (pp. 124, 191–197)",
+     "Stampfer, Helmut/ Kofler, Oswald, Wohnkultur in Südtirol. Vom Mittelalter bis zur Gegenwart. Bolzano 1982 (p. 13)",
+     "Frei, Mathias, Kunsthistorische Zeugnisse zwischen Virgl und Haselburg, in Siedlungswerk in Haslach, a cura di Siedlungswerk St. Albuin. Bolzano 1985, pp. 67–83 (pp. 77–79)",
+     "Schraffl, Georg, Kunst und Geschichte zwischen Virgl und Haselburg. Bolzano 1994 (pp. 28–31)",
+     "Wetzel, René, Die Wandmalereien von Schloß Runkelstein und das Bozner Geschlecht der Vintler. Literatur und Kunst im Lebenskontext einer Tiroler Aufsteigerfamilie des 14./15. Jahrhunderts. Habilitationsschrift Freiburg i.Ü. 1999 (p. 392)",
+     "Opitz, Christian Nikolaus, „Imagines provocativas ad libidinem?“: Der nackte (Frauen-) Körper der profanen Wandmalerei des späten Mittelalters, in „Und sie erkannten, dass sie nackt waren“, atti del convegno Bamberg 2006, a cura di Stefan Bießenecker. Bamberg 2008, pp. 211–268 (pp. 262–263)",
+     "Kofler-Engl, Waltraud, Profan und sakral, in Krieg, Wucher, Aberglaube (Runkelsteiner Schriften zur Kulturgeschichte, 3). Bolzano 2011, pp. 167–198 (p. 183)",
+     "Stampfer, Helmut, Das Bild des Adels zur Zeit Oswalds von Wolkenstein, in Oswald von Wolkenstein. Leben – Werk – Rezeption, atti del convegno Schloss Tirol, a cura di Ulrich Müller und Margarete Springeth. Berlin 2011, pp. 109–119 (p. 114)",
+     "Thun-Rauch, Margot, Ansitz Weisshaus in Haslach. Bolzano 2016. Tilemann Elhen von Wolfhagen [Ed. 1883]: Tilemann Elhen von Wolfhagen: Die Limburger Chronik, a cura di Arthur Wyss. Hannover 1883"
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": []
+   },
+   {
+    "nome": "Primo piano, sala grande: bagno, banchetto, gioco e danza",
+    "collocazione": "Bolzano, Oltrisarco-Aslago, residenza Niederhaus (Thun); pitture liberate nel 1967 su tre piani. Sala maggiore del primo piano.",
+    "autore": "Anonimo.",
+    "committenza": "Probabilmente Hans von Niederhaus, giudice provinciale di Bolzano nel 1407.",
+    "soggetto": "Scene di giardino cortese.",
+    "iconografia": "Scene continue senza cornici, su uno zoccolo dipinto a tendaggio solo nell'angolo sud-ovest: un bagno, un banchetto all'aperto, quattro figure che giocano a tavola reale (backgammon), una danza in tondo.",
+    "cronologia": "1420 circa",
+    "da": 1415,
+    "a": 1425,
+    "fonti": "Tutti i campi: Beato 2022, cat. 33, pp. 285–286, con Rasmo 1980 e Thun-Rauch 2016.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 33, pp. 285–286"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda del piano terra."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": []
+   },
+   {
+    "nome": "Primo piano, stanza piccola: busti e animali",
+    "collocazione": "Bolzano, Oltrisarco-Aslago, residenza Niederhaus (Thun); pitture liberate nel 1967 su tre piani. Stanza minore accanto alla sala.",
+    "autore": "Anonimo.",
+    "committenza": "Probabilmente Hans von Niederhaus, giudice provinciale di Bolzano nel 1407.",
+    "soggetto": "Busti di uomini e donne e animali entro finti conci.",
+    "iconografia": "Sopra un finto rivestimento marmoreo, conci bicromi con girali, animali e busti. A ovest una donna con treccia porge un fiore a un uomo barbuto che indica un piccolo oggetto, forse un anello di fidanzamento; a sud le stesse figure insieme e busti di donne nude, con animali di valore negativo (scimmia, pavone); a nord animali positivi (leone, leopardo, volpe, aquila).",
+    "cronologia": "1420 circa",
+    "da": 1415,
+    "a": 1425,
+    "fonti": "Tutti i campi: Beato 2022, cat. 33, pp. 285–286, con Rasmo 1980 e Thun-Rauch 2016.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 33, pp. 285–286"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda del piano terra."
+    ],
+    "motivo": "amore",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": []
+   },
+   {
+    "nome": "Secondo piano: stemma Niederhaus",
+    "collocazione": "Bolzano, Oltrisarco-Aslago, residenza Niederhaus (Thun); pitture liberate nel 1967 su tre piani. Parete sud della stanza sud-ovest del secondo piano.",
+    "autore": "Anonimo.",
+    "committenza": "Probabilmente Hans von Niederhaus, giudice provinciale di Bolzano nel 1407.",
+    "soggetto": "Stemma e figura femminile.",
+    "iconografia": "Nello strombo di una finestra murata lo stemma Niederhaus e una donna vestita di pelliccia; sopra, la stessa bordura a quadrilobi con un illusionistico tendaggio di pelliccia.",
+    "cronologia": "1420 circa",
+    "da": 1415,
+    "a": 1425,
+    "fonti": "Tutti i campi: Beato 2022, cat. 33, pp. 285–286, con Rasmo 1980 e Thun-Rauch 2016.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 33, pp. 285–286"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda del piano terra."
+    ],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "appiano-massauer",
+  "nome": "Residenza Massauer-Perkheim",
+  "comune": "Appiano sulla Strada del Vino",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.458,
+  "lon": 11.2618,
+  "approx": true,
+  "kq": "Ansitz Massauer Perkheim Eppan",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Sala del primo piano",
+    "collocazione": "San Michele (Appiano), residenza Massauer-Perkheim: parte nord di una sala del primo piano, poi ridotta da un tramezzo; pitture scoperte e restaurate nel 1999–2000.",
+    "autore": "Anonimo; per Stampfer un pittore locale di qualità modesta.",
+    "committenza": "Incerta: non è provato che i Massauer possedessero già la residenza.",
+    "soggetto": "Danza, combattimenti cavallereschi, castello e caccia.",
+    "iconografia": "Sopra uno zoccolo con girali e figure con cartigli, una fascia chiusa da un fregio a quadrilobi: nell'angolo nord-est due coppie danzano su fondo bianco con quattro musici a fiato; a sinistra un duello con la spada e due cavalieri che si scontrano a cavallo; a ovest un castello in un paesaggio montano da cui escono un cacciatore a cavallo e un servo verso la caccia della parete ovest.",
+    "cronologia": "Secondo quarto del XV secolo (maniche a sacco)",
+    "da": 1425,
+    "a": 1450,
+    "fonti": "Tutti i campi: Beato 2022, cat. 34, p. 286, con Stampfer 2001, 2007, 2008.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 34, p. 286",
+     "Andergassen, Leo, Eppan. Kunstund Architekturführer. Eppan 1996 (p. 100)",
+     "Stampfer, Helmut, Massauer, in Denkmalpflege in Südtirol 2000 – Tutela die Beni Culturali in Alto Adige 2000. Bolzano 2001, pp. 70–71 (pp. 70–71)",
+     "Stampfer, Helmut, Neufunde höfischer Wandmalerei im Kapuzinerkloster in Bolzano und im Ansitz Massauer in St. Michael/Eppan, in Paroles de murs. Peinture murale, littérature et histoire au Moyen Age, a cura di Eckart Conrad Lutz und Dominique Rigaux. Grenoble 2007, pp. 183–192 (pp. 183–192)",
+     "Stampfer, Helmut, Höfische Wandmalereien im Ansitz Massauer/ Perkheim in Eppan, in Eppan und das Überetsch – Wohnen und Wirtschaften an der Weinstraße und in angrenzenden Gebieten. Vorträge der landeskundlichen Tagung im Lanserhaus, Eppan-St. Michael, 4. bis 6. Oktober 2007, a cura di Rainer Loose. Lana 2008, pp. 207–218 (pp. 208–218)"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Abitazione privata.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "lana-canonica-santanna",
+  "nome": "Ex canonica di Sant'Anna",
+  "comune": "Lana",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.6136,
+  "lon": 11.1586,
+  "approx": true,
+  "kq": "Lana Pfarrhof St. Anna Wandmalerei",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Stanza del primo piano: girali con caccia e falconeria",
+    "collocazione": "Lana, ex canonica dell'ordine teutonico di Sant'Anna (oggi casa di cura): stanza al primo piano dell'ala ovest; resti scoperti alla fine degli anni Ottanta.",
+    "autore": "Anonimo.",
+    "committenza": "Ordine teutonico, per la trasformazione della torre romanica nella canonica di Sant'Anna, menzionata nel 1443 (Stampfer).",
+    "soggetto": "Girali con piccoli animali e cacciatori; falconeria.",
+    "iconografia": "Girali su fondo bianco su almeno tre pareti, con piccoli animali e cacciatori. In una nicchia della parete est una stanga per uccelli con un falcone e un guanto da falconiere, sotto due uomini, uno con il pugno alzato a richiamare l'uccello; nell'erker della parete ovest un'immagine mariana. I girali sono più radi di quelli, diffusissimi, di fine Quattrocento.",
+    "cronologia": "1440–1450 circa (Stampfer)",
+    "da": 1440,
+    "a": 1450,
+    "fonti": "Tutti i campi: Beato 2022, cat. 36, p. 288, con Stampfer 2005.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 36, p. 288",
+     "Stampfer, Helmut, St. Anna, in Denkmalpflege in Südtirol 1987–88 – Tutela die Beni Culturali in Alto Adige 1987–88. Bolzano 1989, p. 148",
+     "Kofler-Engl, Waltraud, St. Anna, in Denkmalpflege in Südtirol 1987–88 – Tutela die Beni Culturali in Alto Adige 1987–88. Bolzano 1995, p. 172",
+     "Nothdurfter, Hans, Kirchengrabungen als Geschichtsquellen – St. Anna in Lana: Zwei Türme und eine Abfallgrube, in 1000 Jahre Lana, Festschrift der Gemeinde Lana. Lana 1990, pp. 163–170",
+     "Gasser, Christoph/ Stampfer, Helmut, Die Jagd in der Kunst Alttirols. Bolzano 1994 (pp. 86, 134–135)",
+     "Nothdurfter, Hans, Die Kirchen von Lana – archäologische Befunde, in Lana sakral. Die Kirchen: Geschichte, Kunstschätze und Architektur, a cura di Leo Andergassen. Lana 1997, pp. 70–74",
+     "Nothdurfter, Hans, Zwei Türme als Kern des gotischen Baukomplexes St. Anna in Lana, in Der Schlern 76 (2000), pp. 734–735",
+     "Stampfer, Helmut, Die gotischen Wandmalereien im alten Pfarrhof St. Anna in Lana, in Beachten und Bewahren, Festschrift zum 60. Geburtstag von Franz Caramelle, a cura di Michaela Frick. Innsbruck 2005, pp. 297–302"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Casa di cura.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "brunico-englmohr",
+  "nome": "Casa Englmohr",
+  "comune": "Brunico",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.7963,
+  "lon": 11.9374,
+  "approx": true,
+  "kq": "Bruneck Englmohr Wappen",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Facciata: fregio di dodici stemmi",
+    "collocazione": "Brunico, via Centrale 57: facciata, sotto le finestre del primo piano.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota; il nome deriva da due stemmi Englmohr dipinti più tardi tra le finestre.",
+    "soggetto": "Stemmi di regni, reali e di fantasia.",
+    "iconografia": "Fregio di dodici stemmi su tutta la larghezza della casa, in parte reali e in parte di fantasia, con iscrizioni non sempre coerenti: Scozia con tre teste di moro («Schotlant»), «[Alex]andria», Norvegia titolata «Ispania», un cavallo d'oro sotto «Denmark», Ungheria, Francia («Franchreich»), Inghilterra, Boemia e altri non identificati. Sopra la finestra destra gli stemmi dei conti di Montfort-Feldkirch e di Thierstein.",
+    "cronologia": "Metà del XV secolo",
+    "da": 1440,
+    "a": 1460,
+    "fonti": "Tutti i campi: Beato 2022, cat. 39, pp. 290–291, con Hye 1987, 1996, 2000, 2004.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 39, pp. 290–291",
+     "Hye, Franz-Heinz von, Die Wappen fresken am Englmohr-Haus in Brunico und ihre Bedeutung für die Brunecker Stadtgeschichte, in Der Schlern 61 (1987), pp. 323–327",
+     "Hye, Franz-Heinz von, Brunico. Die Stadt des Pustertales. Grundzüge der Stadtgeschichte, in Der Schlern 70 (1996), pp. 410–427",
+     "Hye, Franz-Heinz von, Das „Heilige Römische Reich“ auf Runkelstein – Frühe Zeugnisse europäischen Bewusstseins im alten Tirol, in Schloss Runkelstein. Die Bilderburg, a cura di der Stadt Bolzano. Bolzano 2000, pp. 381–396 (pp. 386–387)",
+     "Hye, Franz-Heinz von, Wappen in Tirol – Zeugen der Geschichte. Handbuch der Tiroler Heraldik (Schlern-Schriften, 321). Innsbruck 2004 (p. 28)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Visibile dalla strada.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "appiano-moos-schulthaus",
+  "nome": "Residenza Moos-Schulthaus",
+  "comune": "Appiano sulla Strada del Vino",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.4658,
+  "lon": 11.249,
+  "approx": true,
+  "kq": "Moos-Schulthaus Jagdzimmer Eppan",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Stanza della caccia",
+    "collocazione": "San Michele (Appiano), residenza Moos-Schulthaus: «stanza della caccia» al primo piano del corpo gotico ovest, aggiunto nel 1423 alla torre abitativa (forse la domus murata di Wolflin von Firmian, 1309). Pitture scoperte nel 1958 dopo l'acquisto di Walther Amonn.",
+    "autore": "Anonimo, di stile marcatamente grafico, vicino a stampe colorate.",
+    "committenza": "Georg von Firmian, signore del giudizio di Appiano (identificato da Wolter-von dem Knesebeck).",
+    "soggetto": "Potere delle donne, mondo alla rovescia e cacce.",
+    "iconografia": "Parete ovest: un giardino d'amore con coppie presso una fontana ottagonale, una partita a scacchi e un gesto sconveniente; accanto il potere delle donne, con una donna a cavallo di un asino, un falcone in pugno e folli legati, tratto da un'incisione del Maestro del potere delle donne (1450–1460). Parete sud: la guerra tra gatti e topi, con il re gatto assediato e gatti impiccati, da una xilografia del basso Reno; sopra la porta un uomo che respinge le avances di una donna (Hille 2013). Sopra l'ingresso un albero dei falli raccolti da donne, come a Lichtenberg; tutt'intorno cacce al cervo, alla lepre, all'orso e allo stambecco, con un castello che potrebbe essere la residenza stessa.",
+    "cronologia": "1470 circa (stampe usate come modelli); prima ritenuta di inizio Quattrocento",
+    "da": 1465,
+    "a": 1475,
+    "fonti": "Tutti i campi: Beato 2022, cat. 46, pp. 296–298, con Wolter-von dem Knesebeck 2005 (modelli e datazione) e Hille 2013.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 46, pp. 296–298",
+     "Amonn, Walther, Ansitz Schulthaus in Eppan, in Der Schlern 39 (1965), pp. 254–255",
+     "Frei, Mathias, „Der Katzen-Mäuse-Krieg“ in einer mittelalterlichen Wandmalerei im Ansitz Moos-Schulthaus (Eppan), in Der Schlern 39 (1965), pp. 353–359",
+     "Stampfer, Helmut, Wohnkultur in Südtirol. Vom Mittelalter bis zur Gegenwart, in Adelige Sachkultur des Spätmittelalters. Internationaler Kongreß, Krems an der Donau (Österreichische Akademie der Wissenschaften. Philosophisch-Historische klasse, Sitzungsbereiche, 400). Vienna 1982, pp. 365–376 (pp. 371–372)",
+     "Stampfer, Helmut/ Kofler, Oswald, Wohnkultur in Südtirol. Vom Mittelalter bis zur Gegenwart. Bolzano 1982 (p. 13)",
+     "Stampfer 1994, p. 85",
+     "Zadra, Siegfried, Schloß Moos-Schluthaus. Eppan 1999",
+     "Wielander, Hans, Der Wunderbaum, in Arx 25, 1 (2003), pp. 25–27",
+     "Ferzoco, George, Il murale di Massa Marittima/The Massa Marittima Mural. Firenze 2004 (p. 34)",
+     "Wolter-von dem Knesebeck, Harald, Zahm und wild. Thematische Spannungsverhältnisse und ihre (topographische) Organisation; die Wandmalereien des Jagdzimmers von Schloß Moos in Eppan, in Literatur und Wandmalerei II. Konventionalität und Konversation, Burgdorfer Colloquium 2001, a cura di Eckart Conrad Lutz, Johanna Thali und René Wetzel. Tübingen 2005, pp. 479–519",
+     "Hille, Volker Ulrich, Die mittelalterlichen Wandmalereien auf Schloss Moos in Eppan, in Der Schlern 87 (2013), pp. 72–89",
+     "Riemann, Gerhild, Schloss Moos. Der Phallusbaum, in Der Schlern 87 (2013), pp. 90–100",
+     "Stampfer, Helmut, Moos. Ein Eppaner Adelssitz mit spätgotischen Malereien. Regensburg 2016. Literaturverzeichnis 397"
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "La residenza è un museo con visite guidate stagionali: orari presso Schloss Moos-Schulthaus.",
+    "foto": []
+   }
+  ]
+ },
+ {
+  "id": "merano-castello-principesco",
+  "nome": "Castello principesco",
+  "comune": "Merano",
+  "prov": "BZ",
+  "regione": "Alto Adige",
+  "lat": 46.672,
+  "lon": 11.1625,
+  "approx": true,
+  "kq": "Landesfürstliche Burg Meran Wandmalerei",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Ballatoio: girali con cacce",
+    "collocazione": "Merano, castello principesco, residenza cittadina costruita per l'arciduca Sigismondo il Danaroso (†1490). Pareti del ballatoio.",
+    "autore": "Anonimo.",
+    "committenza": "Arciduca Sigismondo d'Austria.",
+    "soggetto": "Girali con piccole scene di caccia.",
+    "iconografia": "Girali colorati con cacce alla lepre, al cervo e agli uccelli; in quest'ultima un cacciatore nascosto in un capanno di frasche tiene una pinza di legno con cui afferrava per le zampe gli uccelli posati.",
+    "cronologia": "1470 circa",
+    "da": 1465,
+    "a": 1480,
+    "fonti": "Tutti i campi: Beato 2022, cat. 47, pp. 298–299.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 47, pp. 298–299",
+     "Schönherr, David, Geschichte und Beschreibung der alten Landesfürstlichen Burg zu Merano. Merano 1892",
+     "Lutterotti, Otto von, Schloß Tirol und Landesfürstliche Burg zu Merano. Innsbruck 1964",
+     "Frei, Mathias, Landesfürstliche Burg in Merano. Bolzano 1978",
+     "Duschek, Wolfgang, Meraner Museum und Landesfürstliche Burg. Bolzano 1983",
+     "Schäffner, Almut, Terra Verde. Entwicklung und Bedeutung der monochromen Wandmalerei der italienischen Renaissance. Weimar 2009. Šebesta 1996: Šebesta, Giuseppe: Il lavoro dell’uomo nel ciclo dei Mesi di Torre Aquila. Trento 1996 (pp. 124, 301–304)"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Il castello principesco è un museo civico: orari presso il Comune di Merano.",
+    "foto": []
+   },
+   {
+    "nome": "Erker della stanza dell'imperatore",
+    "collocazione": "Merano, castello principesco, residenza cittadina costruita per l'arciduca Sigismondo il Danaroso (†1490). Erker della cosiddetta stanza dell'imperatore, con volta dipinta a girali.",
+    "autore": "Anonimo.",
+    "committenza": "Arciduca Sigismondo d'Austria.",
+    "soggetto": "Festa intorno a una fontana.",
+    "iconografia": "Pittura monocroma verde: sul lato est una compagnia in festa intorno a una fontana, probabile allusione alle nozze di Sigismondo con Eleonora di Scozia (1449); la volta è coperta da un fitto intreccio di girali con figure.",
+    "cronologia": "1470 circa",
+    "da": 1465,
+    "a": 1480,
+    "fonti": "Tutti i campi: Beato 2022, cat. 47, pp. 298–299.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 47, pp. 298–299"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda del ballatoio."
+    ],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "Museo civico.",
+    "foto": []
+   },
+   {
+    "nome": "Erker della camera da letto",
+    "collocazione": "Merano, castello principesco, residenza cittadina costruita per l'arciduca Sigismondo il Danaroso (†1490). Erker della camera da letto, con volta dipinta a girali.",
+    "autore": "Anonimo.",
+    "committenza": "Arciduca Sigismondo d'Austria.",
+    "soggetto": "Re Davide e Tubalcain con cartigli sulla musica.",
+    "iconografia": "Pittura monocroma verde con re Davide con l'arpa e il fabbro biblico Tubalcain, tra cartigli sull'origine della musica: «Von Tubalkaines hamerklank ward musica erfunden und der gesank» e «Herr David lobet Gott also schone mit Musica unter seiner werten kuniglichen krone».",
+    "cronologia": "1470 circa",
+    "da": 1465,
+    "a": 1480,
+    "fonti": "Tutti i campi: Beato 2022, cat. 47, pp. 298–299.",
+    "bib": [
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 47, pp. 298–299"
+    ],
+    "extra": [
+     "Bibliografia completa nella scheda del ballatoio."
+    ],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Museo civico.",
+    "foto": []
    }
   ]
  }

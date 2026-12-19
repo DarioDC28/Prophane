@@ -221,6 +221,11 @@ html.mapfull,html.mapfull body{overflow:hidden}
  <div class="car" id="carSiti"><p class="empty">Caricamento dei dati…</p></div>
 </section>
 
+<section class="band" id="sitiAA" aria-labelledby="h-sitiAA">
+ <div class="wrap hd"><div><h2 id="h-sitiAA" data-k="sitiaa.titolo">Siti dell'Alto Adige</h2><p data-k="sitiaa.testo">Castelli, residenze e case cittadine dell'Alto Adige, dal catalogo di Marcello Beato (2022). Il numero indica gli ambienti affrescati schedati.</p></div><div class="arrows"><button data-car="carSitiAA" data-d="-1" aria-label="Indietro">‹</button><button data-car="carSitiAA" data-d="1" aria-label="Avanti">›</button></div></div>
+ <div class="car" id="carSitiAA"><p class="empty">Caricamento dei dati…</p></div>
+</section>
+
 <section class="band" id="ambienti" aria-labelledby="h-amb">
  <div class="wrap hd"><div><h2 id="h-amb" data-k="amb.titolo">Ambienti affrescati</h2><p data-k="amb.testo">Ogni sala ha la sua scheda. Ordinati per data, dal più antico.</p></div><div class="arrows"><button data-car="carAmb" data-d="-1" aria-label="Indietro">‹</button><button data-car="carAmb" data-d="1" aria-label="Avanti">›</button></div></div>
  <div class="car" id="carAmb"></div>
@@ -487,7 +492,10 @@ function renderHero(){
 
 function renderCards(){
  const ok=S.filter(okS);
- $('carSiti').innerHTML=ok.length?ok.map(s=>{const cs=sc(s);return `<button class="site" data-open="${esc(s.id)}"><div class="art">${pic(s.ambienti[0],cs,s.tipo,true)}<span class="n">${s.ambienti.length} ${s.ambienti.length>1?'ambienti':'ambiente'}</span></div><div class="b"><h3>${esc(s.nome)}</h3><small>${esc(s.comune)}</small><div class="cs">${cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join('')}</div></div></button>`}).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
+  const card=s=>{const cs=sc(s);return `<button class="site" data-open="${esc(s.id)}"><div class="art">${pic(s.ambienti[0],cs,s.tipo,true)}<span class="n">${s.ambienti.length} ${s.ambienti.length>1?'ambienti':'ambiente'}</span></div><div class="b"><h3>${esc(s.nome)}</h3><small>${esc(s.comune)}</small><div class="cs">${cs.map(c=>`<span style="--c:${C[c]}">${CN[c]}</span>`).join('')}</div></div></button>`};
+ const okT=ok.filter(s=>(s.regione||'Trentino')!=='Alto Adige'),okA=ok.filter(s=>s.regione==='Alto Adige');
+ $('carSiti').innerHTML=okT.length?okT.map(card).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
+ $('carSitiAA').innerHTML=okA.length?okA.map(card).join(''):'<p class="empty">Nessun sito corrisponde ai filtri. Riattiva un secolo o cancella la ricerca.</p>';
  const rooms=ok.flatMap(s=>s.ambienti.map((a,i)=>({s,a,i}))).filter(r=>roomOk(r.s,r.a)).sort((x,y)=>x.a.da-y.a.da);
  $('carAmb').innerHTML=rooms.map(({s,a,i})=>`<button class="room" data-open="${esc(s.id)}" data-t="${i}"><div class="art">${pic(a,cents(a.da,a.a),null,true)}<span class="yr">${a.da===a.a?a.da:a.da+'–'+a.a}</span></div><div class="b"><h3>${esc(a.nome)}</h3><small>${esc(s.nome)}, ${esc(s.comune)}</small></div></button>`).join('');
  $('count').textContent=`${ok.length} siti · ${rooms.length} ambienti`;
@@ -507,7 +515,7 @@ function renderTL(){
  $('tlin').innerHTML=h;
 }
 
-function renderNext(){$('carNext').innerHTML=['Alto Adige','Lombardia','Veneto','Friuli-Venezia Giulia','Emilia-Romagna','Piemonte','Liguria',"Valle d'Aosta"].map(r=>`<div class="soon"><b>${r}</b>In preparazione</div>`).join('')}
+function renderNext(){$('carNext').innerHTML=['Lombardia','Veneto','Friuli-Venezia Giulia','Emilia-Romagna','Piemonte','Liguria',"Valle d'Aosta"].map(r=>`<div class="soon"><b>${r}</b>In preparazione</div>`).join('')}
 
 /* ---------- mappa ---------- */
 function initMap(B){
@@ -518,7 +526,7 @@ function initMap(B){
   layers:[
    {id:'bg',type:'background',paint:{'background-color':'#1d348c'}},
    {id:'rest',type:'fill',source:'rest',paint:{'fill-color':'#2d4bb0','fill-opacity':.6}},
-   {id:'prov',type:'fill',source:'prov',paint:{'fill-color':['case',['==',['get','a'],'TN'],'#3d5fd0','#2d4bb0']}},
+   {id:'prov',type:'fill',source:'prov',paint:{'fill-color':['case',['in',['get','a'],['literal',['TN','BZ']]],'#3d5fd0','#2d4bb0']}},
    ...(window.ML5?[{id:'relief',type:'color-relief',source:'dem',paint:{'color-relief-opacity':.78,'color-relief-color':['interpolate',['linear'],['elevation'],0,'rgba(61,95,208,0)',250,'rgba(61,95,208,0)',500,'#4a72c8',1000,'#6a8bc4',1500,'#9493bd',2000,'#bfa5ab',2500,'#dcc6a8',3200,'#f1ede6']}}]:[]),
    {id:'shade',type:'hillshade',source:'dem',paint:{'hillshade-exaggeration':.35,'hillshade-shadow-color':'#0b1640','hillshade-highlight-color':'rgba(244,236,216,.3)','hillshade-accent-color':'#0b1640'}},
    {id:'countries',type:'fill',source:'countries',paint:{'fill-color':'#101b44'}},
@@ -531,7 +539,7 @@ function initMap(B){
    {id:'ss-case',type:'line',source:'omt','source-layer':'transportation',minzoom:7,filter:['in',['get','class'],['literal',['motorway','trunk','primary']]],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':INKW,'line-opacity':.7,'line-width':['interpolate',['linear'],['zoom'],7,1.6,10,3,14,6.5,16,10]}},
    {id:'ss',type:'line',source:'omt','source-layer':'transportation',minzoom:7,filter:['in',['get','class'],['literal',['trunk','primary']]],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#f4ecd8','line-opacity':.95,'line-width':['interpolate',['linear'],['zoom'],7,0.7,10,1.5,14,3.5,16,6.5]}},
    {id:'motorway',type:'line',source:'omt','source-layer':'transportation',minzoom:7,filter:['==',['get','class'],'motorway'],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#e9d08e','line-width':['interpolate',['linear'],['zoom'],7,0.9,10,1.9,14,4.2,16,7.5]}},
-   {id:'prov-line',type:'line',source:'prov',paint:{'line-color':['case',['==',['get','a'],'TN'],'#f2bf35','rgba(255,255,255,.25)'],'line-width':['case',['==',['get','a'],'TN'],1.8,.8]}},
+   {id:'prov-line',type:'line',source:'prov',paint:{'line-color':['case',['in',['get','a'],['literal',['TN','BZ']]],'#f2bf35','rgba(255,255,255,.25)'],'line-width':['case',['in',['get','a'],['literal',['TN','BZ']]],1.8,.8]}},
    {id:'river-names',type:'symbol',source:'omt','source-layer':'waterway',minzoom:10,filter:['==',['get','class'],'river'],layout:{'symbol-placement':'line','text-field':nm,'text-font':['Noto Sans Italic'],'text-size':12,'text-letter-spacing':.05},paint:{'text-color':'#d6e4ff','text-halo-color':INKW,'text-halo-width':1.2}},
    {id:'lake-names',type:'symbol',source:'omt','source-layer':'water_name',minzoom:8,layout:{'text-field':nm,'text-font':['Noto Sans Italic'],'text-size':13},paint:{'text-color':INKW,'text-halo-color':WATER,'text-halo-width':1}},
    {id:'ss-ref',type:'symbol',source:'omt','source-layer':'transportation_name',minzoom:9,filter:['any',['==',['slice',['coalesce',['get','ref'],''],0,2],'SS'],['==',['get','class'],'motorway']],layout:{'symbol-placement':'line','symbol-spacing':320,'text-field':['coalesce',['get','ref'],''],'text-font':['Noto Sans Bold'],'text-size':10.5,'text-rotation-alignment':'viewport','text-letter-spacing':.04},paint:{'text-color':INKW,'text-halo-color':'#f4ecd8','text-halo-width':2.2}},
@@ -539,7 +547,7 @@ function initMap(B){
    {id:'towns',type:'symbol',source:'omt','source-layer':'place',minzoom:8,filter:['==',['get','class'],'town'],layout:{'text-field':nm,'text-font':['Noto Sans Regular'],'text-size':['interpolate',['linear'],['zoom'],8,11,13,15],'text-anchor':'top','text-offset':[0,.9]},paint:{'text-color':'#f4ecd8','text-halo-color':INKW,'text-halo-width':1.4}},
    {id:'cities',type:'symbol',source:'omt','source-layer':'place',minzoom:5,filter:['==',['get','class'],'city'],layout:{'text-field':nm,'text-font':['Noto Sans Bold'],'text-size':['interpolate',['linear'],['zoom'],6,12,12,18],'text-anchor':'top','text-offset':[0,1.1]},paint:{'text-color':'#fff','text-halo-color':INKW,'text-halo-width':1.6}}
   ]};
- map=new maplibregl.Map({container:'map',style,bounds:[[10.38,45.67],[11.98,46.55]],fitBoundsOptions:{padding:20},maxBounds:[[4.5,42.5],[16,48.5]],minZoom:5,maxZoom:17,cooperativeGestures:true,attributionControl:false,dragRotate:false,pitchWithRotate:false,locale:{'CooperativeGesturesHandler.WindowsHelpText':'Usa Ctrl + rotellina per ingrandire la mappa','CooperativeGesturesHandler.MacHelpText':'Usa ⌘ + rotellina per ingrandire la mappa','CooperativeGesturesHandler.MobileHelpText':'Usa due dita per spostare la mappa','NavigationControl.ZoomIn':'Ingrandisci','NavigationControl.ZoomOut':'Riduci'}});
+ map=new maplibregl.Map({container:'map',style,bounds:[[10.38,45.67],[12.48,47.09]],fitBoundsOptions:{padding:20},maxBounds:[[4.5,42.5],[16,48.5]],minZoom:5,maxZoom:17,cooperativeGestures:true,attributionControl:false,dragRotate:false,pitchWithRotate:false,locale:{'CooperativeGesturesHandler.WindowsHelpText':'Usa Ctrl + rotellina per ingrandire la mappa','CooperativeGesturesHandler.MacHelpText':'Usa ⌘ + rotellina per ingrandire la mappa','CooperativeGesturesHandler.MobileHelpText':'Usa due dita per spostare la mappa','NavigationControl.ZoomIn':'Ingrandisci','NavigationControl.ZoomOut':'Riduci'}});
  map.touchZoomRotate.disableRotation();
  map.addControl(new maplibregl.NavigationControl({showCompass:false}),'bottom-right');
  map.addControl(new maplibregl.AttributionControl({compact:true,customAttribution:'Confini ISTAT 2026 via openpolis (CC-BY) · Natural Earth · Rilievo: Terrain Tiles (Mapzen, AWS Open Data) · Strade © OpenStreetMap'}));
