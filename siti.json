@@ -5043,7 +5043,8 @@
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 337"
     ],
     "extra": [
-     "Per De Cristofaro 2023, p. 337, si tratta della loggia aggiunta da Cansignorio a nord del palazzo di Cangrande, intorno al 1364: storie della Guerra giudaica da Flavio Giuseppe e medaglioni con imperatori; dipinti riscoperti da Gian Lorenzo Mellini e strappati nel 1967, restano i sottarchi al Museo di Castelvecchio (Cavalcaselle); disegni forse derivati nel taccuino Rothschild del Louvre."
+     "Per De Cristofaro 2023, p. 337, si tratta della loggia aggiunta da Cansignorio a nord del palazzo di Cangrande, intorno al 1364: storie della Guerra giudaica da Flavio Giuseppe e medaglioni con imperatori; dipinti riscoperti da Gian Lorenzo Mellini e strappati nel 1967, restano i sottarchi al Museo di Castelvecchio (Cavalcaselle); disegni forse derivati nel taccuino Rothschild del Louvre.",
+     "Nel sottotetto restano fasce decorative frammentarie e alcuni busti di imperatori; i busti di Caracalla e Faustina maggiore sono al Museo degli affreschi G.B. Cavalcaselle (pannello del Comune di Verona in piazza dei Signori)."
     ],
     "motivo": "racconto",
     "visitabile": "No",
@@ -5082,6 +5083,25 @@
     "visita": "Perdute.",
     "foto": [],
     "perduto": true
+   },
+   {
+    "nome": "Frammenti trecenteschi (Prefettura)",
+    "collocazione": "Verona, via Santa Maria Antica 1, palazzo scaligero, oggi sede della Prefettura e della Provincia.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Della Scala.",
+    "soggetto": "Architetture a chiostro e girali d'acanto.",
+    "iconografia": "Frammenti con una finta architettura a chiostro e girali d'acanto con croce greca.",
+    "cronologia": "Trecento",
+    "da": 1310,
+    "a": 1390,
+    "fonti": "SIGEC ICCD12073743, ICCD12074304 (Brugnoli 2004, p. 41).",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite della Provincia di Verona: verificare.",
+    "foto": [],
+    "perduto": false
    }
   ]
  },
@@ -7948,11 +7968,13 @@
     "cronologia": "Tardo Trecento",
     "da": 1360,
     "a": 1387,
-    "fonti": "De Cristofaro 2023, pp. 338–339.",
+    "fonti": "De Cristofaro 2023, pp. 338–339. Scheda SIGEC ICCD16573073.",
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 338–339"
     ],
-    "extra": [],
+    "extra": [
+     "Scheda SIGEC ICCD16573073 (Museo di Castelvecchio, inv. 17133, cm 194×250): il frammento fu trovato nel 1883 in una sala al pianterreno dell'attuale palazzo dei Tribunali e staccato da Raffaldini nel 1939. Datazioni proposte: 1330-1350 (Quazza 1999), metà Trecento (Tessari 1966; Samadelli 1988), anni Sessanta (Ferrari 2010, che lo lega al completamento del palazzo di Cansignorio intorno al 1364). L'identificazione con Lucrezia è di Napione 2009, pp. 52-62."
+    ],
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Museo di Castelvecchio.",
@@ -8010,11 +8032,13 @@
     "cronologia": "Anni Sessanta-Settanta del Trecento",
     "da": 1360,
     "a": 1375,
-    "fonti": "De Cristofaro 2023, p. 339.",
+    "fonti": "De Cristofaro 2023, p. 339. Guida del Museo di Castelvecchio (testi di sala).",
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 339"
     ],
-    "extra": [],
+    "extra": [
+     "Il percorso del Museo di Castelvecchio (Reggia) segnala dalla seconda sala la decorazione originale: un fregio con gli stemmi scaligeri (scala e cani), losanghe a gradoni derivate dai tessuti e finti tendaggi frangiati; vi sono esposti anche tre frammenti di Tacuinum sanitatis della bottega di Altichiero."
+    ],
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Museo di Castelvecchio.",
@@ -8483,6 +8507,455 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Valvasone. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1076"
      }
     ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "volargne-villa-del-bene",
+  "nome": "Villa Del Bene",
+  "comune": "Dolcè (Volargne)",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.5335,
+  "lon": 10.8168,
+  "approx": true,
+  "kq": "Villa Del Bene Dolcè (Volargne)",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Loggia",
+    "collocazione": "Volargne, villa Del Bene: loggia del corpo medievale, inglobato nella villa cinquecentesca.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Non documentata per la fase medievale.",
+    "soggetto": "Clipei con girandole tra racemi.",
+    "iconografia": "Clipei con girandole bicrome entro racemi vegetali stilizzati; in un vano attiguo una Madonna con il Bambino entro clipeo, sovrapposta ai racemi, e uno stemma.",
+    "cronologia": "Inizio del Trecento",
+    "da": 1300,
+    "a": 1330,
+    "fonti": "Bontempo 2014, pp. 21-44 (con rinvio a Sandrini e Franco).",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Villa aperta per eventi e visite: verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Stanza al primo piano",
+    "collocazione": "Volargne, villa Del Bene, primo piano, ambiente a nord-ovest.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Non documentata.",
+    "soggetto": "Losanghe e finti marmi.",
+    "iconografia": "Losanghe verdi in cornici gialle con rosette e specchiature a finto marmo.",
+    "cronologia": "Trecento – Quattrocento",
+    "da": 1350,
+    "a": 1450,
+    "fonti": "Bontempo 2014 (Sandrini la data al XV secolo; Bontempo la anticipa di qualche decennio).",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Verificare.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "fumane-villa-della-torre",
+  "nome": "Villa Della Torre",
+  "comune": "Fumane",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.5428,
+  "lon": 10.8855,
+  "approx": true,
+  "kq": "Villa Della Torre Fumane",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Sala al pianterreno",
+    "collocazione": "Fumane, villa Della Torre: sala del palacium medievale dei Maffei, poi inglobato nella villa cinquecentesca dei Della Torre.",
+    "autore": "Anonimi veronesi.",
+    "committenza": "Maffei di Sant'Egidio; per la fase vegetale Tiziana Franco propone Biagio Maffei.",
+    "soggetto": "Schema geometrico con girandola; racemi vegetali.",
+    "iconografia": "Due fasi sovrapposte: uno schema geometrico del primo Trecento con clipeo a girandola e stella a otto punte, coperto nel Quattrocento da racemi vegetali con un'iscrizione dal Salmo 47.",
+    "cronologia": "Inizio del Trecento; anni Trenta-Quaranta del Quattrocento",
+    "da": 1300,
+    "a": 1445,
+    "fonti": "Bontempo 2014; Bismara 2014.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44",
+     "Bismara, Claudio, I Maffei di Sant'Egidio a Fumane nella prima metà del Quattrocento, «Annuario Storico della Valpolicella», 2014"
+    ],
+    "extra": [
+     "Al primo piano Bontempo segnala anche un drappo dipinto sopra un camino con lo stemma Maffei e un fregio a foglie monocromo; la Crocifissione nella nicchia (inizio Quattrocento, Martino da Verona o bottega dei Badile) è sacra e qui non schedata."
+    ],
+    "motivo": "frammenti",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate della villa, oggi della cantina Allegrini.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Sottotetto",
+    "collocazione": "Fumane, villa Della Torre, sottotetto.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Maffei.",
+    "soggetto": "Fregio a girali.",
+    "iconografia": "Girali rossi e ocra su fondo azzurro.",
+    "cronologia": "Tre – Quattrocento",
+    "da": 1350,
+    "a": 1450,
+    "fonti": "Bontempo 2014.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Non accessibile.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "gargagnago-casa-serego-alighieri",
+  "nome": "Casa già Serego Alighieri",
+  "comune": "Sant'Ambrogio di Valpolicella (Gargagnago)",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.5205,
+  "lon": 10.8385,
+  "approx": true,
+  "kq": "Casa già Serego Alighieri Sant'Ambrogio di Valpolicella (Gargagnago)",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Portico",
+    "collocazione": "Gargagnago, piazza Dante Alighieri: corte con portico e loggia, già dei Serego Alighieri.",
+    "autore": "Pittore veronese di cultura altichieresca (Franco).",
+    "committenza": "Probabilmente Cortesia Serego.",
+    "soggetto": "Corteo di cavalieri, musici e una dama in un paesaggio.",
+    "iconografia": "Sulla parete di fondo del portico una cavalcata di cavalieri con una dama, suonatori di liuto e di organo portativo, alberi; nel sottotetto una cornice a polilobi. Unico esempio figurativo profano tra le dimore medievali della Valpolicella.",
+    "cronologia": "Anni Ottanta del Trecento",
+    "da": 1380,
+    "a": 1390,
+    "fonti": "Bontempo 2014 (con Franco e Piccoli); IRVV 2003, scheda VR 392, per l'edificio.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Proprietà privata.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "san-pietro-cariano-villa-buri-avanzi",
+  "nome": "Villa Buri Avanzi",
+  "comune": "San Pietro in Cariano",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.5112,
+  "lon": 10.879,
+  "approx": true,
+  "kq": "Villa Buri Avanzi San Pietro in Cariano",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Pianterreno: scala e sale",
+    "collocazione": "San Pietro in Cariano, villa Buri Avanzi, pianterreno.",
+    "autore": "Anonimo veronese; per Franco la stessa bottega di Ca' Montagna.",
+    "committenza": "Da Bure.",
+    "soggetto": "Falere e clipei con girandole; tappezzeria a gradoni.",
+    "iconografia": "Falere e clipei con girandole, sotto uno strato del tardo Quattrocento; tappezzeria a gradoni.",
+    "cronologia": "Inizio del Trecento",
+    "da": 1300,
+    "a": 1330,
+    "fonti": "Bontempo 2014.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [
+     "Bontempo la considera un campionario delle tipologie decorative trecentesche veronesi."
+    ],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Primo piano",
+    "collocazione": "San Pietro in Cariano, villa Buri Avanzi, primo piano.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Da Bure.",
+    "soggetto": "Tappezzeria a losanghe con fregio vegetale.",
+    "iconografia": "Tappezzeria a losanghe e fregio vegetale su fondo azzurro.",
+    "cronologia": "Trecento",
+    "da": 1330,
+    "a": 1400,
+    "fonti": "Bontempo 2014.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ex stalla",
+    "collocazione": "San Pietro in Cariano, villa Buri Avanzi, ex stalla.",
+    "autore": "Pittore veronese (Piccoli, per il dipinto votivo).",
+    "committenza": "Da Bure.",
+    "soggetto": "Tappezzeria a polilobi.",
+    "iconografia": "Tappezzeria a polilobi con una Madonna con il Bambino a sinopia.",
+    "cronologia": "Seconda metà del Trecento",
+    "da": 1350,
+    "a": 1400,
+    "fonti": "Bontempo 2014.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Verificare.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Facciata primitiva",
+    "collocazione": "San Pietro in Cariano, villa Buri Avanzi: prima facciata, coperta da quella quattrocentesca con portico e loggia.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Da Bure.",
+    "soggetto": "Finte crustae marmoree.",
+    "iconografia": "Losanghe a finte specchiature marmoree.",
+    "cronologia": "Metà del Trecento",
+    "da": 1340,
+    "a": 1360,
+    "fonti": "Bontempo 2014.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Verificare.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "castelrotto-villa-betteloni",
+  "nome": "Villa Betteloni",
+  "comune": "San Pietro in Cariano (Castelrotto)",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.514,
+  "lon": 10.866,
+  "approx": true,
+  "kq": "Villa Betteloni San Pietro in Cariano (Castelrotto)",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Sala del primo piano",
+    "collocazione": "Castelrotto, villa Betteloni: grande sala del primo piano, oggi corridoio e stanza attigua.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Cortesia da Serego, che ebbe il bene da Antonio della Scala.",
+    "soggetto": "Tappezzeria a polilobi, velario, fregio vegetale.",
+    "iconografia": "Tappezzeria a polilobi, fregio vegetale sotto il soffitto e velario a vaio nello zoccolo; più tardi rami con frutti e una tappezzeria a gradoni concentrici.",
+    "cronologia": "Fine Trecento – inizio Quattrocento",
+    "da": 1380,
+    "a": 1420,
+    "fonti": "Bontempo 2014.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Proprietà privata.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "pescantina-antica-canonica",
+  "nome": "Antica canonica",
+  "comune": "Pescantina",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.4855,
+  "lon": 10.868,
+  "approx": true,
+  "kq": "Antica canonica Pescantina",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Sala del primo piano",
+    "collocazione": "Pescantina, antica canonica, primo piano (pareti nord, est e ovest).",
+    "autore": "Anonimo veronese.",
+    "committenza": "Non identificata; Bontempo pensa a un ecclesiastico legato alla nobiltà cittadina.",
+    "soggetto": "Tappezzeria a gradoni, pavone, nicchie.",
+    "iconografia": "Fregio vegetale, tappezzeria a gradoni bianchi e rossi, tappezzeria a punte sulla parete est, un pavone, dentelli e nicchie dipinte.",
+    "cronologia": "Fine del Trecento",
+    "da": 1370,
+    "a": 1400,
+    "fonti": "Bontempo 2014.",
+    "bib": [
+     "Bontempo, Ester, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, «Annuario Storico della Valpolicella», 30, 2014, pp. 21-44"
+    ],
+    "extra": [
+     "Al pianterreno, nella stanza a destra dell'ingresso, riquadri rossi, fregio a girali e una nicchia, di fine Tre o inizio Quattrocento."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Verificare.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "verona-palazzo-vescovile",
+  "nome": "Palazzo vescovile",
+  "comune": "Verona",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.4473,
+  "lon": 10.9972,
+  "approx": true,
+  "kq": "Palazzo vescovile Verona",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Facciata sul cortile",
+    "collocazione": "Verona, palazzo vescovile: facciata della fabbrica principale verso il cortile.",
+    "autore": "Ambito veneto.",
+    "committenza": "Cardinale Giovanni Michiel (stemma), con lo stemma di Paolo II.",
+    "soggetto": "Medaglioni e stemmi.",
+    "iconografia": "Decorazione a medaglioni con gli stemmi del cardinale Michiel e di papa Paolo II, suo zio; le finestre aperte dallo stesso Michiel hanno già intaccato i dipinti.",
+    "cronologia": "Circa 1477",
+    "da": 1475,
+    "a": 1480,
+    "fonti": "SIGEC ICCD5384079, ICCD5384085, ICCD5384093 (Simeoni 1909, p. 103; Schweikhart 1973, pp. 197-198 nota 6; Pittura murale Verona 1985, pp. 136-139).",
+    "bib": [
+     "Pittura murale Verona, 1985 (titolo abbreviato come nelle schede SIGEC; da verificare)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Cortile del vescovado: verificare l'accesso.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "verona-palazzo-emilei-forti",
+  "nome": "Palazzo Emilei Forti",
+  "comune": "Verona",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.4442,
+  "lon": 10.9988,
+  "approx": true,
+  "kq": "Palazzo Emilei Forti Verona",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Androne: fregio",
+    "collocazione": "Verona, palazzo Emilei Forti (già galleria d'arte moderna): androne del primo edificio duecentesco, poi ampliato.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Non documentata (stemma gentilizio).",
+    "soggetto": "Fregio con busto virile in medaglione.",
+    "iconografia": "Fregio a motivi floreali stilizzati con un busto maschile entro medaglione e uno stemma; frammenti in cattivo stato, rimessi in luce nei restauri del 1966.",
+    "cronologia": "Secondo e terzo quarto del Quattrocento",
+    "da": 1425,
+    "a": 1474,
+    "fonti": "SIGEC ICCD5400480, ICCD5400482, ICCD5400483 (Dal Forno 1973, p. 196; Pittura murale Verona 1985, pp. 72-73).",
+    "bib": [
+     "Dal Forno, Federico, Case e palazzi di Verona, Verona 1973, p. 196",
+     "Pittura murale Verona, 1985 (titolo abbreviato come nelle schede SIGEC; da verificare)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Edificio comunale chiuso al pubblico.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "casaleone-corte-sanguinetti",
+  "nome": "Corte Sanguinetti-Albertini",
+  "comune": "Casaleone (Ca' Bianca)",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.17,
+  "lon": 11.195,
+  "approx": true,
+  "kq": "Corte Sanguinetti-Albertini Casaleone (Ca' Bianca)",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Stanza della musica",
+    "collocazione": "Casaleone, località Ca' Bianca, corte dei conti Sanguinetti, poi Albertini.",
+    "autore": "Giovanni Maria Falconetto (con riserva).",
+    "committenza": "Sanguinetti (Sanguanè), conti di Sanguinetto.",
+    "soggetto": "Figure femminili e putti musicanti.",
+    "iconografia": "Fregio con figure femminili e putti che suonano il liuto, intervallato da stemmi, tra cui quello dei conti di Sanguinetto.",
+    "cronologia": "Fine del Quattrocento",
+    "da": 1485,
+    "a": 1499,
+    "fonti": "IRVV 2003, scheda VR 568 (con citazioni da Bresciani).",
+    "bib": [
+     "Istituto Regionale per le Ville Venete, Ville venete: la provincia di Verona, Venezia 2003, scheda VR 568 (corte Sanguinetti-Albertini)"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Proprietà privata.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Salone dei Guerrieri",
+    "collocazione": "Casaleone, corte Sanguinetti-Albertini.",
+    "autore": "Ambito veronese.",
+    "committenza": "Sanguinetti.",
+    "soggetto": "Putti reggistemma.",
+    "iconografia": "Putti che reggono stemmi; nelle altre stanze bugnati, putti, animali esotici e grottesche.",
+    "cronologia": "Fine del Quattrocento",
+    "da": 1485,
+    "a": 1499,
+    "fonti": "IRVV 2003, scheda VR 568.",
+    "bib": [
+     "Istituto Regionale per le Ville Venete, Ville venete: la provincia di Verona, Venezia 2003, scheda VR 568 (corte Sanguinetti-Albertini)"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Proprietà privata.",
+    "foto": [],
     "perduto": false
    }
   ]
