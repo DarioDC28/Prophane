@@ -475,9 +475,12 @@
      "Tiella, Marco, Strumenti musicali nell'iconografia trentina, in Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, Trento 2002",
      "Spada Pintarelli, Silvia; Mura, A., scheda n. 24, in Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, a cura di L. Dal Prà, E. Chini, M. Botteri Ottaviani, Trento 2002, pp. 628–635",
      "Dal Prà, Laura, 1992 (estremi da completare)",
-     "Morassi, Antonio, Storia della pittura nella Venezia tridentina, Roma 1933, pp. 334–344"
+     "Morassi, Antonio, Storia della pittura nella Venezia tridentina, Roma 1933, pp. 334–344",
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67, pp. 60–61"
     ],
-    "extra": [],
+    "extra": [
+     "Il fregio superiore con stemma, ornati vegetali e fiori del tipo della calendula, assegnato alla bottega di Bartolomeo Sacchetto (1468), è il confronto diretto per il fregio della facciata di palazzo Noriller (Gambarotto 2020, pp. 60–61)."
+    ],
     "motivo": "corte",
     "visitabile": "Su prenotazione",
     "visita": "Proprietà privata, abitata. Visite guidate per gruppi di almeno 25 persone, con prenotazione obbligatoria. Fonte: trentino.com.",
@@ -501,6 +504,16 @@
       "src": "img/castel-pietra/tesi-fig1083.jpg",
       "didascalia": "Camera di Amore o del Giudizio. Calliano, castel Pietra, primo piano.",
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1083"
+     },
+     {
+      "src": "img/castel-pietra/nor-G9.jpg",
+      "didascalia": "Calliano, castel Pietra, sala di Amore: fregio con stemma e ornati vegetali.",
+      "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 60, fig. 9 (saggio di G. Gambarotto)"
+     },
+     {
+      "src": "img/castel-pietra/nor-G11.jpg",
+      "didascalia": "Calliano, castel Pietra, sala di Amore: fregio con ornati vegetali, particolare.",
+      "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 61, fig. 11 (saggio di G. Gambarotto)"
      }
     ],
     "perduto": false
@@ -597,12 +610,12 @@
     "collocazione": "Rovereto, Palazzo Noriller, via della Terra 48: due ambienti al livello stradale, già parte della residenza di un ignoto committente (oggi in uso al Comune). I dipinti sono stati recuperati nel 1994.",
     "autore": "Anonimo, di maniera fortemente grafica, estraneo all'ambito veneto degli altri pittori lagarini; forse di origine nordica.",
     "committenza": "Probabilmente i Castelbarco: nel 1384 Guglielmo di Azzone, canonico della cattedrale di Trento, possedeva una casa nei pressi (Beato 2020).",
-    "soggetto": "Scene dell'Eneide secondo Beato (suicidio di Didone, arrivo di Enea alla corte di Latino, scontro tra Enea e Turno); per Piccat le avventure di Marco Polo.",
-    "iconografia": "In senso orario, parete ovest: un gruppo di uomini assiste al rogo di una figura femminile coronata; due gruppi di gentiluomini a cavallo si incontrano, e il protagonista in guarnacca corta verde salvia con collana dorata è accolto da una figura coronata davanti alle mura di una città merlata. Parete est: un accampamento con soldati e due giostre nella lizza, con lance e poi con spade; trombettieri accolgono gli ospiti. Zoccolatura a finto velario e fregio geometrico; le pareti corte non conservano decorazione. Le figure sono dipinte rapidamente su fondo bianco, senza disegno preparatorio.",
-    "cronologia": "1360–1375 in base a farsetti e armature (Beato 2020, De Cristofaro 2023); ultimo quarto del XIV secolo (De Cristofaro, in corso di stampa); prima metà del XV secolo (Piccat 2012)",
+    "soggetto": "Ciclo narrativo cavalleresco: per Beato e Postinger un volgarizzamento dell'Eneide (suicidio di Didone, accoglienza a Laurento, duello tra Enea e Turno); per Opitz il Libro de' sette savi; per Piccat le avventure di Marco Polo.",
+    "iconografia": "Restano lacerti sulle due pareti lunghe. Parete nord: un rogo in cui arde un personaggio con un copricapo simile a una corona ereticale, davanti a un gruppo di astanti tra cui una figura di colore e una con copricapo conico; al centro due protagonisti, uno in giubba verde con collare d'oro che indica il rogo, l'altro in farsetto bianco e berretto con campanellino che gli posa una mano sulla spalla; poi due cortei di cavalieri si incontrano al suono delle trombe e un personaggio coronato stringe le mani della figura in verde davanti alle mura di una città fortificata. Parete sud: un accampamento con una tenda a stemmi di fantasia e una rocca su un'altura, quindi due duelli nella lizza, prima alla lancia e poi alla spada; il cavaliere di destra porta sull'elmo il campanellino. Fondo neutro senza paesaggio, colore steso a campiture senza chiaroscuro, linea molto marcata: un effetto grafico che Beato riconduce a modelli miniati. Le pareti corte, prive di affreschi, risalgono a un ampliamento più tardo.",
+    "cronologia": "Settimo-ottavo decennio del Trecento, in base alla moda (Beato 2020); 1390–1410 (Beato, Postinger 2015); prima metà del Quattrocento (Piccat 2002)",
     "da": 1360,
-    "a": 1400,
-    "fonti": "Due ambienti, recupero nel 1994, scene, tecnica, autore, datazione 1360–1375: De Cristofaro, La pittura in Vallagarina, 2023, pp. 111–151 (figg. 109–110). Trombettieri e ultimo quarto del Trecento: De Cristofaro, La musica negli affreschi (in corso di stampa). Eneide: Beato, Postinger 2015. Marco Polo e indirizzo: Piccat 2012. Proprietà ignota: l'Adige. Committenza Castelbarco e datazione agli anni Settanta del Trecento; locale oggi usato dal Museo di Casa Depero; scoperta negli anni Ottanta: De Cristofaro, tesi di dottorato 2023 (data di scoperta discordante con il 1994 indicato in De Cristofaro 2023). Androne con finte pietre e graffiti, inedito: De Cristofaro 2020.",
+    "a": 1380,
+    "fonti": "Descrizione delle scene, orientamento delle pareti (nord e sud), datazione al settimo-ottavo decennio del Trecento, tecnica, assetto originario della stanza, committenza Castelbarco: Beato 2020, pp. 25–35 (De Cristofaro 2023 indica le pareti come ovest ed est). Ipotesi del Libro de' sette savi: Opitz 2012, riassunto in Beato 2020, pp. 29–31 e Beato, Conclusioni, p. 126. Circolazione dei testi nell'area: Cova 2020. Due ambienti, recupero nel 1994, scene, tecnica, autore, datazione 1360–1375: De Cristofaro, La pittura in Vallagarina, 2023, pp. 111–151 (figg. 109–110). Trombettieri e ultimo quarto del Trecento: De Cristofaro, La musica negli affreschi (in corso di stampa). Eneide: Beato, Postinger 2015. Marco Polo e indirizzo: Piccat 2012. Proprietà ignota: l'Adige. Committenza Castelbarco e datazione agli anni Settanta del Trecento; locale oggi usato dal Museo di Casa Depero; scoperta negli anni Ottanta: De Cristofaro, tesi di dottorato 2023 (data di scoperta discordante con il 1994 indicato in De Cristofaro 2023). Androne con finte pietre e graffiti, inedito: De Cristofaro 2020.",
     "bib": [
      "De Cristofaro, Dario, Per l'intrattenimento di dame e cavalieri. La musica negli affreschi delle dimore signorili alla fine del Medioevo (secoli XIII–XVI), in corso di stampa, nota 36",
      "De Cristofaro, Dario, La pittura in Vallagarina tra Tre e Quattrocento, in Il castello di Avio e la Vallagarina dai Castelbarco alla Serenissima, a cura di D. De Cristofaro, Mori 2023, pp. 111–151",
@@ -615,13 +628,19 @@
      "Postinger, Carlo Andrea, I luoghi, i tempi, le storie: per una rilettura degli affreschi di palazzo Noriller a Rovereto, in Studi in memoria di Adriano Rigotti, a cura di M. Allegri, Rovereto 2006, pp. 9–23",
      "Botteri Ottaviani, Marina, Testimonianze di pittura murale nel Trecento e Quattrocento, in Storia del Trentino, III, a cura di A. Castagnetti, G.M. Varanini, Bologna 2004, pp. 667–690 (pp. 673–674)",
      "Piccat, Marco, scheda, in Le vie del Gotico, Trento 2002, pp. 616–623",
-     "Beato, Marcello, Gli affreschi di palazzo Noriller: nuove considerazioni su stile e cronologia, ivi, pp. 25–39",
-     "Cova, Matteo, Circolazione di manoscritti medievali in ambito trentino-tirolese: poemi epici, canzoni di gesta, Minnesang, ivi, pp. 41–53",
-     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, ivi, pp. 55–67",
-     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, ivi, pp. 105–123"
+     "Beato, Marcello, Gli affreschi di palazzo Noriller. Nuove considerazioni su stile e cronologia, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 25–39",
+     "Beato, Marcello, Conclusioni, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 125–128",
+     "Bismara, Claudio; Varanini, Gian Maria, Rovereto e la Vallagarina nei documenti dell'Ufficio del Registro di Verona (secolo XV), in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 11–23",
+     "Cova, Matteo, Circolazione di manoscritti medievali in ambito trentino-tirolese: poemi epici, canzoni di gesta, Minnesang, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 41–53",
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123, p. 108",
+     "Opitz, Christian Nikolaus, Bedeutung und Funktion profaner Wandmalerei, ca. 1330–1430, tesi di dottorato, Università di Vienna, 2012, p. 223"
     ],
     "extra": [
-     "Nell'androne d'ingresso resta un parato a finte pietre in mischia rossa e gialla, poi coperto da graffiti, da collegare al ciclo (De Cristofaro 2020)."
+     "Tecnica: pittura a calce su malta fresca, non a giornate e senza disegno preparatorio, eseguita in fretta da una piccola bottega (Beato 2020, p. 32).",
+     "Assetto originario: la stanza era più piccola e il pavimento circa 70 cm più alto, forse in pendenza come la fascia decorativa che si abbassa di un gradino; la porta d'ingresso era probabilmente in una nicchia sulla parete sud, accanto a una finestra strombata. Più che un pianterreno, un livello a quota stradale sul lato est e un piano nobile verso via della Terra (Beato 2020, pp. 27–28).",
+     "Confronti di moda: farsetti con maniche strette come nelle tavolette di Nicoletto Semitecolo (1367) e nel reliquiario di San Marco (1375), prima delle maniche a corolla di castel Roncolo; elmi e sorcotti come nella Battaglia del Museo di Castelvecchio e negli affreschi troiani di Udine (Beato 2020, pp. 30–31).",
+     "Committenza: nel 1384 Guglielmo di Azzone Castelbarco, canonico di Trento, possedeva una casa «in contrata Castringlonchi», presso l'attuale via della Terra (Beato 2020, p. 32). Le fonti notarili veronesi non chiariscono il legame tra la transizione dalla Rovereto castrobarcense a quella patrizia e la commissione del ciclo (Bismara, Varanini 2020, p. 19).",
+     "Nell'androne d'ingresso un parato a finte pietre in mischia rossa e gialla con cornici nere su fondo bianco, poi coperto da graffiti, inedito, da collegare al ciclo (De Cristofaro 2020, p. 108)."
     ],
     "motivo": "nave",
     "visitabile": "Da verificare",
@@ -656,6 +675,118 @@
       "src": "img/palazzo-noriller/beato-T20a.jpg",
       "didascalia": "Palazzo Noriller, Sala al piano terra (camera picta).",
       "crediti": "Beatrice Giannitelli. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 322, Taf. 20a"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-T1.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, ambiente decorato al pianterreno.",
+      "crediti": "Zotta, su gentile concessione I.T.E.A.. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. I (saggio di M. Beato)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-T2.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, pianterreno, parete nord: rogo e incontro davanti alla città murata.",
+      "crediti": "B. Giannitelli, su gentile concessione I.T.E.A.. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. II (saggio di M. Beato)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-T5.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, parete nord: gruppo di uomini con rogo.",
+      "crediti": "B. Giannitelli, su gentile concessione I.T.E.A.. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. V (saggio di M. Beato)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-T3.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, parete sud: duello in lizza.",
+      "crediti": "B. Giannitelli, su gentile concessione I.T.E.A.. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. III (saggio di M. Beato)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-T4.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, parete sud: duello in lizza, particolare.",
+      "crediti": "B. Giannitelli, su gentile concessione I.T.E.A.. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. IV (saggio di M. Beato)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-B6.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, parete nord: incontro davanti alla città fortificata, particolare.",
+      "crediti": "B. Giannitelli, su gentile concessione I.T.E.A.. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 31, fig. 6 (saggio di M. Beato)"
+     }
+    ],
+    "perduto": false
+   },
+   {
+    "nome": "Facciata: stemmi del pianterreno",
+    "collocazione": "Rovereto, palazzo Noriller (via della Terra 48), facciata, sotto il cornicione tra pianterreno e primo piano; lacerti rimessi in luce nei restauri del 1992.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota: forse una famiglia roveretana di via della Terra o un legame con l'élite tirolese.",
+    "soggetto": "Stemmi appesi a una linea.",
+    "iconografia": "Tre scudi non contigui appesi a una linea scura: il maggiore, sopra la finestra a sinistra del portale, con un'aquila scura su fondo oro, forse l'aquila imperiale, accanto ai resti di un altro scudo con un vello; sotto le finestre due scudi minori su campo rosso, con una torre bianca (attribuita ai Vintler nel 2015) e con due branche scure. In origine forse una serie più ampia con l'aquila in posizione di rilievo sopra il portale, sul modello di casa von Mohr a Brunico e della sala degli Stemmi di castel Roncolo.",
+    "cronologia": "Fine del Trecento – primi decenni del Quattrocento",
+    "da": 1390,
+    "a": 1430,
+    "fonti": "Gambarotto 2020, pp. 56–59 (con Beato, Postinger 2015, pp. 241–242, nota 45).",
+    "bib": [
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67",
+     "Beato, Marcello; Postinger, Carlo Andrea, L'Eneide di Heinrich von Veldeke a Rovereto, in Studi trentini. Arte, 94, 2015, 2, pp. 225–248, pp. 241–242"
+    ],
+    "extra": [
+     "Per Gambarotto gli stemmi appartengono a una seconda fase abitativa, tra il ciclo interno e il fregio del terzo piano, forse legata a una sopraelevazione."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Visibile dalla strada.",
+    "foto": [
+     {
+      "src": "img/palazzo-noriller/nor-T15.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, facciata: due stemmi.",
+      "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. XV (saggio di G. Gambarotto)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-G3.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, facciata: stemmi dipinti.",
+      "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 57, fig. 3 (saggio di G. Gambarotto)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-G4.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, facciata: stemma con aquila.",
+      "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 57, fig. 4 (saggio di G. Gambarotto)"
+     }
+    ],
+    "perduto": false
+   },
+   {
+    "nome": "Facciata: fregio del terzo piano",
+    "collocazione": "Rovereto, palazzo Noriller, facciata, all'altezza del terzo piano, nell'antica fascia sottogronda; conservato tra la prima e la seconda e tra la terza, la quarta e la quinta finestra.",
+    "autore": "Bottega dei pittori veronesi Sacchetto (stile; nessun membro è documentato a Rovereto).",
+    "committenza": "Ignota: uno stemma con figura rampante bianca su fondo rosso, di attribuzione discussa (non Castelbarco, Lodron o Frizzi).",
+    "soggetto": "Fregio con clipei, busti all'antica e festoni.",
+    "iconografia": "Fregio entro una cornice rossa e nera con elementi vegetali tardogotici, fiori del tipo della calendula, clipei con lo stemma e busti di imperatori, ghirlande di frutti con nastri rossi pendenti di gusto protorinascimentale. Confronti con la sala di Amore di castel Pietra (1468), il cortile di Castelvecchio al Buonconsiglio (circa 1475), casa Balduini a Trento (1478), la loggia di palazzo Emilei Forti a Verona e il fregio della sala del Consiglio nel palazzo pretorio di Rovereto.",
+    "cronologia": "Anni Settanta-Ottanta del Quattrocento",
+    "da": 1470,
+    "a": 1489,
+    "fonti": "Gambarotto 2020, pp. 59–63 (attribuzione allo stile dei Sacchetto: Chini 2002, p. 828, nota 23).",
+    "bib": [
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Visibile dalla strada.",
+    "foto": [
+     {
+      "src": "img/palazzo-noriller/nor-G7.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, facciata dipinta.",
+      "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 59, fig. 7 (saggio di G. Gambarotto)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-G8.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, facciata: fregio con stemma e festone.",
+      "crediti": "M. Beato, C.A. Postinger. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 60, fig. 8 (saggio di G. Gambarotto)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-G10.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, facciata: fregio con ritratto e ornati vegetali.",
+      "crediti": "M. Beato, C.A. Postinger. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 61, fig. 10 (saggio di G. Gambarotto)"
+     },
+     {
+      "src": "img/palazzo-noriller/nor-T14.jpg",
+      "didascalia": "Rovereto, palazzo Noriller, facciata: fregio con ritratto imperiale.",
+      "crediti": "M. Beato, C.A. Postinger. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. XIV (saggio di G. Gambarotto)"
      }
     ],
     "perduto": false
@@ -677,7 +808,7 @@
   "ambienti": [
    {
     "nome": "Parete esterna della torre",
-    "collocazione": "Ala, torre Burri, all'ingresso del centro storico, nell'antica contrada della Torre (oggi via Torre): edificio di origine duecentesca, inglobato nel complesso di palazzo Pandolfi. L'affresco si trova sulla parete esterna della torre, oggi coperta dal caseggiato tardomedievale addossato (Casa Pandolfi); è stato riscoperto nel 2008 durante i restauri del complesso.",
+    "collocazione": "Ala, torre Burri, all'ingresso del centro storico, nell'antica contrada della Torre (oggi via Torre): edificio di origine duecentesca, inglobato nel complesso di palazzo Pandolfi. L'affresco si trova sulla parete esterna della torre, oggi coperta dal caseggiato tardomedievale addossato (Casa Pandolfi); è stato riscoperto nel 2008 durante i restauri del complesso. Per Dellantonio i dipinti sono sulla muratura comune tra casa Pandolfi e casa Burri, nella stanza sud-occidentale del piano terra di casa Pandolfi (parete meridionale): scoperti nel 2008 dall'architetto Brunella Avi, vincolati nel 2009 e restaurati nel 2012 da Roberto Marzadro con Angela Simonini.",
     "autore": "Anonimo.",
     "committenza": "Azzone Francesco di Castelbarco († 1410/11), signore di Ala, Avio e Brentonico (Landi).",
     "soggetto": "Araldica signorile e animali in un «mondo alla rovescia».",
@@ -691,10 +822,13 @@
      "De Cristofaro, Dario, Nuove indagini sulla quattrocentesca Battaglia di cavalieri di Castel Romano, Valle del Chiese, Trentino Occidentale, in Arte medievale nelle Alpi, a cura di I.S.T.A., Tricase 2023, pp. 221–236, nota 38",
      "Dellantonio, Giovanni, Araldica nobiliare e animali moralizzati negli affreschi di casa Pandolfi ad Ala intorno al 1400: una testimonianza della Lega del Falco e della precoce fortuna de \"Die Blumen der Tugend\"?, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 69–84",
      "Landi, Walter, Gli stemmi riscoperti. Evidenze araldiche e considerazioni storiche per una datazione degli affreschi di 'Torre Burri' ad Ala al 1392-96, in Studi Trentini. Arte, 97, 2018, 1, pp. 41–95",
-     "Azzolini, Annamaria, Mondi alla rovescia. Una torre medievale ad Ala e il suo ciclo affrescato, in Studi Trentini. Arte, 97, 2018, 1, pp. 3–39"
+     "Azzolini, Annamaria, Mondi alla rovescia. Una torre medievale ad Ala e il suo ciclo affrescato, in Studi Trentini. Arte, 97, 2018, 1, pp. 3–39",
+     "Dellantonio, Giovanni, Araldica nobiliare e animali moralizzati negli affreschi di casa Pandolfi ad Ala intorno al 1400: una testimonianza della Lega del Falco e della precoce fortuna de Die Blumen der Tugend?, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 69–85"
     ],
     "extra": [
-     "Posizione sulla mappa approssimativa (via Torre, centro storico di Ala). Landi indica la parete occidentale; Azzolini descrive la decorazione sul prospetto nord: da verificare."
+     "Posizione sulla mappa approssimativa (via Torre, centro storico di Ala). Landi indica la parete occidentale; Azzolini descrive la decorazione sul prospetto nord: da verificare.",
+     "Lettura di Dellantonio (2020): nel registro superiore il grande scudo d'Austria (Leopoldo IV o, più probabilmente, Federico IV Tascavuota) e sei scudi minori: Rottenburg (Heinrich VI, morto nel 1411, termine ante quem), Württemberg con i rami di cervo rivolti a sinistra (Eberhard III), Lichtenberg, Völs (forse Hans il Giovane), Matsch (Ulrich il Vecchio) e uno illeggibile; quasi tutti membri della Lega all'Adige o del Falco del 1407. Separato da una cornice cosmatesca, il registro inferiore ha tre riquadri: un veltro cavalcato da una lepre con zampogna e una tartaruga, un cane con uno scorpione alle spalle (l'adulazione), una volpe che porta un grosso uccello (falsità o vanagloria), letti attraverso il Fiore di virtù e i Blumen der Tugend di Hans Vintler (1411).",
+     "La datazione al radiocarbonio della calce dell'intonaco indica la conclusione della sua fabbricazione verso il 1400 (probabilità 95,4%): con il 1411 come termine ultimo, i dipinti vanno al primo decennio del Quattrocento (Dellantonio 2020, pp. 72–74). Landi propone invece il 1392–1396 e legge lo scudo a sinistra come visconteo."
     ],
     "motivo": "araldica",
     "visitabile": "No",
@@ -714,6 +848,21 @@
       "src": "img/torre-burri/tesi-fig1085.jpg",
       "didascalia": "Stemmi e scene allegoriche, dipinto murale. Ala, torre Burri.",
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1085"
+     },
+     {
+      "src": "img/torre-burri/nor-T11.jpg",
+      "didascalia": "Ala, casa Pandolfi, parete meridionale: registro inferiore con scene di animali.",
+      "crediti": "Studio Rensi, Trento. Archivio fotografico della Soprintendenza per i beni culturali, Trento. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. XI (saggio di G. Dellantonio)"
+     },
+     {
+      "src": "img/torre-burri/nor-D4.jpg",
+      "didascalia": "Ala, casa Pandolfi, stanza sud-occidentale del piano terra: parete meridionale con lacerti dipinti.",
+      "crediti": "Studio Rensi, Trento. Archivio fotografico della Soprintendenza per i beni culturali, Trento. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 71, fig. 4 (saggio di G. Dellantonio)"
+     },
+     {
+      "src": "img/torre-burri/nor-D5.jpg",
+      "didascalia": "Ala, casa Pandolfi: stemmi e scene di animali, particolare.",
+      "crediti": "Studio Rensi, Trento. Archivio fotografico della Soprintendenza per i beni culturali, Trento. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 73, fig. 5 (saggio di G. Dellantonio)"
      }
     ],
     "perduto": false
@@ -1001,16 +1150,18 @@
     "committenza": "Un membro della famiglia Roccabruna, originaria di Fornace, il cui stemma resta in un angolo del fregio; il proprietario non è stato identificato.",
     "soggetto": "Parato geometrico con mascheroni e fregio con putti.",
     "iconografia": "Tre registri: in basso un finto vaio; al centro cerchi intersecati abitati da teste di leone (mascheroni), alternati a elementi vegetali; in alto un fregio lacunoso con putti musicanti e festoni vegetali.",
-    "cronologia": "Metà del XV secolo (per il fregio con putti)",
-    "da": 1440,
+    "cronologia": "Parato geometrico circa 1380 (Beato 2020); fregio con putti a metà del XV secolo (De Cristofaro 2023)",
+    "da": 1375,
     "a": 1460,
     "fonti": "Committenza Roccabruna, motivi e datazione: De Cristofaro, tesi di dottorato 2023, cap. «Al di là di Ferrara». Ritrovamento negli anni Ottanta, tre registri, vaio, teste di leone, putti musicanti: Dogheria, Medioevo profano, in Questotrentino, 2 luglio 2005, che segue Le vie del Gotico 2002.",
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023",
-     "Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, a cura di L. Dal Prà, E. Chini, M. Botteri Ottaviani, Trento 2002"
+     "Le vie del Gotico. Il Trentino fra Trecento e Quattrocento, a cura di L. Dal Prà, E. Chini, M. Botteri Ottaviani, Trento 2002",
+     "Beato, Marcello, Gli affreschi di palazzo Noriller. Nuove considerazioni su stile e cronologia, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 25–39, p. 27 e nota 12"
     ],
     "extra": [
-     "Posizione approssimativa in via Belenzani: da precisare il numero civico."
+     "Posizione approssimativa in via Belenzani: da precisare il numero civico.",
+     "Beato data la finta tappezzeria a motivi geometrici della parete nord intorno al 1380 e la cita come esempio di porta medievale entro una nicchia ad arco ribassato delimitata da una cornice dipinta (Beato 2020, p. 27 e fig. 5)."
     ],
     "motivo": "stoffe",
     "visitabile": "Da verificare",
@@ -1020,6 +1171,11 @@
       "src": "img/palazzo-campo/beato-T29.jpg",
       "didascalia": "Palazzo Campo (stemma Roccabruna), Ambiente al piano terra.",
       "crediti": "Soprintendenza per i beni culturali, Provincia Autonoma di Trento. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 331, Taf. 29"
+     },
+     {
+      "src": "img/palazzo-campo/nor-B5.jpg",
+      "didascalia": "Trento, palazzo Campo, pianterreno, parete nord: finta tappezzeria con motivi geometrici.",
+      "crediti": "Archivio fotografico della Soprintendenza per i beni culturali, Trento. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 28, fig. 5 (saggio di M. Beato)"
      }
     ],
     "perduto": false
@@ -1050,10 +1206,12 @@
     "a": 1400,
     "fonti": "Collocazione, descrizione, confronti, datazione, committenza: De Cristofaro, tesi di dottorato 2023, cap. «Al di là di Ferrara».",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023",
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67, pp. 61–62"
     ],
     "extra": [
-     "Posizione approssimativa in piazza Duomo."
+     "Posizione approssimativa in piazza Duomo.",
+     "La facciata, attribuita ai Sacchetto e datata intorno al 1478, unisce elementi tardogotici a ghirlande e nastri rinascimentali; giunta quasi integra, è il modello per immaginare il fregio di palazzo Noriller (Gambarotto 2020, pp. 61–62)."
     ],
     "motivo": "stoffe",
     "visitabile": "Da verificare",
@@ -3342,9 +3500,13 @@
     "a": 1475,
     "fonti": "Tutti i campi: Beato 2022, cat. 41, pp. 291–292. Il catalogo non registra bibliografia precedente.",
     "bib": [
-     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 41, pp. 291–292"
+     "Beato, Marcello, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, cat. 41, pp. 291–292",
+     "Beato, Marcello, Gli affreschi di palazzo Noriller. Nuove considerazioni su stile e cronologia, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 25–39, pp. 34–35",
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67, pp. 62–63"
     ],
-    "extra": [],
+    "extra": [
+     "Nel cortile restano pitture sacre della seconda metà del Trecento (Annunciazione, santi, santa Caterina; un san Cristoforo di cultura veronese vicino a Turone, circa 1370), tra le più antiche della città; in facciata un motivo a scacchiera forse di primo Quattrocento e ghirlande nel sottogronda, forse rifatte (Beato 2020, pp. 34–35; Gambarotto 2020, pp. 62–63 e nota 47)."
+    ],
     "motivo": "amore",
     "visitabile": "No",
     "visita": "Casa privata.",
@@ -5040,11 +5202,13 @@
     "bib": [
      "Valenzano, Giovanna, Tra torri e castelli: le magnifiche sale fatte dipingere dai Carraresi, in Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, pp. 15–29 (p. 25)",
      "Piccoli, Fausta, Altichiero e la pittura a Verona nella tarda età scaligera, Sommacampagna 2010 (p. 67)",
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 337"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 337",
+     "Piccoli, Fausta, Pittura tardomedievale in casa Salerni a Verona: la sala con gli Uomini illustri e le camere pictae (con una nuova proposta per la bottega di Giovanni Badile), in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 87–103, pp. 89–90"
     ],
     "extra": [
      "Per De Cristofaro 2023, p. 337, si tratta della loggia aggiunta da Cansignorio a nord del palazzo di Cangrande, intorno al 1364: storie della Guerra giudaica da Flavio Giuseppe e medaglioni con imperatori; dipinti riscoperti da Gian Lorenzo Mellini e strappati nel 1967, restano i sottarchi al Museo di Castelvecchio (Cavalcaselle); disegni forse derivati nel taccuino Rothschild del Louvre.",
-     "Nel sottotetto restano fasce decorative frammentarie e alcuni busti di imperatori; i busti di Caracalla e Faustina maggiore sono al Museo degli affreschi G.B. Cavalcaselle (pannello del Comune di Verona in piazza dei Signori)."
+     "Nel sottotetto restano fasce decorative frammentarie e alcuni busti di imperatori; i busti di Caracalla e Faustina maggiore sono al Museo degli affreschi G.B. Cavalcaselle (pannello del Comune di Verona in piazza dei Signori).",
+     "Vasari ricorda nella sala Grande «un partimento di medaglie» con ritratti di uomini illustri; Piccoli ne propone un'ipotesi ricostruttiva e la considera il modello per il ciclo di casa Salerni (Piccoli 2020, pp. 89–90)."
     ],
     "motivo": "racconto",
     "visitabile": "No",
@@ -5059,6 +5223,11 @@
       "src": "img/verona-palazzo-scaligero/tesi-fig1037.jpg",
       "didascalia": "Altichiero, Serie di Imperatori, dipinti murali applicati su pannello. Verona, Museo di Cavalcaselle, già palazzo di Cansignorio della Scala, sala grande.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Musei Civici di Verona. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1037"
+     },
+     {
+      "src": "img/verona-palazzo-scaligero/nor-P6.jpg",
+      "didascalia": "Ipotesi ricostruttiva della decorazione di Altichiero per la sala Grande di Cansignorio (elaborazione grafica di F. Piccoli).",
+      "crediti": "Riproduzione da F. Piccoli, Altichiero e la pittura a Verona nella tarda età scaligera, Verona 2010. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 91, fig. 6 (saggio di F. Piccoli)"
      }
     ],
     "perduto": true
@@ -5095,8 +5264,12 @@
     "da": 1310,
     "a": 1390,
     "fonti": "SIGEC ICCD12073743, ICCD12074304 (Brugnoli 2004, p. 41).",
-    "bib": [],
-    "extra": [],
+    "bib": [
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123, p. 111"
+    ],
+    "extra": [
+     "De Cristofaro ricorda nel palazzo di Cangrande elementi geometrici e falere, come nella torre del palazzo abbaziale di San Zeno e nella reggia carrarese (De Cristofaro 2020, p. 111, con Brugnoli 2001)."
+    ],
     "motivo": "frammenti",
     "visitabile": "Su prenotazione",
     "visita": "Visite della Provincia di Verona: verificare.",
@@ -7973,7 +8146,8 @@
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 338–339"
     ],
     "extra": [
-     "Scheda SIGEC ICCD16573073 (Museo di Castelvecchio, inv. 17133, cm 194×250): il frammento fu trovato nel 1883 in una sala al pianterreno dell'attuale palazzo dei Tribunali e staccato da Raffaldini nel 1939. Datazioni proposte: 1330-1350 (Quazza 1999), metà Trecento (Tessari 1966; Samadelli 1988), anni Sessanta (Ferrari 2010, che lo lega al completamento del palazzo di Cansignorio intorno al 1364). L'identificazione con Lucrezia è di Napione 2009, pp. 52-62."
+     "Scheda SIGEC ICCD16573073 (Museo di Castelvecchio, inv. 17133, cm 194×250): il frammento fu trovato nel 1883 in una sala al pianterreno dell'attuale palazzo dei Tribunali e staccato da Raffaldini nel 1939. Datazioni proposte: 1330-1350 (Quazza 1999), metà Trecento (Tessari 1966; Samadelli 1988), anni Sessanta (Ferrari 2010, che lo lega al completamento del palazzo di Cansignorio intorno al 1364). L'identificazione con Lucrezia è di Napione 2009, pp. 52-62.",
+     "Beato la ricorda come «scena di battaglia» datata agli anni Cinquanta del Trecento e la usa per datare elmi e sorcotti di palazzo Noriller (Beato 2020, p. 31)."
     ],
     "motivo": "racconto",
     "visitabile": "Sì",
@@ -7983,6 +8157,11 @@
       "src": "img/verona-palazzo-cansignorio/tesi-fig1039.jpg",
       "didascalia": "Storie di Lucrezia, dipinto murale applicato su pannello. Verona, Museo di Castelvecchio, già palazzo di Cansignorio della Scala.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Musei Civici di Verona. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1039"
+     },
+     {
+      "src": "img/verona-palazzo-cansignorio/nor-B9.jpg",
+      "didascalia": "Verona, Museo di Castelvecchio: scena di battaglia, affresco staccato dal palazzo scaligero, particolare.",
+      "crediti": "M. Beato, su gentile concessione Museo di Castelvecchio. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 32, fig. 9 (saggio di M. Beato)"
      }
     ],
     "perduto": false
@@ -7999,12 +8178,42 @@
     "a": 1375,
     "fonti": "De Cristofaro 2023, p. 338.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 338"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 338",
+     "Piccoli, Fausta, Pittura tardomedievale in casa Salerni a Verona: la sala con gli Uomini illustri e le camere pictae (con una nuova proposta per la bottega di Giovanni Badile), in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 87–103, p. 96"
     ],
-    "extra": [],
+    "extra": [
+     "Nella grande sala voltata della torre del Capitanio restano tracce di un giardino con alberi sottili e uccelli, databile intorno agli anni Ottanta del Trecento, forse a imitazione del broilum di Cansignorio dietro il palazzo (Piccoli 2020, p. 96)."
+    ],
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Verificare.",
+    "foto": [
+     {
+      "src": "img/verona-palazzo-cansignorio/nor-P11.jpg",
+      "didascalia": "Verona, torre del Capitanio: decorazione dipinta con giardino e volatili, particolare.",
+      "crediti": "Riproduzione da F. Piccoli, Altichiero e la pittura a Verona nella tarda età scaligera, Verona 2010. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 94, fig. 11 (saggio di F. Piccoli)"
+     }
+    ],
+    "perduto": false
+   },
+   {
+    "nome": "Sottoportico: fregi",
+    "collocazione": "Verona, sottoportico del palazzo del Tribunale, antica dimora di Cansignorio: un tratto verso piazza dei Signori e uno verso il cortile interno.",
+    "autore": "Ambito veronese, vicino al repertorio della bottega di Bartolomeo Sacchetto (Rasmo, Ferrari).",
+    "committenza": "Nel tratto sul cortile lo stemma dei Barbaro: Zaccaria Barbaro fu capitano della città nel 1475.",
+    "soggetto": "Fregi con tondi ed elementi vegetali.",
+    "iconografia": "Fregi con tondi ed elementi vegetali; il tratto verso piazza dei Signori è più antico.",
+    "cronologia": "Quattrocento; il tratto sul cortile intorno al 1475",
+    "da": 1450,
+    "a": 1480,
+    "fonti": "Gambarotto 2020, p. 61 e nota 33 (con Ferrari 2010, p. 142).",
+    "bib": [
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Sottoportico accessibile.",
     "foto": [],
     "perduto": false
    }
@@ -8087,9 +8296,12 @@
     "a": 1375,
     "fonti": "De Cristofaro 2023, p. 340.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 340"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 340",
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123, pp. 107, 110–111"
     ],
-    "extra": [],
+    "extra": [
+     "De Cristofaro distingue la stanza d'ingresso del primo piano, con losanghe non tangenti come a Castelvecchio e un grande san Cristoforo di metà secolo, e la sala caminata, con riquadri a reticolo geometrico di linee spezzate e curve con elementi vegetali, sul modello veronese; per la datazione rimanda al Cristo in mandorla presso l'ingresso (De Cristofaro 2020, pp. 107, 110–111)."
+    ],
     "motivo": "frammenti",
     "visitabile": "Sì",
     "visita": "Biblioteca comunale: verificare orari.",
@@ -8103,6 +8315,16 @@
       "src": "img/san-zeno-montagna-ca-montagna/tesi-fig1043.jpg",
       "didascalia": "Decorazioni geometriche, dipinto murale. San Zeno di Montagna, Ca'Montagna, sala del primo piano.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di San Zeno di Montagna. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1043"
+     },
+     {
+      "src": "img/san-zeno-montagna-ca-montagna/nor-C3.jpg",
+      "didascalia": "San Zeno di Montagna, Ca' Montagna, stanza d'ingresso del primo piano: losanghe.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 107, fig. 3 (saggio di D. De Cristofaro)"
+     },
+     {
+      "src": "img/san-zeno-montagna-ca-montagna/nor-C8.jpg",
+      "didascalia": "San Zeno di Montagna, Ca' Montagna, sala caminata del primo piano: reticolo geometrico, particolare.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 111, fig. 8 (saggio di D. De Cristofaro)"
      }
     ],
     "perduto": false
@@ -8236,14 +8458,17 @@
     "committenza": "Ignota.",
     "soggetto": "Suonatori, amanti, selvatici, assedio; santi.",
     "iconografia": "Su fondo bianco a decoro geometrico-floreale, su due livelli: suonatori, coppie di amanti, un uomo e una donna selvatici a caccia, bevitori di birra, un assedio, una raccolta di frutti allungati; nell'angolo nord Madonna con Bambino e santi, a parte san Cristoforo; ibridi negli sguanci.",
-    "cronologia": "Terzo quarto del Trecento",
-    "da": 1350,
+    "cronologia": "Avanzati anni Quaranta del Trecento (De Cristofaro 2020); terzo quarto del Trecento (De Cristofaro 2023)",
+    "da": 1345,
     "a": 1375,
     "fonti": "De Cristofaro 2023, pp. 342–343.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 342–343"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 342–343",
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123, pp. 113–114"
     ],
-    "extra": [],
+    "extra": [
+     "De Cristofaro 2020 descrive su fondo a dischi rossi e verdi una donna coronata, un uomo calvo che suona due tamburi, un'incoronazione, una caccia con un uomo seminudo armato di clava e una donna con l'arco, due bevitori, un cartiglio e l'assedio di un castello; li data agli avanzati anni Quaranta, dopo la camera d'Amore di Avio e prima delle Storie di san Giuliano del duomo di Trento. L'edificio è sulla via d'accesso al castello (pp. 113–114)."
+    ],
     "motivo": "amore",
     "visitabile": "No",
     "visita": "Abitazione privata.",
@@ -8252,6 +8477,11 @@
       "src": "img/gemona-casa-antonelli/tesi-fig1048.jpg",
       "didascalia": "Casa Antonelli, Gemona del Friuli, sala del primo piano.",
       "crediti": "Foto Dario De Cristofaro. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1048"
+     },
+     {
+      "src": "img/gemona-casa-antonelli/nor-C10.jpg",
+      "didascalia": "Gemona del Friuli, casa Antonelli: scena di incoronazione, particolare.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 113, fig. 10 (saggio di D. De Cristofaro)"
      }
     ],
     "perduto": false
@@ -8276,15 +8506,18 @@
     "autore": "Anonimo.",
     "committenza": "Ignota (stemma sulle pettenelle quattrocentesche non identificato).",
     "soggetto": "Tendaggio sorretto da figure; clipei con ritratti.",
-    "iconografia": "Fregio vegetale con clipei abitati da uomini e donne; un grande tendaggio a motivi geometrici fino al pavimento, sorretto da ragazze e uomini con abiti di metà Trecento.",
-    "cronologia": "Metà del Trecento",
-    "da": 1340,
+    "iconografia": "Fregio vegetale con clipei abitati da uomini e donne; un grande tendaggio a motivi geometrici fino al pavimento, sorretto da ragazze e uomini con abiti di metà Trecento. Sulle pareti corte, da sinistra: un giovane con gonnella ocra e cappuccio a becchetto, una donna in gonnella rossa e guarnacca arancione con ampio scollo e manicottoli orlati, un uomo vestito come lei, un'altra donna; sulla parete vicina un uomo con guarnacca smanicata e cappuccio arrotolato e tre donne. Il tendaggio bruno porta un reticolo mistilineo con elementi fogliacei.",
+    "cronologia": "Anni Trenta-Quaranta del Trecento (De Cristofaro 2020); metà del Trecento (De Cristofaro 2023); seconda metà del Trecento o primo Quattrocento (bibliografia precedente)",
+    "da": 1330,
     "a": 1360,
     "fonti": "De Cristofaro 2023, p. 343 (contro le datazioni di Casadio e Cozzi).",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 343"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 343",
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123, pp. 108–110"
     ],
-    "extra": [],
+    "extra": [
+     "De Cristofaro 2020 anticipa la datazione agli anni Trenta-Quaranta del Trecento: scollo circolare, maniche senza aggiunte di pelliccia, vesti ancora larghe e simili tra uomini e donne; la fascia sotto il soffitto, identica nelle due stanze, fa pensare a un unico cantiere (pp. 108–110)."
+    ],
     "motivo": "stoffe",
     "visitabile": "Sì",
     "visita": "Casa Cavazzini: museo.",
@@ -8293,6 +8526,21 @@
       "src": "img/udine-casa-cavazzini/tesi-fig1049.jpg",
       "didascalia": "Udine, casa Cavazzini, primo piano, prima sala.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di Arte Contemporanea di Udine. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1049"
+     },
+     {
+      "src": "img/udine-casa-cavazzini/nor-T9.jpg",
+      "didascalia": "Udine, casa Cavazzini, prima stanza: tendaggio sorretto da figure.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. IX (saggio di D. De Cristofaro)"
+     },
+     {
+      "src": "img/udine-casa-cavazzini/nor-C4.jpg",
+      "didascalia": "Udine, casa Cavazzini, prima stanza: figura femminile reggicortina.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 108, fig. 4 (saggio di D. De Cristofaro)"
+     },
+     {
+      "src": "img/udine-casa-cavazzini/nor-C6.jpg",
+      "didascalia": "Udine, casa Cavazzini: fascia decorativa sotto il soffitto, uguale nelle due stanze.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 110, fig. 6 (saggio di D. De Cristofaro)"
      }
     ],
     "perduto": false
@@ -8304,14 +8552,17 @@
     "committenza": "Ignota.",
     "soggetto": "Ibridi e mostri a grisaille.",
     "iconografia": "Fregio vegetale, zoccolatura a tendaggio e tre file di riquadri a finti marmi: rombi in alto, ibridi e mostri a grisaille nelle altre due, vicini al taccuino della Morgan Library.",
-    "cronologia": "Metà del Trecento",
-    "da": 1340,
+    "cronologia": "Anni Trenta-Quaranta del Trecento (De Cristofaro 2020); metà del Trecento (De Cristofaro 2023); seconda metà del Trecento o primo Quattrocento (bibliografia precedente)",
+    "da": 1330,
     "a": 1360,
     "fonti": "De Cristofaro 2023, pp. 343–344.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 343–344"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 343–344",
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123, pp. 108–110"
     ],
-    "extra": [],
+    "extra": [
+     "L'intonaco mostra la stesura a pontate, forse a mezzo fresco (De Cristofaro 2020, nota 30)."
+    ],
     "motivo": "frammenti",
     "visitabile": "Sì",
     "visita": "Casa Cavazzini: museo.",
@@ -8325,6 +8576,11 @@
       "src": "img/udine-casa-cavazzini/tesi-fig1051.jpg",
       "didascalia": "Confronto tra i parati decorativi dei due ambienti affrescati (sopra, prima sala; sotto, seconda sala). Udine, Casa Cavazzini, primo piano.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di Arte Contemporanea di Udine. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1051"
+     },
+     {
+      "src": "img/udine-casa-cavazzini/nor-C5.jpg",
+      "didascalia": "Udine, casa Cavazzini, seconda stanza: finti marmi e figure mostruose a grisaille.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 109, fig. 5 (saggio di D. De Cristofaro)"
      }
     ],
     "perduto": false
@@ -8857,7 +9113,7 @@
     "a": 1480,
     "fonti": "SIGEC ICCD5384079, ICCD5384085, ICCD5384093 (Simeoni 1909, p. 103; Schweikhart 1973, pp. 197-198 nota 6; Pittura murale Verona 1985, pp. 136-139).",
     "bib": [
-     "Pittura murale Verona, 1985 (titolo abbreviato come nelle schede SIGEC; da verificare)"
+     "Cova, M.; Forti, G. (a cura di), Pittura murale a Verona. Catalogo delle superfici esterne intonacate e dipinte. Secoli XIV–XV, vol. I, Verona 1985"
     ],
     "extra": [],
     "motivo": "araldica",
@@ -8882,7 +9138,7 @@
   "ambienti": [
    {
     "nome": "Androne: fregio",
-    "collocazione": "Verona, palazzo Emilei Forti (già galleria d'arte moderna): androne del primo edificio duecentesco, poi ampliato.",
+    "collocazione": "Verona, palazzo Emilei Forti (già galleria d'arte moderna): androne del primo edificio duecentesco, poi ampliato. Il palazzo appartenne ai Nascinguerra, poi a Ezzelino da Romano e ai Castelbarco, dal tardo Quattrocento agli Emilei (Piccoli 2020, p. 88).",
     "autore": "Anonimo veronese.",
     "committenza": "Non documentata (stemma gentilizio).",
     "soggetto": "Fregio con busto virile in medaglione.",
@@ -8893,7 +9149,64 @@
     "fonti": "SIGEC ICCD5400480, ICCD5400482, ICCD5400483 (Dal Forno 1973, p. 196; Pittura murale Verona 1985, pp. 72-73).",
     "bib": [
      "Dal Forno, Federico, Case e palazzi di Verona, Verona 1973, p. 196",
-     "Pittura murale Verona, 1985 (titolo abbreviato come nelle schede SIGEC; da verificare)"
+     "Cova, M.; Forti, G. (a cura di), Pittura murale a Verona. Catalogo delle superfici esterne intonacate e dipinte. Secoli XIV–XV, vol. I, Verona 1985"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Edificio comunale chiuso al pubblico.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Sala al primo piano: losanghe",
+    "collocazione": "Verona, palazzo Emilei Forti, ala medievale, sala al primo piano, poi parte dell'AMO, museo della Fondazione Arena.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Forse Guglielmo II Castelbarco, se proprietario del palazzo in quegli anni.",
+    "soggetto": "Losanghe a finto marmo e velario.",
+    "iconografia": "Sotto un doppio fregio, il registro centrale a losanghe rosse e verdi con linee bianche e centri quadrati scuri, con una seconda pennellata più scura che imita il rosso di Verona brecciato; in basso un velario a motivi floreali. Decorati anche gli intradossi di porte e finestre. Il disegno era tracciato con fili battuti a sanguigna. Martellinatura estesa.",
+    "cronologia": "Primi anni del Trecento (Piccoli); prima metà del secolo",
+    "da": 1300,
+    "a": 1340,
+    "fonti": "De Cristofaro 2020, pp. 106–108 (con Frattaroli 1987, 1995, 2007; Di Lieto 1987, 2007; Devoti 2007; Piccoli 2012).",
+    "bib": [
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123",
+     "Piccoli, F., Le pitture medievali, in Il palazzo e la città. Le vicende di palazzo Emilei Forti a Verona, a cura di L. Olivato, G. Ruffo, Verona 2012, pp. 51–60"
+    ],
+    "extra": [
+     "Per De Cristofaro il motivo, di origine mediorientale e giunto attraverso Venezia, si diffonde nei territori di influenza scaligera: Castelvecchio, case canonicali, Ca' Montagna, torre Massarelli e la casa delle Guardie di Avio."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "AMO, Fondazione Arena: verificare l'apertura.",
+    "foto": [
+     {
+      "src": "img/verona-palazzo-emilei-forti/nor-T8.jpg",
+      "didascalia": "Verona, palazzo Emilei Forti: dipinto murale con decorazione a losanghe.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. VIII (saggio di D. De Cristofaro)"
+     },
+     {
+      "src": "img/verona-palazzo-emilei-forti/nor-C2.jpg",
+      "didascalia": "Verona, palazzo Emilei Forti: losanghe, particolare.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 106, fig. 2 (saggio di D. De Cristofaro)"
+     }
+    ],
+    "perduto": false
+   },
+   {
+    "nome": "Loggia: fregio con stemmi",
+    "collocazione": "Verona, palazzo Emilei Forti, loggia.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Emilei.",
+    "soggetto": "Fregio con stemmi in tondi.",
+    "iconografia": "Tondi con stemmi alternati a elementi vegetali disposti a girali simmetrici, di cultura tardogotica.",
+    "cronologia": "Anni Sessanta del Quattrocento",
+    "da": 1460,
+    "a": 1470,
+    "fonti": "Gambarotto 2020, pp. 60–61 (con Zamperini 2012, p. 87).",
+    "bib": [
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67",
+     "Zamperini, A., La famiglia innanzitutto: gli Emilei a Santa Cecilia e la decorazione pittorica del loro palazzo tra Quattro e Cinquecento, in Il palazzo e la città, a cura di L. Olivato, G. Ruffo, Verona 2012, pp. 87–96"
     ],
     "extra": [],
     "motivo": "araldica",
@@ -8955,6 +9268,579 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Proprietà privata.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "rovereto-via-della-terra-12",
+  "nome": "Edificio in via della Terra 12",
+  "comune": "Rovereto",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.8899,
+  "lon": 11.0434,
+  "approx": true,
+  "kq": "Edificio in via della Terra 12 Rovereto",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Facciata laterale: stemma d'Austria",
+    "collocazione": "Rovereto, via della Terra 12–14, facciata laterale dell'edificio accanto alla torre civica sopra la porta settentrionale della città antica; stemma rimesso in luce nei lavori del 2016.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota; lo stemma rimanda ai duchi d'Austria.",
+    "soggetto": "Stemma d'Austria con motivi vegetali.",
+    "iconografia": "Scudo d'Austria (rosso alla fascia d'argento) circondato da motivi vegetali stilizzati, più ornato ma analogo per forma a quello di casa Pandolfi ad Ala.",
+    "cronologia": "Primo decennio del Quattrocento",
+    "da": 1400,
+    "a": 1410,
+    "fonti": "Gambarotto 2020, p. 57 e fig. 6; Dellantonio 2020, p. 73 e nota 22 (scoperta nel 2016).",
+    "bib": [
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67",
+     "Dellantonio, Giovanni, Araldica nobiliare e animali moralizzati negli affreschi di casa Pandolfi ad Ala intorno al 1400: una testimonianza della Lega del Falco e della precoce fortuna de Die Blumen der Tugend?, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 69–85"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Visibile dalla strada.",
+    "foto": [
+     {
+      "src": "img/rovereto-via-della-terra-12/nor-G6.jpg",
+      "didascalia": "Rovereto, edificio in via della Terra 12: stemma d'Austria.",
+      "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 58, fig. 6 (saggio di G. Gambarotto)"
+     }
+    ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "rovereto-palazzo-pretorio",
+  "nome": "Palazzo pretorio (palazzo comunale)",
+  "comune": "Rovereto",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.8893,
+  "lon": 11.045,
+  "approx": true,
+  "kq": "Palazzo pretorio (palazzo comunale) Rovereto",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Sala del Consiglio: fregio",
+    "collocazione": "Rovereto, antico palazzo pretorio, oggi palazzo comunale, sala del Consiglio; edificio rifabbricato per il podestà veneziano Pietro Venier tra il 1476 e il 1479.",
+    "autore": "Ambito veneto; fortemente ridipinto da Augusto Sezanne dal 1894.",
+    "committenza": "Podestà veneziano Pietro Venier.",
+    "soggetto": "Fregio con tondi e busti imperiali.",
+    "iconografia": "Fregio con tondi circondati da elementi vegetali simmetrici; nei tondi teste probabilmente di imperatori romani, rifatte dal restauratore in uno stile fantasioso. Riscoperto su muri «imbianchiti di calce». Sulla facciata un motivo geometrico, forse coevo alla scacchiera di casa Bontadi.",
+    "cronologia": "Circa 1476–1479 (rifacimento del 1894)",
+    "da": 1476,
+    "a": 1479,
+    "fonti": "Gambarotto 2020, pp. 62–63 (con Chini 1897, Gerola 1912, Leoni 2003).",
+    "bib": [
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67",
+     "Leoni, G., Il Palazzo Pretorio di Rovereto. La storia, il restauro, Mori 2003",
+     "Chini, G., Il palazzo municipale di Rovereto, Rovereto 1897"
+    ],
+    "extra": [
+     "I busti nei tondi sono in gran parte di Sezanne: la lettura dell'originale è affidata alle descrizioni ottocentesche."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Sede comunale: verificare l'accesso alla sala del Consiglio.",
+    "foto": [
+     {
+      "src": "img/rovereto-palazzo-pretorio/nor-G12.jpg",
+      "didascalia": "Rovereto, palazzo comunale, sala del Consiglio: fregio con ritratto imperiale (rifacimento di A. Sezanne, 1894).",
+      "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 62, fig. 12 (saggio di G. Gambarotto)"
+     }
+    ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "verona-casa-salerni",
+  "nome": "Casa Salerni",
+  "comune": "Verona",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.4446,
+  "lon": 10.9994,
+  "approx": true,
+  "kq": "Casa Salerni Verona",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Sala d'ingresso: Uomini illustri",
+    "collocazione": "Verona, via Massalongo 5, palazzo dei Salerni nell'isolato tra via Massalongo, corso Sant'Anastasia, vicolo Due Mori e via Forti: primo piano ammezzato, in origine un unico grande ambiente a pianterreno (circa 9,5 × 8,5 m, alto 6,5 m), forse la sala d'accesso affacciata sulla corte, oggi diviso in più stanze.",
+    "autore": "Anonimo veronese; tra i pittori presenti negli atti dei Salerni nel 1385 compaiono Simeone di Silvestro dalle Corazze e Pietro di Giacomo.",
+    "committenza": "Ramo principale dei Salerni, mercanti di seta di origine pistoiese: Giovanni († 1387) oppure i figli Dolcetto e Nicola.",
+    "soggetto": "Serie di Uomini illustri in armatura.",
+    "iconografia": "Sotto un fregio con nastro a spirale avvolto a un bastone, una serie regolare di edicole ad archi inflessi su colonne, con figure intere in armatura che reggono vessilli e talora scudi, nessuna armata; alcune con barbuta o bacinetto, altre a capo scoperto, due con la mitra vescovile e una con la tiara papale. Accanto, edifici scorciati con portali. Restano 14 delle 34 figure del registro superiore e tracce di un secondo registro; forse ce n'era un terzo. Confronti con la sala Grande di Altichiero, la cappella di San Nicolò a Bolzano e i Nove prodi di palazzo Datini a Prato.",
+    "cronologia": "Ultimo quarto del Trecento",
+    "da": 1375,
+    "a": 1400,
+    "fonti": "Piccoli 2020, pp. 87–91 (prima menzione in Ferrari 1997, pp. 176–178, che vi vedeva un esercito in parata).",
+    "bib": [
+     "Piccoli, Fausta, Pittura tardomedievale in casa Salerni a Verona: la sala con gli Uomini illustri e le camere pictae (con una nuova proposta per la bottega di Giovanni Badile), in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 87–103",
+     "Ferrari, S., Piazza Santa Anastasia e l'isolato di Palazzo Forti. Palazzi, logge e architetture dipinte nel secondo Trecento, in Lo spazio nelle città venete (1348–1509), a cura di E. Guidoni, U. Soragni, Roma 1997, pp. 176–178"
+    ],
+    "extra": [
+     "L'abito militare anche per laici ed ecclesiastici esprimerebbe un modello di virtus militare, come nel riquadro Cavalli di Altichiero in Sant'Anastasia (Piccoli 2020, p. 90).",
+     "Nel 1438 l'inventario di Tommaso Salerni ricorda una corte interna con loggia, forse da identificare con questo ambiente."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": [
+     {
+      "src": "img/verona-casa-salerni/nor-T12.jpg",
+      "didascalia": "Verona, casa Salerni: ciclo con gli Uomini illustri, particolare.",
+      "crediti": "Fausta Piccoli (per cortese autorizzazione dell'architetto Bonaventura Romano). Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. XII (saggio di F. Piccoli)"
+     },
+     {
+      "src": "img/verona-casa-salerni/nor-T13.jpg",
+      "didascalia": "Verona, casa Salerni: Uomini illustri, figura con tiara, particolare.",
+      "crediti": "Fausta Piccoli (per cortese autorizzazione dell'architetto Bonaventura Romano). Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. XIII (saggio di F. Piccoli)"
+     },
+     {
+      "src": "img/verona-casa-salerni/nor-P1.jpg",
+      "didascalia": "Verona, casa Salerni: fregio e figura in armatura entro edicola.",
+      "crediti": "Fausta Piccoli (per cortese autorizzazione dell'architetto Bonaventura Romano). Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 88, fig. 1 (saggio di F. Piccoli)"
+     },
+     {
+      "src": "img/verona-casa-salerni/nor-P3.jpg",
+      "didascalia": "Verona, casa Salerni: Uomini illustri, particolare.",
+      "crediti": "Fausta Piccoli (per cortese autorizzazione dell'architetto Bonaventura Romano). Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 89, fig. 3 (saggio di F. Piccoli)"
+     },
+     {
+      "src": "img/verona-casa-salerni/nor-P4.jpg",
+      "didascalia": "Verona, casa Salerni: Uomini illustri, particolare.",
+      "crediti": "Fausta Piccoli (per cortese autorizzazione dell'architetto Bonaventura Romano). Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 89, fig. 4 (saggio di F. Piccoli)"
+     }
+    ],
+    "perduto": false
+   },
+   {
+    "nome": "Camere dell'inventario del 1438",
+    "collocazione": "Verona, casa di Tommaso Salerni presso la chiesa di San Biagio (oggi scomparsa): palazzo a due piani con ventun ambienti, descritto nell'inventario post mortem del 1438.",
+    "autore": "Forse la bottega di Giovanni Badile con i pittori dalle Lance e dagli Orologi, testimoni negli atti dei Salerni (Battista dalle Lance, Giacomo dagli Orologi, Antonio da Ponte Pietra).",
+    "committenza": "Salerni (Tommaso e predecessori).",
+    "soggetto": "Alberi da frutto, lauri, palme e cortine di vaio.",
+    "iconografia": "Il notaio identifica le stanze dai soggetti dipinti: una camera «a ranciis» (aranci), una «a variis» (cortine di vaio), una «picta a lauris», una «a palmis» e la sala caminata «picta a magragnis» (melograni). Piccoli confronta i giardini con la torre del Capitanio, il castello carrarese, palazzo Datini a Prato e le case fiorentine, e con i modelli dei Tacuina sanitatis.",
+    "cronologia": "Fine del Trecento – primi decenni del Quattrocento",
+    "da": 1390,
+    "a": 1438,
+    "fonti": "Piccoli 2020, pp. 94–98 (ASVr, Ufficio del Registro, Istrumenti, reg. 113, cc. 1070v–1082v).",
+    "bib": [
+     "Piccoli, Fausta, Pittura tardomedievale in casa Salerni a Verona: la sala con gli Uomini illustri e le camere pictae (con una nuova proposta per la bottega di Giovanni Badile), in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 87–103",
+     "Crestani, C.; Varanini, G.M., Il patrizio Gian Nicola Salerni e la sua biblioteca (XV sec.), in Archivio Storico Italiano, CLXI, 2003, pp. 455–502"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Perdute.",
+    "foto": [],
+    "perduto": true
+   }
+  ]
+ },
+ {
+  "id": "verona-casa-giulietta",
+  "nome": "Casa Cappello (casa di Giulietta)",
+  "comune": "Verona",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.4419,
+  "lon": 10.9986,
+  "approx": true,
+  "kq": "Casa Cappello (casa di Giulietta) Verona",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Cortina di vaio",
+    "collocazione": "Verona, via Cappello, casa dei Cappello, oggi nota come casa di Giulietta.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Cappello.",
+    "soggetto": "Cortina di vaio.",
+    "iconografia": "Decorazione dipinta che simula cortine di vaio appese alla parte alta della parete, motivo diffuso in area veneta e toscana.",
+    "cronologia": "Fine del Trecento – inizio del Quattrocento",
+    "da": 1380,
+    "a": 1420,
+    "fonti": "Piccoli 2020, p. 96 e fig. 10.",
+    "bib": [
+     "Piccoli, Fausta, Pittura tardomedievale in casa Salerni a Verona: la sala con gli Uomini illustri e le camere pictae (con una nuova proposta per la bottega di Giovanni Badile), in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 87–103"
+    ],
+    "extra": [
+     "Piccoli segnala lo stesso motivo in una casa di piazza Erbe, in un'abitazione di via Duomo e a palazzo Trabucchi in via Cappelletta (Carrara, Lonardi, Zambelli 1987)."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Casa di Giulietta, museo civico: verificare se l'ambiente è nel percorso.",
+    "foto": [
+     {
+      "src": "img/verona-casa-giulietta/nor-P10.jpg",
+      "didascalia": "Verona, casa Cappello: decorazione dipinta con cortina di vaio, particolare.",
+      "crediti": "Fausta Piccoli. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 93, fig. 10 (saggio di F. Piccoli)"
+     }
+    ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "verona-case-canonicali",
+  "nome": "Case canonicali del Duomo",
+  "comune": "Verona",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.4473,
+  "lon": 10.9968,
+  "approx": true,
+  "kq": "Case canonicali del Duomo Verona",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Vizi e Virtù",
+    "collocazione": "Verona, complesso canonicale del duomo (domus canonicorum).",
+    "autore": "Anonimo veronese.",
+    "committenza": "Capitolo della cattedrale.",
+    "soggetto": "Vizi e Virtù su fondo a losanghe.",
+    "iconografia": "Eleganti figure femminili vestite alla moda che personificano le Virtù, abbinate ai Vizi, su uno sfondo disordinato a losanghe.",
+    "cronologia": "Anni Quaranta del Trecento (lunghi manicottoli e scolli)",
+    "da": 1340,
+    "a": 1350,
+    "fonti": "De Cristofaro 2020, pp. 107 e 115 (con Flores d'Arcais 2002, Ferrari 2007, Franco 2007).",
+    "bib": [
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123",
+     "Flores d'Arcais, F., Un ciclo di affreschi con «Virtù» e «Vizi» nel complesso canonicale di Verona, in Arte Veneta, 56, 2002, pp. 7–16",
+     "Ferrari, S., Le domus canonicorum del duomo di Verona, in Medioevo: la Chiesa e il palazzo, a cura di A.C. Quintavalle, Milano 2007, pp. 291–301"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Verificare l'accesso agli ambienti canonicali.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "verona-casa-taddea-carrara",
+  "nome": "Casa di Taddea da Carrara",
+  "comune": "Verona",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.4462,
+  "lon": 10.9978,
+  "approx": true,
+  "kq": "Casa di Taddea da Carrara Verona",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Facciata: stemmi scaligeri",
+    "collocazione": "Verona, la cosiddetta casa di Taddea da Carrara (via Pietà Vecchia secondo Gambarotto; il palazzo scaligero di Taddea è in via Duomo 18, trasformato nell'Ottocento), muro perimetrale.",
+    "autore": "Anonimo veronese.",
+    "committenza": "Taddea da Carrara, moglie di Mastino II della Scala, che vi si trasferì con i figli nel 1348.",
+    "soggetto": "Stemmi scaligeri.",
+    "iconografia": "Serie di stemmi scaligeri sul muro perimetrale; sulla merlatura di sinistra si distingue ancora un cane che regge una scala. Una delle più antiche facciate trecentesche conservate a Verona.",
+    "cronologia": "Dopo il 1348",
+    "da": 1348,
+    "a": 1360,
+    "fonti": "Gambarotto 2020, p. 58 (con Schweikhart 1973, p. 191; Cova, Forti 1985, pp. 32–35).",
+    "bib": [
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67",
+     "Cova, M.; Forti, G. (a cura di), Pittura murale a Verona. Catalogo delle superfici esterne intonacate e dipinte. Secoli XIV–XV, vol. I, Verona 1985, pp. 32–35",
+     "Schweikhart, G., Fassadenmalerei in Verona vom 14. bis zum 20. Jahrhundert, Monaco 1973, p. 191"
+    ],
+    "extra": [
+     "Posizione approssimativa: da verificare l'indirizzo esatto."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Visibile dalla strada.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "aquileia-casa-bertoli",
+  "nome": "Casa Bertoli",
+  "comune": "Aquileia",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.7695,
+  "lon": 13.369,
+  "approx": true,
+  "kq": "Casa Bertoli Aquileia",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Stanza al primo piano",
+    "collocazione": "Aquileia, casa Bertoli, nella contrata Maioris Ecclesiae, stanza al primo piano.",
+    "autore": "Anonimo, che conosce gli affreschi di Giotto all'Arena.",
+    "committenza": "Ignota (stemmi non identificati).",
+    "soggetto": "Velario a orbicoli e fregio con stemmi.",
+    "iconografia": "In alto un fregio vegetale intervallato da riquadri geometrici con stemmi non identificati; al centro un alto velario rosso con orbicoli a fiori inscritti e cimosa dorata, appeso con una fila regolare di fili bianchi. Nell'angolo sud-est un'Imago Pietatis. Anche la muratura esterna aveva un parato a losanghe.",
+    "cronologia": "Prima metà del Trecento (dopo il 1305)",
+    "da": 1305,
+    "a": 1350,
+    "fonti": "De Cristofaro 2020, pp. 108, 110 (con Rizzi 1957, Buora, Casadio 2011, Cozzi 2014).",
+    "bib": [
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123",
+     "Cozzi, E., Gli affreschi del Trecento in Casa Bertoli ad Aquileia, in AFAT, 32, 2014, pp. 11–30"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Verificare l'accesso.",
+    "foto": [
+     {
+      "src": "img/aquileia-casa-bertoli/nor-C7.jpg",
+      "didascalia": "Aquileia, casa Bertoli, stanza del primo piano: finto velario con orbicoli.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 111, fig. 7 (saggio di D. De Cristofaro)"
+     }
+    ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "venzone-scontro-cavalieri",
+  "nome": "Scontro tra cavalieri (già case Binfar)",
+  "comune": "Venzone",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.3317,
+  "lon": 13.1386,
+  "approx": true,
+  "kq": "Scontro tra cavalieri (già case Binfar) Venzone",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Scontro tra cavalieri e sant'Eligio",
+    "collocazione": "Venzone, dipinto staccato dalle case Binfar, oggi murato nella sala consiliare del palazzo comunale; sopravvissuto ai bombardamenti e al terremoto del 1976.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota; il cavaliere vincitore porta lo stemma di Venzone.",
+    "soggetto": "Scontro tra due cavalieri; sant'Eligio.",
+    "iconografia": "Il cavaliere vincente, con lo stemma cittadino su scudo e gualdrappa, elmo pentolare, giacco con ribattini e tunica, trafigge con la lancia l'avversario, che porta uno scudo sanguigno con capo nero (non lo stemma di Gemona) e un elmo con camaglio; sullo sfondo solo alberi fioriti. A sinistra sant'Eligio con gli attrezzi del fabbro. Forse un'esaltazione dell'orgoglio civico.",
+    "cronologia": "Anni Cinquanta-Sessanta del Trecento (abito di sant'Eligio)",
+    "da": 1350,
+    "a": 1370,
+    "fonti": "De Cristofaro 2020, pp. 112–113 (con Belluno 1972, Cozzi 1976 e 1980, Casadio 1996).",
+    "bib": [
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123"
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Su prenotazione",
+    "visita": "Sala consiliare del municipio: chiedere all'ufficio IAT di Venzone.",
+    "foto": [
+     {
+      "src": "img/venzone-scontro-cavalieri/nor-T10.jpg",
+      "didascalia": "Venzone, municipio: sant'Eligio e scontro tra cavalieri, già presso le case Binfar.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. X (saggio di D. De Cristofaro)"
+     },
+     {
+      "src": "img/venzone-scontro-cavalieri/nor-C9.jpg",
+      "didascalia": "Venzone, municipio: sant'Eligio e scontro tra cavalieri.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 112, fig. 9 (saggio di D. De Cristofaro)"
+     }
+    ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "venezia-virtu-san-zulian",
+  "nome": "Virtù da una casa presso San Zulian",
+  "comune": "Venezia",
+  "prov": "VE",
+  "regione": "Veneto",
+  "lat": 45.4352,
+  "lon": 12.3383,
+  "approx": true,
+  "kq": "Virtù da una casa presso San Zulian Venezia",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Virtù (staccate)",
+    "collocazione": "Venezia, edificio privato presso San Zulian: dipinti staccati nel 1913, oggi al Museo Correr.",
+    "autore": "Maestro veneziano isolato, aggiornato sugli esempi giotteschi.",
+    "committenza": "Ignota.",
+    "soggetto": "Carità, Costanza, Speranza, Temperanza.",
+    "iconografia": "Due riquadri con Carità (dà un pane a un uomo ai suoi piedi), Costanza e Speranza (guarda una figura benedicente nel cielo), e un pannello con la Temperanza e i due vasi; cartigli identificativi. In alto un'architettura di archi gattonati ed edicole con pinnacoli, in prospettiva, sopra un fondo piatto scuro.",
+    "cronologia": "Anni Venti del Trecento (abiti)",
+    "da": 1320,
+    "a": 1330,
+    "fonti": "De Cristofaro 2020, pp. 114–115 (con Longhi 1946, Mariacher 1957, Cozzi 1980 e 2001, Dunlop 2009).",
+    "bib": [
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Museo Correr: verificare se esposte.",
+    "foto": [
+     {
+      "src": "img/venezia-virtu-san-zulian/nor-C11.jpg",
+      "didascalia": "Venezia, Museo Correr: Costanza, dai dipinti già in una casa privata a San Zulian.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 115, fig. 11 (saggio di D. De Cristofaro)"
+     }
+    ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "treviso-storie-otinel",
+  "nome": "Storie di Otinel (casa-torre)",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6655,
+  "lon": 12.2445,
+  "approx": true,
+  "kq": "Storie di Otinel (casa-torre) Treviso",
+  "tipo": "torre",
+  "ambienti": [
+   {
+    "nome": "Storie di Otinel (staccate)",
+    "collocazione": "Treviso, casa-torre in via Vittorio Emanuele, forse dei conti di Collalto; dipinti oggi ai Musei Civici di Treviso.",
+    "autore": "Pittore veneto.",
+    "committenza": "Forse i conti di Collalto.",
+    "soggetto": "Chanson d'Otinel.",
+    "iconografia": "Su tre fasce orizzontali senza cornici definite, le vicende del saraceno Otinel, lo scontro con Rolando e la conversione; nella scena del Battesimo, la meglio conservata, Otinel dalla pelle scura è inginocchiato davanti a un uomo in abiti militari, con dietro soldati e Carlo Magno coronato. Perduto nella Seconda guerra mondiale un pannello con Aristotele e Fillide.",
+    "cronologia": "Metà del Trecento (Cozzi); per De Cristofaro forse più antico (scudi a mandorla come nella loggia dei Cavalieri)",
+    "da": 1300,
+    "a": 1360,
+    "fonti": "De Cristofaro 2020, p. 116 (con Crescini 1903, Gibbs 1992, Cozzi 2013).",
+    "bib": [
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123",
+     "Cozzi, E., Pittore veneto. Chanson di Otinel, in Musei civici di Treviso. La pinacoteca, I, a cura di E. Cozzi, Crocetta del Montello 2013, pp. 202–203"
+    ],
+    "extra": [
+     "Posizione approssimativa: indirizzo della casa-torre da verificare."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Musei Civici di Treviso: verificare se esposte.",
+    "foto": [
+     {
+      "src": "img/treviso-storie-otinel/nor-C12.jpg",
+      "didascalia": "Treviso, Musei Civici: Storie di Otinel, particolare della scena del Battesimo.",
+      "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 116, fig. 12 (saggio di D. De Cristofaro)"
+     }
+    ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "sesto-reghena-abbazia",
+  "nome": "Abbazia di Santa Maria in Sylvis",
+  "comune": "Sesto al Reghena",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.8489,
+  "lon": 12.8162,
+  "approx": true,
+  "kq": "Abbazia di Santa Maria in Sylvis Sesto al Reghena",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Loggetta in facciata: Storie di Otinel",
+    "collocazione": "Sesto al Reghena, abbazia benedettina di Santa Maria in Sylvis, loggetta in facciata.",
+    "autore": "Anonimo.",
+    "committenza": "Abbazia.",
+    "soggetto": "Chanson d'Otinel.",
+    "iconografia": "Ciclo con le storie di Otinel, segno della fortuna del tema nella Marca; l'abito di Belissant permette la datazione.",
+    "cronologia": "Primo decennio del Trecento (Cozzi)",
+    "da": 1300,
+    "a": 1310,
+    "fonti": "De Cristofaro 2020, p. 116 (con Cozzi 1980, 1999, 2001, 2007, 2009).",
+    "bib": [
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123",
+     "Cozzi, E., Pittura murale di epoca romanica, in L'abbazia di Santa Maria di Sesto. L'arte medievale e moderna, a cura di E. Cozzi, G.C. Menis, Sesto al Reghena 2001, pp. 11–38"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Abbazia visitabile.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "udine-affreschi-troiani",
+  "nome": "Loggia con la guerra di Troia",
+  "comune": "Udine",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0645,
+  "lon": 13.237,
+  "approx": true,
+  "kq": "Loggia con la guerra di Troia Udine",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Scene della guerra di Troia (staccate)",
+    "collocazione": "Udine, affreschi rinvenuti nel 1982 nell'area sotto il castello, oggi ai Civici Musei di Udine; probabilmente la «lozia de troianorum et grecorum bello picta» dell'inventario comunale del 1364.",
+    "autore": "Pittore friulano e pittore di scuola bolognese (Cozzi).",
+    "committenza": "Comune di Udine.",
+    "soggetto": "Battaglie della guerra di Troia.",
+    "iconografia": "Scene di battaglia con iscrizioni che nominano «Carsibilant», figlio bastardo di Priamo, e «Toas», cugino di Achille, da un volgarizzamento della materia troiana; sorcotti simili a quelli di palazzo Noriller.",
+    "cronologia": "Entro il 1364",
+    "da": 1340,
+    "a": 1364,
+    "fonti": "Beato 2020, p. 31 (con Cozzi 2002, pp. 402–405).",
+    "bib": [
+     "Beato, Marcello, Gli affreschi di palazzo Noriller. Nuove considerazioni su stile e cronologia, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 25–39, p. 31",
+     "Cozzi, E., Pittore friulano e pittore di scuola bolognese. Fatti della storia di Troia, in Il Gotico nelle Alpi 1350–1450, a cura di E. Castelnuovo, F. de Gramatica, Trento 2002, pp. 402–405"
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Da verificare",
+    "visita": "Civici Musei di Udine (castello): verificare se esposti.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "riva-palazzo-pretorio",
+  "nome": "Palazzo pretorio",
+  "comune": "Riva del Garda",
+  "prov": "TN",
+  "regione": "Trentino",
+  "lat": 45.8858,
+  "lon": 10.8413,
+  "approx": true,
+  "kq": "Palazzo pretorio Riva del Garda",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Volto di dama con bacile (staccato)",
+    "collocazione": "Riva del Garda, palazzo pretorio: affresco staccato, oggi nella pinacoteca del museo civico.",
+    "autore": "Forse Cristoforo Sacchetto, «Magister Christoforus pictor» documentato a Riva nel 1476 e nel 1478 (Spada Pintarelli).",
+    "committenza": "Comunità di Riva.",
+    "soggetto": "Volto di dama e bacile.",
+    "iconografia": "Volto di una dama sormontato da un bacile di rame appeso al muro; uno di tre affreschi staccati dal palazzo.",
+    "cronologia": "Circa 1476–1478",
+    "da": 1476,
+    "a": 1478,
+    "fonti": "Gambarotto 2020, p. 60 e nota 28 (con Spada Pintarelli 1999, Botteri Ottaviani 2004).",
+    "bib": [
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "MAG Museo Alto Garda: verificare se esposto.",
     "foto": [],
     "perduto": false
    }
