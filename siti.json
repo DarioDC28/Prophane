@@ -4313,9 +4313,12 @@
     "a": 1399,
     "fonti": "Delmoro 2006, pp. 64–65 e 69, fig. 12.",
     "bib": [
-     "Delmoro, Roberta, Per gli affreschi perduti della «salla grande dale caze» del Castello Visconteo di Pavia: modelli decorativi del tardo Trecento, in «Arte Lombarda», n.s., 146/148, 2006, pp. 63–72"
+     "Delmoro, Roberta, Per gli affreschi perduti della «salla grande dale caze» del Castello Visconteo di Pavia: modelli decorativi del tardo Trecento, in «Arte Lombarda», n.s., 146/148, 2006, pp. 63–72",
+     "Delmoro, Roberta, Jean d'Arbois e Stefano da Verona: proposte per una rilettura critica, in «Acme», LVII, 2004, 2, pp. 121–162"
     ],
-    "extra": [],
+    "extra": [
+     "Delmoro (2004) attribuisce a Jean d'Arbois, morto a Pavia nel 1399, le figure di dame superstiti nel castello: lo studio di Donata Vicini sulla «camera dominabus», usata tra il 1393 e il 1395 per la firma di atti politici, fissa al 1393 il termine ante quem; Boskovits vi aveva già riconosciuto il miniatore del Guiron le Courtois di Parigi (ms. Nouv. Acq. fr. 5243)."
+    ],
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Castello Visconteo, sede dei Musei civici di Pavia: ambienti trecenteschi perduti.",
@@ -4324,6 +4327,11 @@
       "src": "img/castello-pavia/delmoro-fig12.jpg",
       "didascalia": "Pittore lombardo, dettaglio degli affreschi con Dame, fine del XIV secolo. Pavia, Castello Visconteo.",
       "crediti": "Immagine tratta da R. Delmoro, Per gli affreschi perduti della «salla grande dale caze» del Castello Visconteo di Pavia, «Arte Lombarda», n.s., 146/148, 2006, p. 68, fig. 12"
+     },
+     {
+      "src": "img/castello-pavia/delmoro-dama.jpg",
+      "didascalia": "Jean d'Arbois (attr.), Dama, ante 1393. Pavia, castello visconteo.",
+      "crediti": "Immagine tratta da R. Delmoro, Jean d'Arbois e Stefano da Verona: proposte per una rilettura critica, «Acme», LVII, 2004, 2, fig. 8"
      }
     ],
     "perduto": true
@@ -7704,7 +7712,8 @@
     "a": 1495,
     "fonti": "De Cristofaro 2023, pp. 251–252.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 250–253"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 250–253",
+     "Sambin De Norcen, Maria Teresa, «Ut apud Plinium»: giardino e paesaggio a Belriguardo nel Quattrocento, in Delizie in villa. Il giardino rinascimentale e i suoi committenti, a cura di G. Venturi, F. Ceccarelli, Firenze 2008"
     ],
     "extra": [],
     "motivo": "corte",
@@ -12415,9 +12424,12 @@
     "fonti": "Romano 2013, pp. 254–256 e note 11–19.",
     "bib": [
      "Romano, Serena, Palazzi e castelli dipinti. Nuovi dati sulla pittura lombarda attorno alla metà del Trecento, in Arte di corte in Italia del Nord. Programmi, modelli, artisti, a cura di S. Romano, D. Zaru, Roma 2013, pp. 251–274",
-     "Galli, Lavinia, Gli affreschi nel palazzo arcivescovile di Giovanni Visconti e la formazione di Giovanni da Milano, in «Nuovi studi», III, 1998, pp. 5–13"
+     "Galli, Lavinia, Gli affreschi nel palazzo arcivescovile di Giovanni Visconti e la formazione di Giovanni da Milano, in «Nuovi studi», III, 1998, pp. 5–13",
+     "Rossi, Marco, Arte di corte e naturalismo tra Milano e Avignone all'epoca di Azzone e Giovanni Visconti, in Survivals, revivals, rinascenze. Studi in onore di Serena Romano, a cura di N. Bock, I. Foletti, M. Tomasi, Roma 2017"
     ],
-    "extra": [],
+    "extra": [
+     "Rossi (2017) discute le scoperte nel palazzo arcivescovile legate alla committenza di Giovanni Visconti: l'affresco bucolico riemerso nel sottotetto, forse parte di un ciclo sulle origini di Roma (Faustolo e la lupa), con il suo naturalismo precoce, illusionismo spaziale e gusto antiquario, poi ripresi negli anni Sessanta del Trecento nei castelli viscontei come Pandino; riprende la proposta di Serena Romano di anticipare gli exploits naturalistici lombardi, in rapporto con Avignone e Simone Martini."
+    ],
     "motivo": "racconto",
     "visitabile": "Da verificare",
     "visita": "Frammenti negli appartamenti arcivescovili, accesso limitato.",
