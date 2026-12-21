@@ -62,6 +62,16 @@
     "motivo": "mesi",
     "foto": [
      {
+      "src": "img/torre-aquila/dfc-tav-xix.jpg",
+      "didascalia": "Maestro Venceslao, Maggio (particolare), 1400 circa. Trento, castello del Buonconsiglio, torre Aquila.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bugna), tav. XIX (p. 292, fig. 9)"
+     },
+     {
+      "src": "img/torre-aquila/dfc-tav-xviii.jpg",
+      "didascalia": "Maestro Venceslao, Gennaio (particolare), 1400 circa. Trento, castello del Buonconsiglio, torre Aquila.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bugna), tav. XVIII (p. 277, fig. 1)"
+     },
+     {
       "src": "img/torre-aquila/1797672478274-20110727-trento-buonconsiglio-castle-6609.jpg",
       "didascalia": "",
       "crediti": ""
@@ -92,11 +102,6 @@
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1079"
      },
      {
-      "src": "img/torre-aquila/dfc-p277-f1.jpg",
-      "didascalia": "Maestro Venceslao, Gennaio, fine XIV-inizio XV secolo. Trento, castello del Buonconsiglio, torre Aquila.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bugna), p. 277, fig. 1"
-     },
-     {
       "src": "img/torre-aquila/dfc-p283-f3.jpg",
       "didascalia": "Maestro Venceslao, Aprile (particolare), fine XIV-inizio XV secolo. Trento, castello del Buonconsiglio, torre Aquila.",
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bugna), p. 283, fig. 3"
@@ -110,11 +115,6 @@
       "src": "img/torre-aquila/dfc-p290-f7.jpg",
       "didascalia": "Maestro Venceslao, Agosto-Settembre (particolare), fine XIV-inizio XV secolo. Trento, castello del Buonconsiglio, torre Aquila.",
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bugna), p. 290, fig. 7"
-     },
-     {
-      "src": "img/torre-aquila/dfc-p292-f9.jpg",
-      "didascalia": "Maestro Venceslao, Maggio (part.), fine XIV-inizio XV secolo. Trento, castello del Buonconsiglio, torre Aquila.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bugna), p. 292, fig. 9"
      }
     ],
     "visitabile": "Sì",
@@ -2537,6 +2537,11 @@
     "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
     "foto": [
      {
+      "src": "img/castel-roncolo/dfc-tav-xvi.jpg",
+      "didascalia": "Pittore atesino, Castel Roncolo da nord-ovest, 1390 circa. Castel Roncolo, ala occidentale, stanza dei Giochi, parete est.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), tav. XVI (p. 271, fig. 14)"
+     },
+     {
       "src": "img/castel-roncolo/beato-A67.jpg",
       "didascalia": "Castel Roncolo (Runkelstein), Palazzo ovest, stanza dei giochi cavallereschi.",
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 94, Abb. 67"
@@ -2545,11 +2550,6 @@
       "src": "img/castel-roncolo/beato-A112.jpg",
       "didascalia": "Castel Roncolo (Runkelstein), Palazzo ovest, stanza dei giochi cavallereschi.",
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 140, Abb. 112"
-     },
-     {
-      "src": "img/castel-roncolo/dfc-p271-f14.jpg",
-      "didascalia": "Anonimo, Castel Roncolo da nordovest, 1390 circa. Castel Roncolo, ala occidentale, stanza dei Giochi, parete est.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), p. 271, fig. 14"
      }
     ],
     "perduto": false
@@ -2601,6 +2601,11 @@
     "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
     "foto": [
      {
+      "src": "img/castel-roncolo/dfc-tav-xv.jpg",
+      "didascalia": "Pittore tirolese, Stemma Vintler, 1395 circa. Castel Roncolo, ala occidentale, Badestube, parete nord.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), tav. XV (p. 269, fig. 12)"
+     },
+     {
       "src": "img/castel-roncolo/beato-A71.jpg",
       "didascalia": "Castel Roncolo (Runkelstein), Palazzo ovest, stanza da bagno.",
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 99, Abb. 71"
@@ -2614,11 +2619,6 @@
       "src": "img/castel-roncolo/beato-A107.jpg",
       "didascalia": "Castel Roncolo (Runkelstein), Palazzo ovest, stanza da bagno.",
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 137, Abb. 107"
-     },
-     {
-      "src": "img/castel-roncolo/dfc-p269-f12.jpg",
-      "didascalia": "Anonimo, Stemma Vintler, 1395 circa. Castel Roncolo, ala occidentale, Badestube, parete nord.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), p. 269, fig. 12"
      }
     ],
     "perduto": false
@@ -2646,6 +2646,11 @@
     "visitabile": "Sì",
     "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
     "foto": [
+     {
+      "src": "img/castel-roncolo/dfc-tav-xvii.jpg",
+      "didascalia": "Pittore atesino, Giostra, 1395 circa. Castel Roncolo, ala occidentale, sala del Torneo, parete sud.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), tav. XVII (p. 270, fig. 13)"
+     },
      {
       "src": "img/castel-roncolo/beato-A80.jpg",
       "didascalia": "Castel Roncolo (Runkelstein), Palazzo ovest, sala del torneo.",
@@ -2675,11 +2680,6 @@
       "src": "img/castel-roncolo/tesi-fig1084.jpg",
       "didascalia": "Sala del Torneo. Bolzano, castel Roncolo.",
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1084"
-     },
-     {
-      "src": "img/castel-roncolo/dfc-p270-f13.jpg",
-      "didascalia": "Anonimo, Giostra, 1395 circa. Castel Roncolo, ala occidentale, sala del Torneo, parete sud.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), p. 270, fig. 13"
      }
     ],
     "perduto": false
@@ -4962,6 +4962,11 @@
     "visita": "Accademia Galileiana: verificare l'accesso.",
     "foto": [
      {
+      "src": "img/padova-reggia-carrarese/dfc-tav-xxiv.jpg",
+      "didascalia": "Pittore padovano, Stemmi e cimieri carraresi, metà del XIV secolo. Padova, Accademia Galileiana, biblioteca, anticamera dei cimieri.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), tav. XXIV (p. 348, fig. 1). Nel fascicolo delle tavole le immagini delle tavv. XXIV e XXV risultano scambiate rispetto alle didascalie; qui sono abbinate secondo le figure del saggio"
+     },
+     {
       "src": "img/padova-reggia-carrarese/tesi-fig1013.jpg",
       "didascalia": "Stemmi e imprese carraresi, dipinto murale riportato su pannello. Padova, reggia carrarese, anticamera dei cimieri.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Accademia Galileiana di Padova. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1013"
@@ -4975,11 +4980,6 @@
       "src": "img/padova-reggia-carrarese/tesi-fig1015.jpg",
       "didascalia": "Stemmi e imprese carraresi, dipinto murale. Padova, reggia carrarese, anticamera dei cimieri.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Accademia Galileiana di Padova. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1015"
-     },
-     {
-      "src": "img/padova-reggia-carrarese/dfc-p348-f1.jpg",
-      "didascalia": "Anonimo, Stemmi e cimieri carraresi, metà Trecento. Padova, Accademia Galileiana, biblioteca, anticamera dei cimieri.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), p. 348, fig. 1"
      },
      {
       "src": "img/padova-reggia-carrarese/dfc-p348-f2.jpg",
@@ -5039,9 +5039,9 @@
     "visita": "Verificare l'accesso.",
     "foto": [
      {
-      "src": "img/padova-reggia-carrarese/dfc-p351-f4.jpg",
-      "didascalia": "Anonimo, Imprese e cimieri carraresi, metà Trecento. Padova, Accademia Galileiana, piano mezzanino, particolare delle pareti decorate (già loggia esterna).",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), p. 351, fig. 4"
+      "src": "img/padova-reggia-carrarese/dfc-tav-xxv.jpg",
+      "didascalia": "Pittore padovano, Imprese e cimieri carraresi, metà del XIV secolo. Padova, Accademia Galileiana, piano mezzanino, particolare delle pareti decorate (già loggia esterna).",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), tav. XXV (p. 351, fig. 4). Nel fascicolo delle tavole le immagini delle tavv. XXIV e XXV risultano scambiate rispetto alle didascalie; qui sono abbinate secondo le figure del saggio"
      }
     ],
     "perduto": false
@@ -5253,6 +5253,11 @@
     "visita": "Castello di proprietà comunale, visitabile: verificare orari.",
     "foto": [
      {
+      "src": "img/castello-pandino/dfc-tav-viii.jpg",
+      "didascalia": "Pittore lombardo, Impresa del ghepardo galeato tra le fiamme e cimiero di Bernabò Visconti, 1361 circa. Pandino, castello visconteo.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Ferrari), tav. VIII (p. 164, fig. 6)"
+     },
+     {
       "src": "img/castello-pandino/valenzano-fig193.jpg",
       "didascalia": "Castello visconteo di Pandino, Decorazione degli ambienti e del portico.",
       "crediti": "Giovanna Valenzano. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 322, fig. 193"
@@ -5266,11 +5271,6 @@
       "src": "img/castello-pandino/valenzano-fig36.jpg",
       "didascalia": "Castello visconteo di Pandino, Decorazione degli ambienti e del portico.",
       "crediti": "Giovanna Valenzano. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 215, fig. 36"
-     },
-     {
-      "src": "img/castello-pandino/dfc-p164-f6.jpg",
-      "didascalia": "Anonimo lombardo, Impresa del ghepardo galeato tra le fiamme e cimiero di Bernabò Visconti, 1361 ca. Pandino, castello visconteo.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Ferrari), p. 164, fig. 6"
      }
     ],
     "perduto": false
@@ -5378,6 +5378,11 @@
     "visita": "Perduta.",
     "foto": [
      {
+      "src": "img/verona-palazzo-scaligero/dfc-tav-xii.jpg",
+      "didascalia": "Altichiero da Zevio, Medaglioni con profili imperiali (particolare), 1364. Già Verona, palazzo scaligero di Santa Maria Antica, sala grande, sottarchi, ora Museo degli Affreschi G. B. Cavalcaselle.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di F. Piccoli), tav. XII (p. 214, fig. 1)"
+     },
+     {
       "src": "img/verona-palazzo-scaligero/tesi-fig1036.jpg",
       "didascalia": "Altichiero, Serie di Imperatori, dipinti murali applicati su pannello. Verona, Museo di Cavalcaselle, già palazzo di Cansignorio della Scala, sala grande.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Musei Civici di Verona. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1036"
@@ -5391,11 +5396,6 @@
       "src": "img/verona-palazzo-scaligero/nor-P6.jpg",
       "didascalia": "Ipotesi ricostruttiva della decorazione di Altichiero per la sala Grande di Cansignorio (elaborazione grafica di F. Piccoli).",
       "crediti": "Riproduzione da F. Piccoli, Altichiero e la pittura a Verona nella tarda età scaligera, Verona 2010. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 91, fig. 6 (saggio di F. Piccoli)"
-     },
-     {
-      "src": "img/verona-palazzo-scaligero/dfc-p214-f1.jpg",
-      "didascalia": "Altichiero, Medaglioni con profili imperiali (part.). 1364. Già Verona, palazzo scaligero di Santa Maria Antica, Sala grande, sottarchi, ora Museo degli Affreschi G. B. Cavalcaselle.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di F. Piccoli), p. 214, fig. 1"
      }
     ],
     "perduto": true
@@ -5913,6 +5913,11 @@
     "visita": "Biblioteca Ariostea: sale aperte al pubblico negli orari della biblioteca.",
     "foto": [
      {
+      "src": "img/ferrara-palazzo-paradiso/dfc-tav-xxi.jpg",
+      "didascalia": "Pittore ferrarese, Cimiero di Alberto V d’Este, 1391-1393. Ferrara, palazzo Paradiso (ora Biblioteca Ariostea), piano terra, sala di Ercole, parete sud.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di D. De Cristofaro), tav. XXI (p. 333, fig. 7)"
+     },
+     {
       "src": "img/ferrara-palazzo-paradiso/tesi-fig462.jpg",
       "didascalia": "Maestro di palazzo Paradiso, Storie di Ercole, 1391-1393, dipinto murale. Ferrara, palazzo Paradiso, piano terra, sala di Ercole.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Biblioteca Ariostea di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 462"
@@ -5936,11 +5941,6 @@
       "src": "img/ferrara-palazzo-paradiso/tesi-fig475.jpg",
       "didascalia": "Maestro di palazzo Paradiso, Storie di Ercole, parete sud, stemma e cimiero di Alberto V d'Este committente.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Biblioteca Ariostea di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 475"
-     },
-     {
-      "src": "img/ferrara-palazzo-paradiso/dfc-p333-f7.jpg",
-      "didascalia": "Anonimo ferrarese, Cimiero di Alberto V d’Este, 1391-1393. Ferrara, palazzo Paradiso (ora Biblioteca Ariostea), piano terra, sala di Ercole, parete sud.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di D. De Cristofaro), p. 333, fig. 7"
      }
     ],
     "perduto": false
@@ -6962,6 +6962,11 @@
     "visita": "Sede scolastica.",
     "foto": [
      {
+      "src": "img/ferrara-palazzo-pendaglia/dfc-tav-xxiii.jpg",
+      "didascalia": "Terzo maestro di casa Pendaglia, Divisa borsiana del Battesimo, 1450-1452. Ferrara, palazzo Pendaglia (ora Istituto Orio Vergani), piano terra, ingresso, seconda volta.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di D. De Cristofaro), tav. XXIII (p. 339, fig. 10)"
+     },
+     {
       "src": "img/ferrara-palazzo-pendaglia/tesi-fig805.jpg",
       "didascalia": "Anonimo ferrarese, Storie di Ercole, dipinto murale. Ferrara, palazzo Pendaglia, primo piano, ambiente G.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Provincia di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 805"
@@ -6975,11 +6980,6 @@
       "src": "img/ferrara-palazzo-pendaglia/tesi-fig809.jpg",
       "didascalia": "Anonimo ferrarese, Racemi vegetali, dipinto murale. Palazzo Pendaglia, piano terra.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Provincia di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 809"
-     },
-     {
-      "src": "img/ferrara-palazzo-pendaglia/dfc-p339-f10.jpg",
-      "didascalia": "Terzo maestro di casa Pendaglia, Impresa del Battesimo, 1450-1452. Ferrara, palazzo Pendaglia (ora Istituto Orio Vergani), piano terra, ingresso, seconda volta.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di D. De Cristofaro), p. 339, fig. 10"
      }
     ],
     "perduto": false
@@ -7673,6 +7673,11 @@
     "visita": "Rocca di Vignola (Fondazione di Vignola).",
     "foto": [
      {
+      "src": "img/vignola-rocca/dfc-tav-xxii.jpg",
+      "didascalia": "Pittore ferrarese, Imprese del Worbas e del pardo, 1420 circa. Vignola, Rocca, cortile interno, lato sud parete nord.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di D. De Cristofaro), tav. XXII (p. 336, fig. 8)"
+     },
+     {
       "src": "img/vignola-rocca/tesi-fig935.jpg",
       "didascalia": "Anonimo ferrarese, Stendardo di Uguccione Contrari, dipinto murale. Rocca di Vignola, ingresso.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 935"
@@ -7686,11 +7691,6 @@
       "src": "img/vignola-rocca/tesi-fig940.jpg",
       "didascalia": "Anonimo ferrarese, Imprese di Niccolò III e Uguccione Contrari, dipinto murale. Rocca di Vignola, cortile, finestra del primo piano.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 940"
-     },
-     {
-      "src": "img/vignola-rocca/dfc-p336-f8.jpg",
-      "didascalia": "Anonimo ferrarese, Imprese del worbas e del pardo, 1420 circa. Vignola, rocca, cortile interno, lato sud parete nord.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di D. De Cristofaro), p. 336, fig. 8"
      }
     ],
     "perduto": false
@@ -8089,14 +8089,14 @@
     "visita": "Musei di palazzo dei Pio: verificare.",
     "foto": [
      {
+      "src": "img/carpi-palazzo-pio/dfc-tav-xx.jpg",
+      "didascalia": "Ambito di Giovanni da Modena, Dama a cavallo, metà del XV secolo. Carpi, palazzo dei Pio, torre del Passerino, sala della Dama, parete meridionale.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Turci), tav. XX (p. 306, fig. 1)"
+     },
+     {
       "src": "img/carpi-palazzo-pio/tesi-fig1047.jpg",
       "didascalia": "Sala della Dama. Carpi, palazzo Pio, torre del Passerino.",
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1047"
-     },
-     {
-      "src": "img/carpi-palazzo-pio/dfc-p306-f1.jpg",
-      "didascalia": "Ambito di Giovanni da Modena, Dama a cavallo, metà Quattrocento. Carpi, palazzo dei Pio, torre del Passerino, sala della Dama, parete meridionale.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Turci), p. 306, fig. 1"
      },
      {
       "src": "img/carpi-palazzo-pio/dfc-p307-f2.jpg",
@@ -8495,9 +8495,9 @@
     "visita": "Sottoportico accessibile.",
     "foto": [
      {
-      "src": "img/verona-palazzo-cansignorio/dfc-p244-f7.jpg",
-      "didascalia": "Anonimo, Fregio con stemma del doge Andrea Vendramin, 1476-1478. Verona, palazzo del Capitanio (sottoportico).",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), p. 244, fig. 7"
+      "src": "img/verona-palazzo-cansignorio/dfc-tav-xiii.jpg",
+      "didascalia": "Pittore veronese, Fregio con stemma del doge Andrea Vendramin, 1476-1478. Verona, palazzo del Capitanio (sottoportico).",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), tav. XIII (p. 244, fig. 7)"
      },
      {
       "src": "img/verona-palazzo-cansignorio/dfc-p244-f8.jpg",
@@ -8527,9 +8527,9 @@
     "visita": "Sede istituzionale: verificare le aperture.",
     "foto": [
      {
-      "src": "img/verona-palazzo-cansignorio/dfc-p204-f9.jpg",
-      "didascalia": "Secondo maestro, Fregio araldico e cortina a finto vaio, seconda metà del XIV secolo. Verona, palazzo del Capitanio, secondo piano della torre di Alberto, camera picta. La freccia indica il punto in cui la decorazione araldica (secondo strato) muta di altezza.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di E. Napione), p. 204, fig. 9"
+      "src": "img/verona-palazzo-cansignorio/dfc-tav-xi.jpg",
+      "didascalia": "Secondo maestro del palazzo del Capitanio, Fregio araldico e cortina a finto vaio, seconda metà del XIV secolo. Verona, palazzo del Capitanio, secondo piano della Torre di Alberto, camera picta.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di E. Napione), tav. XI (p. 204, fig. 9)"
      },
      {
       "src": "img/verona-palazzo-cansignorio/dfc-p205-f10.jpg",
@@ -8584,9 +8584,9 @@
     "visita": "Verificare.",
     "foto": [
      {
-      "src": "img/verona-palazzo-cansignorio/dfc-p194-f1.jpg",
-      "didascalia": "Anonimo veronese, Solaio dipinto con i simboli araldici dell’aquila e della scala, primo quarto del XIV secolo. Verona, palazzo del Capitanio, passaggio porticato tra piazza Viviani e il cortile interno.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di E. Napione), p. 194, fig. 1"
+      "src": "img/verona-palazzo-cansignorio/dfc-tav-x.jpg",
+      "didascalia": "Pittore veronese, Solaio dipinto con i simboli araldici dell’aquila e della scala, primo quarto del XIV secolo. Verona, palazzo del Capitanio, passaggio porticato tra piazza Viviani e il cortile interno.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di E. Napione), tav. X (p. 194, fig. 1)"
      },
      {
       "src": "img/verona-palazzo-cansignorio/dfc-p196-f2.jpg",
@@ -10203,9 +10203,9 @@
     "visita": "Civici Musei di Udine (castello): verificare se esposti.",
     "foto": [
      {
-      "src": "img/udine-affreschi-troiani/dfc-p392-f2.jpg",
-      "didascalia": "Anonimi, Storie della Guerra di Troia, metà del XIV secolo (ante 1364). Udine, già loggia comunale, oggi Civici Musei e Gallerie di Storia e Arte di Udine.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di A. Ducati), p. 392, fig. 2"
+      "src": "img/udine-affreschi-troiani/dfc-tav-xxviii.jpg",
+      "didascalia": "Pittori friulani, Storie della Guerra di Troia, metà del XIV secolo (ante 1364). Udine, già loggia comunale, oggi Civici Musei e Gallerie di Storia e Arte.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di A. Ducati), tav. XXVIII (p. 392, fig. 2)"
      }
     ],
     "perduto": false
@@ -10279,9 +10279,9 @@
     "visita": "Castello visitabile.",
     "foto": [
      {
-      "src": "img/fenis-castello/dfc-p88-f1.jpg",
-      "didascalia": "Atelier jaqueriano, Filosofi, saggi e profeti, 1415-1420 circa. Fénis, castello, cortile.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), p. 88, fig. 1"
+      "src": "img/fenis-castello/dfc-tav-i.jpg",
+      "didascalia": "Atelier jaqueriano, Filosofi, saggi e profeti, prima metà del XV secolo. Fénis, castello, cortile.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), tav. I (p. 88, fig. 1)"
      }
     ],
     "perduto": false
@@ -10322,9 +10322,9 @@
     "visita": "Bene FAI.",
     "foto": [
      {
-      "src": "img/manta-castello/dfc-p89-f2.jpg",
-      "didascalia": "Maestro della Manta (Giacomo Jaquerio?), Prodi ed Eroine, 1420 circa. Manta, castello, salone “baronale”.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), p. 89, fig. 2"
+      "src": "img/manta-castello/dfc-tav-ii.jpg",
+      "didascalia": "Maestro della Manta (Giacomo Jaquerio?), Prodi ed Eroine, 1420 circa. Manta, castello, salone baronale.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), tav. II (p. 89, fig. 2)"
      }
     ],
     "perduto": false
@@ -10363,9 +10363,9 @@
     "visita": "Verificare.",
     "foto": [
      {
-      "src": "img/saluzzo-casa-vacca/dfc-p90-f3.jpg",
+      "src": "img/saluzzo-casa-vacca/dfc-tav-iii.jpg",
       "didascalia": "Pittore lombardo-piemontese, Coppia di sposi e musico, 1435-1440. Saluzzo, casa già della famiglia Vacca.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), p. 90, fig. 3"
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), tav. III (p. 90, fig. 3)"
      }
     ],
     "perduto": false
@@ -10834,9 +10834,9 @@
     "visita": "Verificare.",
     "foto": [
      {
-      "src": "img/zanano-castello-avogadro/dfc-p174-f4.jpg",
-      "didascalia": "Maestro anonimo, Catomiomachia, terzo quarto del XV secolo. Zanano, sala della torre di castello Avogadro.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di L. Barozzi), p. 174, fig. 4"
+      "src": "img/zanano-castello-avogadro/dfc-tav-ix.jpg",
+      "didascalia": "Pittore lombardo, Catomiomachia, terzo quarto del XV secolo. Zanano, sala della torre di castello Avogadro.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di L. Barozzi), tav. IX (p. 174, fig. 4)"
      },
      {
       "src": "img/zanano-castello-avogadro/dfc-p173-f3.jpg",
@@ -11283,9 +11283,9 @@
     "visita": "Verificare.",
     "foto": [
      {
-      "src": "img/padova-casa-montorsi/dfc-p376-f7.jpg",
-      "didascalia": "Anonimo, Armi carraresi coi cimieri dell’ala nera e del saraceno alato e cornuto, ante 1383 (prima del restauro, 1990). Padova, casa Montorsi Riello.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di F. Benucci), p. 376, fig. 7"
+      "src": "img/padova-casa-montorsi/dfc-tav-xxvii.jpg",
+      "didascalia": "Pittore padovano, Armi carraresi coi cimieri dell’ala nera e del saraceno alato e cornuto, ante 1383 (prima del restauro, 1990). Padova, casa Montorsi Riello.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di F. Benucci), tav. XXVII (p. 376, fig. 7)"
      }
     ],
     "perduto": false
@@ -11435,9 +11435,9 @@
     "visita": "Verificare.",
     "foto": [
      {
-      "src": "img/zevio-palazzo-smania/dfc-p247-f10.jpg",
-      "didascalia": "Anonimo, Diana e Atteone, metà Quattrocento. Zevio, palazzo Smania, camera picta.",
-      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), p. 247, fig. 10"
+      "src": "img/zevio-palazzo-smania/dfc-tav-xiv.jpg",
+      "didascalia": "Pittore veronese, Diana e Atteone, metà del XV secolo. Zevio, palazzo Smania, camera picta.",
+      "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), tav. XIV (p. 247, fig. 10)"
      },
      {
       "src": "img/zevio-palazzo-smania/dfc-p246-f9.jpg",
