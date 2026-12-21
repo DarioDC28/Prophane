@@ -698,7 +698,11 @@ const ADM={
  base:null,baseT:null,
  snap(){this.base=JSON.parse(JSON.stringify(S));this.baseT=JSON.parse(JSON.stringify(T))},
  mergeS(R,L,B){const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),m=a=>Object.fromEntries((a||[]).map(s=>[s.id,s])),r=m(R),b=B?m(B):null,out=[],seen=new Set;
-  for(const l of L){seen.add(l.id);const x=r[l.id],o=b&&b[l.id];if(x){out.push(o&&eq(l,o)?x:l)}else if(!(o&&eq(l,o)))out.push(l)}
+  const m3=(x,l,o)=>{if(!o)return l;if(eq(l,o))return x;const y={...x};for(const k of new Set([...Object.keys(l),...Object.keys(o)])){if(k==='ambienti')continue;if(!eq(l[k],o[k]))y[k]=l[k]}
+   const ra=x.ambienti||[],la=l.ambienti||[],oa=o.ambienti||[],nm=a=>a.nome,rm=Object.fromEntries(ra.map(a=>[nm(a),a])),om=Object.fromEntries(oa.map(a=>[nm(a),a])),lm=Object.fromEntries(la.map(a=>[nm(a),a])),amb=[];
+   for(const a of la){const ar=rm[nm(a)],ao=om[nm(a)];if(ar&&ao){if(eq(a,ao)){amb.push(ar);continue}const z={...ar};for(const k of new Set([...Object.keys(a),...Object.keys(ao)]))if(!eq(a[k],ao[k]))z[k]=a[k];amb.push(z)}else if(ar)amb.push(a);else if(!ao)amb.push(a)}
+   for(const a of ra)if(!lm[nm(a)]&&!om[nm(a)])amb.push(a);y.ambienti=amb;return y};
+  for(const l of L){seen.add(l.id);const x=r[l.id],o=b&&b[l.id];if(x){out.push(m3(x,l,o))}else if(!(o&&eq(l,o)))out.push(l)}
   for(const x of R)if(!seen.has(x.id)&&!(b&&b[x.id]))out.push(x);return out},
  mergeT(R,L,B){const o={...R};for(const k in L)if(!B||L[k]!==B[k])o[k]=L[k];return o},
  async publish(){
