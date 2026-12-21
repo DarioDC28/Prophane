@@ -9577,7 +9577,7 @@
     "soggetto": "Chanson d'Otinel.",
     "iconografia": "Su tre fasce orizzontali senza cornici definite, le vicende del saraceno Otinel, lo scontro con Rolando e la conversione; nella scena del Battesimo, la meglio conservata, Otinel dalla pelle scura è inginocchiato davanti a un uomo in abiti militari, con dietro soldati e Carlo Magno coronato. Perduto nella Seconda guerra mondiale un pannello con Aristotele e Fillide.",
     "cronologia": "Metà del Trecento (Cozzi); per De Cristofaro forse più antico (scudi a mandorla come nella loggia dei Cavalieri)",
-    "da": 1300,
+    "da": 1330,
     "a": 1360,
     "fonti": "De Cristofaro 2020, p. 116 (con Crescini 1903, Gibbs 1992, Cozzi 2013).",
     "bib": [
@@ -9607,9 +9607,9 @@
   "comune": "Sesto al Reghena",
   "prov": "PN",
   "regione": "Friuli-Venezia Giulia",
-  "lat": 45.8489,
-  "lon": 12.8162,
-  "approx": true,
+  "lat": 45.8484,
+  "lon": 12.81569,
+  "approx": false,
   "kq": "Abbazia di Santa Maria in Sylvis Sesto al Reghena",
   "tipo": "palazzo",
   "ambienti": [
