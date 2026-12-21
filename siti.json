@@ -4365,6 +4365,27 @@
     "visita": "Castello Visconteo, sede dei Musei civici di Pavia: ambienti trecenteschi perduti.",
     "foto": [],
     "perduto": true
+   },
+   {
+    "nome": "Torre sud-ovest, piano terreno: cielo stellato e riquadri araldici",
+    "collocazione": "Pavia, castello visconteo: sala al piano terreno della torre sud-ovest, indagata di recente.",
+    "autore": "Ignoto.",
+    "committenza": "Galeazzo Maria Sforza.",
+    "soggetto": "Cielo azzurro stellato e riquadri architettonici con motivi araldici; stelle, cornici e archetti in rilievo a pastiglia con lamine di stagno.",
+    "iconografia": "Pigmenti: azzurrite, malachite, cinabro.",
+    "cronologia": "1469–1476",
+    "da": 1469,
+    "a": 1476,
+    "fonti": "Bertolotto, Garavelli, Oderzo Gabrieli s.d., p. 38 e nota 138.",
+    "bib": [
+     "Bertolotto, Claudio, Garavelli, Nicoletta, Oderzo Gabrieli, Bernardo, «Magister Dux Aymo pictor de Papia». Un pittore pavese in Piemonte (notizie 1417-1444), in «Arte Lombarda», s.d. [dopo il 2010], pp. 5–45"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Castello visconteo, Musei Civici di Pavia.",
+    "foto": [],
+    "perduto": false
    }
   ]
  },
@@ -11029,6 +11050,28 @@
      }
     ],
     "perduto": false
+   },
+   {
+    "nome": "Ballatoio: porticato con alberi",
+    "collocazione": "Fénis, castello: ballatoio.",
+    "autore": "Giacomino d'Ivrea.",
+    "committenza": "Challant.",
+    "soggetto": "Porticato con alberi su fondo bianco.",
+    "iconografia": "Bertolotto lo inserisce nella serie di decorazioni profane su fondo bianco derivate dalla sala baronale della Manta.",
+    "cronologia": "1434",
+    "da": 1434,
+    "a": 1434,
+    "fonti": "Bertolotto, Garavelli, Oderzo Gabrieli s.d., nota (Rossetti Brezzi 1989, pp. 16–18).",
+    "bib": [
+     "Bertolotto, Claudio, Garavelli, Nicoletta, Oderzo Gabrieli, Bernardo, «Magister Dux Aymo pictor de Papia». Un pittore pavese in Piemonte (notizie 1417-1444), in «Arte Lombarda», s.d. [dopo il 2010], pp. 5–45",
+     "Rossetti Brezzi, Elena, La pittura in Valle d'Aosta tra la fine del 1300 e il primo quarto del 1500, Firenze-Torino 1989, pp. 16–18"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Castello di Fénis, aperto al pubblico.",
+    "foto": [],
+    "perduto": false
    }
   ]
  },
@@ -11063,7 +11106,8 @@
      "Modena, Serena, Tituli, iscrizioni e motti: il francese esposto in Italia fra XIV e XV secolo, in «Francigena», 2, 2016, pp. 153 sgg.",
      "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
      "Di Simone, Paolo, «Gente di ferro e di valore armata». Postille al tema degli Uomini Illustri, e qualche riflessione marginale sulla pittura profana tra Medioevo e Rinascimento, in The Survival of the Trecento in the Fifteenth Century, a cura di L. Bourdua, Pisa 2014 («Predella», 9), pp. 31 sgg.",
-     "Castronovo, Simonetta, Pittura murale e soffitti dipinti nei castelli, caseforti e edifici civili di Piemonte, Valle d'Aosta e Savoia (fine XIII – metà XVI secolo), contributo a convegno, con riassunto in francese, s.l. s.d."
+     "Castronovo, Simonetta, Pittura murale e soffitti dipinti nei castelli, caseforti e edifici civili di Piemonte, Valle d'Aosta e Savoia (fine XIII – metà XVI secolo), contributo a convegno, con riassunto in francese, s.l. s.d.",
+     "Bertolotto, Claudio, Garavelli, Nicoletta, Oderzo Gabrieli, Bernardo, «Magister Dux Aymo pictor de Papia». Un pittore pavese in Piemonte (notizie 1417-1444), in «Arte Lombarda», s.d. [dopo il 2010], pp. 5–45"
     ],
     "extra": [
      "Per Bonicatto il modello del verziere su fondo bianco diventa, dal 1420 circa, quasi l'unico per gli interni profani nell'area d'influenza sabauda; il prototipo potrebbe essere la Manta o una decorazione perduta del castello di Pinerolo.",
@@ -12915,9 +12959,12 @@
      "Baroni, Costantino, Samek Ludovici, Sergio, La pittura lombarda del Quattrocento, Messina-Firenze 1952",
      "Perogalli, Carlo, Colombo, Silvano, Il Castello di Masnago, Varese 1984",
      "Perogalli, Carlo, Gli affreschi della Sala dei Vizi e delle Virtù nel «Castello» di Masnago, in «Arte Lombarda», n.s., 80/81/82, 1987, pp. 73–83",
-     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57"
+     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
+     "Rossi, Marco, Il Trecento e il gotico internazionale, in Storia dell'arte a Varese e nel suo territorio, progetto diretto da M.L. Gatti Perer, Varese 2011, cap. IX, pp. 195–244"
     ],
-    "extra": [],
+    "extra": [
+     "Rossi descrive la caccia col falcone, la gita in barca, la partita a tarocchi (strappata, in collezione privata, con un vessillo Terzaghi), la colazione sull'erba e la dama all'organo sotto una tenda con gli emblemi Castiglioni e Lampugnani; ricorda che la casa fu edificata da Obizzo Castiglioni nel secondo decennio del Quattrocento e che Giovanni Castiglioni vi risiedette stabilmente dal 1441 al 1443."
+    ],
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Civico Museo d'arte moderna e contemporanea Castello di Masnago (Varese, via Cola di Rienzo 42): sale affrescate visitabili negli orari del museo.",
@@ -12951,7 +12998,8 @@
      "Limido, Giuliana, Il ciclo dei Vizi e delle Virtù nel Castello di Masnago, in «Arte Cristiana», 711, 1985, pp. 389–400",
      "Castelfranchi Vegas, Liana, Gli affreschi quattrocenteschi del Castello di Masnago, Milano 1967",
      "Perogalli, Carlo, Colombo, Silvano, Il Castello di Masnago, Varese 1984",
-     "Perogalli, Carlo, Gli affreschi della Sala dei Vizi e delle Virtù nel «Castello» di Masnago, in «Arte Lombarda», n.s., 80/81/82, 1987, pp. 73–83"
+     "Perogalli, Carlo, Gli affreschi della Sala dei Vizi e delle Virtù nel «Castello» di Masnago, in «Arte Lombarda», n.s., 80/81/82, 1987, pp. 73–83",
+     "Rossi, Marco, Il Trecento e il gotico internazionale, in Storia dell'arte a Varese e nel suo territorio, progetto diretto da M.L. Gatti Perer, Varese 2011, cap. IX, pp. 195–244"
     ],
     "extra": [],
     "motivo": "racconto",
@@ -13053,7 +13101,8 @@
     "bib": [
      "Viotto, Paola, Masnago e dintorni. Considerazioni sui rapporti tra gli affreschi del Castello e la pittura profana del '400 nel territorio di Varese, in Contributi e ricerche per il Castello di Masnago, Varese s.d., pp. 39–60",
      "Passoni, Raffaella, La pittura in Piemonte e in Valle d'Aosta nel Quattrocento, in La pittura in Italia. Il Quattrocento, I, Milano 1987, p. 40",
-     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57"
+     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
+     "Rossi, Marco, Il Trecento e il gotico internazionale, in Storia dell'arte a Varese e nel suo territorio, progetto diretto da M.L. Gatti Perer, Varese 2011, cap. IX, pp. 195–244"
     ],
     "extra": [],
     "motivo": "amore",
@@ -13089,7 +13138,8 @@
     "fonti": "Viotto s.d., pp. 50–51 e nota 23.",
     "bib": [
      "Viotto, Paola, Masnago e dintorni. Considerazioni sui rapporti tra gli affreschi del Castello e la pittura profana del '400 nel territorio di Varese, in Contributi e ricerche per il Castello di Masnago, Varese s.d., pp. 39–60",
-     "Galletti, Giovanna, Un ignorato edificio castiglionese: la casa dei Castiglioni di Monteruzzo detta «Corte del Doro», in «Arte Lombarda», 80/81/82, 1987, p. 60"
+     "Galletti, Giovanna, Un ignorato edificio castiglionese: la casa dei Castiglioni di Monteruzzo detta «Corte del Doro», in «Arte Lombarda», 80/81/82, 1987, p. 60",
+     "Rossi, Marco, Il Trecento e il gotico internazionale, in Storia dell'arte a Varese e nel suo territorio, progetto diretto da M.L. Gatti Perer, Varese 2011, cap. IX, pp. 195–244"
     ],
     "extra": [],
     "motivo": "corte",
@@ -13125,7 +13175,8 @@
     "fonti": "Viotto s.d., p. 51 e nota 24.",
     "bib": [
      "Viotto, Paola, Masnago e dintorni. Considerazioni sui rapporti tra gli affreschi del Castello e la pittura profana del '400 nel territorio di Varese, in Contributi e ricerche per il Castello di Masnago, Varese s.d., pp. 39–60",
-     "Sutermeister, Guido, I pittori ed artisti Lampugnani del 1500, in «Memorie», 4/5, 1937–1938, pp. 80–81"
+     "Sutermeister, Guido, I pittori ed artisti Lampugnani del 1500, in «Memorie», 4/5, 1937–1938, pp. 80–81",
+     "Rossi, Marco, Il Trecento e il gotico internazionale, in Storia dell'arte a Varese e nel suo territorio, progetto diretto da M.L. Gatti Perer, Varese 2011, cap. IX, pp. 195–244"
     ],
     "extra": [],
     "motivo": "corte",
@@ -13161,7 +13212,8 @@
     "fonti": "Viotto s.d., pp. 50–53 e note 25–27, fig. 34.",
     "bib": [
      "Viotto, Paola, Masnago e dintorni. Considerazioni sui rapporti tra gli affreschi del Castello e la pittura profana del '400 nel territorio di Varese, in Contributi e ricerche per il Castello di Masnago, Varese s.d., pp. 39–60",
-     "Testamenti, G., Galdino da Varese e il suo tempo, Varese 1975, p. 20"
+     "Testamenti, G., Galdino da Varese e il suo tempo, Varese 1975, p. 20",
+     "Rossi, Marco, Il Trecento e il gotico internazionale, in Storia dell'arte a Varese e nel suo territorio, progetto diretto da M.L. Gatti Perer, Varese 2011, cap. IX, pp. 195–244"
     ],
     "extra": [],
     "motivo": "amore",
@@ -13559,9 +13611,13 @@
     "bib": [
      "Debernardi, Lea, Il ciclo quattrocentesco del Castello della Manta. Considerazioni sull'interpretazione iconografica, nuove acquisizioni, in «Opera · Nomina · Historiae», 8, 2013",
      "Il ciclo gotico di Villa Castelnuovo. Intervento di salvataggio e valorizzazione, a cura di G. Scalva, Torino 2006",
-     "Rebichon, Noëlle-Christine, Le cycle des Neuf Preux au château de Castelnuovo (Piémont), in «Mélanges de l'École française de Rome. Moyen Âge», 122, 2010, pp. 173–188"
+     "Rebichon, Noëlle-Christine, Le cycle des Neuf Preux au château de Castelnuovo (Piémont), in «Mélanges de l'École française de Rome. Moyen Âge», 122, 2010, pp. 173–188",
+     "Bertolotto, Claudio, Garavelli, Nicoletta, Oderzo Gabrieli, Bernardo, «Magister Dux Aymo pictor de Papia». Un pittore pavese in Piemonte (notizie 1417-1444), in «Arte Lombarda», s.d. [dopo il 2010], pp. 5–45",
+     "Bertolotto, Claudio, Cima, M., Ghedin, L., Gualano, F., Scalva, G., Il ciclo gotico di Villa Castelnuovo. Intervento di salvataggio e valorizzazione, Torino 2006"
     ],
-    "extra": [],
+    "extra": [
+     "Secondo Bertolotto i Prodi su fondo bianco di Villa Castelnuovo sono di Giacomino d'Ivrea, intorno al 1440, e derivano dal ciclo della Manta."
+    ],
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Lacerti al Museo Archeologico dell'Alto Canavese, Cuorgnè.",
@@ -14110,7 +14166,8 @@
     "bib": [
      "Di Simone, Paolo, Giotto, Petrarca e il tema degli uomini illustri tra Napoli, Milano e Padova. Prolegomeni a un'indagine – 1, in «Rivista d'Arte», s. V, II, 2012",
      "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
-     "Di Simone, Paolo, «Gente di ferro e di valore armata». Postille al tema degli Uomini Illustri, e qualche riflessione marginale sulla pittura profana tra Medioevo e Rinascimento, in The Survival of the Trecento in the Fifteenth Century, a cura di L. Bourdua, Pisa 2014 («Predella», 9), pp. 31 sgg."
+     "Di Simone, Paolo, «Gente di ferro e di valore armata». Postille al tema degli Uomini Illustri, e qualche riflessione marginale sulla pittura profana tra Medioevo e Rinascimento, in The Survival of the Trecento in the Fifteenth Century, a cura di L. Bourdua, Pisa 2014 («Predella», 9), pp. 31 sgg.",
+     "Majocchi, Piero, «Non iam capitanei, sed reges nominarentur»: progetti regi e rivendicazioni politiche nei rituali funerari dei Visconti (secolo XIV), in Courts and Courtly Cultures in Early Modern Italy and Europe. Models and Languages, a cura di S. Albonico, S. Romano, Roma 2016, pp. 189 sgg."
     ],
     "extra": [],
     "motivo": "corte",
@@ -14996,9 +15053,12 @@
     "a": 1329,
     "fonti": "Gibbs 1992 (capitolo su Treviso).",
     "bib": [
-     "Gibbs, Robert, Treviso, in La pittura nel Veneto. Il Trecento, I, Milano 1992, pp. 178 sgg."
+     "Gibbs, Robert, Treviso, in La pittura nel Veneto. Il Trecento, I, Milano 1992, pp. 178 sgg.",
+     "Gargan, Luciano, Cultura e arte nel Veneto al tempo del Petrarca, Padova 1978"
     ],
-    "extra": [],
+    "extra": [
+     "Gargan pubblica il documento: nell'agosto–settembre 1329 Tomaso di Bonaccorso fu incaricato di dipingere le armi degli Scaligeri sulle porte della città e sul palazzo del Comune. Già nel 1315 lo stesso pittore aveva affrescato otto santi e gli stemmi del podestà Nanno della Branca da Gubbio sulla torre della porta di Sant'Agostino."
+    ],
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Perdute.",
@@ -15070,6 +15130,77 @@
     ],
     "extra": [],
     "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Esterno.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "racconigi-casa-dal-pozzo",
+  "nome": "Casa Dal Pozzo",
+  "comune": "Racconigi",
+  "prov": "CN",
+  "regione": "Piemonte",
+  "lat": 44.769,
+  "lon": 7.676,
+  "approx": true,
+  "kq": "Racconigi casa Dal Pozzo affreschi",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Ballatoio: alberi su fondo bianco",
+    "collocazione": "Racconigi, casa Dal Pozzo: ballatoio.",
+    "autore": "Attribuito al Maestro dei Prodi (Villa Castelnuovo).",
+    "committenza": "Famiglia Dal Pozzo.",
+    "soggetto": "Alberi su fondo bianco.",
+    "iconografia": "",
+    "cronologia": "Secondo quarto del Quattrocento",
+    "da": 1430,
+    "a": 1450,
+    "fonti": "Bertolotto, Garavelli, Oderzo Gabrieli s.d., nota (Bertola 2003–2004).",
+    "bib": [
+     "Bertolotto, Claudio, Garavelli, Nicoletta, Oderzo Gabrieli, Bernardo, «Magister Dux Aymo pictor de Papia». Un pittore pavese in Piemonte (notizie 1417-1444), in «Arte Lombarda», s.d. [dopo il 2010], pp. 5–45",
+     "Bertola, Daniela, Affreschi tardomedievali a Racconigi, in «Bollettino della Società Piemontese di Archeologia e Belle Arti», n.s., LIV–LV, 2003–2004, pp. 99–114"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Edificio privato.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "cavour-palazzo-acaia-racconigi",
+  "nome": "Palazzo Acaia-Racconigi",
+  "comune": "Cavour",
+  "prov": "TO",
+  "regione": "Piemonte",
+  "lat": 44.785,
+  "lon": 7.376,
+  "approx": true,
+  "kq": "Cavour palazzo Acaia Racconigi affreschi",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Facciata: bugnati, girali e ritratti a grisaille",
+    "collocazione": "Cavour, palazzo dei Savoia-Acaia signori di Racconigi: decorazione esterna, molto frammentaria, scoperta e restaurata nel 2009–2010.",
+    "autore": "Ignoto.",
+    "committenza": "Ludovico di Racconigi, sposo di Francesca di Savoia signora di Cavour, e il figlio Giovanni Francesco.",
+    "soggetto": "Bugnati policromi, girali di foglie e due ritratti a grisaille.",
+    "iconografia": "",
+    "cronologia": "Fine del Quattrocento",
+    "da": 1480,
+    "a": 1499,
+    "fonti": "Bertolotto, Garavelli, Oderzo Gabrieli s.d., nota 16.",
+    "bib": [
+     "Bertolotto, Claudio, Garavelli, Nicoletta, Oderzo Gabrieli, Bernardo, «Magister Dux Aymo pictor de Papia». Un pittore pavese in Piemonte (notizie 1417-1444), in «Arte Lombarda», s.d. [dopo il 2010], pp. 5–45"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "Esterno.",
     "foto": [],
