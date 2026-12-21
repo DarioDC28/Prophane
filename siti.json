@@ -6813,7 +6813,8 @@
     "a": 1470,
     "fonti": "De Cristofaro 2023, pp. 230–232.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 230–232"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 230–232",
+     "Galvani, Irene, La rappresentazione del potere nell'età di Borso d'Este: «imprese» e simboli alla corte di Ferrara, tesi di dottorato, Università degli Studi di Ferrara, ciclo XXII, 2007–2009"
     ],
     "extra": [],
     "motivo": "araldica",
@@ -13628,6 +13629,41 @@
     "motivo": "racconto",
     "visitabile": "Da verificare",
     "visita": "Municipio di Monfalcone.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "cortina-sibille-stella-doro",
+  "nome": "Sibille di Cortina (già albergo Stella d'Oro)",
+  "comune": "Cortina d'Ampezzo",
+  "prov": "BL",
+  "regione": "Veneto",
+  "lat": 46.537,
+  "lon": 12.136,
+  "approx": true,
+  "kq": "Sibille di Cortina affresco Stella d Oro",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Ciclo delle Sibille",
+    "collocazione": "Cortina d'Ampezzo, «camera» di una delle case più antiche del luogo, poi albergo Stella d'Oro; affresco scoperto nel 1893 durante lavori di restauro, staccato e oggi esposto nella sede della Cassa Rurale ed Artigiana di Cortina.",
+    "autore": "Pittore di cultura nordica (tedesca) secondo Settis, contro la lettura «giottesca» di Tolomei e Van Marle.",
+    "committenza": "Ignota; la tradizione locale, non verificata, lo riferisce al palazzo del Capitano della valle.",
+    "soggetto": "Cinque Sibille superstiti con cartigli recanti i nomi e le profezie, tra cui una Sibilla che indica i raggi dorati discesi dal cielo.",
+    "iconografia": "Settis colloca il dipinto circa due decenni dopo il 1400 e lo legge nel passaggio dal canone medievale di dieci Sibille al nuovo canone di dodici, formato prima del 1434 negli affreschi perduti del cardinale Giordano Orsini a Roma: tra le cinque figure conservate compare una delle due Sibille del nuovo canone e una Sibilla «Valuensis» estranea a entrambe le serie. Ipotizza un tramite renano (Colonia) per la serie cortinese. La funzione originaria dell'edificio e della stanza resta ignota.",
+    "cronologia": "Circa 1420",
+    "da": 1415,
+    "a": 1430,
+    "fonti": "Settis 1985.",
+    "bib": [
+     "Settis, Salvatore, Le Sibille di Cortina, in Renaissance Studies in Honor of Craig Hugh Smyth, a cura di A. Morrogh, F. Superbi Gioffredi, P. Morselli, E. Borsook, II, Firenze 1985, pp. 437 sgg."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Sede della Cassa Rurale ed Artigiana di Cortina d'Ampezzo.",
     "foto": [],
     "perduto": false
    }
