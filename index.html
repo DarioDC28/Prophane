@@ -319,6 +319,15 @@ body.bibmode>section:not(#bibliografia),body.bibmode>#cerca,body.bibmode>#region
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .biblist .bl a{color:#9db5f2}}
 .bibmore{display:block;margin:28px auto 0;border:1px solid var(--ink);background:var(--card);color:var(--ink);border-radius:99px;padding:12px 26px;font:600 15px "Hanken Grotesk",sans-serif;cursor:pointer}
 .bibempty{padding:40px 0;color:var(--mute)}
+.admonly{display:none!important}body.adm .admonly{display:inline-flex!important}
+.bibnew{align-items:center;border:1px solid #1b2a6b;background:#1b2a6b;color:#fff;border-radius:99px;padding:9px 18px;min-height:42px;font:700 14px "Hanken Grotesk",sans-serif;cursor:pointer}
+.biblist .bed{border:1px solid var(--rule);background:var(--card);color:#b8322a;border-radius:99px;padding:3px 12px;font:700 12.5px "Hanken Grotesk",sans-serif;cursor:pointer}
+#bibed{width:min(720px,calc(100vw - 24px));max-height:calc(100vh - 24px)}
+#bibed form{max-height:calc(100vh - 24px);overflow:auto}
+#bibed textarea{min-height:120px}
+.bsel{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.bsel span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);background:var(--card);border-radius:99px;padding:4px 6px 4px 12px;font-size:13px;font-weight:600}
+.bsel button{border:0;background:none;color:#b8322a;font-size:16px;line-height:1;padding:2px 6px;cursor:pointer}
 </style>
 <section id="bibliografia" class="bibpage" aria-labelledby="h-bib" hidden>
  <div class="bibtop"><div class="wrap"><a class="logo" href="#home" aria-label="Pro:phane, torna alla pagina iniziale">Pro:phane</a><a class="bk" href="#home">Torna all'atlante</a></div></div>
@@ -326,7 +335,7 @@ body.bibmode>section:not(#bibliografia),body.bibmode>#cerca,body.bibmode>#region
   <header class="bibhd"><h2 id="h-bib" data-k="bib.titolo">Bibliografia</h2><p data-k="bib.testo">Tutti i titoli citati nelle schede dell'atlante e nelle bibliografie dei volumi da cui le schede sono tratte. Ogni voce rimanda ai siti in cui è citata e ai cataloghi KUBiCat e OPAC SBN.</p></header>
   <div class="bibctl"><input id="bibq" type="search" placeholder="Cerca autore, titolo, luogo o anno" aria-label="Cerca nella bibliografia" autocomplete="off">
    <div class="chips wr" role="group" aria-label="Ordina"><button data-bs="a" aria-pressed="true">Autore A–Z</button><button data-bs="y" aria-pressed="false">Dal più antico</button><button data-bs="yd" aria-pressed="false">Dal più recente</button></div></div>
-  <label class="bibsrc">Fonte <select id="bibsrc"><option value="">Tutte le fonti</option></select></label>
+  <label class="bibsrc">Fonte <select id="bibsrc"><option value="">Tutte le fonti</option></select></label> <button class="bibnew admonly" id="bibAdd" type="button">Nuova voce</button>
   <p class="bibn" id="bibn" aria-live="polite"></p>
   <ol class="biblist" id="biblist"></ol>
   <button class="bibmore" id="bibmore" hidden></button>
@@ -468,6 +477,18 @@ dialog.dl p{margin:0 0 14px;color:var(--mute);font-size:15px}
  <div class="dacts"><button type="button" id="lgX">Annulla</button><button class="pri" id="lgGo">Accedi</button></div>
 </form></dialog>
 <dialog class="dl" id="ed"><form id="edf"></form></dialog>
+<dialog class="dl" id="bibed"><form id="bibedf" method="dialog">
+ <h2 id="bibedT">Modifica voce</h2>
+ <p>La voce cambia nella pagina Bibliografia. Le citazioni dentro le schede dei siti si correggono dalla scheda.</p>
+ <label class="fld"><span>Citazione completa</span><textarea id="beC" required></textarea></label>
+ <div class="row2"><label class="fld"><span>Autore, per l'ordinamento</span><input id="beA" placeholder="Cognome"></label><label class="fld"><span>Anno</span><input id="beY" inputmode="numeric" pattern="[0-9]{4}" placeholder="es. 1998"></label></div>
+ <div class="fld"><span>Siti collegati</span><div class="bsel" id="beS"></div><input id="beSi" list="beSl" placeholder="Scrivi il nome di un sito e sceglilo dall'elenco"><datalist id="beSl"></datalist></div>
+ <label class="fld"><span>Parole cercate su KUBiCat</span><input id="beQ" placeholder="Vuoto: generate dalla citazione"></label>
+ <label class="fld"><span>Parole cercate su OPAC SBN</span><input id="beQs" placeholder="Vuoto: generate dalla citazione"></label>
+ <p class="hint">Per un saggio, su SBN conviene cercare il volume o la rivista che lo contiene.</p>
+ <p class="err" id="beE"></p>
+ <div class="dacts"><button type="button" class="del" id="beDel">Elimina voce</button><button type="button" id="beX">Annulla</button><button type="button" class="pri" id="beOk">Salva</button></div>
+</form></dialog>
 <dialog class="dl" id="rep" style="width:min(560px,calc(100vw - 24px))"><form id="repf">
  <h2>Segnala un errore</h2>
  <p id="repS"></p>
@@ -716,7 +737,8 @@ const ADM={
  },
  async putRaw(p,b64,msg){const r=await fetch(API+'/contents/'+p,{method:'PUT',headers:this.hdr(),body:JSON.stringify({message:msg,content:b64,branch:'main'})});if(!r.ok){const j=await r.json().catch(()=>({}));throw new Error(j.message||('errore '+r.status))}},
  draft(){try{return JSON.parse(localStorage.getItem('prophane-bozza')||'null')}catch(e){return null}},
- keep(){try{localStorage.setItem('prophane-bozza',JSON.stringify({S,T,B:this.base,BT:this.baseT,ts:Date.now()}))}catch(e){}},
+ bmod:{v:{},del:[]},
+ keep(){try{localStorage.setItem('prophane-bozza',JSON.stringify({S,T,B:this.base,BT:this.baseT,BM:this.bmod,ts:Date.now()}))}catch(e){}},
  touch(){this.dirty=true;this.keep();$('aPub').disabled=false;$('amsg').textContent='Modifiche non ancora pubblicate.'},
  init(){
   if(this.tok)this.on();
@@ -726,13 +748,13 @@ const ADM={
   document.body.classList.add('adm');$('fab').hidden=true;$('abar').hidden=false;
   Object.values(markers).forEach(m=>m.setDraggable(true));if(!this.dirty)$('amsg').textContent='Puoi trascinare i segnaposto sulla mappa per correggerne la posizione.';
   document.querySelectorAll('[data-k]').forEach(el=>{try{el.contentEditable='plaintext-only'}catch(e){el.contentEditable='true'}if(el.contentEditable!=='plaintext-only')el.contentEditable='true';el.spellcheck=true});
-  if(cur)open(cur,tab);
+  if(cur)open(cur,tab);if(BIB)renderBib();
  },
  off(){
   try{localStorage.removeItem('prophane-tok');localStorage.removeItem('prophane-user')}catch(e){}
   this.tok=null;document.body.classList.remove('adm');$('fab').hidden=false;$('abar').hidden=true;
   Object.values(markers).forEach(m=>m.setDraggable(false));
-  document.querySelectorAll('[data-k]').forEach(el=>el.removeAttribute('contenteditable'));if(cur)open(cur,tab);
+  document.querySelectorAll('[data-k]').forEach(el=>el.removeAttribute('contenteditable'));if(cur)open(cur,tab);if(BIB)renderBib();
  },
  async login(u,p){
   this.tok=p;
@@ -759,6 +781,7 @@ const ADM={
   try{const [rs,rt]=await Promise.all([this.load('siti.json'),this.load('testi.json').catch(()=>({}))]);
    const ms=this.mergeS(rs,S,this.base),mt=this.mergeT(rt||{},T,this.baseT);
    await this.put('siti.json',ms,'Aggiornamento schede dei siti');await this.put('testi.json',mt,'Aggiornamento testi');
+   const bm=this.bmod;if(Object.keys(bm.v).length||bm.del.length){const rb=await this.load('bib-mod.json').catch(()=>({v:{},del:[]}));const nb={v:{...(rb.v||{}),...bm.v},del:[...new Set([...(rb.del||[]),...bm.del])].filter(i=>!(i in bm.v))};bm.del.forEach(i=>delete nb.v[i]);await this.put('bib-mod.json',nb,'Aggiornamento bibliografia');BMR=nb;this.bmod={v:{},del:[]};if(BIB)bibApply()}
    S=ms;T=mt;this.snap();applyT();pins();renderCards();
    this.dirty=false;try{localStorage.removeItem('prophane-bozza')}catch(e){}
    $('amsg').textContent='Pubblicato. Il sito pubblico si aggiorna entro pochi minuti.';
@@ -879,8 +902,8 @@ document.addEventListener('click',e=>{if(e.target.id==='edit'&&cur)edOpen(cur)})
 
 
 /* ---------- bibliografia ---------- */
-let BIB=null,bibOrd='a',bibN=200;const bibSrc=new Set();
-const BSL={atl:'Schede dell\'atlante',beato:'Beato 2022',tesi:'De Cristofaro 2023 (tesi)',avio:'Castello di Avio 2023',carr:'Valenzano 2019',visc:'Cengarle, Covini 2015',nor:'Beato, Postinger 2020',dfc:'De Cristofaro, Beato 2023'};
+let BIB=null,BMR={v:{},del:[]},bibOrd='a',bibN=200;const bibSrc=new Set();
+const BSL={man:'Redazione',atl:'Schede dell\'atlante',beato:'Beato 2022',tesi:'De Cristofaro 2023 (tesi)',avio:'Castello di Avio 2023',carr:'Valenzano 2019',visc:'Cengarle, Covini 2015',nor:'Beato, Postinger 2020',dfc:'De Cristofaro, Beato 2023'};
 const nrm=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const KUB=q=>'https://www.kubikat.org/discovery/search?query=any,contains,'+encodeURIComponent(q.replace(/,/g,' '))+'&vid=49MPG_KUBIKAT:VU1';
 const SBN=q=>'https://opac.sbn.it/risultati-ricerca-avanzata?fieldstruct%5B1%5D=ricerca.parole_tutte%3A4%3D6&struct%3A1001=ricerca.parole_almeno_una%3A%40or%40&fieldvalue%5B1%5D='+encodeURIComponent(q)+'&fieldaccess%5B1%5D=Keywords%3A1016';
@@ -888,17 +911,27 @@ async function loadBib(){
  if(BIB)return renderBib();
  $('bibn').textContent='Caricamento della bibliografia…';
  try{
-  const d=await fetch('bibliografia.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json());
-  const nm=Object.fromEntries(S.map(s=>[s.id,s.nome+' '+s.comune]));
-  d.voci.forEach(v=>v.h=nrm(v.c+' '+(v.y||'')+' '+v.s.map(i=>nm[i]||'').join(' ')));
-  BIB=d;
-  $('bibsrc').innerHTML='<option value="">Tutte le fonti</option>'+Object.keys(d.fonti).map(k=>`<option value="${k}">${esc(d.fonti[k])} (${d.voci.filter(v=>v.f.includes(k)).length})</option>`).join('');
-  renderBib();
+  const nc=p=>fetch(p+'?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+  const [d,m]=await Promise.all([nc('bibliografia.json'),(ADM.tok?ADM.load('bib-mod.json'):nc('bib-mod.json')).catch(()=>({v:{},del:[]}))]);
+  BIB={fonti:d.fonti,base:d.voci,voci:[]};BMR={v:m.v||{},del:m.del||[]};
+  bibApply();
  }catch(e){console.error(e);$('bibn').textContent='La bibliografia non si è caricata. Ricarica la pagina.'}
 }
+function bibApply(){
+ const mv={...BMR.v,...ADM.bmod.v},dl=new Set([...BMR.del,...ADM.bmod.del]);ADM.bmod.del.forEach(i=>{if(i in ADM.bmod.v)dl.delete(i)});Object.keys(ADM.bmod.v).forEach(i=>dl.delete(i));
+ const ids=new Set(BIB.base.map(v=>v.i));
+ const nm=Object.fromEntries(S.map(s=>[s.id,s.nome+' '+s.comune]));
+ BIB.voci=[...BIB.base.filter(v=>!dl.has(v.i)).map(v=>mv[v.i]||v),...Object.values(mv).filter(v=>!ids.has(v.i)&&!dl.has(v.i))];
+ BIB.voci=BIB.voci.map(v=>({...v,h:nrm(v.c+' '+(v.y||'')+' '+(v.s||[]).map(i=>nm[i]||'').join(' '))}));
+ Object.values(BMR.v).forEach(v=>delete v.h);
+ const sel=$('bibsrc').value;
+ $('bibsrc').innerHTML='<option value="">Tutte le fonti</option>'+Object.keys(BIB.fonti).map(k=>[k,BIB.voci.filter(v=>v.f.includes(k)).length]).filter(([k,n])=>n).map(([k,n])=>`<option value="${k}">${esc(BIB.fonti[k])} (${n})</option>`).join('');
+ $('bibsrc').value=sel;if($('bibsrc').value!==sel){$('bibsrc').value='';bibSrc.clear()}
+ renderBib();
+}
 function bibItem(v){
- const st=v.s.map(id=>S.find(s=>s.id===id)).filter(Boolean);
- return `<li class="bv"><p>${esc(v.c)}</p><div class="bm">${st.length?`<span class="bs">${st.map(s=>`<button data-open="${esc(s.id)}">${esc(s.nome)}</button>`).join('')}</span>`:''}<span class="bl"><a href="${KUB(v.q)}" target="_blank" rel="noopener">KUBiCat</a><a href="${SBN(v.qs)}" target="_blank" rel="noopener">OPAC SBN</a></span><span>Fonte: ${v.f.map(f=>esc(BSL[f]||f)).join(', ')}</span></div></li>`}
+ const st=(v.s||[]).map(id=>S.find(s=>s.id===id)).filter(Boolean);
+ return `<li class="bv"><p>${esc(v.c)}</p><div class="bm">${st.length?`<span class="bs">${st.map(s=>`<button data-open="${esc(s.id)}">${esc(s.nome)}</button>`).join('')}</span>`:''}<span class="bl"><a href="${KUB(v.q)}" target="_blank" rel="noopener">KUBiCat</a><a href="${SBN(v.qs)}" target="_blank" rel="noopener">OPAC SBN</a></span><span>Fonte: ${v.f.map(f=>esc(BSL[f]||f)).join(', ')}</span>${document.body.classList.contains('adm')?`<button class="bed" type="button" data-bed="${esc(v.i)}">Modifica</button>`:''}</div></li>`}
 function renderBib(){
  if(!BIB)return;
  const toks=nrm($('bibq').value).split(/\s+/).filter(Boolean);
@@ -915,6 +948,44 @@ $('bibq').addEventListener('input',()=>{clearTimeout(renderBib.t);renderBib.t=se
 document.querySelector('.bibctl').addEventListener('click',e=>{const b=e.target.closest('[data-bs]');if(!b)return;bibOrd=b.dataset.bs;bibN=200;document.querySelectorAll('[data-bs]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderBib()});
 $('bibsrc').addEventListener('change',e=>{bibSrc.clear();if(e.target.value)bibSrc.add(e.target.value);bibN=200;renderBib()});
 $('bibmore').addEventListener('click',()=>{bibN+=200;renderBib()});
+const BSTOP=new Set('il lo la i gli le un una di del della dei delle degli e ed a al alla in nel nella con per tra fra da dal dalla su sul the of and der die das des den dem ein eine und im zu zur zum von vom am an auf mit les du et en au aux sur sugli sulla sui nei negli agli alle allo pp cura vol voll'.split(' '));
+const bWords=(t,n)=>(t.match(/[\p{L}’']+/gu)||[]).filter(w=>w.length>1&&!BSTOP.has(w.toLowerCase())).slice(0,n);
+function bibQ(c,a){let t=c;const k=a?c.indexOf(a):-1;if(k>=0){const r=c.slice(k+a.length).split(/,\s|:\s/);r.shift();while(r.length&&/^[\p{Lu}][\p{L}.\- ]{0,30}$/u.test(r[0].trim())&&r.length>1&&r[0].trim().split(' ').length<=3&&!/\s(in|In:)\s/.test(r[0]))r.shift();t=r.join(', ')}
+ const ti=t.split(/,\s+(?:in|In:)\s|\.\s+In:\s|\s«/)[0];const q=[a,...bWords(ti,5)].filter(Boolean).join(' ');
+ const j=c.match(/«([^»]{3,})»/),m=c.match(/(?:,|\.)\s+(?:in|In:)\s+(?!«)([\p{Lu}][^,«]{8,}?)(?:,| a cura| hg\.| \(|$)/u);
+ return[q,j?bWords(j[1],6).join(' '):m?bWords(m[1],6).join(' '):q]}
+let beCur=null,beSites=[],beDelArm=false;
+function beSitesR(){$('beS').innerHTML=beSites.map(id=>{const x=S.find(s=>s.id===id);return`<span>${esc(x?x.nome:id)}<button type="button" data-rm="${esc(id)}" aria-label="Togli ${esc(x?x.nome:id)}">×</button></span>`}).join('')}
+function bibEdit(id){
+ const v=id?BIB.voci.find(x=>x.i===id):null;beCur=v;beDelArm=false;
+ $('bibedT').textContent=v?'Modifica voce':'Nuova voce';$('beDel').hidden=!v;$('beDel').textContent='Elimina voce';$('beE').textContent='';
+ $('beC').value=v?v.c:'';$('beA').value=v?v.a:'';$('beY').value=v&&v.y?v.y:'';$('beQ').value=v?v.q:'';$('beQs').value=v?v.qs:'';
+ beSites=v?[...(v.s||[])]:[];beSitesR();$('beSi').value='';
+ $('beSl').innerHTML=S.map(s=>`<option value="${esc(s.nome+' · '+s.comune)}">`).join('');
+ $('bibed').showModal();
+}
+$('beSi').addEventListener('change',()=>{const t=$('beSi').value,x=S.find(s=>s.nome+' · '+s.comune===t);if(x&&!beSites.includes(x.id)){beSites.push(x.id);beSitesR()}$('beSi').value=''});
+$('beS').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b){beSites=beSites.filter(i=>i!==b.dataset.rm);beSitesR()}});
+$('beX').addEventListener('click',()=>$('bibed').close());
+$('beOk').addEventListener('click',()=>{
+ const c=$('beC').value.trim().replace(/\s+/g,' ');if(c.length<8){$('beE').textContent='Scrivi la citazione completa.';return}
+ const yt=$('beY').value.trim();if(yt&&!/^\d{4}$/.test(yt)){$('beE').textContent='L\'anno deve avere quattro cifre.';return}
+ let a=$('beA').value.trim();if(!a){const m=c.match(/^(?:(?:[\p{Lu}][\p{Ll}]?\.\s?)+)?([\p{Lu}][\p{L}’'\- ]{1,30}?)[,:]/u);a=m?m[1].trim():(bWords(c,1)[0]||'')}
+ const [gq,gqs]=bibQ(c,a),changed=!beCur||beCur.c!==c;
+ let q=$('beQ').value.trim(),qs=$('beQs').value.trim();
+ if(!q||(changed&&beCur&&q===beCur.q))q=gq;if(!qs||(changed&&beCur&&qs===beCur.qs))qs=gqs;
+ const f=beCur?[...new Set([...beCur.f.filter(x=>x!=='man'),'man'])]:['man'];
+ const rec={i:beCur?beCur.i:'m'+Date.now().toString(36),c,a,y:yt?+yt:null,f,s:beSites,q,qs};
+ ADM.bmod.v[rec.i]=rec;ADM.bmod.del=ADM.bmod.del.filter(i=>i!==rec.i);ADM.touch();
+ $('bibed').close();bibApply();$('amsg').textContent='Voce salvata. Pubblica le modifiche per renderla visibile a tutti.';
+});
+$('beDel').addEventListener('click',()=>{
+ if(!beCur)return;if(!beDelArm){beDelArm=true;$('beDel').textContent='Conferma: elimina la voce';return}
+ delete ADM.bmod.v[beCur.i];const pub=BIB.base.some(v=>v.i===beCur.i)||(beCur.i in BMR.v);if(pub&&!ADM.bmod.del.includes(beCur.i))ADM.bmod.del.push(beCur.i);ADM.touch();
+ $('bibed').close();bibApply();$('amsg').textContent='Voce eliminata. Pubblica le modifiche per renderlo definitivo.';
+});
+$('bibAdd').addEventListener('click',()=>{if(BIB)bibEdit(null)});
+$('biblist').addEventListener('click',e=>{const b=e.target.closest('[data-bed]');if(b)bibEdit(b.dataset.bed)});
 function route(){const b=location.hash==='#bibliografia';const was=document.body.classList.contains('bibmode');document.body.classList.toggle('bibmode',b);$('bibliografia').hidden=!b;if(b){if(!was)scrollTo(0,0);if(S.length)loadBib()}}
 addEventListener('hashchange',route);
 
@@ -922,7 +993,7 @@ addEventListener('hashchange',route);
  try{
   const nc=p=>fetch(p+'?v='+Date.now(),{cache:'no-store'});
   const [B,D,TX]=await Promise.all([nc('base.json').then(r=>r.json()),ADM.tok?ADM.load('siti.json').catch(()=>nc('siti.json').then(r=>r.json())):nc('siti.json').then(r=>r.json()),(ADM.tok?ADM.load('testi.json'):nc('testi.json').then(r=>r.ok?r.json():{})).catch(()=>({}))]);
-  T=TX||{};const dr=ADM.draft();if(ADM.tok&&dr){S=dr.S;T=dr.T;ADM.base=dr.B||null;ADM.baseT=dr.BT||null;ADM.dirty=true}else{S=D;ADM.snap()}applyT();
+  T=TX||{};const dr=ADM.draft();if(ADM.tok&&dr){S=dr.S;T=dr.T;ADM.base=dr.B||null;ADM.baseT=dr.BT||null;ADM.bmod=dr.BM||{v:{},del:[]};ADM.dirty=true}else{S=D;ADM.snap()}applyT();
   renderChips();renderHero();renderNext();try{initMap(B)}catch(e){console.error(e);$('map').innerHTML='<p class="empty" style="color:#f4ecd8;padding:24px">La mappa non si è caricata su questo browser.</p>'}renderCards();
   const h=location.hash.slice(1);if(S.some(s=>s.id===h))open(h);route();
   ADM.init();
