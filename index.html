@@ -335,7 +335,14 @@ body.bibmode>section:not(#bibliografia),body.bibmode>#cerca,body.bibmode>#region
 .biblist .bed{border:1px solid var(--rule);background:var(--card);color:#b8322a;border-radius:99px;padding:3px 12px;font:700 12.5px "Hanken Grotesk",sans-serif;cursor:pointer}
 #bibed{width:min(720px,calc(100vw - 24px));max-height:calc(100vh - 24px)}
 #bibed form{max-height:calc(100vh - 24px);overflow:auto}
-#bibed textarea{min-height:120px}
+#bibed .bece{min-height:120px;font:16px/1.5 "Hanken Grotesk",sans-serif;padding:11px 12px;border:1px solid var(--rule);border-radius:0 10px 10px 10px;background:var(--card);color:var(--ink);outline:none;white-space:pre-wrap;overflow-wrap:anywhere}
+#bibed .bece:focus{border-color:var(--az);box-shadow:0 0 0 2px color-mix(in srgb,var(--az) 25%,transparent)}
+.betb{display:flex;gap:0;margin:2px 0 -1px}
+.betb button{border:1px solid var(--rule);border-bottom:0;background:var(--card);color:var(--ink);padding:7px 14px;font:600 14px "Hanken Grotesk",sans-serif;cursor:pointer}
+.betb button:first-child{border-radius:10px 0 0 0}.betb button+button{border-left:0;border-radius:0 10px 0 0}
+.betb button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.bechk{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:0 0 14px;cursor:pointer}
+.bechk input{width:20px;height:20px;flex:none;margin-top:1px;accent-color:#182e78}
 .bsel{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
 .bsel span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);background:var(--card);border-radius:99px;padding:4px 6px 4px 12px;font-size:13px;font-weight:600}
 .bsel button{border:0;background:none;color:#b8322a;font-size:16px;line-height:1;padding:2px 6px;cursor:pointer}
@@ -503,8 +510,11 @@ dialog.dl p{margin:0 0 14px;color:var(--mute);font-size:15px}
 <dialog class="dl" id="bibed"><form id="bibedf" method="dialog">
  <h2 id="bibedT">Modifica voce</h2>
  <p>La voce cambia nella pagina Bibliografia. Le citazioni dentro le schede dei siti si correggono dalla scheda.</p>
- <label class="fld"><span>Citazione completa</span><textarea id="beC" required></textarea></label>
- <p class="hint">Formato: N. Cognome, *Titolo*, in *Volume*, a cura di N. Cognome, Luogo anno, pp. 1–10 oppure in «Rivista», 12, 2020, pp. 1–10. Il testo tra asterischi esce in corsivo.</p>
+ <div class="fld"><span id="beCl">Citazione completa</span>
+  <div class="betb" role="toolbar" aria-label="Formato del testo"><button type="button" data-fmt="i" title="Corsivo"><i>Corsivo</i></button><button type="button" data-fmt="r" title="Tondo">Tondo</button></div>
+  <div id="beC" class="bece" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="beCl" spellcheck="true"></div></div>
+ <p class="hint">Seleziona una parte del testo e premi Corsivo o Tondo. Formato: N. Cognome, <i>Titolo</i>, in <i>Volume</i>, a cura di N. Cognome, Luogo anno, pp. 1–10, oppure in «Rivista», 12, 2020, pp. 1–10.</p>
+ <label class="bechk"><input type="checkbox" id="beT"> Tesi o lavoro inedito: niente rimandi a KUBiCat e OPAC SBN</label>
  <div class="row2"><label class="fld"><span>Autore, per l'ordinamento</span><input id="beA" placeholder="Cognome"></label><label class="fld"><span>Anno</span><input id="beY" inputmode="numeric" pattern="[0-9]{4}" placeholder="es. 1998"></label></div>
  <div class="fld"><span>Siti collegati</span><div class="bsel" id="beS"></div><input id="beSi" list="beSl" placeholder="Scrivi il nome di un sito e sceglilo dall'elenco"><datalist id="beSl"></datalist></div>
  <label class="fld"><span>Link alla pagina per scaricare il PDF (facoltativo)</span><input id="beDl" type="url" placeholder="https://…"></label>
@@ -954,7 +964,7 @@ function bibApply(){
 const bibHtml=c=>esc(c).replace(/\*([^*]+)\*/g,'<i>$1</i>');
 function bibItem(v){
  const st=(v.s||[]).map(id=>S.find(s=>s.id===id)).filter(Boolean);
- return `<li class="bv"><p>${bibHtml(v.c)}</p><div class="bm">${v.dl?`<a class="bdl" href="${esc(v.dl)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica il PDF</a>`:''}${st.length?`<span class="bs">${st.map(s=>`<button data-open="${esc(s.id)}">${esc(s.nome)}</button>`).join('')}</span>`:''}<span class="bl"><a href="${KUB(v.q)}" target="_blank" rel="noopener">KUBiCat</a><a href="${SBN(v.qs)}" target="_blank" rel="noopener">OPAC SBN</a></span>${document.body.classList.contains('adm')?`<button class="bed" type="button" data-bed="${esc(v.i)}">Modifica</button>`:''}</div></li>`}
+ return `<li class="bv"><p>${bibHtml(v.c)}</p><div class="bm">${v.dl?`<a class="bdl" href="${esc(v.dl)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica il PDF</a>`:''}${st.length?`<span class="bs">${st.map(s=>`<button data-open="${esc(s.id)}">${esc(s.nome)}</button>`).join('')}</span>`:''}${v.t?'':`<span class="bl"><a href="${KUB(v.q)}" target="_blank" rel="noopener">KUBiCat</a><a href="${SBN(v.qs)}" target="_blank" rel="noopener">OPAC SBN</a></span>`}${document.body.classList.contains('adm')?`<button class="bed" type="button" data-bed="${esc(v.i)}">Modifica</button>`:''}</div></li>`}
 function bibList(ord){
  const toks=nrm($('bibq').value).split(/\s+/).filter(Boolean);
  const L=BIB.voci.filter(v=>toks.every(t=>v.h.includes(t)));
@@ -1047,11 +1057,40 @@ function bibQ(c,a){let t=c;const k=a?c.indexOf(a):-1;if(k>=0){const r=c.slice(k+
  const j=c.match(/«([^»]{3,})»/),m=c.match(/(?:,|\.)\s+(?:in|In:)\s+(?!«)([\p{Lu}][^,«]{8,}?)(?:,| a cura| hg\.| \(|$)/u);
  return[q,j?bWords(j[1],6).join(' '):m?bWords(m[1],6).join(' '):q]}
 let beCur=null,beSites=[],beDelArm=false;
+function ceMark(el){
+ let out='';
+ const walk=(n,it)=>{
+  if(n.nodeType===3){const t=n.nodeValue.replace(/\*/g,'');out+=it?'\u0001'+t+'\u0002':t;return}
+  if(n.nodeType!==1)return;
+  const tg=n.tagName;if(tg==='BR'){out+=' ';return}
+  const fs=(n.style&&n.style.fontStyle)||'';let i2=it||tg==='I'||tg==='EM'||fs==='italic';if(fs==='normal')i2=false;
+  n.childNodes.forEach(c=>walk(c,i2));if(tg==='DIV'||tg==='P')out+=' ';
+ };
+ el.childNodes.forEach(c=>walk(c,false));
+ out=out.replace(/\u0002(\s*)\u0001/g,'$1').replace(/\u0001(\s*)\u0002/g,'$1');
+ out=out.replace(/\u0001(\s+)/g,'$1\u0001').replace(/(\s+)\u0002/g,'\u0002$1');
+ return out.replace(/[\u0001\u0002]/g,'*').replace(/\*\*/g,'').replace(/\s+/g,' ').trim();
+}
+function beTbState(){const it=document.queryCommandState&&document.queryCommandState('italic');document.querySelectorAll('.betb [data-fmt]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.fmt==='i'?!!it:!it))}
+document.querySelectorAll('.betb [data-fmt]').forEach(b=>{
+ b.addEventListener('mousedown',e=>e.preventDefault());
+ b.addEventListener('pointerdown',e=>e.preventDefault());
+ b.addEventListener('click',()=>{
+  const sel=getSelection();if(!sel.rangeCount||!$('beC').contains(sel.anchorNode)){$('beC').focus();return}
+  try{document.execCommand('styleWithCSS',false,false)}catch(e){}
+  const it=document.queryCommandState('italic');
+  if((b.dataset.fmt==='i')!==it)document.execCommand('italic');
+  beTbState();
+ });
+});
+$('beC').addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t.replace(/\s+/g,' '))});
+$('beC').addEventListener('keydown',e=>{if(e.key==='Enter')e.preventDefault()});
+document.addEventListener('selectionchange',()=>{if($('bibed').open)beTbState()});
 function beSitesR(){$('beS').innerHTML=beSites.map(id=>{const x=S.find(s=>s.id===id);return`<span>${esc(x?x.nome:id)}<button type="button" data-rm="${esc(id)}" aria-label="Togli ${esc(x?x.nome:id)}">×</button></span>`}).join('')}
 function bibEdit(id){
  const v=id?BIB.voci.find(x=>x.i===id):null;beCur=v;beDelArm=false;
  $('bibedT').textContent=v?'Modifica voce':'Nuova voce';$('beDel').hidden=!v;$('beDel').textContent='Elimina voce';$('beE').textContent='';
- $('beC').value=v?v.c:'';$('beA').value=v?v.a:'';$('beY').value=v&&v.y?v.y:'';$('beQ').value=v?v.q:'';$('beDl').value=v&&v.dl?v.dl:'';$('beQs').value=v?v.qs:'';
+ $('beC').innerHTML=v?bibHtml(v.c):'';$('beT').checked=!!(v&&v.t);$('beA').value=v?v.a:'';$('beY').value=v&&v.y?v.y:'';$('beQ').value=v?v.q:'';$('beDl').value=v&&v.dl?v.dl:'';$('beQs').value=v?v.qs:'';
  beSites=v?[...(v.s||[])]:[];beSitesR();$('beSi').value='';
  $('beSl').innerHTML=S.map(s=>`<option value="${esc(s.nome+' · '+s.comune)}">`).join('');
  $('bibed').showModal();
@@ -1060,7 +1099,7 @@ $('beSi').addEventListener('change',()=>{const t=$('beSi').value,x=S.find(s=>s.n
 $('beS').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b){beSites=beSites.filter(i=>i!==b.dataset.rm);beSitesR()}});
 $('beX').addEventListener('click',()=>$('bibed').close());
 $('beOk').addEventListener('click',()=>{
- const c=$('beC').value.trim().replace(/\s+/g,' ');if(c.length<8){$('beE').textContent='Scrivi la citazione completa.';return}
+ const c=ceMark($('beC'));if(c.length<8){$('beE').textContent='Scrivi la citazione completa.';return}
  const yt=$('beY').value.trim();if(yt&&!/^\d{4}$/.test(yt)){$('beE').textContent='L\'anno deve avere quattro cifre.';return}
  let a=$('beA').value.trim();if(!a){const m=c.replace(/\*/g,'').match(/^(?:(?:[\p{Lu}][\p{Ll}]?\.\s?)+)?([\p{Lu}][\p{L}’'\- ]{1,30}?)[,:]/u);a=m?m[1].trim():(bWords(c,1)[0]||'')}
  const [gq,gqs]=bibQ(c.replace(/\*/g,''),a),changed=!beCur||beCur.c!==c;
@@ -1068,7 +1107,7 @@ $('beOk').addEventListener('click',()=>{
  if(!q||(changed&&beCur&&q===beCur.q))q=gq;if(!qs||(changed&&beCur&&qs===beCur.qs))qs=gqs;
  const f=beCur?[...new Set([...beCur.f.filter(x=>x!=='man'),'man'])]:['man'];
  const dl=$('beDl').value.trim();if(dl&&!/^https?:\/\//.test(dl)){$('beE').textContent='Il link deve cominciare con https://';return}
- const rec={i:beCur?beCur.i:'m'+Date.now().toString(36),c,a,y:yt?+yt:null,f,s:beSites,q,qs};if(dl)rec.dl=dl;
+ const rec={i:beCur?beCur.i:'m'+Date.now().toString(36),c,a,y:yt?+yt:null,f,s:beSites,q,qs};if($('beT').checked)rec.t=1;if(dl)rec.dl=dl;
  ADM.bmod.v[rec.i]=rec;ADM.bmod.del=ADM.bmod.del.filter(i=>i!==rec.i);ADM.touch();
  $('bibed').close();bibApply();$('amsg').textContent='Voce salvata. Pubblica le modifiche per renderla visibile a tutti.';
 });
