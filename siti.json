@@ -4065,6 +4065,27 @@
      }
     ],
     "perduto": false
+   },
+   {
+    "nome": "Programma di affreschi di Galeazzo Maria Sforza (1471, perduto)",
+    "collocazione": "Milano, castello di Porta Giovia, sale rinnovate per Galeazzo Maria Sforza.",
+    "autore": "Pittori della corte sforzesca (ignoti dai programmi).",
+    "committenza": "Galeazzo Maria Sforza, duca di Milano.",
+    "soggetto": "Immagine della corte: cacce, giochi e cerimonie del duca e dei cortigiani.",
+    "iconografia": "Nel 1471 il duca, ventiseienne, decise di far affrescare il castello appena rinnovato con un grande ciclo profano, di cui restano solo i programmi scritti in tre versioni e la stima dei costi (Archivio di Stato di Milano, Autografi 96). Welch ne chiarisce la trasmissione: Federico Sacchi (1872) fuse due programmi in uno e li riferì a Pavia; Casati (1876) e Beltrami (1894) li restituirono a Porta Giovia, ma la confusione persistette fino a Martindale.",
+    "cronologia": "1471",
+    "da": 1471,
+    "a": 1472,
+    "fonti": "Welch 1990.",
+    "bib": [
+     "Welch, Evelyn S., The Image of a Fifteenth-Century Court: Secular Frescoes for the Castello di Porta Giovia, Milan, in «Journal of the Warburg and Courtauld Institutes», LIII, 1990"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Perduto; il castello ospita i Musei del Castello Sforzesco.",
+    "foto": [],
+    "perduto": true
    }
   ]
  },
@@ -6445,7 +6466,8 @@
     "a": 1463,
     "fonti": "De Cristofaro 2023, pp. 190, 193–198.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 189–202"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 189–202",
+     "Eörsi, Anna K., Lo studiolo di Lionello d'Este e il programma di Guarino da Verona, in «Acta Historiae Artium Academiae Scientiarum Hungaricae», XXI, 1975, pp. 15–52"
     ],
     "extra": [],
     "motivo": "corte",
@@ -9069,10 +9091,12 @@
     "a": 1375,
     "fonti": "De Cristofaro 2023, p. 339. Guida del Museo di Castelvecchio (testi di sala).",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 339"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 339",
+     "Varanini, Gian Maria, Castelvecchio come residenza nella tarda età scaligera, in «Verona illustrata», 2, 1989"
     ],
     "extra": [
-     "Il percorso del Museo di Castelvecchio (Reggia) segnala dalla seconda sala la decorazione originale: un fregio con gli stemmi scaligeri (scala e cani), losanghe a gradoni derivate dai tessuti e finti tendaggi frangiati; vi sono esposti anche tre frammenti di Tacuinum sanitatis della bottega di Altichiero."
+     "Il percorso del Museo di Castelvecchio (Reggia) segnala dalla seconda sala la decorazione originale: un fregio con gli stemmi scaligeri (scala e cani), losanghe a gradoni derivate dai tessuti e finti tendaggi frangiati; vi sono esposti anche tre frammenti di Tacuinum sanitatis della bottega di Altichiero.",
+     "Varanini (1989) documenta l'uso residenziale di Castelvecchio («castrum S. Martini ad Pontem») sotto Cansignorio e i suoi figli Bartolomeo e Antonio della Scala, attraverso atti della fattoria scaligera e la presenza in castello di collaboratori come il cancelliere Tomeo Montagna (1381)."
     ],
     "motivo": "araldica",
     "visitabile": "Sì",
@@ -9311,7 +9335,8 @@
     "fonti": "De Cristofaro 2023, pp. 342–343.",
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 342–343",
-     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123, pp. 113–114"
+     "De Cristofaro, Dario, Pittura profana nelle case private del nord-est italiano nella prima metà del Trecento: ricognizione di modelli e ornati, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 105–123, pp. 113–114",
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
     ],
     "extra": [
      "De Cristofaro 2020 descrive su fondo a dischi rossi e verdi una donna coronata, un uomo calvo che suona due tamburi, un'incoronazione, una caccia con un uomo seminudo armato di clava e una donna con l'arco, due bevitori, un cartiglio e l'assedio di un castello; li data agli avanzati anni Quaranta, dopo la camera d'Amore di Avio e prima delle Storie di san Giuliano del duomo di Trento. L'edificio è sulla via d'accesso al castello (pp. 113–114)."
@@ -9464,7 +9489,8 @@
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 344",
      "Zuliani, Fulvio, Gli affreschi Perusini del Museo Civico di Udine, in «Arte Veneta», XIX, 1965",
-     "Carnera, Gianfranco, Gli affreschi «Perusini»: alcune osservazioni, in «Ce fastu?», XCII, 2016"
+     "Carnera, Gianfranco, Gli affreschi «Perusini»: alcune osservazioni, in «Ce fastu?», XCII, 2016",
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
     ],
     "extra": [
      "Carnera 2016 e il Bollettino dei Civici Musei: i frammenti emersero dopo i bombardamenti del 7 marzo 1945 dalle pareti di casa Antonini-Perusini, furono depositati nel museo cittadino e restaurati nel 1948 e quarant'anni dopo; si riconoscono maggio (nobili presso una fontana), ottobre (vendemmia), novembre (ritorno dalla caccia) e, secondo Carnera, luglio (fienagione, con un uomo con il rastrello e dame con cestini di fiori); manca il rapporto con lo zodiaco presente a Torre Aquila. Datazioni proposte dal settimo decennio del Trecento ai primi del Quattrocento, con prevalenza per il 1380 circa."
@@ -9513,7 +9539,8 @@
     "fonti": "De Cristofaro 2023, pp. 346–347.",
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 346–347",
-     "Cozzi, Enrica, Tristano e Isotta in palazzo Ricchieri a Pordenone. Gli affreschi gotici di soggetto cavalleresco e allegorico, Pordenone 2006"
+     "Cozzi, Enrica, Tristano e Isotta in palazzo Ricchieri a Pordenone. Gli affreschi gotici di soggetto cavalleresco e allegorico, Pordenone 2006",
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
     ],
     "extra": [
      "Cozzi 2006: monografia sui due cicli scoperti e restaurati tra il 1965 e il 1969; nella sala del primo piano l'autrice riconosce, dal Tristano veneto, il Viaggio per mare di Tristano e Isotta spinto dalla tempesta sull'Isola dei Giganti e, sulla parete adiacente, il Torneo d'Irlanda tra Tristano e Palamede alla presenza di Isotta e Branguina; discute anche le pettenelle dipinte del soffitto e gli altri soffitti tardogotici pordenonesi."
@@ -9596,7 +9623,8 @@
     "a": 1470,
     "fonti": "De Cristofaro 2023, pp. 347–348.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 347–348"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 347–348",
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
     ],
     "extra": [],
     "motivo": "racconto",
@@ -12227,10 +12255,12 @@
     "fonti": "Buitoni, Cerasi 2009, pp. 68–76.",
     "bib": [
      "Buitoni, A., Cerasi, L., Gli affreschi del castello di Bentivoglio: inediti e una nuova lettura, in «Strenna storica bolognese», LIX, 2009, pp. 67–88",
-     "Cavalca, Cecilia, Dentro e fuori il palazzo. Ricchezza privata e magnificenza pubblica a Bologna: alcuni esempi attorno e oltre ai Bentivoglio, in A. Leonardi, The Taste of Virtuosi. Collezionismo e mecenatismo in Italia 1400–1900, s.l. s.d."
+     "Cavalca, Cecilia, Dentro e fuori il palazzo. Ricchezza privata e magnificenza pubblica a Bologna: alcuni esempi attorno e oltre ai Bentivoglio, in A. Leonardi, The Taste of Virtuosi. Collezionismo e mecenatismo in Italia 1400–1900, s.l. s.d.",
+     "Cuppini, Giampiero; Matteucci, Anna Maria, Ville del Bolognese, 2a ed., Bologna 1969"
     ],
     "extra": [
-     "Cavalca richiama le fonti bolognesi (Ghirardacci, Leandro Alberti) sulla politica edilizia di Giovanni II Bentivoglio: a Ponte Poledrano, dove sorgeva una torre, fece costruire «un soperbo palagio in fortezza da poter ricever honoratamente un imperadore, con tante vaghe et ornate habitationi», oltre ai palazzi delle Tombe e di Belpoggio."
+     "Cavalca richiama le fonti bolognesi (Ghirardacci, Leandro Alberti) sulla politica edilizia di Giovanni II Bentivoglio: a Ponte Poledrano, dove sorgeva una torre, fece costruire «un soperbo palagio in fortezza da poter ricever honoratamente un imperadore, con tante vaghe et ornate habitationi», oltre ai palazzi delle Tombe e di Belpoggio.",
+     "Cuppini e Matteucci considerano il ciclo delle «storie del pane» di Ponte Poledrano l'unica testimonianza superstite di decorazione di villa quattrocentesca e l'unico complesso profano del XV secolo nel Bolognese: dieci episodi dal disboscamento e dal prosciugamento delle paludi alla semina, alla mietitura, alla battitura e al godimento delle messi, in rapporto con le bonifiche di Giovanni II. Il pittore, formato a Ferrara, avrebbe rimeditato Schifanoia in chiave naturalistica verso il 1485; le sue ricerche illusionistiche, con la parete risolta in paesaggio, anticipano la decorazione delle ville bolognesi successive."
     ],
     "motivo": "araldica",
     "visitabile": "Da verificare",
@@ -13324,6 +13354,281 @@
       "crediti": "Immagine tratta da Pittura in Alto Lario e in Valtellina dall'Alto Medioevo al Settecento, a cura di M. Gregori, Milano 1995"
      }
     ],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "san-vito-palazzo-altan",
+  "nome": "Palazzo Altan in Borgo Castello",
+  "comune": "San Vito al Tagliamento",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.9147,
+  "lon": 12.8567,
+  "approx": true,
+  "kq": "San Vito al Tagliamento palazzo Altan affreschi Costanza Sibille",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Salone del piano nobile: storie di Costanza d'Altavilla",
+    "collocazione": "San Vito al Tagliamento, palazzo Altan in Borgo Castello, salone al piano nobile di un'ala del palazzo; affreschi staccati nel 1960 e conservati nel Museo civico di San Vito.",
+    "autore": "«Primo Maestro» di formazione centro-italiana, vicino a Pisanello secondo Cozzi.",
+    "committenza": "Antonio Altan, prelato, legato pontificio al Concilio di Basilea e vescovo di Urbino (1436).",
+    "soggetto": "Leggenda del monacato di Costanza d'Altavilla; criptoritratti dell'imperatore Sigismondo e di Giovanni VIII Paleologo secondo Cozzi.",
+    "iconografia": "Gli episodi si susseguono senza soluzione di continuità, scanditi da alberi dall'alto fusto. La scena più leggibile raffigura il raro tema del monacato di Costanza d'Altavilla, celebrato da Dante e ripreso da Boccaccio nel De mulieribus claris; Cozzi vi riconosce i ritratti delle massime autorità d'Oriente e d'Occidente, in chiave di autocelebrazione del committente, nunzio al concilio unionista di Basilea.",
+    "cronologia": "1438/1439–1443/1444",
+    "da": 1438,
+    "a": 1444,
+    "fonti": "Casadio 1996, scheda I.11; Cozzi 1987.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996",
+     "Cozzi, Enrica, Pittura murale di soggetto profano in Friuli dal XIV al XV secolo, San Vito al Tagliamento 1976"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo civico di San Vito al Tagliamento (affreschi staccati).",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Salone del piano superiore: Sibille, Virtù e figure allegoriche",
+    "collocazione": "San Vito al Tagliamento, palazzo Altan, salone al piano superiore della stessa ala; frammenti staccati nel 1960, Museo civico.",
+    "autore": "«Secondo Maestro» vicino a Masolino, con un collaboratore locale.",
+    "committenza": "Antonio Altan.",
+    "soggetto": "Figure allegoriche ispirate agli Uomini famosi con didascalie; Virtù teologali e cardinali; Sibille, tra cui la Sibilla Europa.",
+    "iconografia": "Le Virtù (Fede e Speranza con la definizione del Paradiso dantesco) e le Sibille rispondono al nuovo canone di dodici profetesse fissato negli affreschi perduti della casa romana del cardinale Giordano Orsini, amico dell'Altan, dove Masolino aveva dipinto anche gli Uomini famosi (1430–1432): i frammenti di San Vito ne sono la più antica testimonianza superstite. Tra le figure allegoriche, una figura virile reclinata richiama Eschilo colpito dalla tartaruga; una Sibilla monumentale avanza su un prato sopra una zoccolatura a finta stoffa operata.",
+    "cronologia": "1438/1439–1443/1444",
+    "da": 1438,
+    "a": 1444,
+    "fonti": "Casadio 1996, scheda I.11; Cozzi 1987.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996",
+     "Cozzi, Enrica, Pittura murale di soggetto profano in Friuli dal XIV al XV secolo, San Vito al Tagliamento 1976"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Museo civico di San Vito al Tagliamento (affreschi staccati).",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Ala nuova, salone superiore: fregio araldico",
+    "collocazione": "San Vito al Tagliamento, palazzo Altan, salone al piano superiore di un'ala parallela; sondaggi del 1994 (ditta Seravalli).",
+    "autore": "Andrea Bellunello e collaboratori.",
+    "committenza": "Famiglia Altan.",
+    "soggetto": "Fregio con oculi e stemmi delle famiglie imparentate con gli Altan (Filittini, Arcoloniani, Hirardi, Valentini, Formentini e Sbrojavacca); grandi scudi Altan con intrecci di nastri rossi.",
+    "iconografia": "Sotto le travature corre un fregio a motivi fitomorfi alternati a oculi con gli stemmi delle famiglie legate agli Altan; al piede del fregio dovevano trovarsi gli scudi degli Altan in maggiori dimensioni. Al piano nobile restano tracce di ghirlande e fregi di gusto classico della stessa bottega, rifatte nel primo Cinquecento.",
+    "cronologia": "Ottavo-nono decennio del XV secolo",
+    "da": 1475,
+    "a": 1490,
+    "fonti": "Casadio 1996, scheda I.14.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Palazzo privato in Borgo Castello.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "spilimbergo-castello",
+  "nome": "Castello di Spilimbergo (ala d'Andrea)",
+  "comune": "Spilimbergo",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.1103,
+  "lon": 12.9024,
+  "approx": true,
+  "kq": "Spilimbergo castello affreschi Bellunello Alvise Leonarda",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Stanze di Alvise e Leonarda: loggiato con ghirlande",
+    "collocazione": "Spilimbergo, castello, ala di proprietà d'Andrea: due stanze del piano nobile; affreschi emersi nei restauri del 1983–1984.",
+    "autore": "Andrea Bellunello e collaboratori (Furlan 1985).",
+    "committenza": "Alvise di Spilimbergo, forse per le nozze con Leonarda Altan di Salvarolo.",
+    "soggetto": "Loggiato aperto sul cielo con festoni di fiori e frutti e ghirlande con i profili dei committenti; fregio con medaglioni clipeati; verziere fiorito; fregio islamizzante e grande stemma Spilimbergo a sinopia con la scritta «marzo 1487».",
+    "iconografia": "La stanza più interna era rivestita su quattro pareti da un finto loggiato con ghirlande recanti i profili a mezzo busto dei committenti, sopra un alto prato fiorito di campanule, roselline e nontiscordardimé, forse ispirato agli arazzi «di verdura». La decorazione è legata a quella della facciata del vicino «palazzo dipinto», con i paggi che trattengono i palafreni ai colori di Alvise e Leonarda; la mise en page dipende dai frontespizi degli incunaboli veneziani (Jenson, de Spira).",
+    "cronologia": "Circa 1487",
+    "da": 1485,
+    "a": 1490,
+    "fonti": "Casadio 1996, scheda I.15.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Castello di Spilimbergo.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "pordenone-palazzo-gregoris",
+  "nome": "Palazzo Gregoris (casa Peresson)",
+  "comune": "Pordenone",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.9558,
+  "lon": 12.6604,
+  "approx": true,
+  "kq": "Pordenone palazzo Gregoris affreschi",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Vano al piano superiore: finte stoffe e zoccolatura con scene di caccia",
+    "collocazione": "Pordenone, palazzo Gregoris, ala verso le antiche mura (appartamento Peresson); frammenti emersi nel 1989–1990, restauro di Renato Portolan.",
+    "autore": "Pittori friulani.",
+    "committenza": "Ignota.",
+    "soggetto": "Finta tappezzeria a spinapesce con vaio, finta tenda su una finestra tamponata; zoccolatura con motivi fitomorfi, scenette di caccia e figure a mezzo busto; strato successivo a riquadri geometrici.",
+    "iconografia": "Il primo strato (secondo-terzo decennio del Quattrocento) simula pezze di stoffa a spinapesce verdi, ocra e bianche accostate al vaio, con una finta tenda appesa tra gli stipiti di una finta porta; la zoccolatura alterna motivi vegetali, scene di caccia e busti in stile compendiario vicino alla maiolica «floreale gotica». Lo strato più recente, a metà secolo, ripete il motivo geometrico della facciata della vicina casa «dei Capitani», dipinta dopo il 1439.",
+    "cronologia": "XV secolo (secondo-terzo decennio e metà)",
+    "da": 1420,
+    "a": 1460,
+    "fonti": "Casadio 1996, scheda I.9.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Abitazione privata.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "pordenone-palazzo-montereale-mantica",
+  "nome": "Palazzo Montereale Mantica",
+  "comune": "Pordenone",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.9566,
+  "lon": 12.6599,
+  "approx": true,
+  "kq": "Pordenone palazzo Montereale Mantica affreschi",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Salone: incrostazioni marmoree dipinte",
+    "collocazione": "Pordenone, palazzo Montereale Mantica, angoli del salone settecentesco verso il corso (affreschi restaurati e celati da pannelli mobili) e frammenti staccati.",
+    "autore": "Pittore friulano.",
+    "committenza": "Ignota.",
+    "soggetto": "Finta incrostazione marmorea con rosoni e motivi stellari su fondi rossi e verdi; fregio fitomorfo su travicelli dipinti in prospettiva.",
+    "iconografia": "Frammenti di alta qualità di una parete tripartita: fregio con motivi araldici e fitomorfi, fascia centrale a finta incrostazione marmorea su due registri, finto velario in basso; Italo Furlan vi richiamava i precedenti cosmateschi e i trafori del gotico fiorito veneziano.",
+    "cronologia": "XV secolo",
+    "da": 1430,
+    "a": 1470,
+    "fonti": "Casadio 1996, scheda I.10.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Palazzo privato.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Fregio con putti, ghirlande e stemmi",
+    "collocazione": "Pordenone, edificio del centro storico (palazzo Mantica secondo Ganzer).",
+    "autore": "Gianfrancesco da Tolmezzo.",
+    "committenza": "Mantica (ipotesi di Ganzer, messa in dubbio da C. Furlan).",
+    "soggetto": "Fregio classico con figure clipeate; putti seduti sul cornicione che reggono ghirlande con stemmi (Spilimbergo, Crescendolo).",
+    "iconografia": "Ganzer collega gli stemmi ai matrimoni tra Bondiol Mantica e Giacoma Crescendolo e tra Dorotea Mantica e Andrea di Spilimbergo (1471); la datazione cade negli ultimi anni del Quattrocento, quando Gianfrancesco subentrò al Bellunello presso l'aristocrazia pordenonese.",
+    "cronologia": "Fine del XV secolo",
+    "da": 1494,
+    "a": 1502,
+    "fonti": "Casadio 1996, scheda I.16.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "san-daniele-scena-di-caccia",
+  "nome": "Scena di caccia (dal cinema Splendor)",
+  "comune": "San Daniele del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.1585,
+  "lon": 13.0115,
+  "approx": true,
+  "kq": "San Daniele del Friuli affresco caccia Madonna della Fratta",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Scena di caccia con falchi",
+    "collocazione": "San Daniele del Friuli, parete di fondo del cinema «Splendor» in comune con la chiesa della Madonna della Fratta; affresco staccato nel 1978 e ricoverato nella chiesa.",
+    "autore": "Pittore friulano.",
+    "committenza": "Ignota.",
+    "soggetto": "Tre falchi pellegrini, anatre selvatiche, un airone cinerino e un cane da caccia; iscrizioni in volgare accanto ai volatili.",
+    "iconografia": "Piuzzi (1979) legge in chiave allegorica le scritte («Vola via se sai volare…», «Aiuteme Christo salveme de le mane de sti traditori»), riferendole alle difficoltà di San Daniele dopo il 1471; Casadio data il dipinto entro la prima metà del Quattrocento, con le scritte forse aggiunte più tardi.",
+    "cronologia": "Prima metà del XV secolo",
+    "da": 1400,
+    "a": 1450,
+    "fonti": "Casadio 1996, scheda I.12.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Chiesa di Santa Maria della Fratta, San Daniele.",
+    "foto": [],
+    "perduto": false
+   }
+  ]
+ },
+ {
+  "id": "monfalcone-palazzo-capeler",
+  "nome": "Palazzo «Capelér» (scomparso)",
+  "comune": "Monfalcone",
+  "prov": "GO",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.8086,
+  "lon": 13.5333,
+  "approx": true,
+  "kq": "Monfalcone affreschi Morassi 1922 municipio",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Due scene allegoriche",
+    "collocazione": "Monfalcone, palazzo detto «Capelér» di Giacomo Ricci in via Duomo, scomparso; affreschi staccati a massello nel 1922 (Morassi, Cherubini) e ricomposti nella sala del Municipio, restaurati nel 1983.",
+    "autore": "Pittore veneto-friulano di cultura mantegnesca e belliniana.",
+    "committenza": "Ignota.",
+    "soggetto": "Punizione di un omicida presso un tavolo da gioco (la mano arsa); corteo di giovani verso un gruppo di uomini seduti.",
+    "iconografia": "Morassi (1923) vi vedeva temi tratti da raccolte di novelle e ne sottolineava la rarità nel Friuli orientale; Del Missier ha notato il colorismo vivariniano e la narrazione vicina a Iacopo e Gentile Bellini, Colloredo Toppani la scenografia architettonica e i rimandi classici. Casadio vi riconosce temi forse allusivi alla giustizia e al buon governo.",
+    "cronologia": "Fine del XV secolo",
+    "da": 1480,
+    "a": 1500,
+    "fonti": "Casadio 1996, scheda I.17.",
+    "bib": [
+     "Casadio, Paolo, Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione (schede I.1–I.17), in In domo habitationis. L'arredo in Friuli nel tardo Medioevo, a cura di G. Fiaccadori, M. Grattoni d'Arcano, Venezia 1996"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Municipio di Monfalcone.",
+    "foto": [],
     "perduto": false
    }
   ]
