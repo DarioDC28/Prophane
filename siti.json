@@ -54,11 +54,13 @@
      "Fogolari, Gino, Il ciclo dei Mesi, in Tridentum, IV, 1905, pp. 173–186",
      "Wozl, Alois, Il castello del Buon Consiglio, trad. a cura di C.T. Postinger, in Atti dell'imperial regia Accademia roveretana degli Agiati, s. 3, III–IV, 1898, pp. 209–310 (pp. 301–304)",
      "Bugna, Serena, Trento prima della rivolta. Gli affreschi di torre Aquila come specchio del governo di Giorgio di Liechtenstein, in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, atti del convegno (Rovereto, 7–8 aprile 2022), a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (Memorie dell'Accademia Roveretana degli Agiati, n.s., 11), pp. 275–297",
-     "Possenti, Elisa; Gentilini, Giorgia; Landi, Walter; Cunaccia, Michela (a cura di), APSAT 5. Castra, castelli e domus murate. Corpus dei siti fortificati trentini tra tardo antico e basso medioevo. Schede 2, Mantova 2013"
+     "Possenti, Elisa; Gentilini, Giorgia; Landi, Walter; Cunaccia, Michela (a cura di), APSAT 5. Castra, castelli e domus murate. Corpus dei siti fortificati trentini tra tardo antico e basso medioevo. Schede 2, Mantova 2013",
+     "Groff, Alberto, Un uomo selvatico per il mese di Maggio, in L'Officina dell'arte. Esperienze della Soprintendenza per i Beni storico-artistici, atti della giornata di studio (Trento, 27 maggio 2004), a cura di L. Giacomelli, E. Mich, Trento s.d."
     ],
     "extra": [
      "De Gramatica, scheda di catalogo n. 21, in Le vie del Gotico, Trento 2002, pp. 600–607 (citata da De Cristofaro, Tempo e potere).",
-     "Bugna 2023 legge i Mesi come specchio del governo di Giorgio di Liechtenstein prima della rivolta del 1407: Stenico con le bandiere dell'aquila di San Venceslao e Liechtenstein (gennaio), Sonnenburg e la chiesa di St. Johann im Spital (aprile), una città con una chiesa simile a Santo Stefano di Vienna e forse il collare dell'Ordine della Treccia (maggio), il lago di Caldaro con Leuchtenburg, Laimburg e forse Egna (luglio), Pergine (agosto-settembre), forse il torchio di Termeno (ottobre); collega il ciclo alla concessione di dazi di Roberto del Palatinato del 15 ottobre 1401. Laura Dal Prà attribuisce alla stessa mano gli affreschi della cappella di San Carlo presso Pergine."
+     "Bugna 2023 legge i Mesi come specchio del governo di Giorgio di Liechtenstein prima della rivolta del 1407: Stenico con le bandiere dell'aquila di San Venceslao e Liechtenstein (gennaio), Sonnenburg e la chiesa di St. Johann im Spital (aprile), una città con una chiesa simile a Santo Stefano di Vienna e forse il collare dell'Ordine della Treccia (maggio), il lago di Caldaro con Leuchtenburg, Laimburg e forse Egna (luglio), Pergine (agosto-settembre), forse il torchio di Termeno (ottobre); collega il ciclo alla concessione di dazi di Roberto del Palatinato del 15 ottobre 1401. Laura Dal Prà attribuisce alla stessa mano gli affreschi della cappella di San Carlo presso Pergine.",
+     "Groff propone di riconoscere nel mese di Maggio, nella zona fiorita tra i rosai, un uomo selvatico minacciato con la spada da un cacciatore; una fotografia anteriore al restauro di Leonetto Tintori (1978) mostra meglio le teste delle due figure, poi indebolite dalla perdita delle finiture a secco."
     ],
     "motivo": "mesi",
     "foto": [
@@ -3372,6 +3374,31 @@
       "src": "img/appiano-moos-schulthaus/beato-T53a.jpg",
       "didascalia": "Residenza Moos-Schulthaus, Stanza della caccia.",
       "crediti": "Stiftung Walther Amonn / Foto Spherea3D. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 355, Taf. 53a"
+     },
+     {
+      "src": "img/appiano-moos-schulthaus/minardi-0.jpg",
+      "didascalia": "Pittore tirolese, Stanza della caccia, veduta d'insieme, 1470 circa. Appiano, Castel Moos-Schulthaus.",
+      "crediti": "Immagine tratta da B. Minardi, E. Odorizzi, I dipinti murali a Castel Moos ad Appiano, presentazione, s.d."
+     },
+     {
+      "src": "img/appiano-moos-schulthaus/minardi-21.jpg",
+      "didascalia": "Pittore tirolese, Assedio della guerra tra gatti e topi, particolare, 1470 circa. Appiano, Castel Moos-Schulthaus.",
+      "crediti": "Immagine tratta da B. Minardi, E. Odorizzi, I dipinti murali a Castel Moos ad Appiano, presentazione, s.d."
+     },
+     {
+      "src": "img/appiano-moos-schulthaus/minardi-31.jpg",
+      "didascalia": "Pittore tirolese, Assedio del castello, particolare, 1470 circa. Appiano, Castel Moos-Schulthaus.",
+      "crediti": "Immagine tratta da B. Minardi, E. Odorizzi, I dipinti murali a Castel Moos ad Appiano, presentazione, s.d."
+     },
+     {
+      "src": "img/appiano-moos-schulthaus/minardi-39.jpg",
+      "didascalia": "Pittore tirolese, Scena di caccia, particolare, 1470 circa. Appiano, Castel Moos-Schulthaus.",
+      "crediti": "Immagine tratta da B. Minardi, E. Odorizzi, I dipinti murali a Castel Moos ad Appiano, presentazione, s.d."
+     },
+     {
+      "src": "img/appiano-moos-schulthaus/minardi-53.jpg",
+      "didascalia": "Pittore tirolese, Coppia di amanti, particolare, 1470 circa. Appiano, Castel Moos-Schulthaus.",
+      "crediti": "Immagine tratta da B. Minardi, E. Odorizzi, I dipinti murali a Castel Moos ad Appiano, presentazione, s.d."
      }
     ],
     "perduto": false
@@ -5970,6 +5997,27 @@
     "visita": "Perduti.",
     "foto": [],
     "perduto": true
+   },
+   {
+    "nome": "Camere dipinte da Piero della Francesca per Borso (perdute)",
+    "collocazione": "Ferrara, palazzo di Corte (Reggia di piazza), forse sul lato del castello verso via della Trinità; secondo Lauts non a Schifanoia, come proponeva Milanesi.",
+    "autore": "Piero della Francesca.",
+    "committenza": "Borso d'Este.",
+    "soggetto": "Ignoto; Lauts ipotizza, sulla base di una tavola che ne deriverebbe, una battaglia di cavalieri.",
+    "iconografia": "Vasari ricorda che Piero, chiamato da Borso dopo i lavori di Pesaro e Ancona, dipinse «molte camere» nel palazzo di Ferrara, già perdute al suo tempo. Lauts collega la scomparsa alle trasformazioni volute da Ercole I nel 1479 e all'incendio del 1509, e propone che un dipinto su tavola con una battaglia di cavalieri ne conservi l'eco, in sintonia con il gusto cavalleresco di Borso documentato a Schifanoia.",
+    "cronologia": "Anni Cinquanta del Quattrocento",
+    "da": 1450,
+    "a": 1460,
+    "fonti": "Vasari, ed. Milanesi, II, p. 491; Lauts 1941–1942.",
+    "bib": [
+     "Lauts, Jan, Zu Piero dei Franceschis verlorenen Fresken in Ferrara, in «Zeitschrift für Kunstgeschichte», 10, 1941–1942"
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "No",
+    "visita": "Perdute.",
+    "foto": [],
+    "perduto": true
    }
   ]
  },
@@ -6613,9 +6661,12 @@
     "a": 1470,
     "fonti": "De Cristofaro 2023, pp. 218–248 (lettera di Cossa del 25 marzo 1470: p. 217).",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 216–248"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 216–248",
+     "Folin, Marco, Borso a Schifanoia: il Salone dei Mesi come speculum principis, in Il Palazzo Schifanoia a Ferrara, I, a cura di S. Settis, Modena 2007, pp. 9–50"
     ],
-    "extra": [],
+    "extra": [
+     "Folin (2007) data l'esecuzione dei dipinti della Sala grande al 1469, con ritocchi di incerta entità nel 1471, e legge il ciclo come speculum principis inserito nel sistema delle delizie borsiane, contestando letture consolidate come quella di Borso giudice in Marzo."
+    ],
     "motivo": "mesi",
     "visitabile": "Sì",
     "visita": "Museo Schifanoia.",
@@ -6705,9 +6756,12 @@
     "a": 1470,
     "fonti": "De Cristofaro 2023, pp. 228, 235.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 228–229"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 228–229",
+     "Rosenberg, Charles M., The Iconography of the Sala degli Stucchi in the Palazzo Schifanoia in Ferrara, in «The Art Bulletin», LXI, 1979, 3, pp. 377–384"
     ],
-    "extra": [],
+    "extra": [
+     "Rosenberg (1979): soffitto a cassettoni intagliato e dorato e fregio in stucco policromo alto circa due metri e mezzo, eseguiti da Domenico di Paris e Bongiovanni di Geminiano dopo l'aprile 1467; al centro dei cassettoni medaglioni e scudi con imprese borsiane ed estensi; nel fregio sei Virtù sedute entro nicchie (Fede, Speranza e Carità a est; Fortezza, Temperanza e Prudenza a ovest) affiancate da putti con trombe. L'assenza della Giustizia, unica nei cicli profani di Virtù del Tre e Quattrocento, è letta in rapporto al trionfo di Borso, personificazione stessa della Giustizia."
+    ],
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Museo Schifanoia.",
@@ -7446,9 +7500,12 @@
     "a": 1470,
     "fonti": "De Cristofaro 2023, pp. 309–313.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 309–313"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 309–313",
+     "Aggio, Laura, Le tavole dipinte di casa Romei: alcune note per una possibile interpretazione iconografica, in «Annali Online di Ferrara – Lettere», XV, 2020, pp. 155–176"
     ],
-    "extra": [],
+    "extra": [
+     "Aggio (2020): sulla tramezza della stanza delle Arti liberali una dama entro un serto d'alloro con il cartiglio «Esonto Gramatica», circondata da cornucopie, un'alzata con melograni e un fregio di sfingi; la Grammatica regge una tavoletta cerata con l'alfabeto e la formula «[Be]ne[di]çite Deu[m]»; sulla parete sud resta parte di un'altra corona con la scritta «Eson[to]»."
+    ],
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Museo di casa Romei.",
@@ -7462,6 +7519,11 @@
       "src": "img/ferrara-casa-romei/tesi-fig893.jpg",
       "didascalia": "Anonimo ferrarese, terzo cantiere, Allegoria della Grammatica, tempera su tavola. Casa Romei, ala di Polissena, sala delle arti liberali, parete est.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di casa Romei. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 893"
+     },
+     {
+      "src": "img/ferrara-casa-romei/aggio-grammatica.jpg",
+      "didascalia": "Pittore ferrarese, tramezza lignea dipinta con la personificazione della Grammatica, metà del XV secolo. Ferrara, Casa Romei.",
+      "crediti": "Immagine tratta da L. Aggio, Le tavole dipinte di casa Romei, «Annali Online di Ferrara – Lettere», XV, 2020, p. 167, fig. 1"
      }
     ],
     "perduto": false
@@ -7478,9 +7540,12 @@
     "a": 1470,
     "fonti": "De Cristofaro 2023, pp. 309–313.",
     "bib": [
-     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 309–313"
+     "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 309–313",
+     "Aggio, Laura, Le tavole dipinte di casa Romei: alcune note per una possibile interpretazione iconografica, in «Annali Online di Ferrara – Lettere», XV, 2020, pp. 155–176"
     ],
-    "extra": [],
+    "extra": [
+     "Aggio (2020) studia le tramezze lignee dipinte del cosiddetto studiolo di Giovanni Romei, con le personificazioni dell'Africa e dell'Europa: un programma geografico finora senza confronti negli studioli coevi. I fiori a quattro petali delle tramezze e i cassettoni di carta dipinta dell'Alcova, tradizionalmente riferiti alla bottega di Francesco del Cossa, con un fiore quadrilobo cinto da quattro volti alati, deriverebbero dai diagrammi dei venti della tradizione cosmografica (Cod. Reg. lat. 1263), in rapporto con gli interessi del mercante e della corte estense."
+    ],
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Museo di casa Romei.",
@@ -7504,6 +7569,16 @@
       "src": "img/ferrara-casa-romei/tesi-fig906.jpg",
       "didascalia": "Anonimo ferrarese, terzo cantiere, graffito con firma di Polissena d'Este. Sala dei continenti, parete ovest.",
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di casa Romei. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 906"
+     },
+     {
+      "src": "img/ferrara-casa-romei/aggio-africa.jpg",
+      "didascalia": "Pittore ferrarese, tramezza lignea dipinta con la personificazione dell'Africa, metà del XV secolo. Ferrara, Casa Romei.",
+      "crediti": "Immagine tratta da L. Aggio, Le tavole dipinte di casa Romei, «Annali Online di Ferrara – Lettere», XV, 2020, p. 169, fig. 3"
+     },
+     {
+      "src": "img/ferrara-casa-romei/aggio-europa.jpg",
+      "didascalia": "Pittore ferrarese, tramezza lignea dipinta con la personificazione dell'Europa, metà del XV secolo. Ferrara, Casa Romei.",
+      "crediti": "Immagine tratta da L. Aggio, Le tavole dipinte di casa Romei, «Annali Online di Ferrara – Lettere», XV, 2020, p. 169, fig. 4"
      }
     ],
     "perduto": false
@@ -10716,12 +10791,14 @@
     "bib": [
      "Bonicatto, Simone, Alcune riflessioni sull'arte profana di primo Quattrocento tra ducato di Savoia e marchesato di Saluzzo, in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, atti del convegno (Rovereto, 7–8 aprile 2022), a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (Memorie dell'Accademia Roveretana degli Agiati, n.s., 11), pp. 85–104",
      "Debernardi, Lea, Il ciclo quattrocentesco del Castello della Manta. Considerazioni sull'interpretazione iconografica, nuove acquisizioni, in «Opera · Nomina · Historiae», 8, 2013",
-     "Gentile, Luisa Clotilde, Nel giardino di Valerano. Araldica reale e immaginaria negli affreschi del castello della Manta, estratto, pp. 250–265"
+     "Gentile, Luisa Clotilde, Nel giardino di Valerano. Araldica reale e immaginaria negli affreschi del castello della Manta, estratto, pp. 250–265",
+     "Ito, Aki, L'eroina che si pettina. Semiramide negli affreschi del castello della Manta a Saluzzo e nel De mulieribus claris, in «Studi sul Boccaccio», XLIV, 2016, pp. 367–378"
     ],
     "extra": [
      "Per Bonicatto il modello del verziere su fondo bianco diventa, dal 1420 circa, quasi l'unico per gli interni profani nell'area d'influenza sabauda; il prototipo potrebbe essere la Manta o una decorazione perduta del castello di Pinerolo.",
      "Debernardi 2013: sulla parete con i Nove Prodi e le Nove Eroine, Valerano si fece ritrarre come Ettore; nella nicchia una Crocifissione con la Vergine, san Giovanni, il Battista e san Quintino; nella Fontana di giovinezza un gruppo di suonatori e i personaggi che si spogliano per entrare nella vasca. L'autrice censisce i cicli dei Prodi nel Marchesato di Saluzzo (casa in via Volta 16 a Saluzzo) e nei territori sabaudi (Villa Castelnuovo).",
-     "Gentile: la sala fu affrescata intorno al 1420 da Valerano, bastardo di Tommaso III di Saluzzo, in omaggio al Livre du chevalier errant del padre; l'araldica reale e immaginaria – armi dei Prodi, delle Eroine e di Valerano sul camino con il suo motto, il cervo con le sue armi al collare – si inserisce nell'immagine del verziere e del serraglio. Pentesilea ritrarrebbe Clemenza Provana, moglie di Valerano, e Giulio Cesare forse l'imperatore Sigismondo."
+     "Gentile: la sala fu affrescata intorno al 1420 da Valerano, bastardo di Tommaso III di Saluzzo, in omaggio al Livre du chevalier errant del padre; l'araldica reale e immaginaria – armi dei Prodi, delle Eroine e di Valerano sul camino con il suo motto, il cervo con le sue armi al collare – si inserisce nell'immagine del verziere e del serraglio. Pentesilea ritrarrebbe Clemenza Provana, moglie di Valerano, e Giulio Cesare forse l'imperatore Sigismondo.",
+     "Aki Ito (2016) legge la Semiramide che si pettina della serie delle Nove Eroine della Manta attraverso l'episodio narrato da Valerio Massimo e ripreso da Boccaccio (De mulieribus claris, Esposizioni) e da Christine de Pizan: la regina, avuta notizia della ribellione di Babilonia mentre si acconciava, corre alle armi con i capelli per metà sciolti. Il motivo, illustrato nei manoscritti francesi (Livre du Voir Dit di Machaut, Des cleres et nobles femmes), sarebbe giunto a Saluzzo per i legami politici e culturali con la Francia."
     ],
     "motivo": "corte",
     "visitabile": "Sì",
@@ -11537,6 +11614,27 @@
     "visita": "Palazzo comunale di Cremona, piazza del Comune.",
     "foto": [],
     "perduto": false
+   },
+   {
+    "nome": "Portici e sala degli Alabardieri: affreschi duecenteschi",
+    "collocazione": "Cremona, palazzo comunale (1206), piano terra: muro divisorio tra i due ordini di portici e attuale sala degli Alabardieri.",
+    "autore": "Pittori cremonesi del Duecento.",
+    "committenza": "Comune di Cremona.",
+    "soggetto": "Episodi della storia del Comune (perduti); lacerti duecenteschi.",
+    "iconografia": "Tanzi ricostruisce il primo palazzo, a due ordini di portici divisi da un muro in cotto che doveva essere interamente affrescato con soggetti profani riferiti alla storia del Comune; ne restano lacerti duecenteschi, il cui margine superiore orizzontale indica un originario soffitto a cassettoni, poi sostituito dalle volte. Al piano superiore la grande sala «della Ragione» per il Maggior Consiglio, con soffitto a cassettoni. Le volte dei portici furono in seguito affrescate con fregi floreali, motivi araldici e imprese sforzesche, tra cui gli stemmi di Bona di Savoia reggente (1476–1480) e degli Stanga.",
+    "cronologia": "XIII secolo; volte dei portici nel XV secolo",
+    "da": 1206,
+    "a": 1480,
+    "fonti": "Tanzi s.d.",
+    "bib": [
+     "Tanzi, Marco, Il Palazzo Comunale: vicenda architettonica e testimonianze figurative, in M. Tanzi, A. Mosconi, Il Palazzo Comunale di Cremona, Milano s.d."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Palazzo comunale di Cremona, piazza del Comune.",
+    "foto": [],
+    "perduto": false
    }
   ]
  },
@@ -11693,6 +11791,28 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Loggia accessibile.",
+    "foto": [],
+    "perduto": false
+   },
+   {
+    "nome": "Salone: ciclo astrologico",
+    "collocazione": "Padova, Palazzo della Ragione, Salone al piano superiore: fascia alta delle pareti con 333 riquadri sopra gli archetti romanici, fascia inferiore discontinua.",
+    "autore": "Nicolò Miretto e collaboratori, dopo l'incendio del 1420; ridipinture settecentesche di Zannoni. Il ciclo precedente era di Giotto.",
+    "committenza": "Comune di Padova.",
+    "soggetto": "Segni zodiacali, pianeti, mesi con i lavori, apostoli, costellazioni e figure dei gradi e dei decani; scene di vita e mestieri.",
+    "iconografia": "Grossato ripercorre il rapporto tra gli affreschi odierni, posteriori all'incendio del 1420, e il ciclo di Giotto ricordato da Giovanni da Nono (1340): «duodecim celestia signa et septem planete cum suis proprietatibus», con altri astri d'oro e «specula», forse lacunari, sulla copertura. Prima dell'incendio il Salone era diviso in una sala centrale per le udienze dei giudici, la cappella di San Prosdocimo a est e la prigione a ovest. I 333 riquadri compongono un sistema continuo, come un poema diviso in capitoli; il programma dipende dalla tradizione astrologica di Pietro d'Abano e dall'Astrolabium planum. Le puliture hanno corretto alcune letture di Barzon: l'apostolo di luglio è San Giacomo Minore, la scena di ottobre è una «Medicazione».",
+    "cronologia": "Dopo il 1420 (su un ciclo giottesco del primo Trecento)",
+    "da": 1420,
+    "a": 1440,
+    "fonti": "Grossato 1964; Barzon 1924.",
+    "bib": [
+     "Grossato, Lucio, La decorazione pittorica del Salone, in Il Palazzo della Ragione di Padova, Venezia 1964",
+     "Barzon, Antonio, I cieli e la loro influenza negli affreschi del Salone in Padova, Padova 1924"
+    ],
+    "extra": [],
+    "motivo": "mesi",
+    "visitabile": "Sì",
+    "visita": "Palazzo della Ragione, Padova: Salone aperto al pubblico.",
     "foto": [],
     "perduto": false
    }
