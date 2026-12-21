@@ -6115,7 +6115,9 @@
      "Lauts, Jan, Zu Piero dei Franceschis verlorenen Fresken in Ferrara, in «Zeitschrift für Kunstgeschichte», 10, 1941–1942",
      "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
      "Loss, Archie K., The «black figure» in the Baltimore copy of Piero della Francesca's lost Ferrara frescoes, in «L'Arte», n.s., 1, 1968, pp. 98–106",
-     "Battisti, Eugenio, Piero della Francesca, nuova edizione a cura di M. Dalai Emiliani, Milano 1992, pp. 31–37, 547–549"
+     "Battisti, Eugenio, Piero della Francesca, nuova edizione a cura di M. Dalai Emiliani, Milano 1992, pp. 31–37, 547–549",
+     "Lauts, Jan, A Note on Piero della Francesca's lost Ferrara frescoes, in «The Burlington Magazine», 95, 1953, pp. 166–167",
+     "The National Gallery. Illustrated General Catalogue, London 1973 (n. 1062, da Piero della Francesca, Battaglia)"
     ],
     "extra": [
      "Battisti rilegge la notizia di Decembrio sugli affreschi di Piero a Ferrara e ipotizza che l'incontro fra i due comandanti fosse inserito in un contesto di battaglia; le copie su tavola di Londra e Baltimora ne conserverebbero un riflesso."
@@ -6123,6 +6125,27 @@
     "motivo": "battaglia",
     "visitabile": "No",
     "visita": "Perdute.",
+    "foto": [],
+    "perduto": true
+   },
+   {
+    "nome": "Cortile di Ercole I: merli con le armi ducali e finti marmi",
+    "collocazione": "Ferrara, palazzo di Corte, cortile rinnovato da Ercole I, con le due logge sovrapposte a colonne di marmo bianco.",
+    "autore": "Pittori di corte.",
+    "committenza": "Ercole I d'Este.",
+    "soggetto": "Merli dipinti con le armi e le insegne ducali; muri dipinti a riquadri a finti marmi verdi, bianchi e rossi, i colori della divisa ducale.",
+    "iconografia": "Descrizione di Sabadino degli Arienti (1497).",
+    "cronologia": "Entro il 1497",
+    "da": 1471,
+    "a": 1497,
+    "fonti": "Sabadino, De triumphis religionis, libro V, cc. 35v–36r (ed. Gundersheimer 1972).",
+    "bib": [
+     "Gundersheimer, Werner L., Art and Life at the Court of Ercole I d'Este: the «De triumphis religionis» of Giovanni Sabadino degli Arienti, Genève 1972"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Perduto.",
     "foto": [],
     "perduto": true
    }
@@ -6340,7 +6363,7 @@
      "De Cristofaro, Dario, La decorazione delle dimore estensi a Ferrara e nel contado tra Nicolò II e Leonello d'Este (1361–1450), in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, atti del convegno (Rovereto, 7–8 aprile 2022), a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (Memorie dell'Accademia Roveretana degli Agiati, n.s., 11), pp. 319–340",
      "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
      "Guerzi, Chiara, Un manoscritto ferrarese del tempo di Nicolò III d'Este: il De mulieribus claris della Bodleian Library di Oxford (Canon. It. 86) e il suo miniatore, in Intorno a Boccaccio / Boccaccio e dintorni 2015, atti del seminario (Certaldo, 9 settembre 2015), a cura di S. Zamponi, Firenze 2016, pp. 157–178",
-     "Fratucello, Cinzia, Note sull'iconografia degli affreschi della «Camera di Ercole» nel Palazzo Paradiso di Ferrara, in «Musei Ferraresi. Bollettino annuale», s.d., pp. 18 sgg."
+     "Fratucello, Cinzia, Note sull'iconografia degli affreschi della «Camera di Ercole» nel Palazzo Paradiso di Ferrara, in «Musei Ferraresi. Bollettino annuale», 18, s.d., pp. 18 sgg."
     ],
     "extra": [
      "De Cristofaro 2023 (atti): sul pilastro della parete sud resta lo scudo estense in cornice esagonale con elmo, corona, svolazzi e cimiero dell'aquila e le iniziali AL di Alberto V; l'edificio fu iniziato nel 1391 (cronaca inedita, BAFe, cl. II 349); datazione 1391–1393; il programma delle dieci storie di Ercole forse con Donato degli Albanzani (pp. 331–333, fig. 7).",
@@ -6588,7 +6611,8 @@
     "fonti": "De Cristofaro 2023, pp. 189, 192.",
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 189–202",
-     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57"
+     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
+     "Gundersheimer, Werner L., Art and Life at the Court of Ercole I d'Este: the «De triumphis religionis» of Giovanni Sabadino degli Arienti, Genève 1972"
     ],
     "extra": [
      "Shepherd identifica il principe ritratto con il marchese Alberto d'Este (morto nel 1393), per il copricapo purpureo «ala fogia de quel tempo»: il ciclo sarebbe quindi coevo alle cacce della Sala grande di Pavia. Sabadino lo divide in quattro scene: caccia con le dame arciere, banchetto sul prato, danza alla fonte, leone che azzanna un cervo."
@@ -6651,7 +6675,8 @@
     "fonti": "Shepherd 1995, pp. 29–30 (Sabadino, De triumphis religionis, pp. 68–70).",
     "bib": [
      "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
-     "Sabadino degli Arienti, Giovanni, De triumphis religionis (1497), libro V"
+     "Sabadino degli Arienti, Giovanni, De triumphis religionis (1497), libro V",
+     "Gundersheimer, Werner L., Art and Life at the Court of Ercole I d'Este: the «De triumphis religionis» of Giovanni Sabadino degli Arienti, Genève 1972"
     ],
     "extra": [],
     "motivo": "corte",
@@ -8058,7 +8083,8 @@
     "bib": [
      "Sambin De Norcen, Maria Teresa, I miti di Belriguardo, estratto, 2012, pp. 16–65",
      "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
-     "Toffanello, Marcello, Le arti a Ferrara nel Quattrocento. Gli artisti e la corte, Ferrara 2010"
+     "Toffanello, Marcello, Le arti a Ferrara nel Quattrocento. Gli artisti e la corte, Ferrara 2010",
+     "Gundersheimer, Werner L., Art and Life at the Court of Ercole I d'Este: the «De triumphis religionis» of Giovanni Sabadino degli Arienti, Genève 1972"
     ],
     "extra": [
      "Secondo Shepherd l'anticamera è la «guardacamera delle sibille» dove lavorava Nicolò Panizzato nel 1447. Sabadino descrive inoltre tre sale con Ercole I e la corte: un salotto con i cortigiani identificati da nomi in lettere romane e insegne; una camera con Ercole a cavallo «triumphalmente» accompagnato da Sigismondo, Alberto e Scipione d'Este, Jacopo Trotti, Bonifacio Bevilacqua e altri (prima della morte del Trotti, 1495); una camera con il duca ornato della Giarrettiera (ricevuta nel 1480).",
@@ -8085,7 +8111,8 @@
      "Sambin De Norcen, Maria Teresa, I miti di Belriguardo, estratto, 2012, pp. 16–65",
      "Sambin De Norcen, Maria Teresa, Nuove indagini su Belriguardo e la committenza di villa nel primo Rinascimento, in Delizie estensi. Architetture di villa nel Rinascimento italiano ed europeo, a cura di F. Ceccarelli, M. Folin, Firenze 2009, pp. 145–186",
      "Cavicchioli, Sonia, Amore e Psiche nella delizia estense di Belriguardo, in «La Diana», I, 1995, pp. 125–145",
-     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57"
+     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
+     "Gundersheimer, Werner L., Art and Life at the Court of Ercole I d'Este: the «De triumphis religionis» of Giovanni Sabadino degli Arienti, Genève 1972"
     ],
     "extra": [],
     "motivo": "racconto",
@@ -8114,6 +8141,28 @@
     "visita": "Delizia di Belriguardo, Voghiera: verificare accessibilità del braccio nord.",
     "foto": [],
     "perduto": false
+   },
+   {
+    "nome": "Facciata, porta e loggia d'ingresso",
+    "collocazione": "Voghiera, Belriguardo: facciata lunga 383 passi, porta e grande loggia a 48 colonne.",
+    "autore": "Pittori di corte.",
+    "committenza": "Este.",
+    "soggetto": "Merli dipinti con le armi e le divise ducali; insegna ducale sotto la volta della porta; soffitto della loggia a tavole dipinte a quadri «de righe».",
+    "iconografia": "Descrizione di Sabadino degli Arienti (1497).",
+    "cronologia": "Entro il 1497",
+    "da": 1435,
+    "a": 1497,
+    "fonti": "Sabadino, De triumphis religionis, libro V, cc. 42v–44r (ed. Gundersheimer 1972); Shepherd 1995, p. 23.",
+    "bib": [
+     "Gundersheimer, Werner L., Art and Life at the Court of Ercole I d'Este: the «De triumphis religionis» of Giovanni Sabadino degli Arienti, Genève 1972",
+     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57"
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Perduto.",
+    "foto": [],
+    "perduto": true
    }
   ]
  },
