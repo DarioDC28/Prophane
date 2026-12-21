@@ -56,7 +56,8 @@
      "Bugna, Serena, Trento prima della rivolta. Gli affreschi di torre Aquila come specchio del governo di Giorgio di Liechtenstein, in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, atti del convegno (Rovereto, 7–8 aprile 2022), a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (Memorie dell'Accademia Roveretana degli Agiati, n.s., 11), pp. 275–297",
      "Possenti, Elisa; Gentilini, Giorgia; Landi, Walter; Cunaccia, Michela (a cura di), APSAT 5. Castra, castelli e domus murate. Corpus dei siti fortificati trentini tra tardo antico e basso medioevo. Schede 2, Mantova 2013",
      "Groff, Alberto, Un uomo selvatico per il mese di Maggio, in L'Officina dell'arte. Esperienze della Soprintendenza per i Beni storico-artistici, atti della giornata di studio (Trento, 27 maggio 2004), a cura di L. Giacomelli, E. Mich, Trento s.d.",
-     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57"
+     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
+     "Hoeniger, Cathleen, The Illuminated Tacuinum sanitatis Manuscripts from Northern Italy ca. 1380–1400, in Visualizing Medieval Medicine and Natural History, 1200–1550, a cura di J.A. Givens, K.M. Reeds, A. Touwaide, Aldershot 2006 (AVISTA Studies, 5)"
     ],
     "extra": [
      "De Gramatica, scheda di catalogo n. 21, in Le vie del Gotico, Trento 2002, pp. 600–607 (citata da De Cristofaro, Tempo e potere).",
@@ -6109,9 +6110,13 @@
     "fonti": "Vasari, ed. Milanesi, II, p. 491; Lauts 1941–1942.",
     "bib": [
      "Lauts, Jan, Zu Piero dei Franceschis verlorenen Fresken in Ferrara, in «Zeitschrift für Kunstgeschichte», 10, 1941–1942",
-     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57"
+     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
+     "Loss, Archie K., The «black figure» in the Baltimore copy of Piero della Francesca's lost Ferrara frescoes, in «L'Arte», n.s., 1, 1968, pp. 98–106",
+     "Battisti, Eugenio, Piero della Francesca, nuova edizione a cura di M. Dalai Emiliani, Milano 1992, pp. 31–37, 547–549"
     ],
-    "extra": [],
+    "extra": [
+     "Battisti rilegge la notizia di Decembrio sugli affreschi di Piero a Ferrara e ipotizza che l'incontro fra i due comandanti fosse inserito in un contesto di battaglia; le copie su tavola di Londra e Baltimora ne conserverebbero un riflesso."
+    ],
     "motivo": "battaglia",
     "visitabile": "No",
     "visita": "Perdute.",
@@ -6241,6 +6246,29 @@
     "visita": "Perdute.",
     "foto": [],
     "perduto": true
+   },
+   {
+    "nome": "Corridoio verso il palazzo del Comune: imperatore romano",
+    "collocazione": "Ferrara, Castello estense: frammento già all'esterno del corridoio che collegava il Castello al palazzo del Comune.",
+    "autore": "Pittore ferrarese della fine del Trecento, vicino a un miniatore estense.",
+    "committenza": "Este.",
+    "soggetto": "Imperatore romano, resto di un ciclo più ampio di imperatori-condottieri dell'antichità.",
+    "iconografia": "Guerzi lo accosta ai ritratti di Cesare del codice estense dei Commentarii e al ciclo di Ercole del palazzo Paradiso. Stato di conservazione disastroso.",
+    "cronologia": "Ultimo decennio del Trecento",
+    "da": 1390,
+    "a": 1399,
+    "fonti": "Guerzi 2016, p. 171 e nota 50.",
+    "bib": [
+     "Guerzi, Chiara, Un manoscritto ferrarese del tempo di Nicolò III d'Este: il De mulieribus claris della Bodleian Library di Oxford (Canon. It. 86) e il suo miniatore, in Intorno a Boccaccio / Boccaccio e dintorni 2015, atti del seminario (Certaldo, 9 settembre 2015), a cura di S. Zamponi, Firenze 2016, pp. 157–178",
+     "Ragghianti, Carlo Ludovico, Arte a Ferrara, in «Critica d'Arte», 76, 1965, pp. 55–64",
+     "Lucco, Mauro, scheda 31. Miniatore padano, in Il tempo di Nicolò III. Gli affreschi del Castello di Vignola e la pittura tardogotica nei domini estensi, catalogo della mostra (Vignola), a cura di D. Benati, Modena 1988"
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Castello estense, Ferrara.",
+    "foto": [],
+    "perduto": false
    }
   ]
  },
@@ -6305,7 +6333,8 @@
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, pp. 157–188",
      "De Cristofaro, Dario, La decorazione delle dimore estensi a Ferrara e nel contado tra Nicolò II e Leonello d'Este (1361–1450), in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, atti del convegno (Rovereto, 7–8 aprile 2022), a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (Memorie dell'Accademia Roveretana degli Agiati, n.s., 11), pp. 319–340",
-     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57"
+     "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
+     "Guerzi, Chiara, Un manoscritto ferrarese del tempo di Nicolò III d'Este: il De mulieribus claris della Bodleian Library di Oxford (Canon. It. 86) e il suo miniatore, in Intorno a Boccaccio / Boccaccio e dintorni 2015, atti del seminario (Certaldo, 9 settembre 2015), a cura di S. Zamponi, Firenze 2016, pp. 157–178"
     ],
     "extra": [
      "De Cristofaro 2023 (atti): sul pilastro della parete sud resta lo scudo estense in cornice esagonale con elmo, corona, svolazzi e cimiero dell'aquila e le iniziali AL di Alberto V; l'edificio fu iniziato nel 1391 (cronaca inedita, BAFe, cl. II 349); datazione 1391–1393; il programma delle dieci storie di Ercole forse con Donato degli Albanzani (pp. 331–333, fig. 7).",
@@ -6903,11 +6932,13 @@
      "Folin, Marco, Borso a Schifanoia: il Salone dei Mesi come speculum principis, in Il Palazzo Schifanoia a Ferrara, I, a cura di S. Settis, Modena 2007, pp. 9–50",
      "Manca, Joseph, Francesco del Cossa's Call for Justice, in «Notes in the History of Art», 12, 1993, 3, pp. 12–15",
      "Shepherd, Rupert, Giovanni Sabadino degli Arienti, Ercole I d'Este and the decoration of the Italian Renaissance court, in «Renaissance Studies», 9, 1995, 1, pp. 18–57",
-     "Incerti, Manuela, Geometrie astrologiche e astronomiche nel Salone dei Mesi di Schifanoia, in «Bollettino della Ferrariae Decus», 2007 (31 dicembre)"
+     "Incerti, Manuela, Geometrie astrologiche e astronomiche nel Salone dei Mesi di Schifanoia, in «Bollettino della Ferrariae Decus», 2007 (31 dicembre)",
+     "Descrizione de' dipinti di Cosimo Turra detto Cosmè ultimamente scoperti nel palazzo Schifanoja in Ferrara nell'anno 1840, Bologna (tipi di Jacopo Marsigli) s.d."
     ],
     "extra": [
      "Folin (2007) data l'esecuzione dei dipinti della Sala grande al 1469, con ritocchi di incerta entità nel 1471, e legge il ciclo come speculum principis inserito nel sistema delle delizie borsiane, contestando letture consolidate come quella di Borso giudice in Marzo.",
-     "Manca legge nel registro inferiore di Marzo, con Borso che amministra la giustizia e l'iscrizione «Iusticia», il volto di Francesco del Cossa che fissa lo spettatore: un appello visivo parallelo alla lettera del marzo 1470 a Borso sulla paga."
+     "Manca legge nel registro inferiore di Marzo, con Borso che amministra la giustizia e l'iscrizione «Iusticia», il volto di Francesco del Cossa che fissa lo spettatore: un appello visivo parallelo alla lettera del marzo 1470 a Borso sulla paga.",
+     "Opuscolo stampato per lo scoprimento delle pitture del Salone, liberate dallo scialbo nel 1840 per iniziativa del Comune di Ferrara."
     ],
     "motivo": "mesi",
     "visitabile": "Sì",
@@ -9105,11 +9136,13 @@
     "bib": [
      "De Cristofaro, Dario, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, ciclo XXXV, 2023, p. 338",
      "Napione, Ettore, Gli affreschi della torre di Alberto della Scala e altri ritrovamenti nel palazzo del Capitanio a Verona, in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, atti del convegno (Rovereto, 7–8 aprile 2022), a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (Memorie dell'Accademia Roveretana degli Agiati, n.s., 11), pp. 189–206",
-     "Da Altichiero a Pisanello, catalogo della mostra (Verona, Museo di Castelvecchio), a cura di L. Magagnato, Venezia 1958"
+     "Da Altichiero a Pisanello, catalogo della mostra (Verona, Museo di Castelvecchio), a cura di L. Magagnato, Venezia 1958",
+     "Hoeniger, Cathleen, The Illuminated Tacuinum sanitatis Manuscripts from Northern Italy ca. 1380–1400, in Visualizing Medieval Medicine and Natural History, 1200–1550, a cura di J.A. Givens, K.M. Reeds, A. Touwaide, Aldershot 2006 (AVISTA Studies, 5)"
     ],
     "extra": [
      "I tre frammenti, rara versione murale del Tacuinum, furono staccati nel 1884; Napione li data agli anni Cinquanta-Sessanta, Piccoli agli anni Ottanta sotto Antonio della Scala (Napione 2023, pp. 191–192).",
-     "Magagnato 1958, cat. 26: frammenti staccati (Bottega di fornaio, Scena amorosa sotto un albero, Figura con un vaso; Museo di Castelvecchio, inv. 468, 470, 471) dagli uffici del Palazzo del tribunale, giudicati veronesi dell'estremo Trecento e accostati al Tacuinum sanitatis di Vienna e alle miniature dei codici della Capitolare."
+     "Magagnato 1958, cat. 26: frammenti staccati (Bottega di fornaio, Scena amorosa sotto un albero, Figura con un vaso; Museo di Castelvecchio, inv. 468, 470, 471) dagli uffici del Palazzo del tribunale, giudicati veronesi dell'estremo Trecento e accostati al Tacuinum sanitatis di Vienna e alle miniature dei codici della Capitolare.",
+     "Hoeniger considera i tre frammenti staccati del palazzo del Tribunale (Verona, Castelvecchio), di poco prima o intorno al 1400, copie di pagine di un Tacuinum sanitatis illustrato perduto."
     ],
     "motivo": "mesi",
     "visitabile": "No",
