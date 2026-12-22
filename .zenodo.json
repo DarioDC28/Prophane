@@ -1,0 +1,9 @@
+{
+ "title": "Pro:phane. Atlante delle decorazioni profane del medioevo",
+ "upload_type": "dataset",
+ "creators": [{"name": "De Cristofaro, Dario"}],
+ "description": "Atlante dei cicli di pittura murale a soggetto profano dell'Italia settentrionale, 1200–1499: siti, ambienti dipinti, autori, committenti, soggetti, cronologia, bibliografia. I dati sono in siti.json e bibliografia.json. Le fotografie restano dei rispettivi titolari indicati nei crediti e sono escluse dalla licenza.",
+ "license": "cc-by-4.0",
+ "language": "ita",
+ "keywords": ["pittura profana", "pittura murale", "medioevo", "Italia settentrionale", "iconografia", "secular wall painting", "medieval art"]
+}

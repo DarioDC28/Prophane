@@ -137,7 +137,22 @@
     ],
     "visitabile": "Sì",
     "visita": "Visitabile con il biglietto del Castello del Buonconsiglio più un supplemento di 2,50 €. Ingressi a orario ogni 45 minuti, accompagnati dal personale del museo, per circa 20 persone alla volta: prenotazione consigliata. Fonte: buonconsiglio.it.",
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "novella",
+     "amore",
+     "musica",
+     "caccia",
+     "giochi",
+     "battaglia",
+     "araldica",
+     "dinastia",
+     "paesaggio",
+     "lavoro",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Torre Aquila, terzo piano (lacerti)",
@@ -162,7 +177,13 @@
     "foto": [],
     "visitabile": "No",
     "visita": "Il terzo piano della torre è inaccessibile al pubblico per motivi di sicurezza. Fonte: De Cristofaro, Tempo e potere, nota 31.",
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "giochi",
+     "paesaggio",
+     "lavoro"
+    ]
    },
    {
     "visitabile": "Sì",
@@ -192,7 +213,11 @@
       "crediti": "Immagine tratta da F. de Gramatica, Uno sguardo sul Rinascimento trentino, in Dürer e gli altri. Rinascimenti in riva all'Adige, Trento 2024, p. 36, fig. 2"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "bestiario"
+    ]
    }
   ],
   "tipo": "torre"
@@ -280,7 +305,17 @@
     ],
     "visitabile": "Sì",
     "visita": "Castello di proprietà del FAI, visitabile in autonomia o con visita accompagnata. Orari e biglietti su fondoambiente.it (Castello di Avio).",
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "amore",
+     "caccia",
+     "araldica",
+     "parati",
+     "bestiario",
+     "cosmo",
+     "biblico"
+    ]
    },
    {
     "nome": "Casa delle Guardie o del Capitano, sala delle Battaglie (anticamera)",
@@ -338,7 +373,14 @@
     ],
     "visitabile": "Da verificare",
     "visita": "La Casa delle Guardie è gestita dalla Provincia autonoma di Trento: verificare se rientra nel percorso di visita del castello.",
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "novella",
+     "battaglia",
+     "araldica",
+     "parati",
+     "bestiario"
+    ]
    },
    {
     "nome": "Casa delle Guardie o del Capitano, sala delle Losanghe",
@@ -383,7 +425,10 @@
       "crediti": "Soprintendenza per i beni culturali, Provincia Autonoma di Trento. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 315, Taf. 13"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Palazzo baronale, sala dei Polilobi",
@@ -423,7 +468,14 @@
     ],
     "visitabile": "Sì",
     "visita": "Nel percorso di visita del Castello di Avio (FAI). Orari e biglietti su fondoambiente.it.",
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "giochi",
+     "lavoro",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Cortile del palazzo e accesso al mastio: Gigante, roseto e coppia",
@@ -446,7 +498,12 @@
     "visitabile": "Sì",
     "visita": "Nel percorso di visita del Castello di Avio (FAI): le tracce sono visibili nel cortile. Orari e biglietti su fondoambiente.it.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "parati",
+     "fregi"
+    ]
    }
   ],
   "tipo": "castello"
@@ -504,7 +561,16 @@
       "crediti": "Beatrice Giannitelli. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 310, Taf. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "amore",
+     "musica",
+     "giochi",
+     "dinastia",
+     "fregi",
+     "bestiario"
+    ]
    }
   ],
   "tipo": "castello"
@@ -596,7 +662,18 @@
       "crediti": "Immagine tratta da L. Dal Prà, Territori, committenti, artisti da Hinderbach a Cles, in Dürer e gli altri. Rinascimenti in riva all'Adige, Trento 2024, p. 55, fig. 4"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "novella",
+     "amore",
+     "musica",
+     "caccia",
+     "giochi",
+     "araldica",
+     "fregi",
+     "biblico"
+    ]
    }
   ],
   "tipo": "castello"
@@ -669,7 +746,11 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 346, Taf. 44a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "biblico"
+    ]
    }
   ],
   "tipo": "palazzo"
@@ -787,7 +868,13 @@
       "crediti": "B. Giannitelli, su gentile concessione I.T.E.A.. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 31, fig. 6 (saggio di M. Beato)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "antico",
+     "giochi",
+     "araldica"
+    ]
    },
    {
     "nome": "Facciata: stemmi del pianterreno",
@@ -827,7 +914,10 @@
       "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 57, fig. 4 (saggio di G. Gambarotto)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Facciata: fregio del terzo piano",
@@ -869,7 +959,12 @@
       "crediti": "M. Beato, C.A. Postinger. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, tav. XIV (saggio di G. Gambarotto)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "araldica",
+     "fregi"
+    ]
    }
   ],
   "tipo": "palazzo"
@@ -945,7 +1040,13 @@
       "crediti": "Studio Rensi, Trento. Archivio fotografico della Soprintendenza per i beni culturali, Trento. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 73, fig. 5 (saggio di G. Dellantonio)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -955,9 +1056,9 @@
   "comune": "Madruzzo (Calavino)",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 46.0469,
-  "lon": 10.9903,
-  "approx": true,
+  "lat": 46.03769,
+  "lon": 10.98743,
+  "approx": false,
   "kq": "\"Castel Madruzzo\" affresco",
   "tipo": "castello",
   "ambienti": [
@@ -1009,9 +1110,17 @@
       "crediti": "Immagine tratta da D. De Cristofaro, scheda II.2, in Omaggio alle arti. Un decennio di acquisizioni e restauri, a cura di L. Dal Prà, Trento 2025, p. 89"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "battaglia",
+     "araldica",
+     "bestiario"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q18005236"
  },
  {
   "id": "castel-romano",
@@ -1019,9 +1128,9 @@
   "comune": "Pieve di Bono-Prezzo",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 45.944,
-  "lon": 10.647,
-  "approx": true,
+  "lat": 45.93347,
+  "lon": 10.64332,
+  "approx": false,
   "kq": "\"Castel Romano\"",
   "tipo": "castello",
   "ambienti": [
@@ -1067,9 +1176,19 @@
       "crediti": "Soprintendenza per i beni culturali, Provincia Autonoma di Trento. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 344, Taf. 42a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "battaglia",
+     "parati",
+     "fregi",
+     "bestiario",
+     "cosmo",
+     "storia"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q18747364"
  },
  {
   "id": "casa-vicario-avio",
@@ -1117,7 +1236,11 @@
       "crediti": ""
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -1155,7 +1278,11 @@
     "visitabile": "Sì",
     "visita": "Castel Beseno fa parte della rete del Castello del Buonconsiglio ed è visitabile nella stagione di apertura: le tracce sono nei cortili. Orari su buonconsiglio.it.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Palazzo di mezzo (o di Marcabruno), sala nord-ovest",
@@ -1182,7 +1309,10 @@
       "crediti": "Immagine tratta da D. De Cristofaro, Tracce di antichi affreschi a Castel Beseno, in Castel Beseno. Guida alla visita, Trento 2026, p. 65"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Corte d'onore, presso la torre d'oriente: fregio floreale",
@@ -1209,7 +1339,10 @@
       "crediti": "Immagine tratta da D. De Cristofaro, Tracce di antichi affreschi a Castel Beseno, in Castel Beseno. Guida alla visita, Trento 2026, p. 60"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    }
   ]
  },
@@ -1252,7 +1385,10 @@
       "crediti": "Soprintendenza per i beni culturali, Provincia Autonoma di Trento. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 34, Abb. 20"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -1262,9 +1398,9 @@
   "comune": "Trento",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 46.069,
-  "lon": 11.1207,
-  "approx": true,
+  "lat": 46.06898,
+  "lon": 11.12106,
+  "approx": false,
   "kq": "Trento \"palazzo Campo\" Belenzani",
   "tipo": "palazzo",
   "ambienti": [
@@ -1303,9 +1439,15 @@
       "crediti": "Archivio fotografico della Soprintendenza per i beni culturali, Trento. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 28, fig. 5 (saggio di M. Beato)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "musica",
+     "parati",
+     "fregi"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q116978876"
  },
  {
   "id": "casa-balduini",
@@ -1355,7 +1497,10 @@
       "crediti": "Soprintendenza per i beni culturali, Provincia Autonoma di Trento. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 323, Taf. 21"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Facciata: ornati vegetali con nastri e ghirlande",
@@ -1383,7 +1528,11 @@
       "crediti": "Immagine tratta da F. de Gramatica, Uno sguardo sul Rinascimento trentino, in Dürer e gli altri. Rinascimenti in riva all'Adige, Trento 2024, p. 38, fig. 4"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -1448,7 +1597,10 @@
       "crediti": "Immagine tratta da D. De Cristofaro, scheda II.1, in Omaggio alle arti. Un decennio di acquisizioni e restauri, a cura di L. Dal Prà, Trento 2025, p. 85"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi"
+    ]
    }
   ]
  },
@@ -1493,7 +1645,10 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 317, Taf. 15a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -1503,9 +1658,9 @@
   "comune": "Cavalese",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 46.2907,
-  "lon": 11.4598,
-  "approx": true,
+  "lat": 46.29212,
+  "lon": 11.45863,
+  "approx": false,
   "kq": "Cavalese \"casa Bertelli\"",
   "tipo": "palazzo",
   "ambienti": [
@@ -1537,9 +1692,13 @@
       "crediti": "Gardaphoto. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 359, Taf. 57"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q137385828"
  },
  {
   "id": "casa-affreschi-ossana",
@@ -1547,9 +1706,9 @@
   "comune": "Ossana",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 46.3072,
-  "lon": 10.7377,
-  "approx": true,
+  "lat": 46.30701,
+  "lon": 10.73804,
+  "approx": false,
   "kq": "Ossana \"casa degli affreschi\"",
   "tipo": "palazzo",
   "ambienti": [
@@ -1588,7 +1747,17 @@
       "crediti": "Beatrice Giannitelli. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 348, Taf. 46b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "amore",
+     "musica",
+     "caccia",
+     "araldica",
+     "fregi",
+     "bestiario",
+     "biblico"
+    ]
    },
    {
     "nome": "Sala nord: Virtù, peccato originale e uomo selvatico",
@@ -1617,7 +1786,11 @@
       "crediti": "Beatrice Giannitelli. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 348, Taf. 46a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -1627,9 +1800,9 @@
   "comune": "Rodengo",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.7787,
-  "lon": 11.6889,
-  "approx": true,
+  "lat": 46.77336,
+  "lon": 11.68735,
+  "approx": false,
   "kq": "Rodenegg Iwein Wandmalerei",
   "tipo": "castello",
   "ambienti": [
@@ -1716,9 +1889,15 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 306, Taf. 4"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "battaglia",
+     "bestiario"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q739282"
  },
  {
   "id": "castel-tirolo",
@@ -1726,9 +1905,9 @@
   "comune": "Tirolo",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.6934,
-  "lon": 11.1567,
-  "approx": true,
+  "lat": 46.69443,
+  "lon": 11.14463,
+  "approx": false,
   "kq": "\"Schloss Tirol\" Wappen Wandmalerei",
   "tipo": "castello",
   "ambienti": [
@@ -1759,9 +1938,15 @@
       "crediti": "Südtiroler Landesmuseum für Kultur- und Landesgeschichte Schloss Tirol. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 26, Abb. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1654198"
  },
  {
   "id": "bolzano-portici-65",
@@ -1769,9 +1954,9 @@
   "comune": "Bolzano",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.4985,
-  "lon": 11.3528,
-  "approx": true,
+  "lat": 46.49952,
+  "lon": 11.35308,
+  "approx": false,
   "kq": "Bozen Laubengasse 65 Wandmalerei",
   "tipo": "palazzo",
   "ambienti": [
@@ -1809,7 +1994,13 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 308, Taf. 6a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "virtu",
+     "fregi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -1854,7 +2045,12 @@
       "crediti": "Landi, Walter / Hörmann-Weingartner, Magdalena: Caldiff. In: Tiroler Burgenbuch, Bd. 10: Überetsch und Südtiroler Unterland, hrsg. von Magdalena Hörmann-Weingartner. Bozen 2011, S. 363–386, Abb. 85 auf S. 106. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 27, Abb. 10"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "parati",
+     "fregi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -1864,9 +2060,9 @@
   "comune": "San Candido",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.7326,
-  "lon": 12.2806,
-  "approx": true,
+  "lat": 46.73304,
+  "lon": 12.28346,
+  "approx": false,
   "kq": "Innichen Fennerhaus Gastmahl",
   "tipo": "palazzo",
   "ambienti": [
@@ -1901,7 +2097,10 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 312, Taf. 10a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "lavoro"
+    ]
    }
   ]
  },
@@ -1911,9 +2110,9 @@
   "comune": "Caldaro sulla Strada del Vino",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.3893,
-  "lon": 11.2783,
-  "approx": true,
+  "lat": 46.37893,
+  "lon": 11.27987,
+  "approx": false,
   "kq": "Leuchtenburg Kaltern Wandmalerei",
   "tipo": "castello",
   "ambienti": [
@@ -1945,9 +2144,17 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 317, Taf. 15b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "parati",
+     "fregi",
+     "bestiario"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1821360"
  },
  {
   "id": "bolzano-streiter-53",
@@ -1987,7 +2194,11 @@
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 318, Taf. 16b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -2048,7 +2259,12 @@
       "crediti": "Südtiroler Landesmuseum für Kultur- und Landesgeschichte Schloss Tirol. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 320, Taf. 18a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -2058,9 +2274,9 @@
   "comune": "Brunico",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.7961,
-  "lon": 11.9369,
-  "approx": true,
+  "lat": 46.79536,
+  "lon": 11.93705,
+  "approx": false,
   "kq": "Bruneck Neustifter Amthaus",
   "tipo": "palazzo",
   "ambienti": [
@@ -2085,7 +2301,11 @@
     "visitabile": "Da verificare",
     "visita": "Sede universitaria.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati"
+    ]
    }
   ]
  },
@@ -2095,9 +2315,9 @@
   "comune": "Naturno",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.6449,
-  "lon": 11.0181,
-  "approx": true,
+  "lat": 46.64229,
+  "lon": 11.02612,
+  "approx": false,
   "kq": "Dornsberg Naturns",
   "tipo": "castello",
   "ambienti": [
@@ -2122,9 +2342,14 @@
     "visitabile": "No",
     "visita": "Proprietà privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "parati"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q14545052"
  },
  {
   "id": "bolzano-schrofenstein",
@@ -2132,9 +2357,9 @@
   "comune": "Bolzano",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.4976,
-  "lon": 11.3563,
-  "approx": true,
+  "lat": 46.50122,
+  "lon": 11.35657,
+  "approx": false,
   "kq": "Bozen Schrofenstein Vintlergasse Wandmalerei",
   "tipo": "palazzo",
   "ambienti": [
@@ -2208,7 +2433,16 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), p. 256, fig. 2"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "novella",
+     "amore",
+     "caccia",
+     "giochi",
+     "araldica",
+     "parati"
+    ]
    },
    {
     "nome": "Stanza nord-ovest: cavalieri in combattimento (Tristano?)",
@@ -2242,7 +2476,12 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 172, Abb. 144"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "battaglia",
+     "paesaggio"
+    ]
    }
   ]
  },
@@ -2252,9 +2491,9 @@
   "comune": "Bolzano",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.4987,
-  "lon": 11.3536,
-  "approx": true,
+  "lat": 46.49965,
+  "lon": 11.35355,
+  "approx": false,
   "kq": "Bozen Laubenhaus 62 Wandmalerei",
   "tipo": "palazzo",
   "ambienti": [
@@ -2284,7 +2523,11 @@
       "crediti": "Peter Daldos, Spherea3D. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 326, Taf. 24b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -2353,7 +2596,12 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 74, Abb. 53"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "giochi",
+     "dinastia",
+     "parati"
+    ]
    },
    {
     "nome": "Sala del secondo piano: riquadri con mezze figure",
@@ -2376,7 +2624,11 @@
     "visitabile": "Da verificare",
     "visita": "Sottotetto della chiesa: accesso da verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "musica",
+     "bestiario"
+    ]
    },
    {
     "nome": "Stanza della torre: decorazione geometrica",
@@ -2399,7 +2651,10 @@
     "visitabile": "Da verificare",
     "visita": "Interno della scuola: accesso da verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -2409,9 +2664,9 @@
   "comune": "Campo di Trens",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.8826,
-  "lon": 11.457,
-  "approx": true,
+  "lat": 46.88378,
+  "lon": 11.45548,
+  "approx": false,
   "kq": "Sprechenstein Sterzing Wandmalerei",
   "tipo": "castello",
   "ambienti": [
@@ -2444,9 +2699,16 @@
       "crediti": "Zallinger, Adelheid: Sprechenstein. In: Tiroler Burgenbuch, Bd. 3: Wipptal, hrsg. von Oswald Trapp. Bozen 1974, S. 101–140, Taf. XI. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 329, Taf. 27"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "novella",
+     "parati",
+     "fregi",
+     "cosmo"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1794122"
  },
  {
   "id": "castel-varda",
@@ -2488,7 +2750,12 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 199, Abb. 175"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -2498,9 +2765,9 @@
   "comune": "Prato allo Stelvio",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.6198,
-  "lon": 10.6015,
-  "approx": true,
+  "lat": 46.63367,
+  "lon": 10.56444,
+  "approx": false,
   "kq": "Lichtenberg Fresken Ferdinandeum",
   "tipo": "castello",
   "ambienti": [
@@ -2554,7 +2821,17 @@
       "crediti": "Innsbruck, Tiroler Landesmuseum Ferdinandeum. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 330, Taf. 28a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "caccia",
+     "giochi",
+     "araldica",
+     "parati",
+     "fregi",
+     "biblico"
+    ]
    },
    {
     "nome": "Sala est: danza, giostra, ruota della Fortuna",
@@ -2593,9 +2870,20 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), p. 259, fig. 5"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "virtu",
+     "novella",
+     "musica",
+     "caccia",
+     "giochi",
+     "araldica",
+     "bestiario"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1015396"
  },
  {
   "id": "castel-roncolo",
@@ -2603,9 +2891,9 @@
   "comune": "Bolzano",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.5206,
-  "lon": 11.3577,
-  "approx": true,
+  "lat": 46.51748,
+  "lon": 11.35899,
+  "approx": false,
   "kq": "Runkelstein Wandmalerei",
   "tipo": "castello",
   "ambienti": [
@@ -2674,7 +2962,12 @@
     "visitabile": "Sì",
     "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "araldica",
+     "bestiario"
+    ]
    },
    {
     "nome": "Palazzo ovest, stanza dei giochi cavallereschi",
@@ -2714,7 +3007,13 @@
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 140, Abb. 112"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "giochi",
+     "paesaggio"
+    ]
    },
    {
     "nome": "Palazzo ovest, stanza degli stemmi",
@@ -2737,7 +3036,13 @@
     "visitabile": "Sì",
     "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Palazzo ovest, stanza da bagno",
@@ -2783,7 +3088,12 @@
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 137, Abb. 107"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "bestiario"
+    ]
    },
    {
     "nome": "Palazzo ovest, sala del torneo",
@@ -2851,7 +3161,15 @@
       "crediti": "Immagine tratta da D. De Cristofaro, Per l'intrattenimento di dame e cavalieri, in Il potere della musica, catalogo della mostra (Trento, Castello del Buonconsiglio, 2026–2027), in corso di stampa, fig. 10"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "caccia",
+     "giochi",
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Palazzo ovest, stanza delle coppie",
@@ -2885,7 +3203,11 @@
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 185, Abb. 158"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "giochi"
+    ]
    },
    {
     "nome": "Casa d'estate, ballatoio: ciclo delle Triadi",
@@ -2914,7 +3236,14 @@
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 152, Abb. 125"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "arturiano",
+     "antico",
+     "amore",
+     "biblico"
+    ]
    },
    {
     "nome": "Casa d'estate, sala di Garel",
@@ -2960,7 +3289,13 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), p. 264, fig. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "fregi",
+     "biblico"
+    ]
    },
    {
     "nome": "Casa d'estate, stanza di Tristano",
@@ -3007,7 +3342,13 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), p. 266, fig. 10"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "bestiario",
+     "biblico"
+    ]
    },
    {
     "nome": "Casa d'estate, loggia: Wigalois",
@@ -3041,7 +3382,11 @@
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 121, Abb. 95"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "bestiario"
+    ]
    },
    {
     "nome": "Serie degli imperatori e Arti liberali",
@@ -3070,7 +3415,13 @@
       "crediti": "Stiftung Bozner Schlösser. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 124, Abb. 98"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "prodi",
+     "virtu",
+     "dinastia"
+    ]
    },
    {
     "nome": "Palazzo est: frammenti (Neidhart)",
@@ -3093,9 +3444,13 @@
     "visitabile": "Sì",
     "visita": "Castel Roncolo è visitabile (Fondazione Castelli di Bolzano): orari su runkelstein.it.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "novella"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q376571"
  },
  {
   "id": "magre-stetten",
@@ -3137,7 +3492,10 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 340, Taf. 38a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -3147,9 +3505,9 @@
   "comune": "Castelrotto",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.5379,
-  "lon": 11.5791,
-  "approx": true,
+  "lat": 46.53626,
+  "lon": 11.56858,
+  "approx": false,
   "kq": "Hauenstein Seis Wolkenstein Fresken",
   "tipo": "castello",
   "ambienti": [
@@ -3181,9 +3539,14 @@
       "crediti": "Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400, Heidelberg 2022, tav. 38b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "fregi"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1012220"
  },
  {
   "id": "bolzano-niederhaus",
@@ -3242,7 +3605,10 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 214, Abb. 186"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore"
+    ]
    },
    {
     "nome": "Primo piano, sala grande: bagno, banchetto, gioco e danza",
@@ -3276,7 +3642,14 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 219, Abb. 192"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "giochi",
+     "lavoro",
+     "parati"
+    ]
    },
    {
     "nome": "Primo piano, stanza piccola: busti e animali",
@@ -3315,7 +3688,14 @@
       "crediti": "Fotoarchiv des Landesdenkmalamts der Autonomen Provinz Bozen. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 341, Taf. 39b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "parati",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Secondo piano: stemma Niederhaus",
@@ -3338,7 +3718,11 @@
     "visitabile": "No",
     "visita": "Proprietà privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati"
+    ]
    }
   ]
  },
@@ -3388,7 +3772,16 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 343, Taf. 41a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "musica",
+     "caccia",
+     "battaglia",
+     "paesaggio",
+     "fregi"
+    ]
    }
   ]
  },
@@ -3436,7 +3829,12 @@
       "crediti": "Gasser, Christoph / Stampfer, Helmut: Die Jagd in der Kunst Alttirols. Bozen 1994, S. 122. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 345, Taf. 43a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "fregi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -3446,9 +3844,9 @@
   "comune": "Brunico",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.7963,
-  "lon": 11.9374,
-  "approx": true,
+  "lat": 46.79546,
+  "lon": 11.93722,
+  "approx": false,
   "kq": "Bruneck Englmohr Wappen",
   "tipo": "palazzo",
   "ambienti": [
@@ -3481,7 +3879,11 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 346, Taf. 44b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -3491,9 +3893,9 @@
   "comune": "Appiano sulla Strada del Vino",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.4658,
-  "lon": 11.249,
-  "approx": true,
+  "lat": 46.45384,
+  "lon": 11.24797,
+  "approx": false,
   "kq": "Moos-Schulthaus Jagdzimmer Eppan",
   "tipo": "palazzo",
   "ambienti": [
@@ -3564,9 +3966,16 @@
       "crediti": "Immagine tratta da B. Minardi, E. Odorizzi, I dipinti murali a Castel Moos ad Appiano, presentazione, s.d."
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "giochi",
+     "battaglia"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1112225"
  },
  {
   "id": "merano-castello-principesco",
@@ -3574,9 +3983,9 @@
   "comune": "Merano",
   "prov": "BZ",
   "regione": "Alto Adige",
-  "lat": 46.672,
-  "lon": 11.1625,
-  "approx": true,
+  "lat": 46.6725,
+  "lon": 11.1618,
+  "approx": false,
   "kq": "Landesfürstliche Burg Meran Wandmalerei",
   "tipo": "castello",
   "ambienti": [
@@ -3616,7 +4025,11 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 356, Taf. 54"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "fregi"
+    ]
    },
    {
     "nome": "Erker della stanza dell'imperatore",
@@ -3639,7 +4052,12 @@
     "visitabile": "Sì",
     "visita": "Museo civico.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "prodi",
+     "fregi"
+    ]
    },
    {
     "nome": "Erker della camera da letto",
@@ -3662,9 +4080,14 @@
     "visitabile": "Sì",
     "visita": "Museo civico.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "musica",
+     "biblico"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1802191"
  },
  {
   "id": "palazzo-salvadori-zanatta",
@@ -3712,7 +4135,11 @@
       "crediti": "Trento, Castello del Buonconsiglio, Musei e Collezioni Provinciali. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 333, Taf. 31"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "fregi"
+    ]
    }
   ]
  },
@@ -3722,9 +4149,9 @@
   "comune": "Riva del Garda",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 45.8853,
+  "lat": 45.88435,
   "lon": 10.8425,
-  "approx": true,
+  "approx": false,
   "kq": "Rocca Riva del Garda affreschi",
   "tipo": "castello",
   "ambienti": [
@@ -3755,9 +4182,13 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 347, Taf. 45a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q18288981"
  },
  {
   "id": "casa-bontadi",
@@ -3800,7 +4231,12 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 347, Taf. 45b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "parati"
+    ]
    }
   ]
  },
@@ -3810,9 +4246,9 @@
   "comune": "Campodenno",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 46.2596,
-  "lon": 11.0365,
-  "approx": true,
+  "lat": 46.2489,
+  "lon": 11.03967,
+  "approx": false,
   "kq": "\"Castel Belasi\" affreschi torneo",
   "tipo": "castello",
   "ambienti": [
@@ -3844,9 +4280,17 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 352, Taf. 50b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "giochi",
+     "araldica",
+     "paesaggio"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3662080"
  },
  {
   "id": "aquila-rossa-san-michele",
@@ -3894,7 +4338,13 @@
       "crediti": "Marcello Beato. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 353, Taf. 51b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "novella",
+     "amore",
+     "araldica",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -3946,7 +4396,14 @@
       "crediti": "Beatrice Giannitelli. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 309, Taf. 7a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "giochi",
+     "araldica",
+     "bestiario",
+     "cosmo"
+    ]
    }
   ]
  },
@@ -3996,7 +4453,14 @@
       "crediti": "Wallfahrtskloster Maria Waldrast. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 345, Taf. 43b"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "novella",
+     "musica",
+     "caccia",
+     "lavoro",
+     "bestiario"
+    ]
    },
    {
     "nome": "Stanza dei conti: torneo e caccia al camoscio",
@@ -4019,7 +4483,13 @@
     "visitabile": "No",
     "visita": "Perduti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "caccia",
+     "giochi",
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -4063,7 +4533,13 @@
       "crediti": "Gasser, Christoph / Stampfer, Helmut: Die Jagd in der Kunst Alttirols. Bozen 1994, Abb. auf S. 134. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 357, Taf. 55"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -4109,7 +4585,13 @@
       "crediti": "Innsbruck, Tiroler Landesmuseum Ferdinandeum. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 358, Taf. 56"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "fregi",
+     "bestiario",
+     "biblico"
+    ]
    }
   ]
  },
@@ -4152,7 +4634,8 @@
       "crediti": "Immagine tratta da S. Buganza, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, p. 257, fig. 3"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": []
    },
    {
     "nome": "Camera con le imprese ducali",
@@ -4175,7 +4658,12 @@
     "visitabile": "No",
     "visita": "Decorazione perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "fregi",
+     "storia"
+    ]
    },
    {
     "nome": "Camera del duca: fregio con le armi",
@@ -4199,7 +4687,11 @@
     "visitabile": "No",
     "visita": "Perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala delle Asse",
@@ -4228,7 +4720,10 @@
       "crediti": "Immagine tratta da D. Iacobone, La Sala delle Asse del Castello Sforzesco e la Camera del Papa del Palazzo dei Papi di Avignone, «Rassegna di Studi e di Notizie», XL, 2018–2019, p. 16, fig. 1"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "paesaggio"
+    ]
    },
    {
     "nome": "Programma di affreschi di Galeazzo Maria Sforza (1471, perduto)",
@@ -4251,7 +4746,11 @@
     "visitabile": "No",
     "visita": "Perduto; il castello ospita i Musei del Castello Sforzesco.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "giochi",
+     "dinastia"
+    ]
    }
   ]
  },
@@ -4288,7 +4787,11 @@
     "visitabile": "No",
     "visita": "Decorazione perduta: il castello attuale è di età sforzesca.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -4333,7 +4836,11 @@
       "crediti": "Immagine tratta da S. Buganza, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, p. 258, fig. 4"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati"
+    ]
    }
   ]
  },
@@ -4343,9 +4850,9 @@
   "comune": "Bereguardo",
   "prov": "PV",
   "regione": "Lombardia",
-  "lat": 45.2583,
-  "lon": 9.0274,
-  "approx": true,
+  "lat": 45.25766,
+  "lon": 9.02633,
+  "approx": false,
   "kq": "castello Bereguardo visconteo",
   "tipo": "castello",
   "ambienti": [
@@ -4371,7 +4878,10 @@
     "visitabile": "No",
     "visita": "Decorazione perduta, nota dai documenti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -4381,9 +4891,9 @@
   "comune": "Pavia",
   "prov": "PV",
   "regione": "Lombardia",
-  "lat": 45.1925,
-  "lon": 9.1567,
-  "approx": true,
+  "lat": 45.19058,
+  "lon": 9.159,
+  "approx": false,
   "kq": "castello visconteo Pavia Pisanello",
   "tipo": "castello",
   "ambienti": [
@@ -4418,7 +4928,8 @@
       "crediti": "Immagine tratta da S. Buganza, Note su Filippo Maria Visconti committente d'arte, in Il ducato di Filippo Maria Visconti, 1412-1447. Economia, politica, cultura, a cura di F. Cengarle, M.N. Covini, Firenze 2015, p. 259, fig. 6"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": []
    },
    {
     "nome": "Sala azzurra",
@@ -4445,7 +4956,10 @@
     "visitabile": "Sì",
     "visita": "Il castello ospita i Musei Civici: verificare l'accesso alla sala.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "«Salla grande dale caze» (perduta)",
@@ -4470,7 +4984,12 @@
     "visitabile": "No",
     "visita": "Castello Visconteo, sede dei Musei civici di Pavia: ambienti trecenteschi perduti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "caccia",
+     "giochi",
+     "dinastia"
+    ]
    },
    {
     "nome": "Camere documentate di Gian Galeazzo (perdute)",
@@ -4507,7 +5026,11 @@
       "crediti": "Immagine tratta da R. Delmoro, Jean d'Arbois e Stefano da Verona: proposte per una rilettura critica, «Acme», LVII, 2004, 2, fig. 8"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "amore",
+     "caccia"
+    ]
    },
    {
     "nome": "Programma decorativo di Galeazzo Maria Sforza (1469)",
@@ -4530,7 +5053,13 @@
     "visitabile": "No",
     "visita": "Castello Visconteo, sede dei Musei civici di Pavia: ambienti trecenteschi perduti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "giochi",
+     "dinastia",
+     "bestiario",
+     "cosmo"
+    ]
    },
    {
     "nome": "Torre sud-ovest, piano terreno: cielo stellato e riquadri araldici",
@@ -4551,9 +5080,14 @@
     "visitabile": "Sì",
     "visita": "Castello visconteo, Musei Civici di Pavia.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "cosmo"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3183228"
  },
  {
   "id": "castello-brescia",
@@ -4561,9 +5095,9 @@
   "comune": "Brescia",
   "prov": "BS",
   "regione": "Lombardia",
-  "lat": 45.5434,
-  "lon": 10.2275,
-  "approx": true,
+  "lat": 45.54291,
+  "lon": 10.22522,
+  "approx": false,
   "kq": "castello Brescia Bembo 1421 stemmi",
   "tipo": "castello",
   "ambienti": [
@@ -4588,9 +5122,13 @@
     "visitabile": "No",
     "visita": "Decorazione perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3662506"
  },
  {
   "id": "milano-palazzo-borromeo",
@@ -4598,9 +5136,9 @@
   "comune": "Milano",
   "prov": "MI",
   "regione": "Lombardia",
-  "lat": 45.4637,
-  "lon": 9.1823,
-  "approx": true,
+  "lat": 45.4634,
+  "lon": 9.18221,
+  "approx": false,
   "kq": "Palazzo Borromeo Milano Giochi Borromeo affreschi",
   "tipo": "palazzo",
   "ambienti": [
@@ -4635,7 +5173,10 @@
       "crediti": "Immagine tratta da S. Buganza, Palazzo Borromeo. La decorazione di una dimora signorile milanese al tramonto del gotico, Milano 2008, copertina"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "giochi"
+    ]
    },
    {
     "nome": "Corte d'onore: decorazione araldica",
@@ -4657,9 +5198,13 @@
     "visitabile": "Sì",
     "visita": "Cortile visibile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3889707"
  },
  {
   "id": "padova-castello-carrarese",
@@ -4723,7 +5268,12 @@
       "crediti": "Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 208, fig. 22"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ala nord, piano terra: Sala a maglia di cerchi intrecciati",
@@ -4753,7 +5303,10 @@
       "crediti": "Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 207, fig. 20"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Ala nord, piano terra: Sala del velario a pelte (vano 109)",
@@ -4794,7 +5347,11 @@
       "crediti": "Dipartimento dei Beni Culturali, Università degli Studi di Padova, foto Michele Barollo e Simone Citon, su concessione della Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 219, fig. 45"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ala nord, piano terra: Sala del velario con rose e triangoli (vano 108)",
@@ -4833,7 +5390,10 @@
       "crediti": "Dipartimento dei Beni Culturali, Università degli Studi di Padova, foto Michele Barollo e Simone Citon, su concessione della Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 222, fig. 50"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Ala nord, piano terra: velario a racemi",
@@ -4856,7 +5416,11 @@
     "visitabile": "Da verificare",
     "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ala nord, primo piano: Sala di Luigi d'Ungheria con gli stemmi",
@@ -4923,7 +5487,13 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), p. 354, fig. 5"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ala nord, primo piano: Sala di Luigi d'Ungheria con velario",
@@ -4959,7 +5529,10 @@
       "crediti": "Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 239, fig. 78"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Ala est, piano terra: loggia",
@@ -5014,7 +5587,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), p. 355, fig. 6"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ala est, primo piano: Sala a specchiature marmoree",
@@ -5056,7 +5634,11 @@
       "crediti": "Dipartimento dei Beni Culturali, Università degli Studi di Padova, foto Michele Barollo e Simone Citon, su concessione della Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 254, fig. 100"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Torre est, primo piano: Sala del roseto con velario (Sala del carro)",
@@ -5115,7 +5697,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), p. 357, fig. 7"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Torlonga, primo piano: Camera delle polveri (Camera dell'iscrizione)",
@@ -5158,7 +5745,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), p. 359, fig. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Casa del Munizioniere, piano terra",
@@ -5181,7 +5773,11 @@
     "visitabile": "Da verificare",
     "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Casa dell'Astronomo, primo piano: Camera dei pappagalli",
@@ -5216,7 +5812,13 @@
       "crediti": "Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 287, fig. 149"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "parati",
+     "fregi",
+     "cosmo"
+    ]
    },
    {
     "nome": "Casa dell'Astronomo, primo piano: guardacamera con il monogramma F",
@@ -5242,7 +5844,12 @@
     "visitabile": "Da verificare",
     "visita": "Uffici dell'Osservatorio: verificare l'accesso.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi",
+     "cosmo"
+    ]
    },
    {
     "nome": "Esterni: scacchi bianchi e rossi",
@@ -5279,7 +5886,12 @@
       "crediti": "Soprintendenza ABAP per l'area metropolitana di Venezia e le province di Belluno, Padova, Treviso. Immagine tratta da Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione, a cura di G. Valenzano, Padova 2019, Apparati, p. 202, fig. 11"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "giochi",
+     "paesaggio"
+    ]
    }
   ]
  },
@@ -5289,9 +5901,9 @@
   "comune": "Padova",
   "prov": "PD",
   "regione": "Veneto",
-  "lat": 45.4074,
-  "lon": 11.8737,
-  "approx": true,
+  "lat": 45.407,
+  "lon": 11.871,
+  "approx": false,
   "kq": "reggia carrarese Padova affreschi",
   "tipo": "palazzo",
   "ambienti": [
@@ -5333,7 +5945,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Accademia Galileiana di Padova. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1011"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Anticamera dei cimieri",
@@ -5386,7 +6003,10 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), p. 348, fig. 2"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Primo piano: fregio a mensole",
@@ -5413,7 +6033,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Accademia Galileiana di Padova. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1016"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    },
    {
     "nome": "Ambiente sotto la cappella",
@@ -5443,7 +6066,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), tav. XXV (p. 351, fig. 4). Nel fascicolo delle tavole le immagini delle tavv. XXIV e XXV risultano scambiate rispetto alle didascalie; qui sono abbinate secondo le figure del saggio"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala delle Brentelle",
@@ -5464,7 +6091,11 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "novella",
+     "battaglia"
+    ]
    },
    {
     "nome": "Camera a navibus",
@@ -5489,7 +6120,11 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "novella",
+     "battaglia"
+    ]
    },
    {
     "nome": "Sala verde",
@@ -5510,7 +6145,11 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "battaglia",
+     "araldica"
+    ]
    },
    {
     "nome": "Sala di Tebe",
@@ -5535,7 +6174,10 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "antico"
+    ]
    },
    {
     "nome": "Pozzuolo con i ritratti dei signori",
@@ -5557,7 +6199,11 @@
     "visitabile": "No",
     "visita": "Perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
    },
    {
     "nome": "Camera dei carri di Ubertino",
@@ -5595,7 +6241,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di V. Rota), p. 350, fig. 3"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "battaglia",
+     "araldica"
+    ]
    },
    {
     "nome": "Sale documentate nel Trecento",
@@ -5618,7 +6268,15 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "virtu",
+     "antico",
+     "araldica",
+     "dinastia",
+     "bestiario"
+    ]
    },
    {
     "nome": "Sala virorum illustrium (poi Sala dei Giganti)",
@@ -5649,9 +6307,16 @@
     "visitabile": "Da verificare",
     "visita": "Palazzo Liviano (Università di Padova); il ciclo trecentesco è perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "antico",
+     "novella",
+     "araldica",
+     "dinastia"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3931700"
  },
  {
   "id": "castello-pandino",
@@ -5659,9 +6324,9 @@
   "comune": "Pandino",
   "prov": "CR",
   "regione": "Lombardia",
-  "lat": 45.4054,
-  "lon": 9.5531,
-  "approx": true,
+  "lat": 45.40588,
+  "lon": 9.55332,
+  "approx": false,
   "kq": "Pandino castello visconteo affreschi",
   "tipo": "castello",
   "ambienti": [
@@ -5719,7 +6384,12 @@
       "crediti": "Foto Domenico Ventura. Immagine tratta da S. Romano, Palazzi e castelli dipinti. Nuovi dati sulla pittura lombarda attorno alla metà del Trecento, in Arte di corte in Italia del Nord, a cura di S. Romano, D. Zaru, Roma 2013, tav. 21"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Primo piano: Sala delle prospettive",
@@ -5748,7 +6418,11 @@
       "crediti": "Foto Domenico Ventura. Immagine tratta da S. Romano, Palazzi e castelli dipinti. Nuovi dati sulla pittura lombarda attorno alla metà del Trecento, in Arte di corte in Italia del Nord, a cura di S. Romano, D. Zaru, Roma 2013, tav. 14"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "araldica"
+    ]
    },
    {
     "nome": "Torre sud-est, saletta al piano terra: Virtù ed emblemi",
@@ -5785,9 +6459,18 @@
       "crediti": "Foto Domenico Ventura. Immagine tratta da S. Romano, Palazzi e castelli dipinti. Nuovi dati sulla pittura lombarda attorno alla metà del Trecento, in Arte di corte in Italia del Nord, a cura di S. Romano, D. Zaru, Roma 2013, tav. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "araldica",
+     "parati",
+     "fregi",
+     "bestiario",
+     "storia"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q16538132"
  },
  {
   "id": "campomorto-rocchetta",
@@ -5795,9 +6478,9 @@
   "comune": "Siziano",
   "prov": "PV",
   "regione": "Lombardia",
-  "lat": 45.305,
-  "lon": 9.201,
-  "approx": true,
+  "lat": 45.30924,
+  "lon": 9.21075,
+  "approx": false,
   "kq": "Campomorto affreschi animali esotici",
   "tipo": "castello",
   "ambienti": [
@@ -5846,9 +6529,13 @@
       "crediti": "Immagine tratta da M.T. Mazzilli Savini, M. Rossi, Un inedito ciclo di affreschi tardogotici a Campomorto, «Arte Lombarda», n.s., 96/97, 1991, p. 88, fig. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "bestiario"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q112317737"
  },
  {
   "id": "verona-palazzo-scaligero",
@@ -5923,7 +6610,12 @@
       "crediti": "Riproduzione da F. Piccoli, Altichiero e la pittura a Verona nella tarda età scaligera, Verona 2010. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 91, fig. 6 (saggio di F. Piccoli)"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "novella",
+     "dinastia"
+    ]
    },
    {
     "nome": "Sale per gli ospiti di Cangrande",
@@ -5947,7 +6639,10 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "virtu"
+    ]
    },
    {
     "nome": "Frammenti trecenteschi (Prefettura)",
@@ -5970,7 +6665,10 @@
     "visitabile": "Su prenotazione",
     "visita": "Visite della Provincia di Verona: verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    },
    {
     "nome": "Campagna decorativa carrarese (perduta)",
@@ -5991,7 +6689,13 @@
     "visitabile": "No",
     "visita": "Decorazione perduta, nota solo da fonti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "caccia",
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Casa-torre tra via Santa Maria Antica e vicolo Cavalletto: tondi con girandole e phalerae",
@@ -6012,7 +6716,10 @@
     "visitabile": "Da verificare",
     "visita": "Sede della Provincia: verificare l'accessibilità.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    },
    {
     "nome": "Sottotetto verso piazza dei Signori: finto ammattonato e cornice a girali",
@@ -6033,7 +6740,11 @@
     "visitabile": "No",
     "visita": "Sottotetto non accessibile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -6108,7 +6819,15 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Soprintendenza ABAP di Bologna. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 278"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "musica",
+     "parati",
+     "fregi",
+     "bestiario",
+     "biblico"
+    ]
    },
    {
     "nome": "Sala degli stemmi",
@@ -6155,7 +6874,17 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Soprintendenza ABAP di Bologna. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 301"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "giochi",
+     "battaglia",
+     "araldica",
+     "dinastia",
+     "parati",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Sala dei marmi",
@@ -6182,7 +6911,11 @@
       "crediti": "Fotopiano: archivio della Soprintendenza ABAP di Bologna, Centro operativo di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 182"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Loggia del piano terra: veduta di piazza San Marco",
@@ -6209,7 +6942,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Soprintendenza ABAP di Bologna. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 176"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "paesaggio",
+     "storia"
+    ]
    },
    {
     "nome": "Piano terra, sala sud-orientale",
@@ -6246,7 +6984,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Soprintendenza ABAP di Bologna. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 178"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    }
   ]
  },
@@ -6310,7 +7051,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di D. De Cristofaro), p. 323, fig. 1"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Camere documentate nel Trecento",
@@ -6334,7 +7080,12 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "amore",
+     "araldica"
+    ]
    },
    {
     "nome": "Ambienti dell'inventario del 1436",
@@ -6365,7 +7116,14 @@
     "visitabile": "No",
     "visita": "Perduti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "arturiano",
+     "antico",
+     "amore",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Camere dipinte da Piero della Francesca per Borso (perdute)",
@@ -6393,7 +7151,13 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "arturiano",
+     "antico",
+     "battaglia",
+     "storia"
+    ]
    },
    {
     "nome": "Cortile di Ercole I: merli con le armi ducali e finti marmi",
@@ -6414,7 +7178,12 @@
     "visitabile": "No",
     "visita": "Perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "antico",
+     "araldica",
+     "parati"
+    ]
    }
   ]
  },
@@ -6473,7 +7242,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 427"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Torre dei Leoni: facciata occidentale",
@@ -6494,7 +7268,10 @@
     "visitabile": "Sì",
     "visita": "Visibile nel castello.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    },
    {
     "nome": "Camera de madama: veduta di Napoli (perduta)",
@@ -6516,7 +7293,10 @@
     "visitabile": "No",
     "visita": "Decorazione perduta, nota da documenti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "paesaggio"
+    ]
    },
    {
     "nome": "Camere dell'inventario del 1436",
@@ -6538,7 +7318,11 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "caccia"
+    ]
    },
    {
     "nome": "Corridoio verso il palazzo del Comune: imperatore romano",
@@ -6563,7 +7347,10 @@
     "visitabile": "Sì",
     "visita": "Castello estense, Ferrara.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi"
+    ]
    }
   ]
  },
@@ -6604,7 +7391,13 @@
       "crediti": "Immagine tratta da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, 2023, p. 493, fig. 435"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "mesi",
+     "caccia",
+     "araldica",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -6683,7 +7476,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Biblioteca Ariostea di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 475"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico"
+    ]
    },
    {
     "nome": "Ex ingresso: storie cavalleresche",
@@ -6722,7 +7518,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Biblioteca Ariostea di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 453"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "arturiano"
+    ]
    },
    {
     "nome": "Sala dell'Aquila",
@@ -6749,7 +7549,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Biblioteca Ariostea di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 460"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "cosmo"
+    ]
    },
    {
     "nome": "Loggia del primo piano: scene di battaglia",
@@ -6776,7 +7580,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Biblioteca Ariostea di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 491"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia"
+    ]
    },
    {
     "nome": "Sala dei falconi",
@@ -6828,7 +7635,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di casa Romei. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 514"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia"
+    ]
    },
    {
     "nome": "Salone dell'ala orientale",
@@ -6860,7 +7671,8 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Biblioteca Ariostea di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 515"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": []
    }
   ]
  },
@@ -6900,7 +7712,12 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "amore",
+     "caccia",
+     "lavoro"
+    ]
    },
    {
     "nome": "Studiolo delle Muse",
@@ -6941,7 +7758,10 @@
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 546"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Loggia: pellegrinaggio di Ercole I a Santiago, cacce e giostra",
@@ -6964,7 +7784,11 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "antico",
+     "giochi"
+    ]
    },
    {
     "nome": "Caccia di Ercole I ed Eleonora d'Aragona a San Martino",
@@ -6986,7 +7810,15 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "antico",
+     "amore",
+     "musica",
+     "caccia",
+     "giochi",
+     "lavoro"
+    ]
    },
    {
     "nome": "Salotto: venuta di Eleonora d'Aragona e feste nuziali",
@@ -7008,7 +7840,11 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "musica",
+     "giochi"
+    ]
    },
    {
     "nome": "Sale e camere con cacce, uccellagioni e trionfi",
@@ -7030,7 +7866,12 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "amore",
+     "caccia",
+     "fregi"
+    ]
    },
    {
     "nome": "Camere degli animali e delle imprese",
@@ -7052,7 +7893,13 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -7098,7 +7945,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 556"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    },
    {
     "nome": "Ala trecentesca: sala di Leonello",
@@ -7130,7 +7980,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 560"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ala trecentesca: sala degli Uomini illustri",
@@ -7167,7 +8022,13 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 570"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "araldica",
+     "fregi",
+     "storia"
+    ]
    },
    {
     "nome": "Ala trecentesca: sala dell'aquila bianca",
@@ -7199,7 +8060,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 573"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ala trecentesca: sala della battaglia",
@@ -7231,7 +8097,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 577"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "fregi"
+    ]
    },
    {
     "nome": "Salone dei Mesi",
@@ -7336,7 +8206,13 @@
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 638"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "giochi",
+     "paesaggio",
+     "cosmo"
+    ]
    },
    {
     "nome": "Sala degli stucchi o delle Virtù",
@@ -7372,7 +8248,13 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 640"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "araldica",
+     "fregi",
+     "storia"
+    ]
    },
    {
     "nome": "Sala delle imprese",
@@ -7410,7 +8292,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 661"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Sala della caccia",
@@ -7447,7 +8334,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 677"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "paesaggio"
+    ]
    },
    {
     "nome": "Sala del Buongoverno",
@@ -7484,7 +8375,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 674"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "storia"
+    ]
    },
    {
     "nome": "Camere dell'inventario del 1436",
@@ -7505,7 +8400,10 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -7566,7 +8464,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione Carife. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 751"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ambiente E: scene di battaglia",
@@ -7598,7 +8500,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione Carife. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 758"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "paesaggio",
+     "fregi"
+    ]
    },
    {
     "nome": "Ambiente F: stemmi e imprese Sacrati",
@@ -7640,7 +8547,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione Carife. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 763"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -7696,7 +8608,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Hotel Annunziata di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 775"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Seconda sala: giostra",
@@ -7733,7 +8649,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Hotel Annunziata di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 786"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "giochi",
+     "araldica"
+    ]
    }
   ]
  },
@@ -7784,7 +8705,14 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Provincia di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 795"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "battaglia",
+     "araldica",
+     "fregi",
+     "storia"
+    ]
    },
    {
     "nome": "Ambiente C: sala verde",
@@ -7811,7 +8739,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Provincia di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 788"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Ambiente H e frammento staccato: fregio",
@@ -7843,7 +8774,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Provincia di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 791"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Ambiente I: volte con imprese di Borso",
@@ -7888,7 +8823,13 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Provincia di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 809"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "cosmo",
+     "storia"
+    ]
    },
    {
     "nome": "Ambiente D: stemmi Pendaglia",
@@ -7915,7 +8856,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Provincia di Ferrara. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 812"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Portico dei dodici Cesari",
@@ -7936,7 +8880,10 @@
     "visitabile": "No",
     "visita": "Perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi"
+    ]
    }
   ]
  },
@@ -7987,7 +8934,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di casa Romei. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 821"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala delle Sibille",
@@ -8029,7 +8980,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di casa Romei. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 867"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala dei Profeti",
@@ -8066,7 +9022,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di casa Romei. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 868"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "biblico"
+    ]
    },
    {
     "nome": "Primo piano: sala della scimmietta e sala verde",
@@ -8103,7 +9062,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di casa Romei. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 880"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Sala delle Arti liberali",
@@ -8143,7 +9107,11 @@
       "crediti": "Immagine tratta da L. Aggio, Le tavole dipinte di casa Romei, «Annali Online di Ferrara – Lettere», XV, 2020, p. 167, fig. 1"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala dei Continenti",
@@ -8198,7 +9166,10 @@
       "crediti": "Immagine tratta da L. Aggio, Le tavole dipinte di casa Romei, «Annali Online di Ferrara – Lettere», XV, 2020, p. 169, fig. 4"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu"
+    ]
    },
    {
     "nome": "Loggia del piano terra: stemmi",
@@ -8235,7 +9206,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di casa Romei. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 927"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -8279,7 +9253,11 @@
       "crediti": "Immagine tratta da M. Folin, Le residenze di corte e il sistema delle delizie fra Medioevo ed età moderna, in Delizie estensi, a cura di F. Ceccarelli, M. Folin, Firenze 2009, p. 110, fig. 9"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -8289,9 +9267,9 @@
   "comune": "Voghiera",
   "prov": "FE",
   "regione": "Emilia-Romagna",
-  "lat": 44.7576,
-  "lon": 11.7478,
-  "approx": true,
+  "lat": 44.7527,
+  "lon": 11.75573,
+  "approx": false,
   "kq": "Belriguardo Voghiera",
   "tipo": "palazzo",
   "ambienti": [
@@ -8321,7 +9299,14 @@
       "crediti": "Immagine tratta da M.T. Sambin De Norcen, Nuove indagini su Belriguardo e la committenza di villa nel primo Rinascimento, in Delizie estensi, a cura di F. Ceccarelli, M. Folin, Firenze 2009, fig. 14"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "antico",
+     "amore",
+     "caccia",
+     "araldica"
+    ]
    },
    {
     "nome": "Camera degli Uomini sapienti",
@@ -8342,7 +9327,8 @@
     "visitabile": "No",
     "visita": "Delizia di Belriguardo (Voghiera), in parte sede museale: le sale quattrocentesche descritte da Sabadino sono perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": []
    },
    {
     "nome": "Camera dell'«antiquo Hercule in campo verde» e guardacamera",
@@ -8363,7 +9349,12 @@
     "visitabile": "No",
     "visita": "Delizia di Belriguardo (Voghiera), in parte sede museale: le sale quattrocentesche descritte da Sabadino sono perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "antico",
+     "araldica",
+     "storia"
+    ]
    },
    {
     "nome": "Anticamera delle Sibille e stanze di Ercole I",
@@ -8390,7 +9381,12 @@
     "visitabile": "No",
     "visita": "Delizia di Belriguardo (Voghiera), in parte sede museale: le sale quattrocentesche descritte da Sabadino sono perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "antico",
+     "dinastia"
+    ]
    },
    {
     "nome": "Salotto di Psiche",
@@ -8418,7 +9414,12 @@
     "visitabile": "No",
     "visita": "Delizia di Belriguardo (Voghiera), in parte sede museale: le sale quattrocentesche descritte da Sabadino sono perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "virtu",
+     "antico",
+     "amore"
+    ]
    },
    {
     "nome": "Secondo cortile: solaio ligneo ad «arme e divixe»",
@@ -8439,7 +9440,12 @@
     "visitabile": "Da verificare",
     "visita": "Delizia di Belriguardo, Voghiera: verificare accessibilità del braccio nord.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia",
+     "bestiario"
+    ]
    },
    {
     "nome": "Facciata, porta e loggia d'ingresso",
@@ -8461,9 +9467,13 @@
     "visitabile": "No",
     "visita": "Perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3705095"
  },
  {
   "id": "fossadalbero-delizia",
@@ -8471,9 +9481,9 @@
   "comune": "Ferrara",
   "prov": "FE",
   "regione": "Emilia-Romagna",
-  "lat": 44.893,
-  "lon": 11.667,
-  "approx": true,
+  "lat": 44.91457,
+  "lon": 11.71222,
+  "approx": false,
   "kq": "Fossadalbero",
   "tipo": "palazzo",
   "ambienti": [
@@ -8502,9 +9512,13 @@
       "crediti": "Immagine tratta da M.T. Sambin De Norcen, Nuove indagini su Belriguardo e la committenza di villa nel primo Rinascimento, in Delizie estensi, a cura di F. Ceccarelli, M. Folin, Firenze 2009, fig. 17"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "arturiano"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q105762590"
  },
  {
   "id": "san-martino-in-rio-rocca",
@@ -8581,7 +9595,15 @@
       "crediti": "Immagine tratta da A. Salsi, Gli affreschi quattrocenteschi nella rocca di San Martino in Rio, «Quaderni del Museo», 1, fig. 7"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "paesaggio",
+     "parati",
+     "fregi",
+     "bestiario",
+     "storia"
+    ]
    },
    {
     "nome": "Sala verde",
@@ -8621,7 +9643,13 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di San Martino in Rio. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 715"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "bestiario",
+     "storia"
+    ]
    },
    {
     "nome": "Sala dei fiori e frutti",
@@ -8648,7 +9676,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di San Martino in Rio. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 722"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -8658,9 +9690,9 @@
   "comune": "Sassuolo",
   "prov": "MO",
   "regione": "Emilia-Romagna",
-  "lat": 44.544,
-  "lon": 10.7847,
-  "approx": true,
+  "lat": 44.54259,
+  "lon": 10.78014,
+  "approx": false,
   "kq": "palazzo Ducale Sassuolo",
   "tipo": "palazzo",
   "ambienti": [
@@ -8704,7 +9736,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Palazzo Ducale di Sassuolo. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 733"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Secondo ambiente: soffitto del 1458",
@@ -8744,9 +9780,16 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Palazzo Ducale di Sassuolo. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 744"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "bestiario",
+     "storia"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3890054"
  },
  {
   "id": "vignola-rocca",
@@ -8803,7 +9846,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 940"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Sala degli Anelli",
@@ -8841,7 +9887,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 944"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Sala dei leoni e dei leopardi",
@@ -8881,7 +9930,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 950"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "storia"
+    ]
    },
    {
     "nome": "Sala delle colombe",
@@ -8928,7 +9981,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 958"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala delle Dame",
@@ -8970,7 +10028,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 983"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala del Padiglione",
@@ -9020,7 +10083,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Turci), p. 316, fig. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "araldica",
+     "dinastia"
+    ]
    },
    {
     "nome": "Sala dei cani",
@@ -9052,7 +10120,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 998"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Sala degli stemmi",
@@ -9084,7 +10155,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1002"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala dei tronchi d'albero",
@@ -9134,7 +10209,10 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di D. De Cristofaro), p. 338, fig. 9"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Studiolo",
@@ -9161,7 +10239,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione di Vignola. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1008"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    }
   ]
  },
@@ -9236,7 +10317,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Turci), p. 315, fig. 7"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "cosmo"
+    ]
    },
    {
     "nome": "Torrione di Galasso Pio: cerbiatto tra cespugli fioriti",
@@ -9257,7 +10342,12 @@
     "visitabile": "Sì",
     "visita": "Musei di Palazzo dei Pio, Carpi.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -9267,9 +10357,9 @@
   "comune": "Mantova",
   "prov": "MN",
   "regione": "Lombardia",
-  "lat": 45.1607,
-  "lon": 10.7989,
-  "approx": true,
+  "lat": 45.16034,
+  "lon": 10.7988,
+  "approx": false,
   "kq": "Palazzo Ducale Mantova Passerino Pisanello",
   "tipo": "palazzo",
   "ambienti": [
@@ -9331,7 +10421,13 @@
       "crediti": "Immagine tratta da C. Guarnieri, La cappella gentilizia e le altre decorazioni trecentesche nel Palazzo Ducale di Mantova al tempo dei Gonzaga, in Arte di corte in Italia del Nord. Programmi, modelli, artisti (1330-1402 ca.), a cura di S. Romano, D. Zaru, Roma 2013, p. 95, fig. 23"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala di Pisanello",
@@ -9382,7 +10478,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Palazzo Ducale di Mantova. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1026"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "giochi",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala Morone",
@@ -9409,7 +10510,8 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Palazzo Ducale di Mantova. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1025"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": []
    },
    {
     "nome": "Ambienti dell'inventario del 1407",
@@ -9436,7 +10538,15 @@
     "visitabile": "No",
     "visita": "Perduti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "arturiano",
+     "antico",
+     "caccia",
+     "parati",
+     "bestiario"
+    ]
    },
    {
     "nome": "Camera picta (degli Sposi)",
@@ -9469,7 +10579,12 @@
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1035"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "antico",
+     "araldica"
+    ]
    },
    {
     "nome": "Sala al pianterreno del palazzo del Capitano: fregio con centauri e aquila",
@@ -9496,7 +10611,14 @@
       "crediti": "Immagine tratta da C. Guarnieri, La cappella gentilizia e le altre decorazioni trecentesche nel Palazzo Ducale di Mantova al tempo dei Gonzaga, in Arte di corte in Italia del Nord. Programmi, modelli, artisti (1330-1402 ca.), a cura di S. Romano, D. Zaru, Roma 2013, p. 95, fig. 24"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi",
+     "bestiario",
+     "cosmo"
+    ]
    },
    {
     "nome": "Appartamento di Guastalla, ultima sala: parato a rettangoli e losanghe",
@@ -9517,9 +10639,13 @@
     "visitabile": "Da verificare",
     "visita": "Palazzo Ducale: verificare l'accessibilità.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1635704"
  },
  {
   "id": "mantova-torre-masseria",
@@ -9564,7 +10690,10 @@
       "crediti": "Immagine tratta dal web (Google Images), come indicato in D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, Referenze fotografiche, fig. 1032"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -9612,7 +10741,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Musei Civici di Verona. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1038"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi"
+    ]
    },
    {
     "nome": "Storie di Lucrezia",
@@ -9651,7 +10783,10 @@
       "crediti": "M. Beato, su gentile concessione Museo di Castelvecchio. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 32, fig. 9 (saggio di M. Beato)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico"
+    ]
    },
    {
     "nome": "Torre: ambienti al primo e secondo piano",
@@ -9683,7 +10818,13 @@
       "crediti": "Riproduzione da F. Piccoli, Altichiero e la pittura a Verona nella tarda età scaligera, Verona 2010. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 94, fig. 11 (saggio di F. Piccoli)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi",
+     "bestiario"
+    ]
    },
    {
     "nome": "Sottoportico: fregi",
@@ -9716,7 +10857,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), p. 244, fig. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Torre di Alberto, secondo piano: camera picta",
@@ -9773,7 +10918,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di E. Napione), p. 198, fig. 4"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Passaggio verso piazza Viviani: soffitto con aquila e scala",
@@ -9810,7 +10960,10 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di E. Napione), p. 197, fig. 3"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -9820,9 +10973,9 @@
   "comune": "Verona",
   "prov": "VR",
   "regione": "Veneto",
-  "lat": 45.4399,
-  "lon": 10.9877,
-  "approx": true,
+  "lat": 45.43957,
+  "lon": 10.9881,
+  "approx": false,
   "kq": "Castelvecchio Verona sale affrescate Cansignorio",
   "tipo": "castello",
   "ambienti": [
@@ -9865,7 +11018,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Musei Civici di Verona. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1042"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Campagna decorativa carrarese (perduta)",
@@ -9886,9 +11044,17 @@
     "visitabile": "No",
     "visita": "Decorazione perduta, nota solo da fonti.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "caccia",
+     "araldica",
+     "parati",
+     "fregi",
+     "bestiario"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q1049016"
  },
  {
   "id": "san-zeno-montagna-ca-montagna",
@@ -9896,9 +11062,9 @@
   "comune": "San Zeno di Montagna",
   "prov": "VR",
   "regione": "Veneto",
-  "lat": 45.6379,
-  "lon": 10.7323,
-  "approx": true,
+  "lat": 45.63856,
+  "lon": 10.73265,
+  "approx": false,
   "kq": "Ca' Montagna San Zeno di Montagna",
   "tipo": "casa",
   "ambienti": [
@@ -9945,7 +11111,10 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 111, fig. 8 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -9996,7 +11165,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione Cassamarca di Treviso. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1055"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "bestiario"
+    ]
    },
    {
     "nome": "Ambiente D: stemmi e storie di Diana, Cupido e Medea",
@@ -10056,7 +11230,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Fondazione Cassamarca di Treviso. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1068"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "araldica"
+    ]
    }
   ]
  },
@@ -10106,7 +11284,14 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 113, fig. 10 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "caccia",
+     "battaglia",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -10167,7 +11352,12 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 110, fig. 6 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Seconda sala",
@@ -10209,7 +11399,10 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 109, fig. 5 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "bestiario"
+    ]
    }
   ]
  },
@@ -10262,7 +11455,10 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Musei Civici di Udine. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1054"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi"
+    ]
    }
   ]
  },
@@ -10309,7 +11505,12 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di palazzo Ricchieri, Pordenone. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1069"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "giochi"
+    ]
    },
    {
     "nome": "Sala del secondo piano: Presa di Pamplona e Pianeti",
@@ -10349,7 +11550,11 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Museo di palazzo Ricchieri, Pordenone. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1072"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "cosmo"
+    ]
    }
   ]
  },
@@ -10406,7 +11611,13 @@
       "crediti": "Foto Dario De Cristofaro, su autorizzazione: Comune di Valvasone. Da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università di Firenze 2023, fig. 1076"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -10416,9 +11627,9 @@
   "comune": "Dolcè (Volargne)",
   "prov": "VR",
   "regione": "Veneto",
-  "lat": 45.5335,
-  "lon": 10.8168,
-  "approx": true,
+  "lat": 45.54542,
+  "lon": 10.82076,
+  "approx": false,
   "kq": "Villa Del Bene Dolcè (Volargne)",
   "tipo": "palazzo",
   "ambienti": [
@@ -10441,7 +11652,11 @@
     "visitabile": "Da verificare",
     "visita": "Villa aperta per eventi e visite: verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Stanza al primo piano",
@@ -10462,9 +11677,13 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q23969675"
  },
  {
   "id": "fumane-villa-della-torre",
@@ -10502,7 +11721,10 @@
     "visitabile": "Su prenotazione",
     "visita": "Visite guidate della villa, oggi della cantina Allegrini.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    },
    {
     "nome": "Sottotetto",
@@ -10523,7 +11745,10 @@
     "visitabile": "No",
     "visita": "Non accessibile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    }
   ]
  },
@@ -10558,7 +11783,12 @@
     "visitabile": "Da verificare",
     "visita": "Proprietà privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "musica",
+     "dinastia",
+     "paesaggio"
+    ]
    }
   ]
  },
@@ -10568,9 +11798,9 @@
   "comune": "San Pietro in Cariano",
   "prov": "VR",
   "regione": "Veneto",
-  "lat": 45.5112,
-  "lon": 10.879,
-  "approx": true,
+  "lat": 45.52494,
+  "lon": 10.88056,
+  "approx": false,
   "kq": "Villa Buri Avanzi San Pietro in Cariano",
   "tipo": "palazzo",
   "ambienti": [
@@ -10595,7 +11825,11 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Primo piano",
@@ -10616,7 +11850,11 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Ex stalla",
@@ -10637,7 +11875,10 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Facciata primitiva",
@@ -10658,7 +11899,10 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -10668,9 +11912,9 @@
   "comune": "San Pietro in Cariano (Castelrotto)",
   "prov": "VR",
   "regione": "Veneto",
-  "lat": 45.514,
-  "lon": 10.866,
-  "approx": true,
+  "lat": 45.49203,
+  "lon": 10.90641,
+  "approx": false,
   "kq": "Villa Betteloni San Pietro in Cariano (Castelrotto)",
   "tipo": "palazzo",
   "ambienti": [
@@ -10693,7 +11937,11 @@
     "visitabile": "Da verificare",
     "visita": "Proprietà privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -10730,7 +11978,11 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -10765,7 +12017,10 @@
     "visitabile": "Da verificare",
     "visita": "Cortile del vescovado: verificare l'accesso.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -10801,7 +12056,11 @@
     "visitabile": "No",
     "visita": "Edificio comunale chiuso al pubblico.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala al primo piano: losanghe",
@@ -10840,7 +12099,11 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 106, fig. 2 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Loggia: fregio con stemmi",
@@ -10865,7 +12128,11 @@
     "visitabile": "No",
     "visita": "Edificio comunale chiuso al pubblico.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -10900,7 +12167,12 @@
     "visitabile": "Da verificare",
     "visita": "Proprietà privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "musica",
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Salone dei Guerrieri",
@@ -10921,7 +12193,13 @@
     "visitabile": "Da verificare",
     "visita": "Proprietà privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -10963,7 +12241,11 @@
       "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 58, fig. 6 (saggio di G. Gambarotto)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -10973,9 +12255,9 @@
   "comune": "Rovereto",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 45.8893,
-  "lon": 11.045,
-  "approx": true,
+  "lat": 45.8865,
+  "lon": 11.04525,
+  "approx": false,
   "kq": "Palazzo pretorio (palazzo comunale) Rovereto",
   "tipo": "palazzo",
   "ambienti": [
@@ -11008,7 +12290,14 @@
       "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 62, fig. 12 (saggio di G. Gambarotto)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "prodi",
+     "antico",
+     "giochi",
+     "fregi"
+    ]
    }
   ]
  },
@@ -11073,7 +12362,12 @@
       "crediti": "Fausta Piccoli (per cortese autorizzazione dell'architetto Bonaventura Romano). Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 89, fig. 4 (saggio di F. Piccoli)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Camere dell'inventario del 1438",
@@ -11098,7 +12392,10 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -11108,9 +12405,9 @@
   "comune": "Verona",
   "prov": "VR",
   "regione": "Veneto",
-  "lat": 45.4419,
-  "lon": 10.9986,
-  "approx": true,
+  "lat": 45.442,
+  "lon": 10.99869,
+  "approx": false,
   "kq": "Casa Cappello (casa di Giulietta) Verona",
   "tipo": "casa",
   "ambienti": [
@@ -11143,9 +12440,13 @@
       "crediti": "Fausta Piccoli. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 93, fig. 10 (saggio di F. Piccoli)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3661293"
  },
  {
   "id": "verona-case-canonicali",
@@ -11180,7 +12481,11 @@
     "visitabile": "Da verificare",
     "visita": "Verificare l'accesso agli ambienti canonicali.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "parati"
+    ]
    }
   ]
  },
@@ -11190,9 +12495,9 @@
   "comune": "Verona",
   "prov": "VR",
   "regione": "Veneto",
-  "lat": 45.4462,
-  "lon": 10.9978,
-  "approx": true,
+  "lat": 45.4467,
+  "lon": 10.99744,
+  "approx": false,
   "kq": "Casa di Taddea da Carrara Verona",
   "tipo": "casa",
   "ambienti": [
@@ -11219,7 +12524,10 @@
     "visitabile": "Sì",
     "visita": "Visibile dalla strada.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -11229,9 +12537,9 @@
   "comune": "Aquileia",
   "prov": "UD",
   "regione": "Friuli-Venezia Giulia",
-  "lat": 45.7695,
-  "lon": 13.369,
-  "approx": true,
+  "lat": 45.76968,
+  "lon": 13.36968,
+  "approx": false,
   "kq": "Casa Bertoli Aquileia",
   "tipo": "casa",
   "ambienti": [
@@ -11261,9 +12569,15 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 111, fig. 7 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q55686309"
  },
  {
   "id": "venzone-scontro-cavalieri",
@@ -11307,7 +12621,13 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 112, fig. 9 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -11348,7 +12668,10 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 115, fig. 11 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu"
+    ]
    }
   ]
  },
@@ -11393,7 +12716,12 @@
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 116, fig. 12 (saggio di D. De Cristofaro)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "antico",
+     "battaglia"
+    ]
    }
   ]
  },
@@ -11429,7 +12757,11 @@
     "visitabile": "Sì",
     "visita": "Abbazia visitabile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "arturiano"
+    ]
    }
   ]
  },
@@ -11472,7 +12804,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di A. Ducati), tav. XXVIII (p. 392, fig. 2)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "battaglia"
+    ]
    }
   ]
  },
@@ -11482,9 +12818,9 @@
   "comune": "Riva del Garda",
   "prov": "TN",
   "regione": "Trentino",
-  "lat": 45.8858,
-  "lon": 10.8413,
-  "approx": true,
+  "lat": 45.88484,
+  "lon": 10.83918,
+  "approx": false,
   "kq": "Palazzo pretorio Riva del Garda",
   "tipo": "palazzo",
   "ambienti": [
@@ -11513,7 +12849,8 @@
       "crediti": "Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400, Heidelberg 2022, tav. 45a"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": []
    }
   ]
  },
@@ -11523,9 +12860,9 @@
   "comune": "Fénis",
   "prov": "AO",
   "regione": "Valle d'Aosta",
-  "lat": 45.7372,
-  "lon": 7.4928,
-  "approx": true,
+  "lat": 45.73695,
+  "lon": 7.48879,
+  "approx": false,
   "kq": "Castello di Fénis Fénis",
   "tipo": "castello",
   "ambienti": [
@@ -11558,7 +12895,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), tav. I (p. 88, fig. 1)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "biblico"
+    ]
    },
    {
     "nome": "Ballatoio: porticato con alberi",
@@ -11580,7 +12921,10 @@
     "visitabile": "Sì",
     "visita": "Castello di Fénis, aperto al pubblico.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Salone: fregio decorativo trecentesco",
@@ -11601,9 +12945,15 @@
     "visitabile": "Sì",
     "visita": "Castello di Fénis: percorso di visita.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "lavoro",
+     "fregi"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q607126"
  },
  {
   "id": "manta-castello",
@@ -11611,9 +12961,9 @@
   "comune": "Manta",
   "prov": "CN",
   "regione": "Piemonte",
-  "lat": 44.6157,
-  "lon": 7.4869,
-  "approx": true,
+  "lat": 44.61435,
+  "lon": 7.48264,
+  "approx": false,
   "kq": "Castello della Manta Manta",
   "tipo": "castello",
   "ambienti": [
@@ -11681,9 +13031,15 @@
       "crediti": "Immagine tratta da L. Debernardi, Il ciclo quattrocentesco del Castello della Manta, «Opera · Nomina · Historiae», 8, 2013, p. 92, fig. 13"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "novella",
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q630563"
  },
  {
   "id": "saluzzo-casa-vacca",
@@ -11722,7 +13078,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), tav. III (p. 90, fig. 3)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica"
+    ]
    }
   ]
  },
@@ -11763,7 +13123,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Castronovo), p. 113, fig. 3"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "musica",
+     "araldica"
+    ]
    }
   ]
  },
@@ -11773,9 +13137,9 @@
   "comune": "Monasterolo di Savigliano",
   "prov": "CN",
   "regione": "Piemonte",
-  "lat": 44.687,
-  "lon": 7.6205,
-  "approx": true,
+  "lat": 44.68627,
+  "lon": 7.6208,
+  "approx": false,
   "kq": "Castello di Monasterolo Monasterolo di Savigliano",
   "tipo": "castello",
   "ambienti": [
@@ -11809,7 +13173,10 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), p. 93, fig. 5"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Sala occidentale: verziere",
@@ -11836,7 +13203,8 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), p. 94, fig. 6"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": []
    }
   ]
  },
@@ -11846,9 +13214,9 @@
   "comune": "Strambino",
   "prov": "TO",
   "regione": "Piemonte",
-  "lat": 45.3803,
-  "lon": 7.8869,
-  "approx": true,
+  "lat": 45.38566,
+  "lon": 7.87999,
+  "approx": false,
   "kq": "Castello di Strambino Strambino",
   "tipo": "castello",
   "ambienti": [
@@ -11877,7 +13245,10 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), p. 96, fig. 7"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    },
    {
     "nome": "Soffitto a tavolette: ritratti di dame e cavalieri",
@@ -11898,9 +13269,14 @@
     "visitabile": "Da verificare",
     "visita": "Castello di Pavone (privato).",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "dinastia"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3662918"
  },
  {
   "id": "pinerolo-casa-vicario",
@@ -11908,9 +13284,9 @@
   "comune": "Pinerolo",
   "prov": "TO",
   "regione": "Piemonte",
-  "lat": 44.8879,
-  "lon": 7.3328,
-  "approx": true,
+  "lat": 44.88554,
+  "lon": 7.3286,
+  "approx": false,
   "kq": "Casa «del Vicario» Pinerolo",
   "tipo": "casa",
   "ambienti": [
@@ -11939,7 +13315,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), p. 99, fig. 9"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "giochi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -11949,9 +13330,9 @@
   "comune": "Pinerolo",
   "prov": "TO",
   "regione": "Piemonte",
-  "lat": 44.8884,
-  "lon": 7.3302,
-  "approx": true,
+  "lat": 44.88831,
+  "lon": 7.32565,
+  "approx": false,
   "kq": "Castello dei principi d'Acaia Pinerolo",
   "tipo": "castello",
   "ambienti": [
@@ -11974,7 +13355,8 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": []
    }
   ]
  },
@@ -11984,9 +13366,9 @@
   "comune": "Cardé",
   "prov": "CN",
   "regione": "Piemonte",
-  "lat": 44.7461,
-  "lon": 7.4791,
-  "approx": true,
+  "lat": 44.74692,
+  "lon": 7.47873,
+  "approx": false,
   "kq": "Castello di Cardé Cardé",
   "tipo": "castello",
   "ambienti": [
@@ -12015,7 +13397,13 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Bonicatto), p. 101, fig. 10"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -12052,7 +13440,10 @@
     "visitabile": "Da verificare",
     "visita": "Tavolette a Palazzo Madama: verificare se esposte.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -12098,7 +13489,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di S. Castronovo), p. 117, fig. 5"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
    }
   ]
  },
@@ -12108,9 +13503,9 @@
   "comune": "Rivoli",
   "prov": "TO",
   "regione": "Piemonte",
-  "lat": 45.0705,
-  "lon": 7.5137,
-  "approx": true,
+  "lat": 45.06985,
+  "lon": 7.51057,
+  "approx": false,
   "kq": "Castello di Rivoli Rivoli",
   "tipo": "castello",
   "ambienti": [
@@ -12134,7 +13529,10 @@
     "visitabile": "No",
     "visita": "Perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi"
+    ]
    }
   ]
  },
@@ -12144,9 +13542,9 @@
   "comune": "Frugarolo",
   "prov": "AL",
   "regione": "Piemonte",
-  "lat": 44.856,
-  "lon": 8.652,
-  "approx": true,
+  "lat": 44.83184,
+  "lon": 8.6453,
+  "approx": false,
   "kq": "Torre di Frugarolo (tenuta La Torre) Frugarolo",
   "tipo": "torre",
   "ambienti": [
@@ -12178,9 +13576,19 @@
     "visitabile": "Sì",
     "visita": "Musei Civici di Alessandria, Sale d'Arte.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "caccia",
+     "giochi",
+     "araldica",
+     "dinastia",
+     "biblico"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q113376422"
  },
  {
   "id": "zanano-castello-avogadro",
@@ -12234,7 +13642,13 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di L. Barozzi), p. 175, fig. 5"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "parati",
+     "bestiario",
+     "storia"
+    ]
    }
   ]
  },
@@ -12275,7 +13689,10 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di L. Barozzi), p. 178, fig. 6"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano"
+    ]
    }
   ]
  },
@@ -12317,7 +13734,10 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Ferrari), p. 158, fig. 2"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Facciata sud: fregio con storie profane",
@@ -12340,7 +13760,14 @@
     "visitabile": "Sì",
     "visita": "Broletto di Novara.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "battaglia",
+     "fregi",
+     "bestiario",
+     "biblico"
+    ]
    }
   ]
  },
@@ -12350,9 +13777,9 @@
   "comune": "Brescia",
   "prov": "BS",
   "regione": "Lombardia",
-  "lat": 45.5397,
-  "lon": 10.2214,
-  "approx": true,
+  "lat": 45.53936,
+  "lon": 10.22218,
+  "approx": false,
   "kq": "Broletto (Palatium novum maius) Brescia",
   "tipo": "palazzo",
   "ambienti": [
@@ -12393,9 +13820,13 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Ferrari), p. 162, fig. 5"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3645259"
  },
  {
   "id": "bergamo-palazzo-comunale",
@@ -12431,7 +13862,10 @@
     "visitabile": "No",
     "visita": "Pitture perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -12441,9 +13875,9 @@
   "comune": "Cassano d'Adda",
   "prov": "MI",
   "regione": "Lombardia",
-  "lat": 45.5262,
-  "lon": 9.5173,
-  "approx": true,
+  "lat": 45.52568,
+  "lon": 9.5245,
+  "approx": false,
   "kq": "Castello di Cassano d'Adda Cassano d'Adda",
   "tipo": "castello",
   "ambienti": [
@@ -12467,7 +13901,10 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Portico: colonne dipinte con capitelli antiquari",
@@ -12488,9 +13925,13 @@
     "visitabile": "Da verificare",
     "visita": "Verificare le aperture del castello.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q84458592"
  },
  {
   "id": "cremona-palazzo-comunale",
@@ -12523,7 +13964,10 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Grande sala del piano nobile: serie di stemmi dei pretori",
@@ -12544,7 +13988,10 @@
     "visitabile": "Da verificare",
     "visita": "Palazzo comunale di Cremona, piazza del Comune.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Portici e sala degli Alabardieri: affreschi duecenteschi",
@@ -12565,7 +14012,11 @@
     "visitabile": "Sì",
     "visita": "Palazzo comunale di Cremona, piazza del Comune.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -12612,7 +14063,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di M. Beato), p. 265, fig. 9"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "giochi"
+    ]
    }
   ]
  },
@@ -12649,7 +14104,10 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -12659,9 +14117,9 @@
   "comune": "Treviso",
   "prov": "TV",
   "regione": "Veneto",
-  "lat": 45.6667,
-  "lon": 12.2434,
-  "approx": true,
+  "lat": 45.66543,
+  "lon": 12.24699,
+  "approx": false,
   "kq": "Loggia dei Cavalieri Treviso",
   "tipo": "palazzo",
   "ambienti": [
@@ -12690,9 +14148,14 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di A. Ducati), p. 391, fig. 1"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "battaglia"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q5572"
  },
  {
   "id": "padova-palazzo-ragione",
@@ -12700,9 +14163,9 @@
   "comune": "Padova",
   "prov": "PD",
   "regione": "Veneto",
-  "lat": 45.4071,
-  "lon": 11.8757,
-  "approx": true,
+  "lat": 45.40722,
+  "lon": 11.87528,
+  "approx": false,
   "kq": "Palazzo della Ragione Padova",
   "tipo": "palazzo",
   "ambienti": [
@@ -12725,7 +14188,10 @@
     "visitabile": "Sì",
     "visita": "Loggia accessibile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Salone: ciclo astrologico",
@@ -12748,9 +14214,15 @@
     "visitabile": "Sì",
     "visita": "Palazzo della Ragione, Padova: Salone aperto al pubblico.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "lavoro",
+     "cosmo"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q2517428"
  },
  {
   "id": "padova-casa-montorsi",
@@ -12758,9 +14230,9 @@
   "comune": "Padova",
   "prov": "PD",
   "regione": "Veneto",
-  "lat": 45.4088,
-  "lon": 11.8737,
-  "approx": true,
+  "lat": 45.40881,
+  "lon": 11.87312,
+  "approx": false,
   "kq": "Casa Montorsi (Riello) Padova",
   "tipo": "casa",
   "ambienti": [
@@ -12789,7 +14261,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di F. Benucci), tav. XXVII (p. 376, fig. 7)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -12799,9 +14275,9 @@
   "comune": "Cittadella",
   "prov": "PD",
   "regione": "Veneto",
-  "lat": 45.6485,
-  "lon": 11.7838,
-  "approx": true,
+  "lat": 45.65081,
+  "lon": 11.78327,
+  "approx": false,
   "kq": "Casa del Capitano Cittadella",
   "tipo": "casa",
   "ambienti": [
@@ -12830,9 +14306,13 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di F. Benucci), p. 368, fig. 3"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q99479235"
  },
  {
   "id": "monselice-castello",
@@ -12840,9 +14320,9 @@
   "comune": "Monselice",
   "prov": "PD",
   "regione": "Veneto",
-  "lat": 45.2424,
-  "lon": 11.7497,
-  "approx": true,
+  "lat": 45.24157,
+  "lon": 11.75305,
+  "approx": false,
   "kq": "Castello di Monselice Monselice",
   "tipo": "castello",
   "ambienti": [
@@ -12865,9 +14345,13 @@
     "visitabile": "Sì",
     "visita": "Castello visitabile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3662710"
  },
  {
   "id": "bassano-porta-dieda",
@@ -12875,9 +14359,9 @@
   "comune": "Bassano del Grappa",
   "prov": "VI",
   "regione": "Veneto",
-  "lat": 45.7676,
-  "lon": 11.733,
-  "approx": true,
+  "lat": 45.76487,
+  "lon": 11.73597,
+  "approx": false,
   "kq": "Porta Dieda Bassano del Grappa",
   "tipo": "torre",
   "ambienti": [
@@ -12900,9 +14384,13 @@
     "visitabile": "Sì",
     "visita": "Visibile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q67145808"
  },
  {
   "id": "zevio-palazzo-smania",
@@ -12946,7 +14434,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), p. 246, fig. 9"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -12956,9 +14449,9 @@
   "comune": "Verona",
   "prov": "VR",
   "regione": "Veneto",
-  "lat": 45.4463,
-  "lon": 10.9982,
-  "approx": true,
+  "lat": 45.4457,
+  "lon": 10.99841,
+  "approx": false,
   "kq": "Palazzo Ravignani Verona",
   "tipo": "palazzo",
   "ambienti": [
@@ -12987,7 +14480,11 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), p. 237, fig. 3"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -13033,7 +14530,12 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), p. 239, fig. 5"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Ambienti a vaio",
@@ -13057,7 +14559,10 @@
     "visitabile": "No",
     "visita": "Proprietà privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Solaio ligneo dipinto e fascia affrescata",
@@ -13078,7 +14583,10 @@
     "visitabile": "No",
     "visita": "Palazzo privato.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
    }
   ]
  },
@@ -13119,7 +14627,10 @@
       "crediti": "Immagine tratta da Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023 (saggio di G. Gambarotto), p. 242, fig. 6"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu"
+    ]
    }
   ]
  },
@@ -13156,7 +14667,11 @@
     "visitabile": "No",
     "visita": "Perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -13166,9 +14681,9 @@
   "comune": "Bentivoglio",
   "prov": "BO",
   "regione": "Emilia-Romagna",
-  "lat": 44.6363,
-  "lon": 11.4166,
-  "approx": true,
+  "lat": 44.63462,
+  "lon": 11.42241,
+  "approx": false,
   "kq": "Castello di Bentivoglio Ponte Poledrano Storie del pane",
   "tipo": "castello",
   "ambienti": [
@@ -13217,7 +14732,14 @@
       "crediti": "Immagine tratta da A. Buitoni, L. Cerasi, Gli affreschi del castello di Bentivoglio: inediti e una nuova lettura, in «Strenna storica bolognese», LIX, 2009, p. 76, fig. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "musica",
+     "caccia",
+     "araldica",
+     "lavoro",
+     "fregi"
+    ]
    },
    {
     "nome": "Passaggio verso il giardino: scena di caccia",
@@ -13244,7 +14766,11 @@
       "crediti": "Immagine tratta da A. Buitoni, L. Cerasi, Gli affreschi del castello di Bentivoglio: inediti e una nuova lettura, in «Strenna storica bolognese», LIX, 2009, p. 70, fig. 1"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "araldica"
+    ]
    },
    {
     "nome": "Saletta con lo stemma Bentivoglio",
@@ -13265,7 +14791,11 @@
     "visitabile": "Da verificare",
     "visita": "Castello di proprietà pubblica (Città metropolitana di Bologna), aperto in occasioni e visite guidate: verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Primo piano: camere con imprese",
@@ -13297,7 +14827,10 @@
       "crediti": "Immagine tratta da A. Buitoni, L. Cerasi, Gli affreschi del castello di Bentivoglio: inediti e una nuova lettura, in «Strenna storica bolognese», LIX, 2009, p. 79, fig. 10"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Sala delle Storie del pane",
@@ -13324,9 +14857,13 @@
       "crediti": "Immagine tratta da A. Buitoni, L. Cerasi, Gli affreschi del castello di Bentivoglio: inediti e una nuova lettura, in «Strenna storica bolognese», LIX, 2009, p. 80, fig. 11"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "lavoro"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q28001102"
  },
  {
   "id": "milano-casa-missaglia",
@@ -13370,7 +14907,12 @@
       "crediti": "Immagine tratta da A. Barbieri, Casa Missaglia: un perduto esempio milanese di decorazione fittile tra Tardogotico e Rinascimento, in «Arte Lombarda», 178, 2016, fig. 4"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "fregi",
+     "cosmo"
+    ]
    }
   ]
  },
@@ -13380,9 +14922,9 @@
   "comune": "Milano",
   "prov": "MI",
   "regione": "Lombardia",
-  "lat": 45.4634,
-  "lon": 9.1926,
-  "approx": true,
+  "lat": 45.4633,
+  "lon": 9.19302,
+  "approx": false,
   "kq": "Milano palazzo arcivescovile affreschi Giovanni Visconti",
   "tipo": "palazzo",
   "ambienti": [
@@ -13420,7 +14962,12 @@
       "crediti": "Immagine tratta da Profughi toscani nella Milano viscontea: in margine al problema di Stefano Fiorentino, in Art fugitiu. Estudis d'art medieval desplaçat, a cura di R. Alcoy, Barcelona 2014, p. 479, fig. 22"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "paesaggio",
+     "parati"
+    ]
    }
   ]
  },
@@ -13467,7 +15014,13 @@
       "crediti": "Immagine tratta da L. Azzolini, Una «camera dei falconi» e altre decorazioni tardogotiche in palazzo Cavalcabò Sommi a Cremona, «Arte Lombarda», n.s., 150, 2007, p. 32, fig. 2"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala con finta loggia",
@@ -13494,7 +15047,11 @@
       "crediti": "Immagine tratta da L. Azzolini, Una «camera dei falconi» e altre decorazioni tardogotiche in palazzo Cavalcabò Sommi a Cremona, «Arte Lombarda», n.s., 150, 2007, p. 33, fig. 3"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "cosmo"
+    ]
    },
    {
     "nome": "Piano terra: stanze a stelle e a compassi",
@@ -13515,7 +15072,10 @@
     "visitabile": "No",
     "visita": "Abitazione privata: non visitabile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "cosmo"
+    ]
    },
    {
     "nome": "Camera dei personaggi illustri",
@@ -13547,7 +15107,12 @@
       "crediti": "Immagine tratta da L. Azzolini, Una «camera dei falconi» e altre decorazioni tardogotiche in palazzo Cavalcabò Sommi a Cremona, «Arte Lombarda», n.s., 150, 2007, p. 33, fig. 4-8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -13583,7 +15148,10 @@
     "visitabile": "Da verificare",
     "visita": "Collocazione attuale da verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia"
+    ]
    }
   ]
  },
@@ -13593,9 +15161,9 @@
   "comune": "Varese (Masnago)",
   "prov": "VA",
   "regione": "Lombardia",
-  "lat": 45.8293,
-  "lon": 8.8016,
-  "approx": true,
+  "lat": 45.82886,
+  "lon": 8.80231,
+  "approx": false,
   "kq": "Castello di Masnago Varese affreschi Vizi Virtù svaghi",
   "tipo": "castello",
   "ambienti": [
@@ -13639,7 +15207,13 @@
       "crediti": "Immagine tratta da C. Perogalli, Gli affreschi della Sala dei Vizi e delle Virtù nel «Castello» di Masnago, «Arte Lombarda», n.s., 80/81/82, 1987, p. 77"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "giochi",
+     "araldica"
+    ]
    },
    {
     "nome": "Sala dei Vizi e delle Virtù",
@@ -13676,7 +15250,11 @@
       "crediti": "Immagine tratta da C. Perogalli, Gli affreschi della Sala dei Vizi e delle Virtù nel «Castello» di Masnago, «Arte Lombarda», n.s., 80/81/82, 1987, p. 79"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "virtu"
+    ]
    },
    {
     "nome": "Sala delle colonne",
@@ -13703,7 +15281,11 @@
       "crediti": "Immagine tratta da C. Perogalli, Gli affreschi della Sala dei Vizi e delle Virtù nel «Castello» di Masnago, «Arte Lombarda», n.s., 80/81/82, 1987, p. 81"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
    },
    {
     "nome": "Sala della musica (strato quattrocentesco)",
@@ -13731,9 +15313,16 @@
       "crediti": "Immagine tratta da C. Perogalli, Gli affreschi della Sala dei Vizi e delle Virtù nel «Castello» di Masnago, «Arte Lombarda», n.s., 80/81/82, 1987, p. 80"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "musica",
+     "araldica",
+     "lavoro"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q25052530"
  },
  {
   "id": "pallanza-casa-laiti",
@@ -13769,7 +15358,13 @@
     "visitabile": "Da verificare",
     "visita": "Edificio privato: verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "giochi",
+     "araldica"
+    ]
    }
   ]
  },
@@ -13779,9 +15374,9 @@
   "comune": "Castiglione Olona",
   "prov": "VA",
   "regione": "Lombardia",
-  "lat": 45.7537,
-  "lon": 8.8738,
-  "approx": true,
+  "lat": 45.75473,
+  "lon": 8.86631,
+  "approx": false,
   "kq": "Castiglione Olona Corte del Doro affreschi",
   "tipo": "casa",
   "ambienti": [
@@ -13806,9 +15401,15 @@
     "visitabile": "Da verificare",
     "visita": "Verificare.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "parati",
+     "fregi"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q61451297"
  },
  {
   "id": "legnano-castello-lampugnani",
@@ -13843,7 +15444,10 @@
     "visitabile": "Da verificare",
     "visita": "Verificare lo stato attuale.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore"
+    ]
    }
   ]
  },
@@ -13881,7 +15485,15 @@
     "visitabile": "No",
     "visita": "Abitazione privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "amore",
+     "musica",
+     "araldica",
+     "dinastia",
+     "fregi"
+    ]
    }
   ]
  },
@@ -13891,9 +15503,9 @@
   "comune": "Castiglione Olona",
   "prov": "VA",
   "regione": "Lombardia",
-  "lat": 45.7531,
-  "lon": 8.8747,
-  "approx": true,
+  "lat": 45.75571,
+  "lon": 8.86601,
+  "approx": false,
   "kq": "Palazzo Branda Castiglioni Castiglione Olona camera del cardinale",
   "tipo": "palazzo",
   "ambienti": [
@@ -13919,7 +15531,11 @@
     "visitabile": "Sì",
     "visita": "Palazzo Branda Castiglioni, museo civico: verificare orari.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "fregi"
+    ]
    },
    {
     "nome": "Saletta: paesaggio di Veszprém",
@@ -13941,7 +15557,10 @@
     "visitabile": "Sì",
     "visita": "Palazzo Branda Castiglioni, museo.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "paesaggio"
+    ]
    },
    {
     "nome": "Loggia: eroi",
@@ -13965,9 +15584,13 @@
     "visitabile": "Sì",
     "visita": "Palazzo Branda Castiglioni, museo.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3889725"
  },
  {
   "id": "bianzano-castello",
@@ -14006,7 +15629,13 @@
       "crediti": "Immagine tratta da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, 2023, p. 452, fig. 325"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "amore",
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -14068,7 +15697,14 @@
       "crediti": "Foto Pollini. Immagine tratta da C. Travi, La Camera del falcone: pitture di corte a Teglio, «Bollettino della Società Storica Valtellinese», 58, 2005 (2006), p. 131, fig. 6"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "amore",
+     "caccia",
+     "paesaggio",
+     "parati"
+    ]
    }
   ]
  },
@@ -14078,9 +15714,9 @@
   "comune": "Valsamoggia (Bazzano)",
   "prov": "BO",
   "regione": "Emilia-Romagna",
-  "lat": 44.5036,
-  "lon": 11.0866,
-  "approx": true,
+  "lat": 44.50306,
+  "lon": 11.08315,
+  "approx": false,
   "kq": "Rocca dei Bentivoglio Bazzano sala dei Giganti",
   "tipo": "castello",
   "ambienti": [
@@ -14111,9 +15747,14 @@
       "crediti": "Immagine tratta da La rocca bentivolesca e il museo civico «A. Crespellani» di Bazzano, Bologna, University Press Bologna, s.d., p. 19"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "araldica"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q3939443"
  },
  {
   "id": "carlazzo-bilate-pretura",
@@ -14163,7 +15804,14 @@
       "crediti": "Immagine tratta da M. Infurna, Il duello sul ponte di Rolando e Feraguto in un affresco lombardo del Quattrocento, in «Par estude ou par acoustumance». Saggi offerti a Marco Piccat, Alessandria 2016, fig. 1"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "battaglia",
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -14173,9 +15821,9 @@
   "comune": "Centro Valle Intelvi (Montronio)",
   "prov": "CO",
   "regione": "Lombardia",
-  "lat": 45.974,
-  "lon": 9.08,
-  "approx": true,
+  "lat": 45.95955,
+  "lon": 9.08873,
+  "approx": false,
   "kq": "Montronio camera picta Val d'Intelvi affreschi caccia",
   "tipo": "casa",
   "ambienti": [
@@ -14215,9 +15863,19 @@
       "crediti": "Immagine tratta da R. Delmoro, Per gli affreschi perduti della «salla grande dale caze» del Castello Visconteo di Pavia, «Arte Lombarda», n.s., 146/148, 2006, p. 66, fig. 7"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "arturiano",
+     "amore",
+     "musica",
+     "caccia",
+     "parati",
+     "fregi"
+    ]
    }
-  ]
+  ],
+  "wikidata": "Q112139536"
  },
  {
   "id": "saluzzo-via-volta-16",
@@ -14258,7 +15916,11 @@
       "crediti": "Immagine tratta da L. Debernardi, Il ciclo quattrocentesco del Castello della Manta, «Opera · Nomina · Historiae», 8, 2013, p. 95, fig. 16"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "biblico"
+    ]
    }
   ]
  },
@@ -14305,7 +15967,11 @@
       "crediti": "Immagine tratta da L. Debernardi, Il ciclo quattrocentesco del Castello della Manta, «Opera · Nomina · Historiae», 8, 2013, p. 95, fig. 17"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "araldica"
+    ]
    }
   ]
  },
@@ -14316,8 +15982,8 @@
   "prov": "BS",
   "regione": "Lombardia",
   "lat": 45.5401,
-  "lon": 10.2186,
-  "approx": true,
+  "lon": 10.21563,
+  "approx": false,
   "kq": "Brescia palazzo Colleoni casa della Pace tavolette",
   "tipo": "palazzo",
   "ambienti": [
@@ -14362,7 +16028,15 @@
       "crediti": "Immagine tratta da C.L. Joost-Gaugier, Bartolomeo Colleoni as a Patron of Art and Architecture, «Arte Lombarda», n.s., 84/85, 1988, p. 67"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "antico",
+     "novella",
+     "caccia",
+     "battaglia",
+     "araldica"
+    ]
    },
    {
     "nome": "Cortile porticato",
@@ -14389,7 +16063,10 @@
       "crediti": "Immagine tratta da C.L. Joost-Gaugier, Bartolomeo Colleoni as a Patron of Art and Architecture, «Arte Lombarda», n.s., 84/85, 1988, p. 63, fig. 5"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -14430,7 +16107,12 @@
       "crediti": "Immagine tratta da Pittura in Alto Lario e in Valtellina dall'Alto Medioevo al Settecento, a cura di M. Gregori, Milano 1995"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "parati",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -14466,7 +16148,13 @@
     "visitabile": "Sì",
     "visita": "Museo civico di San Vito al Tagliamento (affreschi staccati).",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "novella",
+     "caccia",
+     "dinastia"
+    ]
    },
    {
     "nome": "Salone del piano superiore: Sibille, Virtù e figure allegoriche",
@@ -14488,7 +16176,13 @@
     "visitabile": "Sì",
     "visita": "Museo civico di San Vito al Tagliamento (affreschi staccati).",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "virtu",
+     "parati",
+     "biblico"
+    ]
    },
    {
     "nome": "Ala nuova, salone superiore: fregio araldico",
@@ -14509,7 +16203,12 @@
     "visitabile": "No",
     "visita": "Palazzo privato in Borgo Castello.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "lavoro",
+     "fregi"
+    ]
    }
   ]
  },
@@ -14519,9 +16218,9 @@
   "comune": "Spilimbergo",
   "prov": "PN",
   "regione": "Friuli-Venezia Giulia",
-  "lat": 46.1103,
-  "lon": 12.9024,
-  "approx": true,
+  "lat": 46.11045,
+  "lon": 12.90569,
+  "approx": false,
   "kq": "Spilimbergo castello affreschi Bellunello Alvise Leonarda",
   "tipo": "castello",
   "ambienti": [
@@ -14544,7 +16243,12 @@
     "visitabile": "Da verificare",
     "visita": "Castello di Spilimbergo.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -14579,7 +16283,11 @@
     "visitabile": "No",
     "visita": "Abitazione privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "parati"
+    ]
    }
   ]
  },
@@ -14614,7 +16322,12 @@
     "visitabile": "No",
     "visita": "Palazzo privato.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Fregio con putti, ghirlande e stemmi",
@@ -14635,7 +16348,11 @@
     "visitabile": "No",
     "visita": "",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    }
   ]
  },
@@ -14670,7 +16387,13 @@
     "visitabile": "Sì",
     "visita": "Chiesa di Santa Maria della Fratta, San Daniele.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "caccia",
+     "bestiario",
+     "infamante"
+    ]
    }
   ]
  },
@@ -14705,7 +16428,13 @@
     "visitabile": "Da verificare",
     "visita": "Municipio di Monfalcone.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "novella",
+     "giochi",
+     "dinastia"
+    ]
    }
   ]
  },
@@ -14740,7 +16469,11 @@
     "visitabile": "Da verificare",
     "visita": "Sede della Cassa Rurale ed Artigiana di Cortina d'Ampezzo.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "parati"
+    ]
    }
   ]
  },
@@ -14750,9 +16483,9 @@
   "comune": "Roccabianca",
   "prov": "PR",
   "regione": "Emilia-Romagna",
-  "lat": 45.008,
-  "lon": 10.219,
-  "approx": true,
+  "lat": 45.00911,
+  "lon": 10.21925,
+  "approx": false,
   "kq": "Roccabianca Camera di Griselda Pier Maria Rossi",
   "tipo": "castello",
   "ambienti": [
@@ -14777,7 +16510,12 @@
     "visitabile": "Sì",
     "visita": "Milano, Castello Sforzesco, Civiche Raccolte d'arte (affreschi staccati); la rocca di Roccabianca è visitabile.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "novella",
+     "cosmo"
+    ]
    }
   ]
  },
@@ -14787,9 +16525,9 @@
   "comune": "Mantova",
   "prov": "MN",
   "regione": "Lombardia",
-  "lat": 45.1592,
-  "lon": 10.7952,
-  "approx": true,
+  "lat": 45.15838,
+  "lon": 10.79518,
+  "approx": false,
   "kq": "Mantova Palazzo della Ragione affreschi duecenteschi pittura infamante",
   "tipo": "palazzo",
   "ambienti": [
@@ -14821,7 +16559,12 @@
       "crediti": "Immagine tratta da M. Ferrari, Il cimiero: espressione dell'identità, insegna dinastica, simbolo di rango (Lombardia e Veneto, XIV secolo), in «Mélanges de l'École française de Rome – Moyen Âge», 131-1, 2019, fig. 1 (foto M. Ferrari)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "infamante",
+     "storia",
+     "biblico"
+    ]
    }
   ]
  },
@@ -14861,7 +16604,10 @@
     "visitabile": "No",
     "visita": "Perduto.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "prodi"
+    ]
    }
   ]
  },
@@ -14896,7 +16642,11 @@
     "visitabile": "Da verificare",
     "visita": "Palazzo del Podestà, Orzinuovi.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "araldica"
+    ]
    }
   ]
  },
@@ -14931,7 +16681,10 @@
     "visitabile": "Da verificare",
     "visita": "Torre privata.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -14997,7 +16750,14 @@
       "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 55, fig. 11 (foto F. Radino)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "virtu",
+     "battaglia",
+     "cosmo",
+     "storia"
+    ]
    }
   ]
  },
@@ -15050,7 +16810,11 @@
       "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 79, fig. 47 (foto F. Radino)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "paesaggio"
+    ]
    }
   ]
  },
@@ -15086,7 +16850,12 @@
     "visitabile": "Da verificare",
     "visita": "Castello di Malpaga.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "parati"
+    ]
    },
    {
     "nome": "Ambienti minori: storia, cacciatore, motti e animali",
@@ -15108,7 +16877,12 @@
     "visitabile": "Da verificare",
     "visita": "Castello di Malpaga.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "paesaggio",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -15156,7 +16930,12 @@
       "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 81, fig. 51 (foto F. Radino)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "paesaggio"
+    ]
    }
   ]
  },
@@ -15166,9 +16945,9 @@
   "comune": "Cassine",
   "prov": "AL",
   "regione": "Piemonte",
-  "lat": 44.752,
-  "lon": 8.528,
-  "approx": true,
+  "lat": 44.74891,
+  "lon": 8.52414,
+  "approx": false,
   "kq": "Cassine palazzo Zoppi affreschi",
   "tipo": "palazzo",
   "ambienti": [
@@ -15193,7 +16972,13 @@
     "visitabile": "Da verificare",
     "visita": "Palazzo Zoppi; frammento a Torino, Galleria Sabauda.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "caccia",
+     "giochi",
+     "paesaggio"
+    ]
    }
   ]
  },
@@ -15245,7 +17030,10 @@
       "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 73, fig. 35 (foto F. Radino)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "lavoro"
+    ]
    },
    {
     "nome": "Sala di giustizia",
@@ -15278,7 +17066,15 @@
       "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 74, figg. 39–40 (foto F. Radino)"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "novella",
+     "caccia",
+     "giochi",
+     "paesaggio",
+     "biblico"
+    ]
    }
   ]
  },
@@ -15315,7 +17111,13 @@
     "visitabile": "Sì",
     "visita": "Museo Diocesano di Arte Sacra, Susa.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    }
   ]
  },
@@ -15351,7 +17153,10 @@
     "visitabile": "Da verificare",
     "visita": "Abbazia di Novalesa.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    },
    {
     "nome": "Camera degli stemmi",
@@ -15373,7 +17178,11 @@
     "visitabile": "Da verificare",
     "visita": "Abbazia di Novalesa.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
    },
    {
     "nome": "Camera stellata",
@@ -15395,7 +17204,11 @@
     "visitabile": "Da verificare",
     "visita": "Abbazia di Novalesa.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati",
+     "cosmo"
+    ]
    },
    {
     "nome": "Antico refettorio: cavaliere che caccia una tigre",
@@ -15417,7 +17230,11 @@
     "visitabile": "Da verificare",
     "visita": "Abbazia di Novalesa.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "parati"
+    ]
    }
   ]
  },
@@ -15454,7 +17271,11 @@
     "visitabile": "Da verificare",
     "visita": "Antico Palazzo Comunale, Savigliano.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "infamante"
+    ]
    }
   ]
  },
@@ -15492,7 +17313,10 @@
     "visitabile": "Da verificare",
     "visita": "Castello di Quart, in restauro.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi"
+    ]
    },
    {
     "nome": "Aula magna: sinopia con scene cortesi",
@@ -15514,7 +17338,10 @@
     "visitabile": "Da verificare",
     "visita": "Castello di Quart, in restauro.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore"
+    ]
    }
   ]
  },
@@ -15550,7 +17377,8 @@
     "visitabile": "Sì",
     "visita": "Palazzo Madama – Museo Civico d'Arte Antica; le decorazioni medievali sono perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": []
    }
   ]
  },
@@ -15587,7 +17415,12 @@
     "visitabile": "Da verificare",
     "visita": "Casa Roero, Asti.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "arturiano",
+     "giochi"
+    ]
    }
   ]
  },
@@ -15624,7 +17457,12 @@
     "visitabile": "Da verificare",
     "visita": "Edificio privato.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "giochi",
+     "battaglia",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -15665,7 +17503,13 @@
       "crediti": "Immagine tratta da S. Castronovo, Alcuni aggiornamenti sulla pittura profana in Piemonte «fuori dalla corte», in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023, p. 109, fig. 1"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "araldica",
+     "dinastia"
+    ]
    }
   ]
  },
@@ -15712,7 +17556,13 @@
       "crediti": "Immagine tratta da S. Castronovo, Alcuni aggiornamenti sulla pittura profana in Piemonte «fuori dalla corte», in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023, p. 120, fig. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "prodi",
+     "antico",
+     "dinastia"
+    ]
    }
   ]
  },
@@ -15747,7 +17597,11 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "battaglia",
+     "giochi"
+    ]
    },
    {
     "nome": "Loggia del giardino: storie di Persiani, Greci e Romani",
@@ -15768,7 +17622,10 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "antico"
+    ]
    },
    {
     "nome": "Loggia sulla piazza: paladini di Francia",
@@ -15789,7 +17646,10 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    },
    {
     "nome": "Camere di Antongaleazzo protonotario",
@@ -15810,7 +17670,10 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "fregi"
+    ]
    }
   ]
  },
@@ -15850,7 +17713,10 @@
     "visitabile": "No",
     "visita": "Perdute.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -15885,7 +17751,10 @@
     "visitabile": "Da verificare",
     "visita": "Facciata su strada.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -15920,7 +17789,10 @@
     "visitabile": "Da verificare",
     "visita": "Esterno.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
    }
   ]
  },
@@ -15956,7 +17828,10 @@
     "visitabile": "Da verificare",
     "visita": "Edificio privato.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -15991,7 +17866,11 @@
     "visitabile": "Da verificare",
     "visita": "Esterno.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "fregi"
+    ]
    }
   ]
  },
@@ -16027,7 +17906,12 @@
     "visitabile": "No",
     "visita": "Perduta.",
     "foto": [],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "battaglia",
+     "infamante",
+     "storia"
+    ]
    }
   ]
  },
@@ -16071,7 +17955,12 @@
       "crediti": "Immagine tratta da F. Doglioni, Ambienti di dimore medievali. Temi di ricerca, in Ambienti di dimore medievali a Verona, catalogo della mostra, a cura di F. Doglioni, Venezia 1987, p. 17, fig. 2"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "antico",
+     "bestiario"
+    ]
    }
   ]
  },
@@ -16118,7 +18007,12 @@
       "crediti": "Immagine tratta da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, 2023, p. 693, fig. 908"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "antico",
+     "dinastia",
+     "biblico"
+    ]
    },
    {
     "nome": "Ultimi piani: fregi a girali e scacchiere; affresco «della ruota»",
@@ -16139,7 +18033,12 @@
     "visitabile": "Da verificare",
     "visita": "Verificare le aperture della torre.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "giochi",
+     "fregi"
+    ]
    }
   ]
  },
@@ -16177,7 +18076,11 @@
     "visitabile": "No",
     "visita": "Case private.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "lavoro",
+     "fregi"
+    ]
    }
   ]
  },
@@ -16233,7 +18136,12 @@
       "crediti": "Immagine tratta da T. Franco, Dentro e fuori la corte: note sulla pittura a Padova e sulla committenza della famiglia Dotti nel Trecento, in Arte di corte in Italia del Nord. Programmi, modelli, artisti (1330-1402 ca.), a cura di S. Romano, D. Zaru, Roma 2013, p. 141, fig. 9"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "parati",
+     "fregi"
+    ]
    },
    {
     "nome": "Sala principale al primo piano: Mesi e segni zodiacali",
@@ -16267,7 +18175,14 @@
       "crediti": "Immagine tratta da T. Franco, Dentro e fuori la corte: note sulla pittura a Padova e sulla committenza della famiglia Dotti nel Trecento, in Arte di corte in Italia del Nord. Programmi, modelli, artisti (1330-1402 ca.), a cura di S. Romano, D. Zaru, Roma 2013, p. 140, fig. 8"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "musica",
+     "lavoro",
+     "parati",
+     "cosmo"
+    ]
    },
    {
     "nome": "Sala caminata al pianterreno: mensole prospettiche e finti marmi",
@@ -16288,7 +18203,10 @@
     "visitabile": "Da verificare",
     "visita": "Verificare l'accessibilità della villa.",
     "foto": [],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
    }
   ]
  },
@@ -16337,7 +18255,14 @@
       "crediti": "Immagine tratta da D. De Cristofaro, Per l'intrattenimento di dame e cavalieri, in Il potere della musica, catalogo della mostra (Trento, Castello del Buonconsiglio, 2026–2027), in corso di stampa, fig. 12"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "amore",
+     "musica",
+     "caccia",
+     "parati"
+    ]
    }
   ]
  },
@@ -16380,7 +18305,12 @@
       "crediti": "Immagine tratta da D. De Cristofaro, Per l'intrattenimento di dame e cavalieri, in Il potere della musica, catalogo della mostra (Trento, Castello del Buonconsiglio, 2026–2027), in corso di stampa, fig. 13"
      }
     ],
-    "perduto": true
+    "perduto": true,
+    "temi": [
+     "amore",
+     "musica",
+     "parati"
+    ]
    }
   ]
  },
@@ -16423,7 +18353,12 @@
       "crediti": "Immagine tratta da D. De Cristofaro, Per l'intrattenimento di dame e cavalieri, in Il potere della musica, catalogo della mostra (Trento, Castello del Buonconsiglio, 2026–2027), in corso di stampa, fig. 14"
      }
     ],
-    "perduto": false
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "giochi"
+    ]
    }
   ]
  }
