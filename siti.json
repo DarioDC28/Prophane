@@ -1139,7 +1139,13 @@
     "motivo": "stoffe",
     "visitabile": "Sì",
     "visita": "Nel percorso di visita di Castel Beseno. Orari su buonconsiglio.it.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/castel-beseno/guida-p65.jpg",
+      "didascalia": "Decorazione di un'antica finestra, XIV secolo. Castel Beseno, sala nord-ovest del palazzo di Marcabruno.",
+      "crediti": "Immagine tratta da D. De Cristofaro, Tracce di antichi affreschi a Castel Beseno, in Castel Beseno. Guida alla visita, Trento 2026, p. 65"
+     }
+    ],
     "perduto": false
    },
    {
@@ -1160,7 +1166,13 @@
     "motivo": "frammenti",
     "visitabile": "Sì",
     "visita": "Nel percorso di visita di Castel Beseno.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/castel-beseno/guida-p60.jpg",
+      "didascalia": "Fregio a tema floreale, affresco, seconda metà del XV secolo. Castel Beseno, Corte d'onore, presso la torre d'oriente.",
+      "crediti": "Immagine tratta da D. De Cristofaro, Tracce di antichi affreschi a Castel Beseno, in Castel Beseno. Guida alla visita, Trento 2026, p. 60"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -3070,7 +3082,13 @@
     "motivo": "frammenti",
     "visitabile": "No",
     "visita": "Rudere; frammenti staccati.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/castel-hauenstein/beato-t38b.jpg",
+      "didascalia": "Frammento di affresco da Hauenstein, primo quarto del XV secolo. Bolzano, deposito dell'Ufficio beni archeologici.",
+      "crediti": "Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400, Heidelberg 2022, tav. 38b"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -6480,7 +6498,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Distrutto.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/ferrara-castelnuovo/tesi-f435.jpg",
+      "didascalia": "Il Castelnuovo visto da sud, nell'Alzato della città di Ferrara (1499). Modena, Biblioteca Universitaria, ms. It. 408 = α.F.3.17, f. 285r.",
+      "crediti": "Immagine tratta da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, 2023, p. 493, fig. 435"
+     }
+    ],
     "perduto": true
    }
   ]
@@ -8147,7 +8171,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Perdute.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/ferrara-palazzo-certosa/folin-f9.jpg",
+      "didascalia": "Il palazzo della Certosa, 1499–1505 circa (dal Dissegno de Ferrara vecchia del 1490). Modena, Biblioteca Estense, ms. It. 429 = α.H.5.3.",
+      "crediti": "Immagine tratta da M. Folin, Le residenze di corte e il sistema delle delizie fra Medioevo ed età moderna, in Delizie estensi, a cura di F. Ceccarelli, M. Folin, Firenze 2009, p. 110, fig. 9"
+     }
+    ],
     "perduto": true
    }
   ]
@@ -8183,7 +8213,13 @@
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Museo civico di Belriguardo: verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/voghiera-belriguardo/sambin-f14.jpg",
+      "didascalia": "Villa di Belriguardo, prospetto occidentale del primo cortile, finestra.",
+      "crediti": "Immagine tratta da M.T. Sambin De Norcen, Nuove indagini su Belriguardo e la committenza di villa nel primo Rinascimento, in Delizie estensi, a cura di F. Ceccarelli, M. Folin, Firenze 2009, fig. 14"
+     }
+    ],
     "perduto": true
    },
    {
@@ -8358,7 +8394,13 @@
     "motivo": "racconto",
     "visitabile": "No",
     "visita": "Perdute.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/fossadalbero-delizia/sambin-f17.jpg",
+      "didascalia": "Fossadalbero, delizia estense: il protiro.",
+      "crediti": "Immagine tratta da M.T. Sambin De Norcen, Nuove indagini su Belriguardo e la committenza di villa nel primo Rinascimento, in Delizie estensi, a cura di F. Ceccarelli, M. Folin, Firenze 2009, fig. 17"
+     }
+    ],
     "perduto": true
    }
   ]
@@ -11361,7 +11403,13 @@
     "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "MAG Museo Alto Garda: verificare se esposto.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/riva-palazzo-pretorio/beato-t45a.jpg",
+      "didascalia": "Frammento di affresco dalla rocca di Riva del Garda, metà del XV secolo.",
+      "crediti": "Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400, Heidelberg 2022, tav. 45a"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -13162,7 +13210,18 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Edificio demolito; frammenti architettonici al Castello Sforzesco.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/milano-casa-missaglia/barbieri-f14.jpg",
+      "didascalia": "Studio di ricomposizione della decorazione della facciata di casa Missaglia (Alfieri & Lacroix).",
+      "crediti": "Immagine tratta da A. Barbieri, Casa Missaglia: un perduto esempio milanese di decorazione fittile tra Tardogotico e Rinascimento, in «Arte Lombarda», 178, 2016, fig. 14"
+     },
+     {
+      "src": "img/milano-casa-missaglia/barbieri-f4.jpg",
+      "didascalia": "Casa Missaglia, il cortile prima della demolizione.",
+      "crediti": "Immagine tratta da A. Barbieri, Casa Missaglia: un perduto esempio milanese di decorazione fittile tra Tardogotico e Rinascimento, in «Arte Lombarda», 178, 2016, fig. 4"
+     }
+    ],
     "perduto": true
    }
   ]
@@ -13201,7 +13260,18 @@
     "motivo": "racconto",
     "visitabile": "Da verificare",
     "visita": "Frammenti negli appartamenti arcivescovili, accesso limitato.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/milano-palazzo-arcivescovile/prof-f14.jpg",
+      "didascalia": "Pittore toscano a Milano, Teste maschili (affresco staccato). Milano, Palazzo Arcivescovile.",
+      "crediti": "Immagine tratta da Profughi toscani nella Milano viscontea: in margine al problema di Stefano Fiorentino, in Art fugitiu. Estudis d'art medieval desplaçat, a cura di R. Alcoy, Barcelona 2014, p. 475, fig. 14"
+     },
+     {
+      "src": "img/milano-palazzo-arcivescovile/prof-f22.jpg",
+      "didascalia": "Pittore toscano a Milano, Scena di giudizio, particolare (affresco staccato). Milano, Palazzo Arcivescovile.",
+      "crediti": "Immagine tratta da Profughi toscani nella Milano viscontea: in margine al problema di Stefano Fiorentino, in Art fugitiu. Estudis d'art medieval desplaçat, a cura di R. Alcoy, Barcelona 2014, p. 479, fig. 22"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -13779,7 +13849,13 @@
     "motivo": "racconto",
     "visitabile": "Da verificare",
     "visita": "Castello privato: verificare aperture.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/bianzano-castello/tesi-f325.jpg",
+      "didascalia": "Anonimo lombardo, Putti che giocano. Bianzano, castello Suardi, ingresso (volta).",
+      "crediti": "Immagine tratta da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, 2023, p. 452, fig. 325"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -14581,7 +14657,13 @@
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Palazzo della Ragione, piazza Erbe, Mantova (sede espositiva).",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/mantova-palazzo-ragione/ferrari2019-f1.jpg",
+      "didascalia": "Grixopolo (?), Cavalieri e fanti all'assalto di una rocca. Mantova, Palazzo della Ragione, salone.",
+      "crediti": "Immagine tratta da M. Ferrari, Il cimiero: espressione dell'identità, insegna dinastica, simbolo di rango (Lombardia e Veneto, XIV secolo), in «Mélanges de l'École française de Rome – Moyen Âge», 131-1, 2019, fig. 1 (foto M. Ferrari)"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -14731,7 +14813,33 @@
     "motivo": "battaglia",
     "visitabile": "Sì",
     "visita": "Rocca Borromeo di Angera, aperta al pubblico nella stagione di visita.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/angera-rocca/arm-f17.jpg",
+      "didascalia": "Maestro di Angera, Battaglia di Desio, particolare, fine del XIII secolo. Angera, rocca, sala di Giustizia.",
+      "crediti": "Immagine tratta da Armi e armature tra Duecento e Trecento, in 1287 e dintorni. Ricerche su Castelseprio a 730 anni dalla distruzione, a cura di M. Sannazaro, S. Lusuardi Siena, C. Giostra, Quingentole 2017, p. 61, fig. 17"
+     },
+     {
+      "src": "img/angera-rocca/arm-f4.jpg",
+      "didascalia": "Maestro di Angera, Battaglia di Desio, particolare, fine del XIII secolo. Angera, rocca, sala di Giustizia.",
+      "crediti": "Immagine tratta da Armi e armature tra Duecento e Trecento, in 1287 e dintorni. Ricerche su Castelseprio a 730 anni dalla distruzione, a cura di M. Sannazaro, S. Lusuardi Siena, C. Giostra, Quingentole 2017, p. 54, fig. 4"
+     },
+     {
+      "src": "img/angera-rocca/cicli-f6.jpg",
+      "didascalia": "La Sala di Giustizia, con la narrazione delle imprese di Ottone Visconti. Angera, rocca.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 53, fig. 6 (foto F. Radino)"
+     },
+     {
+      "src": "img/angera-rocca/cicli-f7.jpg",
+      "didascalia": "Carri del Sole e della Luna nella lunetta; sotto, l'entrata di Ottone Visconti in Milano. Angera, rocca, Sala di Giustizia.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 54, fig. 7 (foto F. Radino)"
+     },
+     {
+      "src": "img/angera-rocca/cicli-f11.jpg",
+      "didascalia": "Il corteo di Ottone Visconti, particolare. Angera, rocca, Sala di Giustizia.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 55, fig. 11 (foto F. Radino)"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -14768,7 +14876,23 @@
     "motivo": "amore",
     "visitabile": "Sì",
     "visita": "Castello di Torrechiara, aperto al pubblico.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/torrechiara-castello/cicli-f44.jpg",
+      "didascalia": "Bianca Pellegrini incorona d'alloro Pier Maria Rossi, 1460 circa. Torrechiara, castello, Camera d'oro, lunetta.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 77, fig. 44 (foto F. Radino)"
+     },
+     {
+      "src": "img/torrechiara-castello/cicli-f46.jpg",
+      "didascalia": "Paesaggio con il castello di Segalara, particolare della lunetta dell'incoronazione. Torrechiara, castello, Camera d'oro.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 78, fig. 46 (foto F. Radino)"
+     },
+     {
+      "src": "img/torrechiara-castello/cicli-f47.jpg",
+      "didascalia": "Volta della Camera d'oro: Bianca pellegrina con mantello e bordone tra i castelli del feudo. Torrechiara, castello.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 79, fig. 47 (foto F. Radino)"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -14863,7 +14987,18 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Casino di caccia Borromeo, Oreno.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/oreno-casino-borromeo/cicli-f48.jpg",
+      "didascalia": "Sala della caccia, dame e cavaliere in un paesaggio, metà del XV secolo. Oreno, casino di caccia Borromeo.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 80, fig. 49 (foto F. Radino)"
+     },
+     {
+      "src": "img/oreno-casino-borromeo/cicli-f51.jpg",
+      "didascalia": "Coppia di levrieri, particolare della sala della caccia. Oreno, casino di caccia Borromeo.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 81, fig. 51 (foto F. Radino)"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -14936,7 +15071,23 @@
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Castello di Issogne, aperto al pubblico.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/issogne-castello/cicli-f30.jpg",
+      "didascalia": "Facciata del cortile con stemmi Challant e lunette del portico con le botteghe. Issogne, castello.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 70, fig. 30 (foto F. Radino)"
+     },
+     {
+      "src": "img/issogne-castello/cicli-f32.jpg",
+      "didascalia": "Bottega dello speziale, lunetta del portico, 1490–1495 circa. Issogne, castello.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 71, fig. 32 (foto F. Radino)"
+     },
+     {
+      "src": "img/issogne-castello/cicli-f35.jpg",
+      "didascalia": "Il corpo di guardia del castello in un momento di pausa, lunetta del portico. Issogne, castello.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 73, fig. 35 (foto F. Radino)"
+     }
+    ],
     "perduto": false
    },
    {
@@ -14958,7 +15109,18 @@
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Castello di Issogne, aperto al pubblico.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/issogne-castello/cicli-f38.jpg",
+      "didascalia": "Sala di giustizia, parete del camino con il Giudizio di Paride, 1490–1495 circa. Issogne, castello.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 75, fig. 38 (foto F. Radino)"
+     },
+     {
+      "src": "img/issogne-castello/cicli-f39.jpg",
+      "didascalia": "Sala di giustizia, paesaggi fantastici e cacce entro un loggiato dipinto. Issogne, castello.",
+      "crediti": "Immagine tratta da E. Battisti, F. Radino, Cicli pittorici. Storie profane, Milano, Touring Club Italiano, 1981, p. 74, figg. 39–40 (foto F. Radino)"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -15339,7 +15501,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Collezione privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/pinerolo-tavolette-acaia/dfc-p109-f1.jpg",
+      "didascalia": "Pittore piemontese, Tavoletta di soffitto con sirena e ritratto di moro, 1390–1400. Già in un palazzo di Pinerolo, collezione privata.",
+      "crediti": "Immagine tratta da S. Castronovo, Alcuni aggiornamenti sulla pittura profana in Piemonte «fuori dalla corte», in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023, p. 109, fig. 1"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -15375,7 +15543,18 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Palazzo Madama – Museo Civico d'Arte Antica, Torino.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/astigiano-tavolette-re-di-francia/dfc-p119-f7.jpg",
+      "didascalia": "Pittore piemontese, Tavoletta di soffitto con Clodoveo re di Francia, 1440–1450 circa. Da un palazzo di Asti, Torino, Palazzo Madama.",
+      "crediti": "Immagine tratta da S. Castronovo, Alcuni aggiornamenti sulla pittura profana in Piemonte «fuori dalla corte», in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023, p. 119, fig. 7"
+     },
+     {
+      "src": "img/astigiano-tavolette-re-di-francia/dfc-p120-f8.jpg",
+      "didascalia": "Pittore piemontese, Tavoletta di soffitto con Dagoberto I re di Francia, 1440–1450 circa. Da un palazzo di Asti, Torino, Palazzo Madama.",
+      "crediti": "Immagine tratta da S. Castronovo, Alcuni aggiornamenti sulla pittura profana in Piemonte «fuori dalla corte», in Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento, a cura di D. De Cristofaro, M. Beato, Rovereto 2023, p. 120, fig. 8"
+     }
+    ],
     "perduto": false
    }
   ]
@@ -15775,7 +15954,13 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Torre abbaziale nel complesso della basilica di San Zeno: verificare le aperture.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/verona-torre-abbaziale-san-zeno/tesi-f908.jpg",
+      "didascalia": "Anonimo veronese, Federico II riceve il corteo delle province dell'Impero (o Salomone e la regina di Saba), XIII secolo. Verona, torre abbaziale di San Zeno, secondo piano.",
+      "crediti": "Immagine tratta da D. De Cristofaro, I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento, tesi di dottorato, Università degli Studi di Firenze, 2023, p. 693, fig. 908"
+     }
+    ],
     "perduto": false
    },
    {
