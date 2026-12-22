@@ -14084,13 +14084,20 @@
     "fonti": "La rocca bentivolesca 1984, p. 21; Buitoni, Cerasi 2009, pp. 70, 77.",
     "bib": [
      "La rocca bentivolesca e il Museo civico «A. Crespellani», Comune di Bazzano, Bazzano 1984",
-     "Buitoni, A., Cerasi, L., Gli affreschi del castello di Bentivoglio: inediti e una nuova lettura, in «Strenna storica bolognese», LIX, 2009, pp. 67–88"
+     "Buitoni, A., Cerasi, L., Gli affreschi del castello di Bentivoglio: inediti e una nuova lettura, in «Strenna storica bolognese», LIX, 2009, pp. 67–88",
+     "La rocca bentivolesca e il museo civico «A. Crespellani» di Bazzano, Bologna, University Press Bologna, s.d."
     ],
     "extra": [],
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Rocca dei Bentivoglio, sede del Museo civico «A. Crespellani»: verificare orari.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/bazzano-rocca-bentivoglio/bazzano-p19.jpg",
+      "didascalia": "Bazzano, rocca dei Bentivoglio, facciata dell'attuale ingresso.",
+      "crediti": "Immagine tratta da La rocca bentivolesca e il museo civico «A. Crespellani» di Bazzano, Bologna, University Press Bologna, s.d., p. 19"
+     }
+    ],
     "perduto": false
    }
   ]
