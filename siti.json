@@ -220,7 +220,8 @@
     ]
    }
   ],
-  "tipo": "torre"
+  "tipo": "torre",
+  "wikidata": "Q247451"
  },
  {
   "id": "castello-avio",
@@ -371,8 +372,8 @@
       "crediti": "Soprintendenza per i beni culturali, Provincia Autonoma di Trento. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 316, Taf. 14"
      }
     ],
-    "visitabile": "Da verificare",
-    "visita": "La Casa delle Guardie è gestita dalla Provincia autonoma di Trento: verificare se rientra nel percorso di visita del castello.",
+    "visitabile": "Sì",
+    "visita": "Castello di proprietà del FAI, visitabile in autonomia o con visita accompagnata. Orari e biglietti su fondoambiente.it (Castello di Avio).",
     "perduto": false,
     "temi": [
      "novella",
@@ -406,8 +407,8 @@
      "La denominazione «casa delle Guardie» risale a Fogolari: le fonti ottocentesche (de' Pizzini) chiamano l'edificio «casetta» o «sala degli stemmi» (De Cristofaro 2020, nota 18)."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "La Casa delle Guardie è gestita dalla Provincia autonoma di Trento: verificare se rientra nel percorso di visita del castello.",
+    "visitabile": "Sì",
+    "visita": "Castello di proprietà del FAI, visitabile in autonomia o con visita accompagnata. Orari e biglietti su fondoambiente.it (Castello di Avio).",
     "foto": [
      {
       "src": "img/castello-avio/1797691185647-frescoes-in-castello-di-avio-7.jpg",
@@ -506,7 +507,8 @@
     ]
    }
   ],
-  "tipo": "castello"
+  "tipo": "castello",
+  "wikidata": "Q3662477"
  },
  {
   "id": "castello-arco",
@@ -573,7 +575,8 @@
     ]
    }
   ],
-  "tipo": "castello"
+  "tipo": "castello",
+  "wikidata": "Q224779"
  },
  {
   "id": "castel-pietra",
@@ -676,7 +679,8 @@
     ]
    }
   ],
-  "tipo": "castello"
+  "tipo": "castello",
+  "wikidata": "Q3662114"
  },
  {
   "id": "palazzo-nero",
@@ -753,7 +757,8 @@
     ]
    }
   ],
-  "tipo": "palazzo"
+  "tipo": "palazzo",
+  "wikidata": "Q141446759"
  },
  {
   "id": "palazzo-noriller",
@@ -1242,7 +1247,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q118107695"
  },
  {
   "id": "castel-beseno",
@@ -1344,7 +1350,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q3662081"
  },
  {
   "id": "torre-massarelli",
@@ -1390,7 +1397,8 @@
      "parati"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q111188720"
  },
  {
   "id": "palazzo-campo",
@@ -1534,7 +1542,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q108909001"
  },
  {
   "id": "casa-franzinelli",
@@ -1650,7 +1659,8 @@
      "parati"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q3662912"
  },
  {
   "id": "casa-bertelli",
@@ -4524,8 +4534,8 @@
     ],
     "extra": [],
     "motivo": "corte",
-    "visitabile": "Da verificare",
-    "visita": "Il castello ospita un museo: verificare orari e accesso alla torre.",
+    "visitabile": "Sì",
+    "visita": "Museum der Stadt Schwaz nella torre: aprile–ottobre 10–17, chiuso il lunedì; orari ridotti in inverno (fonte: Land Tirol, Objekt des Monats 2014; verificare su freundsberg.com).",
     "foto": [
      {
       "src": "img/freundsberg/beato-T55.jpg",
@@ -5244,8 +5254,8 @@
      "Spiazzi (2005) ricorda la costruzione del castello per Francesco il Vecchio da Carrara (1374–1378, maestro Nicolò della Bellanda), i recuperi di frammenti trecenteschi del 1990–1992 e gli interventi d'urgenza (consolidamento, rimozione dello scialbo ottocentesco) negli ambienti del piano terreno e nella stanza con lo stemma carrarese: stemmi di Francesco da Carrara, partiture geometriche modulari a quadrati ed esagoni, fregi vegetali e oculi dipinti a imitazione dei trafori marmorei, la testimonianza più rilevante delle decorazioni d'interni trecentesche conservate a Padova."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig23.jpg",
@@ -5294,8 +5304,8 @@
      "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 20–21."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig20.jpg",
@@ -5328,8 +5338,8 @@
      "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 37–45."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig42.jpg",
@@ -5371,8 +5381,8 @@
     ],
     "extra": [],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig53.jpg",
@@ -5413,8 +5423,8 @@
      "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 57–59."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -5448,8 +5458,8 @@
      "Rota 2023: armi e cimieri di Luigi il Grande d'Ungheria con il cimiero della testa di struzzo, il ferro di cavallo e le lettere R e U; bottega di Giusto de' Menabuoi, prima del 1382; unica sala del castello non dedicata all'araldica dei signori di Padova (pp. 353–354, fig. 5). Benucci 2023 ricorda cimieri a struzzo e scudi di Luigi d'Angiò (circa 1378–1382) ritrovati nel 2007 (p. 382)."
     ],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig64.jpg",
@@ -5515,8 +5525,8 @@
      "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 61–62, 76–79."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig77.jpg",
@@ -5558,8 +5568,8 @@
      "Rota 2023: pilastri a finti marmi e cimieri della testa di moro e carri intrecciati sulle pareti; ultimo quarto del Trecento (pp. 355–356, fig. 6)."
     ],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig83.jpg",
@@ -5615,8 +5625,8 @@
      "Rota 2023: crustae marmoree e elementi geometrici, ultimo quarto del Trecento (p. 358, fig. 9)."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig98.jpg",
@@ -5663,8 +5673,8 @@
      "Rota 2023: grande carro rosso nella volta a botte affiancato dalle F, cimieri in polilobi e monogramma nelle lunette, roseto e velario alle pareti (p. 357, fig. 7)."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig119.jpg",
@@ -5726,8 +5736,8 @@
      "Rota 2023: grande carro nella volta e pareti a crustae marmoree; il trattato Currus Carrariensis moraliter descriptus di Franciscus de Coronellis (dedicato nel 1376 a Francesco il Vecchio) legge il carro in chiave allegorica (pp. 358–359, fig. 8)."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig157.jpg",
@@ -5770,8 +5780,8 @@
     ],
     "extra": [],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -5798,8 +5808,8 @@
      "Riprodotto in Un castello per la signoria carrarese (2019), Apparati, figg. 148–149."
     ],
     "motivo": "corte",
-    "visitabile": "Da verificare",
-    "visita": "Ufficio dell'Osservatorio Astronomico: verificare l'accesso.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig148.jpg",
@@ -5841,8 +5851,8 @@
      "Rota 2023: nell'anticamera della camera dei pappagalli il monogramma F di Francesco da Carrara entro ghirlande frondose (p. 355)."
     ],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Uffici dell'Osservatorio: verificare l'accesso.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -5872,8 +5882,8 @@
      "Rota 2023: le pareti a scacchi bianchi e rossi sono documentate dall'affresco di Giusto de' Menabuoi nella cappella Belludi al Santo; i merli alternavano il carro e l'emblema di Padova, tracce in una stanza del secondo piano dell'ala est (p. 352). Benucci 2023 ricorda carri scalpellati in età veneziana sull'arco tra corte maggiore e minore e sulla loggia del munizioniere, e il cimiero del saraceno alato e cornuto di Francesco il Vecchio nell'edicola della torre ovest, noto da foto (p. 364)."
     ],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Castello in restauro, in passaggio dallo Stato al Comune di Padova (2019); aperture straordinarie (Comitato Mura, FAI): verificare.",
+    "visitabile": "No",
+    "visita": "Chiuso per lavori di restauro (fonte: Turismo Padova, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/padova-castello-carrarese/valenzano-fig10.jpg",
@@ -6304,7 +6314,7 @@
      "Donato (1985) legge il programma attraverso la prefazione del Supplementum di Lombardo della Seta a Francesco il Vecchio: gli eroi erano «ornati d'oro e di porpora, con immagini e tituli». Il ciclo seguiva l'assetto padovano del De viris (quattro re, ventiquattro eroi repubblicani più Alessandro, Pirro e Annibale, cinque imperatori) e si articolava, come la sala del 1540 di Domenico Campagnola, in figura, scena narrativa a monocromo e titulus; Campagnola ricordava anche episodi della guerra giugurtina. Datazione tra settimo e ottavo decennio del Trecento."
     ],
     "motivo": "racconto",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Palazzo Liviano (Università di Padova); il ciclo trecentesco è perduto.",
     "foto": [],
     "perduto": true,
@@ -6785,8 +6795,8 @@
      "Baragli accosta la Temperanza di casa Minerbi, con una città turrita sui cui tetti lavorano dei muratori, all'immagine della città operosa negli Effetti del Buon Governo di Ambrogio Lorenzetti."
     ],
     "motivo": "racconto",
-    "visitabile": "Da verificare",
-    "visita": "Casa Minerbi-Dal Sale: aperture e visite da verificare con il Comune di Ferrara.",
+    "visitabile": "No",
+    "visita": "Aperta al pubblico solo in occasioni speciali; quando aperta, biglietto combinato con il Museo di Casa Romei (fonti: museionline.info; cultura.gov.it, consultati dicembre 2026).",
     "foto": [
      {
       "src": "img/ferrara-casa-minerbi/tesi-fig207.jpg",
@@ -6845,8 +6855,8 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Casa Minerbi-Dal Sale: visite da verificare.",
+    "visitabile": "No",
+    "visita": "Aperta al pubblico solo in occasioni speciali; quando aperta, biglietto combinato con il Museo di Casa Romei (fonti: museionline.info; cultura.gov.it, consultati dicembre 2026).",
     "foto": [
      {
       "src": "img/ferrara-casa-minerbi/tesi-fig1086.jpg",
@@ -6902,8 +6912,8 @@
     ],
     "extra": [],
     "motivo": "frammenti",
-    "visitabile": "Da verificare",
-    "visita": "Visite da verificare.",
+    "visitabile": "No",
+    "visita": "Aperta al pubblico solo in occasioni speciali; quando aperta, biglietto combinato con il Museo di Casa Romei (fonti: museionline.info; cultura.gov.it, consultati dicembre 2026).",
     "foto": [
      {
       "src": "img/ferrara-casa-minerbi/tesi-fig182.jpg",
@@ -6933,8 +6943,8 @@
     ],
     "extra": [],
     "motivo": "frammenti",
-    "visitabile": "Da verificare",
-    "visita": "Visite da verificare.",
+    "visitabile": "No",
+    "visita": "Aperta al pubblico solo in occasioni speciali; quando aperta, biglietto combinato con il Museo di Casa Romei (fonti: museionline.info; cultura.gov.it, consultati dicembre 2026).",
     "foto": [
      {
       "src": "img/ferrara-casa-minerbi/tesi-fig176.jpg",
@@ -6965,8 +6975,8 @@
     ],
     "extra": [],
     "motivo": "frammenti",
-    "visitabile": "Da verificare",
-    "visita": "Visite da verificare.",
+    "visitabile": "No",
+    "visita": "Aperta al pubblico solo in occasioni speciali; quando aperta, biglietto combinato con il Museo di Casa Romei (fonti: museionline.info; cultura.gov.it, consultati dicembre 2026).",
     "foto": [
      {
       "src": "img/ferrara-casa-minerbi/tesi-fig179.jpg",
@@ -6989,7 +6999,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q16268242"
  },
  {
   "id": "ferrara-palazzo-marchionale",
@@ -7352,7 +7363,8 @@
      "prodi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q1048836"
  },
  {
   "id": "ferrara-castelnuovo",
@@ -7674,7 +7686,8 @@
     "perduto": false,
     "temi": []
    }
-  ]
+  ],
+  "wikidata": "Q25052958"
  },
  {
   "id": "ferrara-belfiore",
@@ -8405,7 +8418,8 @@
      "araldica"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q1276962"
  },
  {
   "id": "ferrara-palazzo-sacrati",
@@ -8554,7 +8568,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q106044858"
  },
  {
   "id": "ferrara-casa-casella",
@@ -8885,7 +8900,8 @@
      "prodi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q23766777"
  },
  {
   "id": "ferrara-casa-romei",
@@ -9211,7 +9227,8 @@
      "araldica"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q58430067"
  },
  {
   "id": "ferrara-palazzo-certosa",
@@ -9437,8 +9454,8 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Delizia di Belriguardo, Voghiera: verificare accessibilità del braccio nord.",
+    "visitabile": "Sì",
+    "visita": "Museo civico di Belriguardo: da giovedì a domenica 9.30–12 e 15.30–19; altri giorni su appuntamento (fonte: cultura.gov.it, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -10244,7 +10261,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q16268708"
  },
  {
   "id": "carpi-palazzo-pio",
@@ -10349,7 +10367,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q20009102"
  },
  {
   "id": "mantova-palazzo-ducale",
@@ -10965,7 +10984,8 @@
      "araldica"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q3891564"
  },
  {
   "id": "verona-castelvecchio",
@@ -11556,7 +11576,8 @@
      "cosmo"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q18392285"
  },
  {
   "id": "valvasone-castello",
@@ -11619,7 +11640,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q113381375"
  },
  {
   "id": "volargne-villa-del-bene",
@@ -11780,7 +11802,7 @@
     ],
     "extra": [],
     "motivo": "corte",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Proprietà privata.",
     "foto": [],
     "perduto": false,
@@ -11934,7 +11956,7 @@
     ],
     "extra": [],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Proprietà privata.",
     "foto": [],
     "perduto": false,
@@ -11943,7 +11965,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q4011809"
  },
  {
   "id": "pescantina-antica-canonica",
@@ -12134,7 +12157,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q21044646"
  },
  {
   "id": "casaleone-corte-sanguinetti",
@@ -12164,7 +12188,7 @@
     ],
     "extra": [],
     "motivo": "corte",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Proprietà privata.",
     "foto": [],
     "perduto": false,
@@ -12190,7 +12214,7 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Proprietà privata.",
     "foto": [],
     "perduto": false,
@@ -12763,7 +12787,8 @@
      "arturiano"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q3603284"
  },
  {
   "id": "udine-affreschi-troiani",
@@ -13388,8 +13413,8 @@
     ],
     "extra": [],
     "motivo": "corte",
-    "visitabile": "Da verificare",
-    "visita": "Verificare.",
+    "visitabile": "Su prenotazione",
+    "visita": "Castello comunale restaurato e riaperto nel 2023; visite guidate in occasione di eventi, da concordare con il Comune di Cardè (fonte: Cuneodice 2024).",
     "foto": [
      {
       "src": "img/carde-castello/dfc-p101-f10.jpg",
@@ -13437,7 +13462,7 @@
      "Posizione approssimativa: il palazzo è stato demolito."
     ],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Tavolette a Palazzo Madama: verificare se esposte.",
     "foto": [],
     "perduto": true,
@@ -13534,7 +13559,8 @@
      "prodi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q19844"
  },
  {
   "id": "frugarolo-torre",
@@ -14708,8 +14734,8 @@
      "Cuppini e Matteucci considerano il ciclo delle «storie del pane» di Ponte Poledrano l'unica testimonianza superstite di decorazione di villa quattrocentesca e l'unico complesso profano del XV secolo nel Bolognese: dieci episodi dal disboscamento e dal prosciugamento delle paludi alla semina, alla mietitura, alla battitura e al godimento delle messi, in rapporto con le bonifiche di Giovanni II. Il pittore, formato a Ferrara, avrebbe rimeditato Schifanoia in chiave naturalistica verso il 1485; le sue ricerche illusionistiche, con la parete risolta in paesaggio, anticipano la decorazione delle ville bolognesi successive."
     ],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Castello di proprietà pubblica (Città metropolitana di Bologna), aperto in occasioni e visite guidate: verificare.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate a cura dell'associazione Succede solo a Bologna (Bentivoglio Experience), anche nella Sala del Pane e nella Sala dei Cinque Camini; informazioni su succedesoloabologna.it (fonte: Bologna Welcome, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/bentivoglio-castello/bc-f4.jpg",
@@ -14757,8 +14783,8 @@
     ],
     "extra": [],
     "motivo": "corte",
-    "visitabile": "Da verificare",
-    "visita": "Castello di proprietà pubblica (Città metropolitana di Bologna), aperto in occasioni e visite guidate: verificare.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate a cura dell'associazione Succede solo a Bologna (Bentivoglio Experience), anche nella Sala del Pane e nella Sala dei Cinque Camini; informazioni su succedesoloabologna.it (fonte: Bologna Welcome, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/bentivoglio-castello/bc-f1.jpg",
@@ -14788,8 +14814,8 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Castello di proprietà pubblica (Città metropolitana di Bologna), aperto in occasioni e visite guidate: verificare.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate a cura dell'associazione Succede solo a Bologna (Bentivoglio Experience), anche nella Sala del Pane e nella Sala dei Cinque Camini; informazioni su succedesoloabologna.it (fonte: Bologna Welcome, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -14813,8 +14839,8 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Castello di proprietà pubblica (Città metropolitana di Bologna), aperto in occasioni e visite guidate: verificare.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate a cura dell'associazione Succede solo a Bologna (Bentivoglio Experience), anche nella Sala del Pane e nella Sala dei Cinque Camini; informazioni su succedesoloabologna.it (fonte: Bologna Welcome, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/bentivoglio-castello/bc-f9.jpg",
@@ -14848,8 +14874,8 @@
     ],
     "extra": [],
     "motivo": "racconto",
-    "visitabile": "Da verificare",
-    "visita": "Castello di proprietà pubblica (Città metropolitana di Bologna), aperto in occasioni e visite guidate: verificare.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate a cura dell'associazione Succede solo a Bologna (Bentivoglio Experience), anche nella Sala del Pane e nella Sala dei Cinque Camini; informazioni su succedesoloabologna.it (fonte: Bologna Welcome, consultato dicembre 2026).",
     "foto": [
      {
       "src": "img/bentivoglio-castello/bc-f11.jpg",
@@ -16068,7 +16094,8 @@
      "araldica"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q110205919"
  },
  {
   "id": "cosio-sacco-casa-vaninetti",
@@ -16250,7 +16277,8 @@
      "fregi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q55192015"
  },
  {
   "id": "pordenone-palazzo-gregoris",
@@ -16517,7 +16545,8 @@
      "cosmo"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q25112870"
  },
  {
   "id": "mantova-palazzo-ragione",
@@ -16566,7 +16595,8 @@
      "biblico"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q15066834"
  },
  {
   "id": "milano-palazzo-azzone-visconti",
@@ -16678,7 +16708,7 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Torre privata.",
     "foto": [],
     "perduto": false,
@@ -16824,8 +16854,8 @@
   "comune": "Cavernago (Malpaga)",
   "prov": "BG",
   "regione": "Lombardia",
-  "lat": 45.6196,
-  "lon": 9.7398,
+  "lat": 45.61703,
+  "lon": 9.75838,
   "approx": false,
   "kq": "Castello di Malpaga affreschi Colleoni",
   "tipo": "castello",
@@ -16847,8 +16877,8 @@
     ],
     "extra": [],
     "motivo": "corte",
-    "visitabile": "Da verificare",
-    "visita": "Castello di Malpaga.",
+    "visitabile": "Sì",
+    "visita": "Nei fine settimana da marzo a novembre, con audioguida o visita guidata; gruppi su prenotazione (fonte: AGI 2022; castellomalpaga.it).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -16874,8 +16904,8 @@
     ],
     "extra": [],
     "motivo": "frammenti",
-    "visitabile": "Da verificare",
-    "visita": "Castello di Malpaga.",
+    "visitabile": "Sì",
+    "visita": "Nei fine settimana da marzo a novembre, con audioguida o visita guidata; gruppi su prenotazione (fonte: AGI 2022; castellomalpaga.it).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -16884,7 +16914,8 @@
      "bestiario"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q1060219"
  },
  {
   "id": "oreno-casino-borromeo",
@@ -16916,8 +16947,8 @@
     ],
     "extra": [],
     "motivo": "corte",
-    "visitabile": "Da verificare",
-    "visita": "Casino di caccia Borromeo, Oreno.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate a pagamento organizzate in date fisse o su richiesta (fonti: museionline.info; WeRoad 2026).",
     "foto": [
      {
       "src": "img/oreno-casino-borromeo/cicli-f48.jpg",
@@ -16980,7 +17011,8 @@
      "paesaggio"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q41353965"
  },
  {
   "id": "issogne-castello",
@@ -17150,8 +17182,8 @@
     ],
     "extra": [],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Abbazia di Novalesa.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate dell'abbazia a orari fissi, con prenotazione obbligatoria; verificare se il percorso comprende questi ambienti (fonte: cultura.gov.it, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -17175,8 +17207,8 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Abbazia di Novalesa.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate dell'abbazia a orari fissi, con prenotazione obbligatoria; verificare se il percorso comprende questi ambienti (fonte: cultura.gov.it, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -17201,8 +17233,8 @@
     ],
     "extra": [],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
-    "visita": "Abbazia di Novalesa.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate dell'abbazia a orari fissi, con prenotazione obbligatoria; verificare se il percorso comprende questi ambienti (fonte: cultura.gov.it, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -17227,8 +17259,8 @@
     ],
     "extra": [],
     "motivo": "frammenti",
-    "visitabile": "Da verificare",
-    "visita": "Abbazia di Novalesa.",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate dell'abbazia a orari fissi, con prenotazione obbligatoria; verificare se il percorso comprende questi ambienti (fonte: cultura.gov.it, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -17310,8 +17342,8 @@
     ],
     "extra": [],
     "motivo": "racconto",
-    "visitabile": "Da verificare",
-    "visita": "Castello di Quart, in restauro.",
+    "visitabile": "No",
+    "visita": "Castello chiuso; possibili aperture straordinarie durante l'anno (fonte: lovevda.it, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -17335,8 +17367,8 @@
     ],
     "extra": [],
     "motivo": "corte",
-    "visitabile": "Da verificare",
-    "visita": "Castello di Quart, in restauro.",
+    "visitabile": "No",
+    "visita": "Castello chiuso; possibili aperture straordinarie durante l'anno (fonte: lovevda.it, consultato dicembre 2026).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -17380,7 +17412,8 @@
     "perduto": true,
     "temi": []
    }
-  ]
+  ],
+  "wikidata": "Q19826"
  },
  {
   "id": "asti-casa-roero",
@@ -17454,7 +17487,7 @@
     ],
     "extra": [],
     "motivo": "battaglia",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Edificio privato.",
     "foto": [],
     "perduto": false,
@@ -17748,7 +17781,7 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
+    "visitabile": "Sì",
     "visita": "Facciata su strada.",
     "foto": [],
     "perduto": false,
@@ -17786,7 +17819,7 @@
     ],
     "extra": [],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
+    "visitabile": "Sì",
     "visita": "Esterno.",
     "foto": [],
     "perduto": false,
@@ -17825,7 +17858,7 @@
     ],
     "extra": [],
     "motivo": "stoffe",
-    "visitabile": "Da verificare",
+    "visitabile": "No",
     "visita": "Edificio privato.",
     "foto": [],
     "perduto": false,
@@ -17863,7 +17896,7 @@
     ],
     "extra": [],
     "motivo": "frammenti",
-    "visitabile": "Da verificare",
+    "visitabile": "Sì",
     "visita": "Esterno.",
     "foto": [],
     "perduto": false,
@@ -18117,8 +18150,8 @@
      "Il documento del 1410 che passa il feudo a Giacomo Della Torre da Forlì offre un termine ante quem; un'altra decorazione della villa, a bande verticali con una nicchia e un pavone, segue schemi giotteschi veneti dei primi decenni del Trecento (Franco 2013, p. 127 n. 23)."
     ],
     "motivo": "araldica",
-    "visitabile": "Da verificare",
-    "visita": "Verificare l'accessibilità della villa.",
+    "visitabile": "No",
+    "visita": "Proprietà comunale aperta in occasioni straordinarie (Giornate europee del patrimonio), con prenotazione alla biblioteca comunale (fonte: cultura.gov.it).",
     "foto": [
      {
       "src": "img/casalserugo-villa-ferri/ac-p137-f4.jpg",
@@ -18161,8 +18194,8 @@
     ],
     "extra": [],
     "motivo": "mesi",
-    "visitabile": "Da verificare",
-    "visita": "Verificare l'accessibilità della villa.",
+    "visitabile": "No",
+    "visita": "Proprietà comunale aperta in occasioni straordinarie (Giornate europee del patrimonio), con prenotazione alla biblioteca comunale (fonte: cultura.gov.it).",
     "foto": [
      {
       "src": "img/casalserugo-villa-ferri/ac-p140-f7.jpg",
@@ -18200,8 +18233,8 @@
     ],
     "extra": [],
     "motivo": "frammenti",
-    "visitabile": "Da verificare",
-    "visita": "Verificare l'accessibilità della villa.",
+    "visitabile": "No",
+    "visita": "Proprietà comunale aperta in occasioni straordinarie (Giornate europee del patrimonio), con prenotazione alla biblioteca comunale (fonte: cultura.gov.it).",
     "foto": [],
     "perduto": false,
     "temi": [
@@ -18360,6 +18393,7 @@
      "giochi"
     ]
    }
-  ]
+  ],
+  "wikidata": "Q3639731"
  }
 ]
