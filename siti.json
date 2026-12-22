@@ -176,7 +176,13 @@
      "de Gramatica riferisce il fregio con putti e festoni del loggiato alla bottega di Bartolomeo Sacchetto, documentato nel 1477 per decorazioni perdute nel palazzo vescovile, intorno al 1477; i lavori di Hinderbach iniziano nel 1475. All'ultimo piano la serie dei vescovi trentini proseguiva nella sala dei vescovi."
     ],
     "motivo": "frammenti",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/torre-aquila/durer-p36-f2.jpg",
+      "didascalia": "Bottega di Bartolomeo Sacchetto, Fregio con putti e festoni, 1477 circa. Trento, Castello del Buonconsiglio, cortile di Castelvecchio, loggia.",
+      "crediti": "Immagine tratta da F. de Gramatica, Uno sguardo sul Rinascimento trentino, in Dürer e gli altri. Rinascimenti in riva all'Adige, Trento 2024, p. 36, fig. 2"
+     }
+    ],
     "perduto": false
    }
   ],
@@ -569,6 +575,11 @@
       "src": "img/castel-pietra/nor-G11.jpg",
       "didascalia": "Calliano, castel Pietra, sala di Amore: fregio con ornati vegetali, particolare.",
       "crediti": "Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 61, fig. 11 (saggio di G. Gambarotto)"
+     },
+     {
+      "src": "img/castel-pietra/durer-p55-f4.jpg",
+      "didascalia": "Bottega dei Sacchetto, Aristotele e Fillide, 1468–1478. Calliano, Castel Pietra, sala del Giudizio.",
+      "crediti": "Immagine tratta da L. Dal Prà, Territori, committenti, artisti da Hinderbach a Cles, in Dürer e gli altri. Rinascimenti in riva all'Adige, Trento 2024, p. 55, fig. 4"
      }
     ],
     "perduto": false
@@ -971,6 +982,16 @@
       "src": "img/castel-madruzzo/beato-T25.jpg",
       "didascalia": "Castel Madruzzo, Ambienti presso la torre di Boninsegna: Esercito alle porte di una città.",
       "crediti": "Trento, Castello del Buonconsiglio, Musei e Collezioni Provinciali. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 327, Taf. 25"
+     },
+     {
+      "src": "img/castel-madruzzo/omaggio-p86.jpg",
+      "didascalia": "Pittore di ambito veneto, Esercito alle porte di una città, ultimo quarto del XIV secolo (affresco staccato e trasportato su tela). Trento, Castello del Buonconsiglio.",
+      "crediti": "Immagine tratta da D. De Cristofaro, scheda II.2, in Omaggio alle arti. Un decennio di acquisizioni e restauri, a cura di L. Dal Prà, Trento 2025, p. 86"
+     },
+     {
+      "src": "img/castel-madruzzo/omaggio-p89.jpg",
+      "didascalia": "Pittore di ambito veneto, Esercito alle porte di una città, particolare della città turrita. Trento, Castello del Buonconsiglio.",
+      "crediti": "Immagine tratta da D. De Cristofaro, scheda II.2, in Omaggio alle arti. Un decennio di acquisizioni e restauri, a cura di L. Dal Prà, Trento 2025, p. 89"
      }
     ],
     "perduto": false
@@ -1320,6 +1341,34 @@
      }
     ],
     "perduto": false
+   },
+   {
+    "nome": "Facciata: ornati vegetali con nastri e ghirlande",
+    "collocazione": "Trento, casa Balduini in piazza Duomo, facciata.",
+    "autore": "Bottega di Bartolomeo Sacchetto.",
+    "committenza": "Arcangelo Balduini de Capris, medico di Federico III e del principe vescovo Johannes Hinderbach.",
+    "soggetto": "Decorazione ornamentale a finto arazzo.",
+    "iconografia": "Grande parato dipinto come un arazzo, con festoni, pendenti floreali, nastri e ghirlande: elementi tardogotici uniti a un repertorio rinascimentale. La decorazione è giunta quasi integra.",
+    "cronologia": "1478–1480 circa",
+    "da": 1475,
+    "a": 1485,
+    "fonti": "Attribuzione, datazione, committenza e confronti con il cortile di Castelvecchio e Castel Pietra: de Gramatica 2024, pp. 36–38; datazione intorno al 1478 e confronto con palazzo Noriller: Gambarotto 2020, pp. 61–62.",
+    "bib": [
+     "de Gramatica, Francesca, Uno sguardo sul Rinascimento trentino: antefatti e sviluppi da Johannes Hinderbach a Bernardo Cles, in Dürer e gli altri. Rinascimenti in riva all'Adige, a cura di B. Aikema, L. Dal Prà, G.M. Fara, C. Salsi, Trento 2024 («Castello in mostra», 20), pp. 34–49, pp. 36–38, fig. 4",
+     "Gambarotto, Giulia, La facciata di palazzo Noriller a Rovereto: prime indagini e confronti, in Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, atti della tavola rotonda (Rovereto, 13–14 aprile 2018), a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, pp. 55–67, pp. 61–62"
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Visibile dalla piazza Duomo di Trento.",
+    "foto": [
+     {
+      "src": "img/casa-balduini/durer-p38-f4.jpg",
+      "didascalia": "Bottega di Bartolomeo Sacchetto, Ornati vegetali con nastri e ghirlande, 1480 circa. Trento, casa Balduini, facciata.",
+      "crediti": "Immagine tratta da F. de Gramatica, Uno sguardo sul Rinascimento trentino, in Dürer e gli altri. Rinascimenti in riva all'Adige, Trento 2024, p. 38, fig. 4"
+     }
+    ],
+    "perduto": false
    }
   ]
  },
@@ -1367,6 +1416,21 @@
       "src": "img/casa-franzinelli/beato-A22.jpg",
       "didascalia": "Casa Franzinelli (Mesi di via Oriola), Ciclo dei Mesi (staccato).",
       "crediti": "Trento, Castello del Buonconsiglio, Musei e Collezioni Provinciali. Immagine tratta da M. Beato, Profane Wandmalerei im Raum Bozen um 1400. Mit einem Katalog der profanen Wandgemälde des Mittelalters im historischen Tirol, Heidelberg 2022, p. 36, Abb. 22"
+     },
+     {
+      "src": "img/casa-franzinelli/omaggio-p83.jpg",
+      "didascalia": "Pittore di ambito trentino, Allegorie dei Mesi, particolare (affresco staccato). Trento, Castello del Buonconsiglio.",
+      "crediti": "Immagine tratta da D. De Cristofaro, scheda II.1, in Omaggio alle arti. Un decennio di acquisizioni e restauri, a cura di L. Dal Prà, Trento 2025, p. 83"
+     },
+     {
+      "src": "img/casa-franzinelli/omaggio-p85a.jpg",
+      "didascalia": "Pittore di ambito trentino, Allegorie dei Mesi, particolare con lavori nella vigna e in cantina (affresco staccato). Trento, Castello del Buonconsiglio.",
+      "crediti": "Immagine tratta da D. De Cristofaro, scheda II.1, in Omaggio alle arti. Un decennio di acquisizioni e restauri, a cura di L. Dal Prà, Trento 2025, p. 85"
+     },
+     {
+      "src": "img/casa-franzinelli/omaggio-p85b.jpg",
+      "didascalia": "Pittore di ambito trentino, Allegorie dei Mesi, particolare (affresco staccato). Trento, Castello del Buonconsiglio.",
+      "crediti": "Immagine tratta da D. De Cristofaro, scheda II.1, in Omaggio alle arti. Un decennio di acquisizioni e restauri, a cura di L. Dal Prà, Trento 2025, p. 85"
      }
     ],
     "perduto": false
