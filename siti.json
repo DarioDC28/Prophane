@@ -19212,5 +19212,128 @@
    }
   ],
   "wikidata": ""
+ },
+ {
+  "id": "montefiore-conca-rocca",
+  "nome": "Rocca Malatestiana",
+  "comune": "Montefiore Conca",
+  "prov": "RN",
+  "regione": "Emilia-Romagna",
+  "lat": 43.88972,
+  "lon": 12.60972,
+  "approx": false,
+  "kq": "Montefiore Conca rocca sala Imperatore Avanzi",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dell'Imperatore",
+    "collocazione": "Montefiore Conca, Rocca Malatestiana, area residenziale, sala detta dell’Imperatore (o camera dell’Imperatore); frammenti dello stesso ciclo nelle sale vicine.",
+    "autore": "Jacopo Avanzi (attribuito).",
+    "committenza": "Malatesta Ungaro (morto nel 1372), signore di Rimini.",
+    "soggetto": "Scene di battaglia con combattimenti di cavalieri armati di lancia, sulla parete occidentale; il nome della sala si riferisce alla figura dell’imperatore.",
+    "iconografia": "Il ciclo, la più importante testimonianza della pittura profana trecentesca nelle residenze malatestiane, celebra il valore militare della casata entro un apparato di storia cavalleresca, affidato al bolognese Jacopo Avanzi.",
+    "cronologia": "Seconda metà del Trecento, prima del 1372",
+    "da": 1360,
+    "a": 1372,
+    "fonti": "Sala, attribuzione all’Avanzi, committenza di Malatesta Ungaro, restauri dal 2006 e apertura al pubblico: Catalogo del patrimonio culturale dell’Emilia-Romagna, scheda «Rocca Malatestiana» di Montefiore Conca (BIS00017); soggetto delle scene sulla parete occidentale: Kunsthistorisches Institut in Florenz, fototeca (foto R. Sigismondi, 1990), con rinvio a Pasini 1986.",
+    "bib": [
+     "P.G. Pasini, *Jacopo Avanzi e i Malatesti. La “camera picta” di Montefiore Conca*, in “Romagna arte e storia”, 6, 1986, pp. 5-30.",
+     "*La rocca malatestiana di Montefiore Conca*, Ravenna 2009."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Sì",
+    "visita": "La rocca è aperta al pubblico dopo i restauri; informazioni presso il Comune di Montefiore Conca.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "storia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "piacenza-palazzo-borghi",
+  "nome": "Palazzo Borghi (poi Monte di Pietà)",
+  "comune": "Piacenza",
+  "prov": "PC",
+  "regione": "Emilia-Romagna",
+  "lat": 45.053,
+  "lon": 9.694,
+  "approx": true,
+  "kq": "Piacenza Palazzo Borghi sala del Quattrocento",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala del Quattrocento",
+    "collocazione": "Piacenza, già palazzo Borghi, poi sede del Monte di Pietà (dal 1590 circa) e oggi inglobato nel palazzo della Cassa di Risparmio: sala detta del Quattrocento, con soffitto a capriate.",
+    "autore": "Pittori locali di ambito emiliano-lombardo.",
+    "committenza": "Probabilmente Francesco Borghi, costruttore del palazzo; Nasalli Rocca riferiva invece gli stemmi ai Fulgosio.",
+    "soggetto": "Sul soffitto a capriate riquadri a motivi geometrici e vegetali, piccole figure femminili e targhe araldiche con aquila coronata tra le lettere F. e B.; sotto, un fregio a girali di vite interrotto da clipei con lo stemma di famiglia e figure maschili togate, tra cui quattro ritratti non identificati.",
+    "iconografia": "Il fregio con figure togate entro clipei, insieme alle insegne del committente, affida la celebrazione della famiglia a una galleria di personaggi all’antica.",
+    "cronologia": "1490-1499",
+    "da": 1490,
+    "a": 1499,
+    "fonti": "Collocazione, descrizione, araldica, committenza, datazione e riscoperta alla fine degli anni Venti del Novecento: Catalogo generale dei Beni Culturali, scheda ICCD4105760 (con rinvio a Nasalli Rocca 1929 e 1964 e a Fiori 1971 e 1999).",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Edificio bancario; verificare l’accessibilità della sala.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "forli-insegna-pestapepe",
+  "nome": "Insegna del Pestapepe (dal fondaco delle spezierie)",
+  "comune": "Forlì",
+  "prov": "FC",
+  "regione": "Emilia-Romagna",
+  "lat": 44.2227,
+  "lon": 12.0408,
+  "approx": true,
+  "kq": "Forlì Pestapepe insegna spezieria",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Insegna dipinta del Pestapepe (staccata)",
+    "collocazione": "Forlì, fondaco delle spezierie di Girolamo Riario: insegna dipinta a fresco sull’esterno della bottega; staccata e conservata nella Pinacoteca civica.",
+    "autore": "Melozzo da Forlì (attribuito); la didascalia del museo la riferisce alla scuola di Francesco del Cossa.",
+    "committenza": "Bottega di speziale nel fondaco di Girolamo Riario, signore di Forlì dal 1480 al 1488.",
+    "soggetto": "Un uomo che pesta il pepe in un grande mortaio, entro una finta nicchia.",
+    "iconografia": "Rara insegna di bottega quattrocentesca superstite, è l’unico soggetto profano attribuito a Melozzo: la figura del lavorante, colta con vivace realismo, pubblicizzava l’attività della spezieria.",
+    "cronologia": "Seconda metà del Quattrocento (probabilmente durante la signoria di Girolamo Riario, 1480-1488)",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Attribuzione a Melozzo e funzione di insegna: voce «Melozzo da Forlì», Wikipedia (da Encyclopaedia Britannica, 1911); provenienza dal fondaco di Girolamo Riario, data e riferimento alla scuola del Cossa: didascalia museale nella fotografia di Wikimedia Commons; misure (152 × 95) e mostra del 2018: Cavallini to Veronese, scheda Melozzo da Forlì; signoria di Girolamo Riario: Catalogo del patrimonio culturale dell’Emilia-Romagna, scheda 224862.",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Pinacoteca civica di Forlì (Musei di San Domenico); verificare se esposta.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Scuola_di_francesco_del_cossa%2C_pestapepe%2C_1450-1500_ca%2C_dal_fondaco_delle_spezierie_di_girolamo_riario.jpg/1280px-Scuola_di_francesco_del_cossa%2C_pestapepe%2C_1450-1500_ca%2C_dal_fondaco_delle_spezierie_di_girolamo_riario.jpg",
+      "didascalia": "Melozzo da Forlì (attribuito), Insegna del Pestapepe, seconda metà del XV secolo, dipinto murale staccato dal fondaco delle spezierie di Girolamo Riario. Forlì, Pinacoteca civica",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "lavoro"
+    ]
+   }
+  ]
  }
 ]
