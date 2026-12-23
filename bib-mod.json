@@ -68,21 +68,6 @@
    "q": "Andreozzi Piacenza Ipotesi ricerca Piacenza",
    "qs": "Andreozzi Piacenza Ipotesi ricerca Piacenza"
   },
-  "4bbf3a9177": {
-   "i": "4bbf3a9177",
-   "c": "*Atz/Madein*, 1885.",
-   "a": "Atz",
-   "y": 1885,
-   "f": [
-    "atl",
-    "man"
-   ],
-   "s": [
-    "bolzano-schrofenstein"
-   ],
-   "q": "Atz Madein",
-   "qs": "Atz Madein"
-  },
   "aad6808883": {
    "i": "aad6808883",
    "c": "I. Affò, A. Pezzana, *Storia della città di Parma continuata,* I-V, Parma, Reale tipografia, 1837-1859.",
@@ -209,6 +194,7 @@
  "del": [
   "1bc16ad803",
   "4e9e959ec9",
-  "208adca463"
+  "208adca463",
+  "4bbf3a9177"
  ]
 }
