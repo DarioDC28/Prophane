@@ -14227,7 +14227,13 @@
     "motivo": "mesi",
     "visitabile": "Sì",
     "visita": "Palazzo della Ragione, Padova: Salone aperto al pubblico.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Interno_del_Palazzo_della_Ragione_-_Il_Salone_e_il_ciclo_astrologico.jpeg/1280px-Interno_del_Palazzo_della_Ragione_-_Il_Salone_e_il_ciclo_astrologico.jpeg",
+      "didascalia": "Il salone con il ciclo astrologico, dopo il 1420, dipinti murali. Padova, Palazzo della Ragione",
+      "crediti": "Memi26 / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "mesi",
@@ -15544,7 +15550,13 @@
     "motivo": "frammenti",
     "visitabile": "Sì",
     "visita": "Palazzo Branda Castiglioni, museo civico: verificare orari.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Castiglione_Olona_-_Palazzo_Branda_Castiglioni_-_La_camera_del_Cardinale.JPG/1280px-Castiglione_Olona_-_Palazzo_Branda_Castiglioni_-_La_camera_del_Cardinale.JPG",
+      "didascalia": "Pittore lombardo, Putti tra alberi da frutto, 1423, dipinto murale. Castiglione Olona, palazzo Branda Castiglioni, camera del Cardinale",
+      "crediti": "Monica Rondoni / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "caccia",
@@ -15570,7 +15582,13 @@
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Palazzo Branda Castiglioni, museo.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Veszprem_a_15_szazadban.jpg",
+      "didascalia": "Masolino da Panicale (attribuito), Paesaggio con la città di Veszprém, anni Venti-Trenta del Quattrocento, dipinto murale. Castiglione Olona, palazzo Branda Castiglioni, saletta",
+      "crediti": "Wikimedia Commons, Public domain"
+     }
+    ],
     "perduto": false,
     "temi": [
      "paesaggio"
@@ -16524,7 +16542,18 @@
     "motivo": "amore",
     "visitabile": "Sì",
     "visita": "Milano, Castello Sforzesco, Civiche Raccolte d'arte (affreschi staccati); la rocca di Roccabianca è visitabile.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Maniera_di_niccol%C3%B2_da_varallo%2C_affreschi_con_storie_di_griselda_e_volta_a_tema_astrologico%2C_1460_ca%2C_dal_castello_di_roccabianca_%28parma%29_01.JPG/1280px-Maniera_di_niccol%C3%B2_da_varallo%2C_affreschi_con_storie_di_griselda_e_volta_a_tema_astrologico%2C_1460_ca%2C_dal_castello_di_roccabianca_%28parma%29_01.JPG",
+      "didascalia": "Maniera di Niccolò da Varallo, Storie di Griselda e volta astrologica, 1458-1464, dipinti murali staccati dalla rocca di Roccabianca. Milano, Castello Sforzesco, Museo d’Arte Antica",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Maniera_di_niccol%C3%B2_da_varallo%2C_affreschi_con_storie_di_griselda_e_volta_a_tema_astrologico%2C_1460_ca%2C_dal_castello_di_roccabianca_%28parma%29_03.JPG/1280px-Maniera_di_niccol%C3%B2_da_varallo%2C_affreschi_con_storie_di_griselda_e_volta_a_tema_astrologico%2C_1460_ca%2C_dal_castello_di_roccabianca_%28parma%29_03.JPG",
+      "didascalia": "Maniera di Niccolò da Varallo, Storie di Griselda, particolare, 1458-1464, dipinto murale staccato dalla rocca di Roccabianca. Milano, Castello Sforzesco, Museo d’Arte Antica",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -17331,7 +17360,13 @@
     "motivo": "racconto",
     "visitabile": "No",
     "visita": "Castello chiuso; possibili aperture straordinarie durante l'anno (fonte: lovevda.it, consultato dicembre 2026).",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Alessandro_Magno_Alberi_del_Sole_della_Luna.png",
+      "didascalia": "Alessandro Magno e gli alberi del Sole e della Luna, 1290-1300, dipinto murale. Quart, castello, donjon, parete nord-ovest",
+      "crediti": "FedeGrad / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "mesi"
@@ -18382,5 +18417,276 @@
    }
   ],
   "wikidata": "Q3639731"
+ },
+ {
+  "id": "milano-casa-panigarola",
+  "nome": "Casa Visconti, poi Panigarola (via Lanzone)",
+  "comune": "Milano",
+  "prov": "MI",
+  "regione": "Lombardia",
+  "lat": 45.46098,
+  "lon": 9.17913,
+  "approx": true,
+  "kq": "Bramante uomini d’arme Panigarola",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Sala degli uomini d’arme e saletta di Eraclito e Democrito",
+    "collocazione": "Milano, casa Visconti, poi Panigarola, via Lanzone 4: sala del piano nobile; Eraclito e Democrito erano in una stanza contigua, sopra il camino. Già riuniti in un’unica stanza nel Settecento, i dipinti furono strappati e trasportati su tela nel 1901 e acquistati per la Pinacoteca di Brera, dove sono esposti.",
+    "autore": "Donato Bramante; si discute un intervento del giovane Bramantino.",
+    "committenza": "Ramo dei Visconti proprietario della casa, tradizionalmente identificato con il poeta Gaspare Ambrogio Visconti, amico di Bramante; i Panigarola vi abitarono solo dal 1548.",
+    "soggetto": "Otto uomini d’arme e personaggi a grandezza naturale entro nicchie prospettiche (tra cui l’uomo dallo spadone, l’uomo con la mazza, l’uomo dall’alabarda, il cantore e il poeta laureato); Eraclito che piange e Democrito che ride ai lati del globo.",
+    "iconografia": "Le figure, ritratte in scorcio dal basso come statue in nicchie, celebrano le virtù dell’uomo d’arme e del letterato; Lomazzo (1584) ricordava che tra gli uomini d’arme era ritratto Pietro Suola. L’Eraclito e Democrito, collocato nella saletta che introduceva alla sala, è letto come allusione neoplatonica, di ascendenza ficiniana, al senso dell’intero programma.",
+    "cronologia": "1486-1487 circa",
+    "da": 1485,
+    "a": 1490,
+    "fonti": "Collocazione, strappo del 1901, provenienza e notizie storico-critiche: Catalogo generale dei Beni Culturali, schede OA degli affreschi della Casa Panigarola già Visconti (Pinacoteca di Brera); Lombardia Beni Culturali, schede fotografiche AFRLIMM (Archivio della Pinacoteca di Brera); datazione: Mulazzani et alii 1977; Patetta 2009.",
+    "bib": [
+     "L. Patetta, *Bramante architetto e pittore* (*1444-1514*), Palermo 2009.",
+     "G. Mulazzani *et alii*, *Donato Bramante: gli uomini d’arme*, Firenze 1977 (“Quaderni di Brera”, 3)."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Esposti nella Pinacoteca di Brera, Milano.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Pinacoteca_Brera%2C_Donato_Bramante%2C_Uomini_d%27arme_di_casa_Visconti-Panigarola%2C_Uomo_dall%27alabarda_e_Eraclito_e_Democrito.jpg/1280px-Pinacoteca_Brera%2C_Donato_Bramante%2C_Uomini_d%27arme_di_casa_Visconti-Panigarola%2C_Uomo_dall%27alabarda_e_Eraclito_e_Democrito.jpg",
+      "didascalia": "Donato Bramante, Uomo dall’alabarda ed Eraclito e Democrito, 1486-1487 circa, dipinti murali staccati da casa Visconti-Panigarola. Milano, Pinacoteca di Brera",
+      "crediti": "SunOfErat / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bramante_-_Uomo_d%27arme_con_mazza%2C_registro_cronologico_n._1238.jpg",
+      "didascalia": "Donato Bramante, Uomo d’arme con la mazza, 1486-1487 circa, dipinto murale staccato da casa Visconti-Panigarola. Milano, Pinacoteca di Brera",
+      "crediti": "Wikimedia Commons, Public domain"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "antico",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bergamo-palazzo-podesta",
+  "nome": "Palazzo del Podestà",
+  "comune": "Bergamo",
+  "prov": "BG",
+  "regione": "Lombardia",
+  "lat": 45.70398,
+  "lon": 9.66251,
+  "approx": false,
+  "kq": "Bramante Palazzo del Podestà Bergamo",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Facciata: filosofi e savi",
+    "collocazione": "Bergamo, piazza Vecchia, Palazzo del Podestà: facciata. I frammenti superstiti, strappati da Mauro Pelliccioli nel 1927 e in campagne successive, sono depositati nel Palazzo della Ragione, Sala delle Capriate.",
+    "autore": "Donato Bramante e bottega.",
+    "committenza": "Sebastiano Badoer, podestà veneziano, in occasione della sua elezione (1477 circa); un frammento reca lo stemma Badoer.",
+    "soggetto": "Filosofi e savi dell’antichità entro un’architettura prospettica, tra cui Chilone ed Epimenide, con iscrizioni sentenziose (per esempio [DELICTA PUNIRE MINI]ME SEVERITAS EST); architravi, oculi e partiti architettonici; stemma Badoer.",
+    "iconografia": "La facciata della sede del rettore veneziano era scandita da una finta architettura in cui i savi, accompagnati da massime sulla giustizia e sulla misura nel punire, ammonivano chi entrava negli uffici fiscali e giudiziari ospitati nel palazzo. È la prima opera documentata di Bramante e il prototipo delle facciate dipinte bergamasche.",
+    "cronologia": "1477 circa",
+    "da": 1477,
+    "a": 1478,
+    "fonti": "Collocazione, strappo, committenza e iscrizioni: Lombardia Beni Culturali, schede OA C0050-01766, C0050-01767, C0050-01768 e C0050-01773 (Comune di Bergamo); Comune di Bergamo, inventario Bergamo picta, scheda 34.",
+    "bib": [
+     "P. Angelini, *Il ciclo di affreschi sulla facciata del Palazzo del Podestà*, in *I pittori bergamaschi dal XIII al XIX secolo. Il Quattrocento*, II, Bergamo 1994, pp. 9-29.",
+     "G. Mulazzani, *Bramante a Bergamo*, in *I pittori bergamaschi dal XIII al XIX secolo. Il Quattrocento*, II, Bergamo 1994, pp. 3-8.",
+     "M.L. Ferrari, *L’ampio raggio degli affreschi di Bramante in Bergamo*, in “Paragone”, 1964, pp. 3-12.",
+     "M. Salmi, *Affreschi di Bramante nel Palazzo del Podestà a Bergamo*, in “Bollettino d’arte”, 1932, pp. 327-331.",
+     "W. Suida, *Le pitture del Bramante sulla facciata del Palazzo del Podestà a Bergamo*, in “Emporium”, 1931, pp. 340-348."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "I frammenti sono conservati nella Sala delle Capriate del Palazzo della Ragione, sede di mostre ed eventi.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Donato_Bramante_e_aiuti%2C_il_filosofo_Chilone%2C_1477._Bergamo%2C_Palazzo_della_Ragione_-FG_02.jpg/1280px-Donato_Bramante_e_aiuti%2C_il_filosofo_Chilone%2C_1477._Bergamo%2C_Palazzo_della_Ragione_-FG_02.jpg",
+      "didascalia": "Donato Bramante e bottega, Il filosofo Chilone, 1477 circa, dipinto murale staccato dalla facciata del Palazzo del Podestà. Bergamo, Palazzo della Ragione",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Donato_Bramante_e_aiuti%2C_il_filosofo_Epimenide%2C_1477._Bergamo%2C_Palazzo_della_Ragione_-FG_01.jpg/1280px-Donato_Bramante_e_aiuti%2C_il_filosofo_Epimenide%2C_1477._Bergamo%2C_Palazzo_della_Ragione_-FG_01.jpg",
+      "didascalia": "Donato Bramante e bottega, Il filosofo Epimenide, 1477 circa, dipinto murale staccato dalla facciata del Palazzo del Podestà. Bergamo, Palazzo della Ragione",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "virtu",
+     "araldica"
+    ]
+   }
+  ],
+  "wikidata": "Q28671510"
+ },
+ {
+  "id": "milano-casa-vitali",
+  "nome": "Casa dei Vitali (via Bigli 17)",
+  "comune": "Milano",
+  "prov": "MI",
+  "regione": "Lombardia",
+  "lat": 45.46883,
+  "lon": 9.19512,
+  "approx": true,
+  "kq": "casa Vitali via Bigli affresco",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Corteo di dame e cavalieri",
+    "collocazione": "Milano, antica casa dei Vitali in via Bigli 17; frammento strappato e trasportato su tela nel 1907, passato per le collezioni Vitali, Poldi Pezzoli e Trivulzio e oggi nella Pinacoteca del Castello Sforzesco.",
+    "autore": "Pittore lombardo.",
+    "committenza": "Non nota.",
+    "soggetto": "Corteo di dame e cavalieri.",
+    "iconografia": "Frammento di una decorazione cortese con un corteo di dame e cavalieri, testimone delle camere dipinte delle case nobiliari milanesi del primo Quattrocento.",
+    "cronologia": "Prima metà del Quattrocento",
+    "da": 1400,
+    "a": 1449,
+    "fonti": "Provenienza, misure (cm 86 × 120), restauri (1955, 1986, 1997) e bibliografia: Lombardia Beni Culturali, scheda OA B0010-00366 (Raccolte Artistiche del Castello Sforzesco).",
+    "bib": [
+     "M.G. Balzarini, in *Museo d’Arte Antica del Castello Sforzesco. Pinacoteca*, I, Milano 1997, pp. 187-188, n. 100.",
+     "M.T. Fiorio, M. Garberi Precerutti, *La Pinacoteca del Castello Sforzesco*, Milano 1987, p. 128.",
+     "D. Sant’Ambrogio, *Nel Museo di Porta Giovia. L’affresco dell’antica casa dei Vitali in via Bigli 17*, in “L’Osservatore cattolico”, 29 febbraio 1908."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Il frammento appartiene alla Pinacoteca del Castello Sforzesco; da verificare se sia esposto.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "amore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lardirago-castello",
+  "nome": "Castello di Lardirago",
+  "comune": "Lardirago",
+  "prov": "PV",
+  "regione": "Lombardia",
+  "lat": 45.2362,
+  "lon": 9.2302,
+  "approx": false,
+  "kq": "castello Lardirago damigelle",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Camera delle damigelle",
+    "collocazione": "Lardirago, castello (proprietà del Collegio Ghislieri dal 1569): frammenti di una camera dipinta.",
+    "autore": "Pittore lombardo tardogotico, vicino ai modelli di Giovannino de’ Grassi.",
+    "committenza": "Proposta: Franceschino Surigari, nobile ghibellino della corte viscontea.",
+    "soggetto": "Damigelle in un giardino rigoglioso, con alberi di specie riconoscibili.",
+    "iconografia": "I frammenti derivano dalle campagne decorative promosse da Gian Galeazzo Visconti nel castello di Pavia, in particolare dai disegni di Giovannino de’ Grassi nel Taccuino di Bergamo; il naturalismo degli alberi anticipa la camera dei putti di palazzo Branda a Castiglione Olona (1423). Il fondo rosso accomuna la camera ad altri cicli profani lombardi del Quattrocento.",
+    "cronologia": "1405 circa",
+    "da": 1400,
+    "a": 1410,
+    "fonti": "Soggetto, modelli, committenza e datazione: Cairati 2024 (abstract); fondo rosso: Valli 2022 (abstract).",
+    "bib": [
+     "C. Cairati, *Una nuova camera picta pavese tardogotica: le damigelle di Lardirago*, in *Laboratorio. Nuove ricerche sulla storia dell’arte a Pavia e in Certosa*, a cura di P.L. Mulas, s.l. 2024, pp. 49-61.",
+     "C. Valli, *Un “cielo rovente”: il fondo rosso negli affreschi figurativi lombardi del XV secolo*, in “Arte Lombarda”, 2022, 1."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Il castello, del Collegio Ghislieri, è usato per attività culturali; informazioni presso la segreteria del castello.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "paesaggio",
+     "amore"
+    ]
+   }
+  ],
+  "wikidata": "Q106764649"
+ },
+ {
+  "id": "montagna-valtellina-prada",
+  "nome": "Camera dipinta di contrada Prada",
+  "comune": "Montagna in Valtellina",
+  "prov": "SO",
+  "regione": "Lombardia",
+  "lat": 46.1784,
+  "lon": 9.9005,
+  "approx": true,
+  "kq": "Montagna in Valtellina Prada camera picta",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Grande sala con danze e caccia",
+    "collocazione": "Montagna in Valtellina, contrada Prada: grande sala adibita in seguito a fienile; la decorazione sopravvive su tre pareti, con estese lacune.",
+    "autore": "Pittore attivo in Valtellina.",
+    "committenza": "Non identificata; nel fregio si intravedono forse degli stemmi.",
+    "soggetto": "Coppie di uomini e donne in movimento di danza; tracce di una caccia con un cane che insegue una lepre, un animale esotico e una scimmia su un albero; fregio fiorito; zoccolo a finto tendaggio sorretto da anelli; sulla parete nord-est figure su un fondo a grisaille che imita un damasco d’oro, sotto una cornice traforata.",
+    "iconografia": "La danza di coppia, codificata a metà Quattrocento dai trattati di Domenico da Piacenza e Guglielmo Ebreo, vi compare come svago cortese accanto alla caccia e agli animali esotici, secondo un repertorio comune alle camere dipinte valtellinesi.",
+    "cronologia": "Seconda metà del Quattrocento",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Collocazione, soggetti, tavolozza (ocra rossa e gialla, terra verde, terra d’ombra, nero fumo) e stato di conservazione: Tesori nascosti 2025 (testi siglati E.R., G.B., L.D.).",
+    "bib": [
+     "*Tesori nascosti. Scoperte inattese nel mandamento di Sondrio. Scorci dalla Valtellina: le camerae pictae di Contrada Prada* (*Montagna in Valtellina*) *e Palazzo Quadrio Cilichini* (*Chiuro*), Sondrio 2025."
+    ],
+    "extra": [
+     "Uno strappo eseguito in passato ha danneggiato diverse figure, di cui resta solo il disegno preparatorio."
+    ],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Edificio privato; la camera è stata presentata al pubblico dalla Comunità Montana Valtellina di Sondrio nel 2025.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "musica",
+     "caccia",
+     "bestiario",
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chiuro-palazzo-quadrio-cilichini",
+  "nome": "Palazzo Quadrio Cilichini",
+  "comune": "Chiuro",
+  "prov": "SO",
+  "regione": "Lombardia",
+  "lat": 46.1668,
+  "lon": 9.9853,
+  "approx": true,
+  "kq": "Chiuro palazzo Quadrio Cilichini",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Camera dipinta con danzatori e suonatori",
+    "collocazione": "Chiuro, palazzo Quadrio Cilichini (contrada Bella, oggi via Rusca): camera dipinta; le modifiche dovute ai passaggi di proprietà hanno alterato l’edificio e le dimensioni originarie della stanza.",
+    "autore": "Pittore attivo in Valtellina.",
+    "committenza": "Famiglia Quadrio, il cui stemma è sulla chiave del portale in pietra.",
+    "soggetto": "Tre coppie di danzatori e tre suonatori di bombarda, in una scena ampia che suggerisce un’occasione solenne.",
+    "iconografia": "La danza accompagnata dalle bombarde rappresenta un momento di festa della famiglia committente, secondo il gusto per la danza cortese diffuso nelle dimore valtellinesi del Quattrocento.",
+    "cronologia": "Quattrocento",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Collocazione, committenza e soggetto: Tesori nascosti 2025; la facciata conserva l’impianto quattrocentesco, la loggia superiore è cinquecentesca.",
+    "bib": [
+     "*Tesori nascosti. Scoperte inattese nel mandamento di Sondrio. Scorci dalla Valtellina: le camerae pictae di Contrada Prada* (*Montagna in Valtellina*) *e Palazzo Quadrio Cilichini* (*Chiuro*), Sondrio 2025."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Edificio privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "musica",
+     "araldica"
+    ]
+   }
+  ]
  }
 ]
