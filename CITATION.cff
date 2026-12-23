@@ -13,11 +13,11 @@ keywords:
   - Italia settentrionale
   - iconografia
   - secular wall painting
-doi: "10.5281/zenodo.25558911"
+doi: "10.5281/zenodo.25558910"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25558911"
-    description: "Archivio su Zenodo"
+    value: "10.5281/zenodo.25558910"
+    description: "Archivio su Zenodo (tutte le versioni)"
 license: CC-BY-4.0
 url: "https://dariodc28.github.io/Prophane/"
 repository-code: "https://github.com/DarioDC28/Prophane"

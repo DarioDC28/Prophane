@@ -287,7 +287,7 @@ html.mapfull,html.mapfull body{overflow:hidden}
  <h2 id="h-info" data-k="info.titolo">Fonti, crediti e citazione</h2>
  <div class="grid">
   <div><h3 data-k="info.2.titolo">Fonti e bibliografia</h3><p data-k="info.2.testo">La bibliografia di ogni scheda viene dai volumi, dagli articoli e dai cataloghi schedati, ed è controllata sul catalogo Kubikat delle biblioteche di storia dell'arte di Firenze, Monaco, Parigi e Roma; è in ordine cronologico inverso. Ogni scheda indica da dove provengono i singoli dati.</p></div>
-  <div><h3 data-k="info.3.titolo">Come citare</h3><p id="cite" data-k="info.3.testo">D. De Cristofaro (a cura di), Pro:phane. Atlante delle decorazioni profane del medioevo, versione di dicembre 2026, Zenodo, https://doi.org/10.5281/zenodo.25558911</p><button class="copy" id="copyCite">Copia la citazione</button></div>
+  <div><h3 data-k="info.3.titolo">Come citare</h3><p id="cite" data-k="info.3.testo">D. De Cristofaro (a cura di), Pro:phane. Atlante delle decorazioni profane del medioevo, versione di dicembre 2026, Zenodo, https://doi.org/10.5281/zenodo.25558910</p><button class="copy" id="copyCite">Copia la citazione</button></div>
   <div><h3 data-k="info.5.titolo">Dati aperti</h3><p data-k="info.5.testo">Le schede si scaricano complete e aggiornate: una riga per ambiente (CSV, per fogli di calcolo), i siti con le coordinate (GeoJSON, per i GIS) o l'intero archivio (JSON). Testi e dati sono rilasciati con licenza CC BY 4.0; le fotografie restano dei rispettivi titolari, indicati nelle didascalie.</p><div class="dlb"><button type="button" id="dlCsv">CSV</button><button type="button" id="dlGeo">GeoJSON</button><button type="button" id="dlJson">JSON</button></div></div>
   <div><h3 data-k="info.4.titolo">Crediti cartografici</h3><p data-k="info.4.testo">Confini amministrativi ISTAT (1 gennaio 2026) da openpolis/geojson-italy, licenza CC-BY. Laghi, fiumi e paesi confinanti da Natural Earth (pubblico dominio). Rilievo da Terrain Tiles (Mapzen, AWS Open Data); strade ed edifici © OpenStreetMap via OpenFreeMap. Mappa realizzata con MapLibre.</p></div>
  </div>
@@ -869,7 +869,7 @@ $('cmpLink').addEventListener('click',e=>copy(location.href.split('#')[0]+'#conf
 /* citazione e permalink */
 const roomUrl=(s,t)=>location.href.split('#')[0]+'#'+s.id+(t?'/'+t:'');
 const oggi=()=>new Date().toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});
-const roomCite=(s,a,t)=>`«${a.nome}», in ${s.nome}, ${s.comune.replace(/\s*\(.*?\)/,'')}, scheda di Pro:phane. Atlante delle decorazioni profane del medioevo, a cura di Dario De Cristofaro, Zenodo, https://doi.org/10.5281/zenodo.25558911, ${roomUrl(s,t)} (consultato il ${oggi()}).`;
+const roomCite=(s,a,t)=>`«${a.nome}», in ${s.nome}, ${s.comune.replace(/\s*\(.*?\)/,'')}, scheda di Pro:phane. Atlante delle decorazioni profane del medioevo, a cura di Dario De Cristofaro, Zenodo, https://doi.org/10.5281/zenodo.25558910, ${roomUrl(s,t)} (consultato il ${oggi()}).`;
 
 /* dati aperti */
 function dl(name,txt,type){const u=URL.createObjectURL(new Blob([txt],{type}));const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}

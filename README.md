@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25558911.svg)](https://doi.org/10.5281/zenodo.25558911)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25558910.svg)](https://doi.org/10.5281/zenodo.25558910)
 
 # Prophane
 
@@ -21,7 +21,7 @@ In modalità modifica i testi della pagina si correggono direttamente, le schede
 
 Il file `CITATION.cff` contiene la citazione dell'atlante; ogni scheda della pagina dà anche la citazione del singolo ambiente, con indirizzo stabile (`#id-del-sito/numero-ambiente`) e data di consultazione. Dalla sezione «Fonti, crediti e citazione» si scaricano i dati in CSV, GeoJSON e JSON. Licenza: vedi `LICENSE.md`.
 
-DOI: [10.5281/zenodo.25558911](https://doi.org/10.5281/zenodo.25558911) (archivio su Zenodo). Ogni nuova «release» su GitHub viene archiviata automaticamente da Zenodo con un proprio DOI.
+DOI: [10.5281/zenodo.25558910](https://doi.org/10.5281/zenodo.25558910) (archivio su Zenodo). Ogni nuova «release» su GitHub viene archiviata automaticamente da Zenodo con un proprio DOI.
 
 ## Crediti
 
