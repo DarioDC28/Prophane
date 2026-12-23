@@ -121,6 +121,89 @@
    "s": [],
    "q": "Albertario Documenti decorazione Castello Milano nell’età",
    "qs": "Solchi"
+  },
+  "5e22afb655": {
+   "i": "5e22afb655",
+   "c": "A. Angelini, *La chiesa di S. Cecilia a Chizzola di Ala*, Rovereto, Stella, 2008.",
+   "a": "Angelini",
+   "y": 2008,
+   "f": [
+    "avio",
+    "man"
+   ],
+   "s": [],
+   "q": "Angelini chiesa Cecilia Chizzola Ala Rovereto",
+   "qs": "Angelini chiesa Cecilia Chizzola Ala Rovereto"
+  },
+  "f0cfb5ee36": {
+   "i": "f0cfb5ee36",
+   "c": "R. Antolini, *La \"camera picta\" di Palazzo Noriller e la cultura signorile della Rovereto pre-veneziana*, in «Arte trentina», 3, n. 10, gennaio 2022, pp. 52–57.",
+   "a": "Antolini",
+   "y": 2022,
+   "f": [
+    "atl",
+    "man"
+   ],
+   "s": [
+    "palazzo-noriller"
+   ],
+   "q": "Antolini camera picta Palazzo Noriller cultura",
+   "qs": "Arte trentina"
+  },
+  "1cf61ff019": {
+   "i": "1cf61ff019",
+   "c": "G. Antonelli, *Indice dei manoscritti della civica biblioteca di Ferrara*, I-II, Ferrara, Taddei, 1884.",
+   "a": "Antonelli",
+   "y": 1884,
+   "f": [
+    "tesi",
+    "man"
+   ],
+   "s": [],
+   "q": "Antonelli Indice manoscritti civica biblioteca Ferrara",
+   "qs": "Antonelli Indice manoscritti civica biblioteca Ferrara"
+  },
+  "c9c41d2a8a": {
+   "i": "c9c41d2a8a",
+   "c": "*Apparati*, a cura di V. Baradel, in *Un castello per la signoria carrarese, un castello per la città. Arte di corte in un monumento in trasformazione*, a cura di G. Valenzano, Padova 2019, pp. 117–162.",
+   "a": "Apparati",
+   "y": 2019,
+   "f": [
+    "atl",
+    "man"
+   ],
+   "s": [
+    "padova-castello-carrarese"
+   ],
+   "q": "Apparati Baradel",
+   "qs": "castello signoria carrarese",
+   "dl": "https://research.unipd.it/retrieve/e14fb26e-a433-3de1-e053-1705fe0ac030/castello.pdf"
+  },
+  "f6ded0bcf3": {
+   "i": "f6ded0bcf3",
+   "c": "*APSAT 4. castra, castelli e domus murate. Corpus dei siti fortificati trentini tra tardo antico e basso medioevo,* a cura di Elisa Possenti *et alii*, 2 voll., Mantova, SAP, 2013.",
+   "a": "APSAT",
+   "y": 2013,
+   "f": [
+    "avio",
+    "man"
+   ],
+   "s": [],
+   "q": "APSAT castelli domus murate Corpus siti",
+   "qs": "APSAT castelli domus murate Corpus siti"
+  },
+  "13bca1137c": {
+   "i": "13bca1137c",
+   "c": "L. Arcangeli, *Aggregazioni fazionarie e identità cittadine nello stato di Milano (fine XV-inizio XVI secolo)*, in *Aspetti e componenti dell’identità urbana in Italia e in Germania (secoli XIV-XVI)*, a cura di G. Chittolini, P. Johanek, Bologna 2003, pp. 365-419.",
+   "a": "Arcangeli",
+   "y": 2003,
+   "f": [
+    "visc",
+    "man"
+   ],
+   "s": [],
+   "q": "Arcangeli Aggregazioni fazionarie identità cittadine nello",
+   "qs": "Aspetti componenti dell’identità urbana Italia Germania"
   }
  },
  "del": [
