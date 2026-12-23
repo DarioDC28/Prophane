@@ -55,19 +55,6 @@
    "q": "Algeri L’immagine Vergine suoi spostamenti",
    "qs": "Arte lombarda"
   },
-  "4e9e959ec9": {
-   "i": "4e9e959ec9",
-   "c": "M.R.H. Andrea Biglia, *in Rerum italicarum scriptores*, a cura di L. A.",
-   "a": "Andrea Biglia",
-   "y": null,
-   "f": [
-    "visc",
-    "man"
-   ],
-   "s": [],
-   "q": "Andrea Biglia",
-   "qs": "Andrea Biglia"
-  },
   "0f6467dc58": {
    "i": "0f6467dc58",
    "c": "D. Andreozzi, *Piacenza 1402-1545, Ipotesi di ricerca,* Piacenza 1997.",
@@ -137,6 +124,7 @@
   }
  },
  "del": [
-  "1bc16ad803"
+  "1bc16ad803",
+  "4e9e959ec9"
  ]
 }
