@@ -12726,6 +12726,16 @@
       "src": "img/treviso-storie-otinel/nor-C12.jpg",
       "didascalia": "Treviso, Musei Civici: Storie di Otinel, particolare della scena del Battesimo.",
       "crediti": "Dario De Cristofaro. Immagine tratta da Palazzo Noriller a Rovereto. Nuovi studi interdisciplinari, a cura di M. Beato, C.A. Postinger, Cinisello Balsamo 2020, p. 116, fig. 12 (saggio di D. De Cristofaro)"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Scuola_veneta%2C_storie_di_otinel%2C_con_battaglia%2C_1350_ca.%2C_da_palazzo_collalto_in_v._diaz_a_treviso_02.jpg/1280px-Scuola_veneta%2C_storie_di_otinel%2C_con_battaglia%2C_1350_ca.%2C_da_palazzo_collalto_in_v._diaz_a_treviso_02.jpg",
+      "didascalia": "Pittore veneto, Storie di Otinel: battaglia, 1350 circa, dipinto murale staccato. Treviso, Musei Civici, Santa Caterina",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Scuola_veneta%2C_storie_di_otinel%2C_con_battaglia%2C_1350_ca.%2C_da_palazzo_collalto_in_v._diaz_a_treviso_06_battesimo_di_un_moro.jpg/1280px-Scuola_veneta%2C_storie_di_otinel%2C_con_battaglia%2C_1350_ca.%2C_da_palazzo_collalto_in_v._diaz_a_treviso_06_battesimo_di_un_moro.jpg",
+      "didascalia": "Pittore veneto, Storie di Otinel: battesimo di un moro, 1350 circa, dipinto murale staccato. Treviso, Musei Civici, Santa Caterina",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
      }
     ],
     "perduto": false,
@@ -15375,9 +15385,25 @@
     ],
     "extra": [],
     "motivo": "amore",
-    "visitabile": "Da verificare",
-    "visita": "Edificio privato: verificare.",
-    "foto": [],
+    "visitabile": "Sì",
+    "visita": "Frammenti staccati esposti al Museo del Paesaggio di Verbania (Palazzo Viani Dugnani, sala degli affreschi del Quattrocento); l’edificio di origine è privato.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/7653_-_Affresco_gotico_da_Palazzo_Moriggia_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg/1280px-7653_-_Affresco_gotico_da_Palazzo_Moriggia_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg",
+      "didascalia": "Scena amorosa con iscrizioni in francese, 1460, dipinto murale staccato da casa Moriggia (de’ Laiti). Verbania, Museo del Paesaggio",
+      "crediti": "Giovanni Dall'Orto / Wikimedia Commons, attribuzione"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/7654_-_Affresco_gotico_da_Palazzo_Moriggia_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg",
+      "didascalia": "Scena amorosa con iscrizioni in francese, 1460, dipinto murale staccato da casa Moriggia (de’ Laiti). Verbania, Museo del Paesaggio",
+      "crediti": "Giovanni Dall'Orto / Wikimedia Commons, attribuzione"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/7656_-_Affresco_gotico_da_Palazzo_Moriggia_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg/1280px-7656_-_Affresco_gotico_da_Palazzo_Moriggia_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg",
+      "didascalia": "Frammento della sala del giardino d’amore, 1460, dipinto murale staccato da casa Moriggia (de’ Laiti). Verbania, Museo del Paesaggio",
+      "crediti": "Giovanni Dall'Orto / Wikimedia Commons, attribuzione"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -16281,6 +16307,45 @@
      "parati",
      "fregi"
     ]
+   },
+   {
+    "nome": "Palazzo dipinto: facciata sul cortile",
+    "collocazione": "Spilimbergo, castello, Palazzo dipinto (già palazzo di Alvise), facciata occidentale sul cortile; un fregio dipinto si conserva anche all’interno.",
+    "autore": "Andrea Bellunello (attribuito); i balconcini in pietra sono di Giovanni Antonio Pilacorte.",
+    "committenza": "Signori di Spilimbergo, il cui stemma compare nella decorazione.",
+    "soggetto": "Cavalli condotti da palafrenieri, virtù teologali e cardinali, entro un ricco apparato decorativo e architettonico; stemma Spilimbergo.",
+    "iconografia": "La facciata, rivolta al cortile del castello, mette in scena il rango della famiglia attraverso i cavalli e i loro stallieri, cui si affiancano le virtù come specchio del buon governo signorile. L’attribuzione al Bellunello, proposta da I. Furlan (1958) e sostenuta da Goi e Metz (1971) sulla base di documenti che lo attestano a Spilimbergo tra 1479 e 1485, è oggi prevalente, ma Bergamini ne ha discusso i limiti.",
+    "cronologia": "Ultimo quarto del Quattrocento (la scheda del Catalogo generale indica il 1487)",
+    "da": 1475,
+    "a": 1490,
+    "fonti": "Collocazione, autori, stemma e data 1487: Catalogo generale dei Beni Culturali, scheda A «Castello di Spilimbergo, Palazzo dipinto»; soggetti, attribuzione e dibattito critico: Bergamini, pp. 67-68.",
+    "bib": [
+     "G. Bergamini, *Note su alcuni affreschi del Quattro e Cinquecento nello Spilimberghese*, pp. 66-72.",
+     "I. Furlan, *Andrea Bellunello e gli affreschi del Castello di Spilimbergo*, in “Sot la nape”, 4, 1958, pp. 41-46.",
+     "P. Goi, F. Metz, *Alla riscoperta del Pordenone*, in “Il Noncello”, 33, 1971, pp. 105-109."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "La facciata è visibile dal cortile del castello; gli interni non sono visitabili.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Spilimbergo_Castello_di_Spilimbergo_Cortile_Affresci_1.jpg/1280px-Spilimbergo_Castello_di_Spilimbergo_Cortile_Affresci_1.jpg",
+      "didascalia": "Andrea Bellunello (attribuito), decorazione della facciata del Palazzo dipinto, ultimo quarto del XV secolo, dipinto murale. Spilimbergo, castello",
+      "crediti": "Zairon / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Spilimbergo_Castello_di_Spilimbergo_Cortile_Affresci_3.jpg/1280px-Spilimbergo_Castello_di_Spilimbergo_Cortile_Affresci_3.jpg",
+      "didascalia": "Andrea Bellunello (attribuito), decorazione della facciata del Palazzo dipinto, particolare, ultimo quarto del XV secolo, dipinto murale. Spilimbergo, castello",
+      "crediti": "Zairon / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "araldica",
+     "caccia"
+    ]
    }
   ],
   "wikidata": "Q55192015"
@@ -16895,7 +16960,13 @@
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Nei fine settimana da marzo a novembre, con audioguida o visita guidata; gruppi su prenotazione (fonte: AGI 2022; castellomalpaga.it).",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Malpaga8.JPG",
+      "didascalia": "Salone, scene a finto arazzo, anni Sessanta del Quattrocento, dipinto murale. Cavernago, castello di Malpaga",
+      "crediti": "Giorces / Wikimedia Commons, CC BY-SA 2.5 it"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -18688,5 +18759,458 @@
     ]
    }
   ]
+ },
+ {
+  "id": "venezia-palazzo-ducale-maggior-consiglio",
+  "nome": "Palazzo Ducale, Sala del Maggior Consiglio",
+  "comune": "Venezia",
+  "prov": "VE",
+  "regione": "Veneto",
+  "lat": 45.43368,
+  "lon": 12.34037,
+  "approx": false,
+  "kq": "Palazzo Ducale Maggior Consiglio Guariento",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Storie di Alessandro III e del Barbarossa (perdute)",
+    "collocazione": "Venezia, Palazzo Ducale, Sala del Maggior Consiglio, nell’ala verso il Bacino di San Marco ricostruita dal 1340; il Maggior Consiglio vi si riunì per la prima volta nel 1419.",
+    "autore": "Guariento (dal 1365, parete orientale con il Paradiso); in seguito Gentile da Fabriano e Pisanello; dal tardo Quattrocento teleri di Alvise Vivarini, Gentile e Giovanni Bellini, Carpaccio e altri.",
+    "committenza": "Repubblica di Venezia.",
+    "soggetto": "Storia di papa Alessandro III, dell’imperatore Federico Barbarossa e del doge Sebastiano Ziani, culminante nella pace di Venezia del 1177; sulla parete orientale l’Incoronazione della Vergine (Paradiso) di Guariento.",
+    "iconografia": "Il ciclo narrativo celebrava il ruolo di Venezia come mediatrice tra papato e impero, fondamento del «mito» della Repubblica, nella sala in cui sedeva l’assemblea del patriziato. Gli affreschi trecenteschi, rinnovati da Gentile da Fabriano e Pisanello, furono progressivamente sostituiti da teleri e andarono distrutti con l’incendio del 1577; dopo l’incendio il tema fu ridipinto su tela. Del Paradiso di Guariento sopravvivono gli avanzi, staccati e oggi nella Sala dell’Armamento.",
+    "cronologia": "Dal 1365 al 1577 (incendio)",
+    "da": 1365,
+    "a": 1499,
+    "fonti": "Costruzione della sala, chiamata di Guariento nel 1365 e prima seduta del 1419: Fondazione Musei Civici di Venezia, guida al Palazzo Ducale; artisti coinvolti e incendio del 1577: ivi; soggetto del ciclo: Wolters; bibliografia storica: Berchet 1899-1900; Levi D’Ancona 1967; Agosti 1986.",
+    "bib": [
+     "F. Berchet, *La sala del Maggior Consiglio nel Palazzo Ducale di Venezia*, in “Atti del Reale Istituto Veneto di Scienze, Lettere ed Arti”, 59, 1899-1900, pp. 949-985.",
+     "M. Levi D’Ancona, *Giustino del fu Gherardino da Forlì e gli affreschi perduti del Guariento nel Palazzo Ducale di Venezia*, in “Arte Veneta”, 21, 1967, pp. 34-44.",
+     "G. Agosti, *Sui teleri perduti del Maggior Consiglio nel Palazzo Ducale di Venezia*, in “Ricerche di Storia dell’Arte”, 30, 1986, pp. 61-87."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "No",
+    "visita": "Ciclo perduto; la sala, con la decorazione successiva al 1577, e gli avanzi del Paradiso di Guariento sono visitabili nel percorso del Palazzo Ducale.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Coronation_of_the_Virgin%2C_known_as_Paradiso%2C_Doge%27s_Palace_%28Palazzo_Ducale%29%2C_Venice_%2823917430688%29.jpg/1280px-Coronation_of_the_Virgin%2C_known_as_Paradiso%2C_Doge%27s_Palace_%28Palazzo_Ducale%29%2C_Venice_%2823917430688%29.jpg",
+      "didascalia": "Guariento, Incoronazione della Vergine (Paradiso), 1365-1366, dipinto murale staccato, avanzi della decorazione della Sala del Maggior Consiglio. Venezia, Palazzo Ducale, Sala dell’Armamento",
+      "crediti": "Dimitris Kamaras / Wikimedia Commons, CC BY 2.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "storia",
+     "battaglia"
+    ]
+   }
+  ],
+  "wikidata": ""
+ },
+ {
+  "id": "vigevano-piazza-ducale",
+  "nome": "Piazza Ducale: facciate dipinte",
+  "comune": "Vigevano",
+  "prov": "PV",
+  "regione": "Lombardia",
+  "lat": 45.31695,
+  "lon": 8.85855,
+  "approx": false,
+  "kq": "Vigevano Piazza Ducale decorazione",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Decorazione delle facciate sui portici",
+    "collocazione": "Vigevano, Piazza Ducale, facciate sopra i portici dei tre lati della piazza, voluta da Ludovico il Moro come ingresso monumentale alla residenza ducale.",
+    "autore": "Ambito lombardo, cerchia di Bramante; la vecchia attribuzione a Leonardo, sostenuta da Solmi e Colombo, è respinta da Barni.",
+    "committenza": "Ludovico Maria Sforza, detto il Moro.",
+    "soggetto": "Medaglioni nei pennacchi delle arcate con figure storiche e motti o massime; fregio con teste angeliche e vasi; fascia superiore con chimere, putti e struzzi; motivi a croci e borchie; finti archi trionfali sul lato nord; stemmi Sforza (con aquile e biscioni) e del Comune.",
+    "iconografia": "La decorazione dipinta, in toni caldi e dorati, unificava le facciate delle case private in un’unica quinta all’antica che celebrava il duca, con lo stemma sforzesco sopra il grande arco del lato occidentale. Interamente ridipinta, «il più fedelmente possibile all’originaria», da C. Ottone nel 1907-1908 e ancora ripresa nel 1958-1960 e nel 1968, va considerata una ricostruzione: molte iscrizioni rifatte sono storicamente inesatte.",
+    "cronologia": "1492-1494",
+    "da": 1492,
+    "a": 1494,
+    "fonti": "Descrizione, stemmi, attribuzioni, restauri e stato di conservazione: Catalogo generale dei Beni Culturali, scheda OA della decorazione pittorica di Piazza Ducale (ICCD8331888); data 1492-1494: ivi e Lombardia Beni Culturali, scheda ARL PV230-00228.",
+    "bib": [
+     "A. Colombo, A. Taramelli, *La Piazza Ducale detta del Duomo di Vigevano*, in “L’Arte”, 5, 1902.",
+     "L. Barni, *Piazza e torre di Vigevano*, Vigevano 1949."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Piazza pubblica.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Motivo_decorativo_della_piazza.JPG/1280px-Motivo_decorativo_della_piazza.JPG",
+      "didascalia": "Decorazione dipinta delle facciate, 1492-1494, ridipinta nel 1907-1908, dipinto murale. Vigevano, Piazza Ducale",
+      "crediti": "Giovanni Arcangeli / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/VIGEVANO._%285%29_affreschi_di_stemmi_su_abitazioni_della_piazza.jpg",
+      "didascalia": "Stemmi dipinti sulle facciate, 1492-1494, ridipinti nel Novecento, dipinto murale. Vigevano, Piazza Ducale",
+      "crediti": "Casalmaggiore Provincia / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "antico",
+     "dinastia",
+     "fregi"
+    ]
+   }
+  ],
+  "wikidata": ""
+ },
+ {
+  "id": "invorio-fregio-visconti",
+  "nome": "Fregio con i duchi di Milano da Invorio Inferiore",
+  "comune": "Invorio",
+  "prov": "NO",
+  "regione": "Piemonte",
+  "lat": 45.75833,
+  "lon": 8.48806,
+  "approx": true,
+  "kq": "Invorio fregio duchi Museo del Paesaggio",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Fregio con i ritratti dei signori di Milano (staccato)",
+    "collocazione": "Invorio Inferiore, dimora dei Visconti di Invorio (il catalogo indica il castello di Invorio); sette frammenti di fregio strappati, trasportati su tela e acquistati nel 1919 dal Museo del Paesaggio di Verbania.",
+    "autore": "Pittore lombardo di ambito bramantesco; la scheda del Catalogo generale riferisce il fregio a Donato Bramante.",
+    "committenza": "Visconti di Invorio, ramo collaterale dei Visconti di Milano.",
+    "soggetto": "Medaglioni con i ritratti dei signori e duchi di Milano, tra cui Galeazzo Visconti, Francesco Sforza, Galeazzo Maria Sforza, Gian Galeazzo Maria Sforza e Ludovico il Moro, sorretti da creature marine metà donna e metà animale.",
+    "iconografia": "Il fregio, una galleria di ritratti dinastici all’antica, legava la famiglia committente alla casa regnante milanese, dai Visconti agli Sforza, secondo una formula diffusa nelle dimore dell’aristocrazia lombarda di fine Quattrocento.",
+    "cronologia": "1494-1499",
+    "da": 1494,
+    "a": 1499,
+    "fonti": "Soggetto, cronologia, attribuzione, tecnica, misure e acquisizione: Catalogo generale dei Beni Culturali, schede OA del Museo del Paesaggio, inv. OA383-389 (in particolare OA387, ICCD13087968); notizie sul castello e sui Visconti di Invorio: voce «Visconti Castle (Invorio)», Wikipedia.",
+    "bib": [],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Esposto al Museo del Paesaggio di Verbania (Palazzo Viani Dugnani, sala degli affreschi del Quattrocento).",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/7579_-_Affreschi_di_Invorio_inferiore_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg/1280px-7579_-_Affreschi_di_Invorio_inferiore_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg",
+      "didascalia": "Fregio con i duchi di Milano, 1494-1499, dipinti murali staccati da Invorio Inferiore. Verbania, Museo del Paesaggio",
+      "crediti": "Giovanni Dall'Orto / Wikimedia Commons, attribuzione"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/7580_-_Ludovico_il_Moro_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg/1280px-7580_-_Ludovico_il_Moro_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg",
+      "didascalia": "Medaglione con Ludovico il Moro, 1494-1499, dipinto murale staccato da Invorio Inferiore. Verbania, Museo del Paesaggio",
+      "crediti": "Giovanni Dall'Orto / Wikimedia Commons, attribuzione"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/7581_-_Francesco_Sforza_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg/1280px-7581_-_Francesco_Sforza_-_Museo_del_Paesaggio_%28Verbania%29_-_Foto_Giovanni_Dall%27Orto%2C_8-Jan-2012.jpg",
+      "didascalia": "Medaglione con Francesco Sforza, 1494-1499, dipinto murale staccato da Invorio Inferiore. Verbania, Museo del Paesaggio",
+      "crediti": "Giovanni Dall'Orto / Wikimedia Commons, attribuzione"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "antico",
+     "fregi"
+    ]
+   }
+  ],
+  "wikidata": ""
+ },
+ {
+  "id": "milano-palazzo-ragione",
+  "nome": "Palazzo della Ragione (Broletto Nuovo)",
+  "comune": "Milano",
+  "prov": "MI",
+  "regione": "Lombardia",
+  "lat": 45.46487,
+  "lon": 9.18782,
+  "approx": false,
+  "kq": "Broletto Milano fregio milizie",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Salone maggiore: fregio con le milizie cittadine",
+    "collocazione": "Milano, piazza Mercanti, Palazzo della Ragione (Broletto Nuovo, costruito nel 1228-1233), salone maggiore al piano superiore.",
+    "autore": "Bottega vicina al Maestro di Bonamico Taverna.",
+    "committenza": "Probabilmente Pagano della Torre (morto nel 1241), capo della Credenza di Sant’Ambrogio, come committente o ispiratore.",
+    "soggetto": "Fregio a riquadri, ciascuno con un cartiglio, raffigurante i soldati della milizia cittadina raggruppati per provenienza territoriale; i 34 riquadri superstiti riguardano soldati della media e alta Brianza.",
+    "iconografia": "Il ciclo, il più importante dipinto murale milanese della prima metà del Duecento, esaltava l’organizzazione militare del comune e la fazione popolare guidata dai della Torre.",
+    "cronologia": "1240 circa",
+    "da": 1235,
+    "a": 1245,
+    "fonti": "Soggetto, datazione, attribuzione e committenza: Spiriti 2019 (abstract); data di costruzione del palazzo: voce «Palazzo della Ragione, Milan», Wikipedia.",
+    "bib": [
+     "A. Spiriti, *Il ciclo profano duecentesco del Broletto di Milano: novità e considerazioni*, in “Rivista d’Arte”, s. 5, 9, 2019, pp. 1-27."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Su prenotazione",
+    "visita": "Il salone è sede di mostre; verificare l’apertura.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/4840_-_Milano_-_Palazzo_della_Ragione_-_Fregio_affrescato_medievale_-_Foto_Giovanni_Dall%27Orto%2C_13-June-2008.jpg/1280px-4840_-_Milano_-_Palazzo_della_Ragione_-_Fregio_affrescato_medievale_-_Foto_Giovanni_Dall%27Orto%2C_13-June-2008.jpg",
+      "didascalia": "Fregio con le milizie cittadine, 1240 circa, dipinto murale. Milano, Palazzo della Ragione",
+      "crediti": "Giovanni Dall'Orto / Wikimedia Commons, attribuzione"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/4843_-_Milano_-_Palazzo_della_Ragione_-_Fregio_affrescato_medievale_-_Foto_Giovanni_Dall%27Orto%2C_13-June-2008.jpg/1280px-4843_-_Milano_-_Palazzo_della_Ragione_-_Fregio_affrescato_medievale_-_Foto_Giovanni_Dall%27Orto%2C_13-June-2008.jpg",
+      "didascalia": "Fregio con le milizie cittadine, particolare, 1240 circa, dipinto murale. Milano, Palazzo della Ragione",
+      "crediti": "Giovanni Dall'Orto / Wikimedia Commons, attribuzione"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "storia",
+     "araldica",
+     "fregi"
+    ]
+   }
+  ],
+  "wikidata": ""
+ },
+ {
+  "id": "savona-monte-di-pieta",
+  "nome": "Palazzo del Monte di Pietà",
+  "comune": "Savona",
+  "prov": "SV",
+  "regione": "Liguria",
+  "lat": 44.30785,
+  "lon": 8.4812,
+  "approx": true,
+  "kq": "Savona Monte di Pietà stemmi Della Rovere",
+  "tipo": "palazzo",
+  "ambienti": [
+   {
+    "nome": "Decorazione araldica",
+    "collocazione": "Savona, palazzo del Monte di Pietà (via Aonzo 9), dimora medievale ampliata dopo il 1479, quando Sisto IV vi istituì il Monte di Pietà; oggi sede del Museo della Ceramica.",
+    "autore": "Pittore ligure.",
+    "committenza": "Monte di Pietà di Savona, fondato da papa Sisto IV della Rovere con il nipote Giuliano, poi Giulio II.",
+    "soggetto": "Stemmi della Rovere e di altre famiglie dipinti a parete.",
+    "iconografia": "Gli stemmi celebrano i fondatori savonesi del Monte, la cui insegna, la rovere, segnava l’istituzione nata dalla munificenza del papa concittadino.",
+    "cronologia": "Fine del Quattrocento",
+    "da": 1479,
+    "a": 1499,
+    "fonti": "Storia dell’edificio e fondazione del Monte nel 1479: Museo della Ceramica di Savona, pagina «Palazzo del Monte di Pietà»; soggetto e datazione al XV secolo: didascalie delle fotografie su Wikimedia Commons.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Visibile nel percorso del Museo della Ceramica.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Savona%2C_palazzo_del_monte_di_piet%C3%A0%2C_stemmi_della_rovere_e_altri%2C_xv_secolo.jpg/1280px-Savona%2C_palazzo_del_monte_di_piet%C3%A0%2C_stemmi_della_rovere_e_altri%2C_xv_secolo.jpg",
+      "didascalia": "Stemmi della Rovere e di altre famiglie, XV secolo, dipinto murale. Savona, palazzo del Monte di Pietà",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Museo_della_Ceramica_di_Savona%2C_Affreschi%2C_Palazzo_Monte_di_Piet%C3%A0_Courtesy.jpg/1280px-Museo_della_Ceramica_di_Savona%2C_Affreschi%2C_Palazzo_Monte_di_Piet%C3%A0_Courtesy.jpg",
+      "didascalia": "Affreschi del palazzo del Monte di Pietà, XV secolo. Savona, Museo della Ceramica",
+      "crediti": "Museo della Ceramica di Savona / Wikimedia Commons, CC0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ],
+  "wikidata": ""
+ },
+ {
+  "id": "treviso-casa-gobbato",
+  "nome": "Casa Gobbato (via Municipio)",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6665,
+  "lon": 12.2434,
+  "approx": true,
+  "kq": "Treviso casa Gobbato affreschi",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Portico: partiture geometriche e satiro pifferaio (staccati)",
+    "collocazione": "Treviso, casa Gobbato in via Municipio, portico dell’edificio romanico nel cortile; distrutto l’edificio, gli affreschi furono staccati da Mario Botter nel 1934 e portati al Museo Civico.",
+    "autore": "Pittore trevigiano; la scheda di catalogo segnala influssi romagnoli.",
+    "committenza": "Non nota.",
+    "soggetto": "Partiture geometriche; satiro che suona il piffero.",
+    "iconografia": "Uno dei più antichi esempi di decorazione domestica trevigiana, in cui le partiture geometriche si accompagnano a figure ornamentali di gusto profano come il satiro musicante.",
+    "cronologia": "1290 circa",
+    "da": 1280,
+    "a": 1300,
+    "fonti": "Provenienza, stacco del 1934 e influssi romagnoli: Catalogo generale dei Beni Culturali, scheda ICCD2171906 (con rinvio a Menegazzi 1962); soggetti e data: didascalie dei Musei Civici di Treviso nelle fotografie di Wikimedia Commons.",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Esposti ai Musei Civici di Treviso, complesso di Santa Caterina.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Scuola_trevigiana%2C_affreschi_da_casa_gobbato_in_via_municipio%2C_1290_ca.%2C_satiro_pifferaio.jpg/1280px-Scuola_trevigiana%2C_affreschi_da_casa_gobbato_in_via_municipio%2C_1290_ca.%2C_satiro_pifferaio.jpg",
+      "didascalia": "Pittore trevigiano, Satiro pifferaio, 1290 circa, dipinto murale staccato da casa Gobbato. Treviso, Musei Civici, Santa Caterina",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Scuola_trevigiana%2C_affreschi_da_casa_gobbato_in_via_municipio%2C_1290_ca.%2C_partiture_geometriche.jpg/1280px-Scuola_trevigiana%2C_affreschi_da_casa_gobbato_in_via_municipio%2C_1290_ca.%2C_partiture_geometriche.jpg",
+      "didascalia": "Pittore trevigiano, Partiture geometriche, 1290 circa, dipinto murale staccato da casa Gobbato. Treviso, Musei Civici, Santa Caterina",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "bestiario",
+     "musica"
+    ]
+   }
+  ],
+  "wikidata": ""
+ },
+ {
+  "id": "treviso-via-municipio-fregio",
+  "nome": "Casa in via Municipio: fregio con la Temperanza",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6666,
+  "lon": 12.2436,
+  "approx": true,
+  "kq": "Treviso fregio Temperanza udienza reale",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Fregio con la Temperanza e una scena di udienza reale (staccato)",
+    "collocazione": "Treviso, casa in via Municipio; fregio staccato e conservato ai Musei Civici.",
+    "autore": "Pittore trevigiano.",
+    "committenza": "Non nota.",
+    "soggetto": "Temperanza, santi, altri personaggi e una scena di udienza reale.",
+    "iconografia": "Il fregio accosta figure allegoriche e devozionali a una scena di udienza regale, secondo la commistione di temi morali e narrativi propria della decorazione domestica trecentesca a Treviso.",
+    "cronologia": "1340-1350 circa",
+    "da": 1340,
+    "a": 1350,
+    "fonti": "Soggetto, provenienza e data: didascalie dei Musei Civici di Treviso nelle fotografie di Wikimedia Commons.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Esposto ai Musei Civici di Treviso, complesso di Santa Caterina.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Scuola_trevigiana%2C_fregio_con_temperanza%2C_santi%2C_altri_personaggi_e_scena_di_udienza_reale%2C_1340-50_ca.%2C_da_via_municipio%2C_01.jpg/1280px-Scuola_trevigiana%2C_fregio_con_temperanza%2C_santi%2C_altri_personaggi_e_scena_di_udienza_reale%2C_1340-50_ca.%2C_da_via_municipio%2C_01.jpg",
+      "didascalia": "Pittore trevigiano, Fregio con la Temperanza, santi e altri personaggi, 1340-1350 circa, dipinto murale staccato da una casa in via Municipio. Treviso, Musei Civici, Santa Caterina",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Scuola_trevigiana%2C_fregio_con_temperanza%2C_santi%2C_altri_personaggi_e_scena_di_udienza_reale%2C_1340-50_ca.%2C_da_via_municipio%2C_03.jpg/1280px-Scuola_trevigiana%2C_fregio_con_temperanza%2C_santi%2C_altri_personaggi_e_scena_di_udienza_reale%2C_1340-50_ca.%2C_da_via_municipio%2C_03.jpg",
+      "didascalia": "Pittore trevigiano, Fregio con una scena di udienza reale, 1340-1350 circa, dipinto murale staccato da una casa in via Municipio. Treviso, Musei Civici, Santa Caterina",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "storia",
+     "fregi"
+    ]
+   }
+  ],
+  "wikidata": ""
+ },
+ {
+  "id": "treviso-via-umberto-fregio",
+  "nome": "Casa in via Umberto I: fregio con leoni",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6642,
+  "lon": 12.2465,
+  "approx": true,
+  "kq": "Treviso fregio leoni clipei",
+  "tipo": "casa",
+  "ambienti": [
+   {
+    "nome": "Fregio con figura maschile e leoni entro clipei (staccato)",
+    "collocazione": "Treviso, casa in via Umberto I; fregio staccato e conservato ai Musei Civici.",
+    "autore": "Pittore trevigiano.",
+    "committenza": "Non nota.",
+    "soggetto": "Figura maschile e leoni entro clipei.",
+    "iconografia": "Fregio di gusto ancora romanico, con figure entro medaglioni circolari, tra le testimonianze più antiche della pittura domestica trevigiana.",
+    "cronologia": "1275-1300 circa",
+    "da": 1275,
+    "a": 1300,
+    "fonti": "Soggetto, provenienza e data: didascalie dei Musei Civici di Treviso nelle fotografie di Wikimedia Commons.",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Esposto ai Musei Civici di Treviso, complesso di Santa Caterina.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Scuola_trevigiana%2C_fregio_con_figura_maschile_e_leoni_entro_clipei%2C_1275-1300_ca%2C_da_via_umberto_I.jpg/1280px-Scuola_trevigiana%2C_fregio_con_figura_maschile_e_leoni_entro_clipei%2C_1275-1300_ca%2C_da_via_umberto_I.jpg",
+      "didascalia": "Pittore trevigiano, Fregio con figura maschile e leoni entro clipei, 1275-1300 circa, dipinto murale staccato da una casa in via Umberto I. Treviso, Musei Civici, Santa Caterina",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "bestiario"
+    ]
+   }
+  ],
+  "wikidata": ""
+ },
+ {
+  "id": "formigine-castello",
+  "nome": "Castello di Formigine",
+  "comune": "Formigine",
+  "prov": "MO",
+  "regione": "Emilia-Romagna",
+  "lat": 44.5753,
+  "lon": 10.84645,
+  "approx": false,
+  "kq": "Formigine castello camera del Capitano",
+  "tipo": "castello",
+  "ambienti": [
+   {
+    "nome": "Camera del Capitano",
+    "collocazione": "Formigine, castello, camera del Capitano; oggi nel percorso del Museo e Centro di documentazione del Castello.",
+    "autore": "Pittore emiliano.",
+    "committenza": "Pio di Savoia, signori di Carpi e di Formigine.",
+    "soggetto": "Su ogni parete una fascia a fondo rosso con girali vegetali verdi e stemmi Pio, tra cui l’aquila nera ghibellina e lo scudo da torneo con cimiero; sotto la fascia grandi pigne e uccelli rapaci che reggono cartigli con motti; soffitto ligneo dipinto a girali.",
+    "iconografia": "Il programma araldico, studiato da Tusini in rapporto con la decorazione del castello di Carpi e con i sigilli dei Pio, conserva simboli di discendenza femminile di origine trecentesca, riferiti a Flandina Brocchi, moglie di Manfredo Pio.",
+    "cronologia": "Quattrocento (datazione da verificare)",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Descrizione della decorazione e restauri: Catalogo del patrimonio culturale dell’Emilia-Romagna, scheda 171936; committenza e lettura araldica: Tusini 2021 (abstract).",
+    "bib": [
+     "G.L. Tusini, *Il potere dell’ornamento. L’araldica dei Pio di Savoia tra Formigine e Carpi*, in “Il Ducato. Terre Estensi”, 48, 2021, pp. 77-96."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Visitabile nel percorso del Museo del Castello di Formigine.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Castello_di_Formigine_2024_abc48_sala_affrescata.jpg/1280px-Castello_di_Formigine_2024_abc48_sala_affrescata.jpg",
+      "didascalia": "Camera del Capitano, decorazione araldica dei Pio, XV secolo, dipinto murale. Formigine, castello",
+      "crediti": "Patafisik / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Castello_di_Formigine_2024_abc46_sala_affrescata.jpg/1280px-Castello_di_Formigine_2024_abc46_sala_affrescata.jpg",
+      "didascalia": "Camera del Capitano, fascia con stemmi Pio, XV secolo, dipinto murale. Formigine, castello",
+      "crediti": "Patafisik / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
+   }
+  ],
+  "wikidata": ""
  }
 ]
