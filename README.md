@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25558911.svg)](https://doi.org/10.5281/zenodo.25558911)
+
 # Prophane
 
 Atlante delle decorazioni profane del medioevo: cicli di affreschi a soggetto profano dell'Italia settentrionale, 1200–1499.
@@ -19,7 +21,7 @@ In modalità modifica i testi della pagina si correggono direttamente, le schede
 
 Il file `CITATION.cff` contiene la citazione dell'atlante; ogni scheda della pagina dà anche la citazione del singolo ambiente, con indirizzo stabile (`#id-del-sito/numero-ambiente`) e data di consultazione. Dalla sezione «Fonti, crediti e citazione» si scaricano i dati in CSV, GeoJSON e JSON. Licenza: vedi `LICENSE.md`.
 
-Per avere un DOI: collegare questo archivio a Zenodo (zenodo.org, accesso con GitHub, sezione GitHub, attivare `DarioDC28/Prophane`) e pubblicare una «release» su GitHub; Zenodo ne archivia una copia con DOI usando i metadati di `.zenodo.json`.
+DOI: [10.5281/zenodo.25558911](https://doi.org/10.5281/zenodo.25558911) (archivio su Zenodo). Ogni nuova «release» su GitHub viene archiviata automaticamente da Zenodo con un proprio DOI.
 
 ## Crediti
 
