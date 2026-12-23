@@ -12597,9 +12597,9 @@
   "comune": "Venzone",
   "prov": "UD",
   "regione": "Friuli-Venezia Giulia",
-  "lat": 46.3317,
-  "lon": 13.1386,
-  "approx": true,
+  "lat": 46.33369,
+  "lon": 13.13875,
+  "approx": false,
   "kq": "Scontro tra cavalieri (già case Binfar) Venzone",
   "tipo": "casa",
   "ambienti": [
