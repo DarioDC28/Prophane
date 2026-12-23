@@ -68,19 +68,6 @@
    "q": "Andreozzi Piacenza Ipotesi ricerca Piacenza",
    "qs": "Andreozzi Piacenza Ipotesi ricerca Piacenza"
   },
-  "208adca463": {
-   "i": "208adca463",
-   "c": "*Arte»*, XXXVI, 1985, 419/423, pp. 331-335.",
-   "a": "Arte",
-   "y": 1985,
-   "f": [
-    "tesi",
-    "man"
-   ],
-   "s": [],
-   "q": "Arte XXXVI pp",
-   "qs": "Arte XXXVI pp"
-  },
   "4bbf3a9177": {
    "i": "4bbf3a9177",
    "c": "*Atz/Madein*, 1885.",
@@ -208,6 +195,7 @@
  },
  "del": [
   "1bc16ad803",
-  "4e9e959ec9"
+  "4e9e959ec9",
+  "208adca463"
  ]
 }
