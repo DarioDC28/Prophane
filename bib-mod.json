@@ -55,21 +55,6 @@
    "q": "Algeri L’immagine Vergine suoi spostamenti",
    "qs": "Arte lombarda"
   },
-  "1bc16ad803": {
-   "i": "1bc16ad803",
-   "c": "*Andergassen*, 2015.",
-   "a": "Andergassen",
-   "y": 2015,
-   "f": [
-    "atl",
-    "man"
-   ],
-   "s": [
-    "bolzano-wendelstein"
-   ],
-   "q": "Andergassen",
-   "qs": "Andergassen"
-  },
   "4e9e959ec9": {
    "i": "4e9e959ec9",
    "c": "M.R.H. Andrea Biglia, *in Rerum italicarum scriptores*, a cura di L. A.",
@@ -136,7 +121,22 @@
    "s": [],
    "q": "Affò Storia città Parma continuata Parma",
    "qs": "Affò Storia città Parma continuata Parma"
+  },
+  "0d7f3effc1": {
+   "i": "0d7f3effc1",
+   "c": "M. Albertario, *Documenti per la decorazione del Castello di Milano nell’età di Galeazzo Maria Sforza (1466-1476)*, in «Solchi», 7, 2003, pp. 19-62.",
+   "a": "Albertario",
+   "y": 2003,
+   "f": [
+    "visc",
+    "man"
+   ],
+   "s": [],
+   "q": "Albertario Documenti decorazione Castello Milano nell’età",
+   "qs": "Solchi"
   }
  },
- "del": []
+ "del": [
+  "1bc16ad803"
+ ]
 }
