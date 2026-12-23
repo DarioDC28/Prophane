@@ -59,7 +59,7 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 @media(max-width:640px){.rail.mini{display:none}}
 .langb{position:absolute;top:clamp(28px,4vw,48px);left:clamp(24px,7vw,96px);z-index:5;border:1px solid rgba(244,236,216,.6);background:transparent;color:var(--vel);border-radius:99px;padding:8px 16px;min-height:40px;font:600 14px "Hanken Grotesk",sans-serif;cursor:pointer}
 .langb:hover,.langb:focus-visible{background:var(--vel);color:var(--azd)}
-:root[lang=en] #sheet::before{content:"Catalogue entries are written in Italian.";display:block;font-size:13px;font-weight:600;color:var(--mute);margin:10px 0 0}
+:root[lang=en] #sheet .bib::before{content:"References are given in their original language.";display:block;font-size:13px;font-weight:600;color:var(--mute);margin:10px 0 0}
 </style>
 <section id="home" aria-label="Pro:phane">
  <button type="button" class="langb" lang="en">English</button>
@@ -662,7 +662,7 @@ function renderChips(){$('chips').innerHTML=[13,14,15].map(c=>`<button data-c="$
 
 function renderHero(){
  const feat=['torre-aquila','castello-avio','palazzo-noriller','palazzo-nero'].map(id=>S.find(s=>s.id===id)).filter(Boolean);
- $('hero').insertAdjacentHTML('beforeend',feat.map(s=>{const a=s.ambienti[0];const cs=sc(s);return `<article class="slide" style="background:${C[cs[0]]};color:${cs[0]===15?INK:'#fff'}"><div class="txt"><span class="where">${esc(s.comune)} · ${esc(a.cronologia.split('(')[0])}</span><h2>${esc(s.nome)}</h2><p>${esc(a.soggetto)}</p><button class="cta" data-open="${esc(s.id)}">Apri la scheda</button></div><div class="art">${pic(a,cs,s.tipo,true)}</div></article>`}).join(''));
+ $('hero').insertAdjacentHTML('beforeend',feat.map(s=>{const a=s.ambienti[0];const cs=sc(s);return `<article class="slide" style="background:${C[cs[0]]};color:${cs[0]===15?INK:'#fff'}"><div class="txt"><span class="where"><span>${esc(s.comune)}</span> · <span>${esc(a.cronologia.split('(')[0].trim())}</span></span><h2>${esc(s.nome)}</h2><p>${esc(a.soggetto)}</p><button class="cta" data-open="${esc(s.id)}">Apri la scheda</button></div><div class="art">${pic(a,cs,s.tipo,true)}</div></article>`}).join(''));
  const n=$('hero').children.length;
  $('dots').innerHTML=Array.from({length:n},(_,i)=>`<button aria-label="Diapositiva ${i+1}" aria-current="${i===0}" data-i="${i}"></button>`).join('');
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=[...$('hero').children].indexOf(e.target);[...$('dots').children].forEach((d,k)=>d.setAttribute('aria-current',k===i))}}),{root:$('hero'),threshold:.6});
@@ -839,7 +839,7 @@ function renderIdx(){
  const keys=Object.keys(G).sort((a,b)=>idxTab==='t'?TEMI.findIndex(x=>x[0]===a)-TEMI.findIndex(x=>x[0]===b):nm(a).localeCompare(nm(b),'it'));
  document.querySelectorAll('#ixtabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ixt===idxTab));
  $('ixintro').textContent=IXT[idxTab][1];
- $('ixlist').innerHTML=keys.map(k=>{const L=G[k],op=k===idxOpen;return `<li class="ix" id="ix-${k}"><button class="ixh" data-ix="${k}" aria-expanded="${op}"><span>${esc(nm(k))}</span><small>${L.length} ${L.length>1?'ambienti':'ambiente'}</small></button><ol${op?'':' hidden'}>${L.map(([s,a,i])=>`<li><button class="ixr" data-open="${esc(s.id)}" data-t="${i}">${pic(a,cents(a.da,a.a),null,true)}<span><b>${esc(a.nome)}</b><small>${esc(s.nome)}, ${esc(s.comune)} · ${esc(a.cronologia.split('(')[0])}</small></span></button><button class="cmpb" data-cmp="${esc(s.id)}/${i}" aria-pressed="${CMP.includes(s.id+'/'+i)}">Confronta</button></li>`).join('')}</ol></li>`}).join('')||'<li class="bibempty">Nessuna voce.</li>';
+ $('ixlist').innerHTML=keys.map(k=>{const L=G[k],op=k===idxOpen;return `<li class="ix" id="ix-${k}"><button class="ixh" data-ix="${k}" aria-expanded="${op}"><span>${esc(nm(k))}</span><small>${L.length} ${L.length>1?'ambienti':'ambiente'}</small></button><ol${op?'':' hidden'}>${L.map(([s,a,i])=>`<li><button class="ixr" data-open="${esc(s.id)}" data-t="${i}">${pic(a,cents(a.da,a.a),null,true)}<span><b>${esc(a.nome)}</b><small>${esc(s.nome)}, <span>${esc(s.comune)}</span> · <span>${esc(a.cronologia.split('(')[0].trim())}</span></small></span></button><button class="cmpb" data-cmp="${esc(s.id)}/${i}" aria-pressed="${CMP.includes(s.id+'/'+i)}">Confronta</button></li>`).join('')}</ol></li>`}).join('')||'<li class="bibempty">Nessuna voce.</li>';
 }
 function hideDrawer(){if(!cur)return;cur=null;$('drawer').classList.remove('open');$('drawer').setAttribute('aria-hidden','true');$('veil').classList.remove('on');document.body.style.overflow=''}
 $('ixtabs').addEventListener('click',e=>{const b=e.target.closest('[data-ixt]');if(b)location.hash='#indici/'+b.dataset.ixt});
@@ -888,18 +888,26 @@ const ENR=[[/^(\d+) ambienti$/,"$1 rooms"],[/^1 ambiente$/,"1 room"],[/^(\d+) si
 
 let LANG='it';try{LANG=localStorage.getItem('atl-lang')||'it'}catch(e){}
 const ORT=new WeakMap(),ORA=new WeakMap();
-const trS=t=>{if(EN[t])return EN[t];for(const [r,s] of ENR)if(r.test(t))return t.replace(r,s);return null};
+const cyrb53=(s,seed=0)=>{let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0,ch;i<s.length;i++){ch=s.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507);h1^=Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507);h2^=Math.imul(h1^(h1>>>13),3266489909);return(4294967296*(2097151&h2)+(h1>>>0)).toString(16)};
+let TM=null,TMP=null;
+function loadTM(){if(!TMP)TMP=fetch('tm-en.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{TM=j;if(LANG==='en')trAll(document.body)}).catch(()=>{});return TMP}
+const MESI={gennaio:'January',febbraio:'February',marzo:'March',aprile:'April',maggio:'May',giugno:'June',luglio:'July',agosto:'August',settembre:'September',ottobre:'October',novembre:'November',dicembre:'December'};
+const enDate=d=>d.replace(/[a-z]+/g,m=>MESI[m]||m);
+ENR.push([/^«(.+)», in (.+), scheda di Pro:phane\. Atlante delle decorazioni profane del medioevo, a cura di Dario De Cristofaro, Zenodo, (\S+), (\S+) \(consultato il (.+)\)\.$/,(m,n,si,doi,u,d)=>`«${(TM&&TM[cyrb53(n)])||n}», in ${si.split(', ').map(x=>(TM&&TM[cyrb53(x)])||x).join(', ')}, entry in Pro:phane. Atlante delle decorazioni profane del medioevo, ed. by Dario De Cristofaro, Zenodo, ${doi}, ${u} (accessed ${enDate(d)}).`]);
+ENR.push([/^D\. De Cristofaro \(a cura di\), (Pro:phane\. Atlante delle decorazioni profane del medioevo), versione di (\S+) (\d{4}), Zenodo, (\S+)$/,(m,ti,mo,y,u)=>`D. De Cristofaro (ed.), ${ti}, version of ${enDate(mo)} ${y}, Zenodo, ${u}`]);
+const tmGet=x=>{if(!TM)return null;let p='',s='';if(x.startsWith('· ')){p='· ';x=x.slice(2)}if(/[,;:.]$/.test(x)){const v=TM[cyrb53(x)];if(v)return p+v;s=x.slice(-1);x=x.slice(0,-1)}const v=TM[cyrb53(x)];return v?p+v+s:null};
+const trS=t=>{if(EN[t])return EN[t];if(TM){let v=tmGet(t);if(v)return v;const m=t.match(/^(.+) (\(\d{3,4}(?:–\d{3,4})?\))$/);if(m&&(v=tmGet(m[1])))return v+' '+m[2];if(t.includes(', ')&&t.length<200){let ch=false;const r=t.split(', ').map(x=>{const y=tmGet(x)||EN[x];if(y){ch=true;return y}return x});if(ch)return r.join(', ')}}for(const [r,s] of ENR)if(r.test(t))return t.replace(r,s);return null};
 function trText(n){const raw=ORT.has(n)?ORT.get(n):n.nodeValue,t=raw.trim();if(!t)return;
  if(LANG==='en'){const en=trS(t);if(en){if(!ORT.has(n))ORT.set(n,raw);const v=raw.replace(t,en);if(n.nodeValue!==v)n.nodeValue=v}}
  else if(ORT.has(n)){const v=ORT.get(n);ORT.delete(n);if(n.nodeValue!==v)n.nodeValue=v}}
-function trEl(el){for(const at of ['aria-label','placeholder','title']){if(!el.hasAttribute(at))continue;let m=ORA.get(el);const raw=m&&m[at]!=null?m[at]:el.getAttribute(at);
+function trEl(el){for(const at of ['aria-label','placeholder','title','alt']){if(!el.hasAttribute(at))continue;let m=ORA.get(el);const raw=m&&m[at]!=null?m[at]:el.getAttribute(at);
  if(LANG==='en'){const en=trS(raw.trim());if(en){if(!m){m={};ORA.set(el,m)}if(m[at]==null)m[at]=raw;if(el.getAttribute(at)!==en)el.setAttribute(at,en)}}
  else if(m&&m[at]!=null){el.setAttribute(at,m[at]);delete m[at]}}}
 function trAll(root){if(root.nodeType===3){trText(root);return}if(root.nodeType!==1||root.closest&&root.closest('script,style,#ed,#bibed,#lg,#set,[contenteditable=true]'))return;
  trEl(root);const w=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeType===1&&/^(SCRIPT|STYLE|svg)$/i.test(n.nodeName)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
  let n;while(n=w.nextNode()){n.nodeType===3?trText(n):trEl(n)}}
 const trMO=new MutationObserver(ms=>{if(LANG!=='en')return;for(const m of ms){if(m.type==='characterData')trText(m.target);else m.addedNodes.forEach(trAll)}});
-function setLang(l){if(document.body.classList.contains('adm'))l='it';LANG=l;try{localStorage.setItem('atl-lang',l)}catch(e){}document.documentElement.lang=l;trMO.disconnect();trAll(document.body);if(l==='en')trMO.observe(document.body,{subtree:true,childList:true,characterData:true});document.querySelectorAll('.langb').forEach(b=>{b.textContent=l==='en'?'Italiano':'English';b.setAttribute('lang',l==='en'?'it':'en')})}
+function setLang(l){if(document.body.classList.contains('adm'))l='it';LANG=l;if(l==='en')loadTM();try{localStorage.setItem('atl-lang',l)}catch(e){}document.documentElement.lang=l;trMO.disconnect();trAll(document.body);if(l==='en')trMO.observe(document.body,{subtree:true,childList:true,characterData:true});document.querySelectorAll('.langb').forEach(b=>{b.textContent=l==='en'?'Italiano':'English';b.setAttribute('lang',l==='en'?'it':'en')})}
 document.addEventListener('click',e=>{if(e.target.closest('.langb'))setLang(LANG==='en'?'it':'en')});
 
 /* ---------- testi modificabili ---------- */
