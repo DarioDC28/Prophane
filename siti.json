@@ -19335,5 +19335,47 @@
     ]
    }
   ]
+ },
+ {
+  "id": "como-broletto",
+  "nome": "Broletto",
+  "comune": "Como",
+  "prov": "CO",
+  "regione": "Lombardia",
+  "lat": 45.8116,
+  "lon": 9.0839,
+  "approx": false,
+  "kq": "Como Broletto affreschi Trecento",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Salone: il Giovane e la Morte e fregio con stemmi (staccati)",
+    "collocazione": "Como, Broletto, salone del palazzo comunale; affreschi staccati nel 1897 dal restauratore Giuseppe Steffanoni per incarico del Comune, poi al museo civico di palazzo Giovio e oggi nella Pinacoteca civica di Palazzo Volpi (sezione medievale).",
+    "autore": "Primo Maestro di Santa Margherita (attribuito da C. Travi).",
+    "committenza": "Comune di Como.",
+    "soggetto": "Il Giovane e la Morte; fregio con tre scudi tra due cornici a motivi geometrici: al centro l’aquila imperiale nera su fondo ocra, ai lati due scudi inquartati di rosso e d’argento con due cerchi concentrici al centro, sormontati da una fascia con tre aquile imperiali.",
+    "iconografia": "Nel salone del governo cittadino l’ammonimento morale del Giovane sorpreso dalla Morte si accompagnava alle insegne imperiali e a quelle che un articolo del 1898 riconosceva come l’antico stemma di Como, a sottolineare la fedeltà ghibellina del Comune.",
+    "cronologia": "1315-1330 circa",
+    "da": 1315,
+    "a": 1330,
+    "fonti": "Collocazione, stacco del 1897, attribuzione, cronologia (Gregori 1980: entro il 1330; Travi 1989: 1315-1330), araldica, restauro di Pinin Brambilla (1989) e bibliografia: Catalogo generale dei Beni Culturali, scheda ICCD8299411 (fregio con stemmi, inv. 432).",
+    "bib": [
+     "C. Travi, *Il Trecento a Como. Gli affreschi del Maestro di Santa Margherita*, catalogo della mostra (Como, 1989), Como 1989, pp. 11-45.",
+     "C. Travi, in *Pittura a Como e nel Canton Ticino dal Mille al Settecento*, a cura di M. Gregori, Milano 1994, p. 255."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Frammenti nella Pinacoteca civica di Palazzo Volpi a Como; verificare se esposti.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "virtu",
+     "fregi"
+    ]
+   }
+  ]
  }
 ]
