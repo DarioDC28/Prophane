@@ -19467,5 +19467,58 @@
     ]
    }
   ]
+ },
+ {
+  "id": "montechiarugolo-castello",
+  "nome": "Castello Torelli",
+  "comune": "Montechiarugolo",
+  "prov": "PR",
+  "regione": "Emilia-Romagna",
+  "lat": 44.6939,
+  "lon": 10.4232,
+  "approx": true,
+  "kq": "Montechiarugolo castello loggia",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia del Belvedere: stemmi Torelli e Visconti",
+    "collocazione": "Montechiarugolo, castello, loggia del Belvedere: pareti e parapetto della loggia a colonnine di arenaria con soffitto a travi lignee.",
+    "autore": "Non documentato.",
+    "committenza": "Torelli, conti di Montechiarugolo: Guido Torelli, condottiero dei Visconti, ricevette il feudo nel 1406 e ricostruì il castello; il feudo fu elevato a contea nel 1428.",
+    "soggetto": "Stemmi dei Torelli e dei Visconti su un reticolo di losanghe verdi e rosse, con iscrizioni che ricordano le vicende principali della famiglia; sulla parete di fondo il biscione visconteo entro una cornice.",
+    "iconografia": "L’accostamento delle insegne Torelli a quelle dei Visconti esibisce sulla loggia, affacciata sulla val d’Enza, il legame del casato con i signori di Milano da cui derivava il feudo.",
+    "cronologia": "XV secolo",
+    "da": 1406,
+    "a": 1499,
+    "fonti": "Collocazione, soggetti, iscrizioni, cronologia generica (XV secolo) e storia del castello: Patrimonio culturale dell’Emilia-Romagna, scheda «Castello di Montechiarugolo» (card 224886). Investitura del 1406 e ricostruzione quattrocentesca di Guido Torelli: Museionline, scheda «Castello di Montechiarugolo». Il limite del 1406 è dedotto dall’investitura.",
+    "bib": [
+     "G. Capacchi, *Castelli parmigiani*, Parma 1997 (5a ed.).",
+     "D. Romagnoli, *Il “progetto castelli” per la provincia di Parma*, in *Castelli medievali e neomedievali in Emilia-Romagna*, a cura di M.G. Muzzarelli e A. Campanini, Bologna 2006."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Castello visitabile con visite guidate.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Castello_%28Montechiarugolo%29_-_loggiato_3_2024-04-14.jpg/1280px-Castello_%28Montechiarugolo%29_-_loggiato_3_2024-04-14.jpg",
+      "didascalia": "La loggia con la decorazione a losanghe e, sul fondo, il biscione visconteo.",
+      "crediti": "Parma1983 / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Castello_%28Montechiarugolo%29_-_loggiato_1_2024-04-14.jpg/1280px-Castello_%28Montechiarugolo%29_-_loggiato_1_2024-04-14.jpg",
+      "didascalia": "Il biscione visconteo dipinto sulla parete di fondo della loggia.",
+      "crediti": "Parma1983 / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia",
+     "fregi"
+    ]
+   }
+  ]
  }
 ]
