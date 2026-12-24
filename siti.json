@@ -13773,11 +13773,13 @@
     "cronologia": "1260–1270",
     "da": 1260,
     "a": 1270,
-    "fonti": "Castronovo s.d., §1.2 e nota 3.",
+    "fonti": "Castronovo s.d., §1.2 e nota 3. Castronovo 2021, pp. 149-150 (che rinvia a Donato 2011), legge il fregio come arte pubblica del Comune autonomo e ne propone una datazione intorno al 1230; ne elenca anche i soggetti: duelli giudiziari, assedi, combattimenti con saraceni e fiere, scene erotiche, musici.",
     "bib": [
      "S. Castronovo, *Pittura murale e soffitti dipinti nei castelli, caseforti e edifici civili di Piemonte, Valle d’Aosta e Savoia (fine XIII-metà XVI secolo)*, contributo a convegno, s.l. s.d.",
      "M.L. Gavazzoli Tomea, *Villard de Honnecourt e Novara. I topoi iconografici delle pitture profane del Broletto*, in “Arte Lombarda”, 52, 1979, pp. 31-52.",
-     "M.L. Meneghetti, *Storie al muro. Temi e personaggi della letteratura profana nell’arte medievale*, Torino 2015, p. 126."
+     "M.L. Meneghetti, *Storie al muro. Temi e personaggi della letteratura profana nell’arte medievale*, Torino 2015, p. 126.",
+     "G. Donato, *Arte pubblica a Novara: dall’Arengo al Palazzo del Podestà*, in *Il complesso monumentale del Broletto di Novara*, Torino 2011, pp. 39-61 (sul fregio pp. 46-49).",
+     "S. Castronovo, *Temi cavallereschi nella produzione figurativa di Piemonte e Savoia tra XIII e XIV secolo. Aggiornamenti*, in *Temi epici e cavallereschi in Italia. Tra letteratura e immagini* (*XII-XV secolo*), a cura di I. Molteni e I. Quadri, Padova 2021 (“Quaderni di Francigena”, 3), pp. 139-184, in part. pp. 149-150."
     ],
     "extra": [],
     "motivo": "battaglia",
@@ -19417,6 +19419,49 @@
      "amore",
      "araldica",
      "paesaggio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "santambrogio-torino-torre",
+  "nome": "Torre del borgo (Biblioteca comunale)",
+  "comune": "Sant'Ambrogio di Torino",
+  "prov": "TO",
+  "regione": "Piemonte",
+  "lat": 45.0978,
+  "lon": 7.365,
+  "approx": true,
+  "kq": "Sant'Ambrogio di Torino torre affreschi dame",
+  "tipo": "torre",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala del primo piano: la «camera pinta» con le dame danzanti",
+    "collocazione": "Sant'Ambrogio di Torino, torre addossata alla cinta del borgo, oggi sede della Biblioteca comunale; sala del primo piano. Si conserva in misura apprezzabile solo la parete ovest, in parte nascosta da tramezzi e da una scala metallica.",
+    "autore": "Pittore non identificato, di linguaggio gotico lineare.",
+    "committenza": "Non documentata; il borgo apparteneva all’abbazia benedettina di San Michele della Chiusa e la sala ospitava probabilmente la camera domini Abbatis.",
+    "soggetto": "Quattro registri: in basso fregio geometrico a triangoli rossi e bianchi con tondi per stemmi (uno forse con la croce sabauda); animali in lotta (cavalli, capre, leoni) rivolti verso l’ingresso; loggia di otto arcate con figure femminili che si tengono per mano, quattro superstiti; nastro prospettico.",
+    "iconografia": "Le figure femminili sotto la loggia sono lette in via preferenziale come le sette Arti liberali con la Filosofia, ma restano possibili altre interpretazioni (Virtù, una danza). La sala è confrontata con la casa dei Canonici di Susa, Chianocco, Theys e il palazzo arcivescovile di Vienne.",
+    "cronologia": "1250 circa",
+    "da": 1245,
+    "a": 1255,
+    "fonti": "Collocazione, committenza, soggetti, lettura iconografica, confronti, datazione, restauri (1983, 1999, 2009) e bibliografia: Castronovo 2021, pp. 150-152 e note 41-46 (che riassume Favro 2005). Tema «profano insolito» delle dame danzanti: Valle di Susa. Tesori di arte e cultura alpina, scheda «Borgo medievale di Sant'Ambrogio».",
+    "bib": [
+     "V. Favro, *Una “camera pinta” in Valle di Susa. Gli affreschi della torre di Sant’Ambrogio*, in “Segusium”, 42, 44, 2005, pp. 11-36.",
+     "S. Castronovo, *Temi cavallereschi nella produzione figurativa di Piemonte e Savoia tra XIII e XIV secolo. Aggiornamenti*, in *Temi epici e cavallereschi in Italia. Tra letteratura e immagini* (*XII-XV secolo*), a cura di I. Molteni e I. Quadri, Padova 2021 (“Quaderni di Francigena”, 3), pp. 139-184, in part. pp. 149-150."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "La torre ospita la Biblioteca comunale; verificare l’accesso alla sala negli orari di apertura o tramite Valle di Susa. Tesori di arte e cultura alpina.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "virtu",
+     "fregi"
     ]
    }
   ]
