@@ -19636,5 +19636,43 @@
     ]
    }
   ]
+ },
+ {
+  "id": "lavenone-palazzo-baga",
+  "nome": "Palazzo Baga",
+  "comune": "Lavenone",
+  "prov": "BS",
+  "regione": "Lombardia",
+  "lat": 45.739,
+  "lon": 10.4385,
+  "approx": true,
+  "kq": "Lavenone Palazzo Baga affresco facciata",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata principale: trifora dipinta con due teste entro medaglioni",
+    "collocazione": "Lavenone (Valle Sabbia), Palazzo Baga, facciata principale; la pittura è riemersa durante i saggi esterni sotto circa un centimetro di intonaco grigio.",
+    "autore": "Non identificato.",
+    "committenza": "Non documentata; le due teste raffigurano probabilmente i proprietari del palazzo.",
+    "soggetto": "Una nicchia con una trifora dipinta, affiancata da due teste di ottima fattura entro medaglioni.",
+    "iconografia": "Le teste in medaglione, interpretate come ritratti dei padroni di casa, esibiscono sulla facciata l’identità della famiglia committente accanto a una finta architettura gotica.",
+    "cronologia": "Prima metà del XV secolo",
+    "da": 1400,
+    "a": 1450,
+    "fonti": "Scoperta, collocazione, soggetti, interpretazione delle teste, datazione e restauro (diretto da Leonardo Gatti, concluso nel 2026): «Il Giorno», 3 luglio 2026, articolo sull’inaugurazione del restauro di Palazzo Baga e della Biblioteca comunale di Lavenone. Il restauratore la considera forse la scoperta più importante degli ultimi decenni in Valle Sabbia.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Facciata visibile dalla strada; il palazzo, restaurato, è stato inaugurato il 4 luglio 2026.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "fregi"
+    ]
+   }
+  ]
  }
 ]
