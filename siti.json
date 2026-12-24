@@ -19377,5 +19377,48 @@
     ]
    }
   ]
+ },
+ {
+  "id": "civate-casa-pellegrino",
+  "nome": "Casa del Pellegrino",
+  "comune": "Civate",
+  "prov": "LC",
+  "regione": "Lombardia",
+  "lat": 45.8274,
+  "lon": 9.3456,
+  "approx": true,
+  "kq": "Civate Casa del Pellegrino affreschi",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Due camere picte al primo piano: storie di caccia e d’amore",
+    "collocazione": "Civate, Casa del Pellegrino (via Cà Nova 12), primo piano, settore quattrocentesco settentrionale: due stanze affrescate. L’edificio, già ospedale del monastero di San Calocero, è di proprietà della parrocchia dei Santi Vito e Modesto.",
+    "autore": "Pittore di ambito lombardo, non identificato.",
+    "committenza": "Non documentata; lo stemma gentilizio della seconda camera è riferito alla famiglia de Madijs ed è stata avanzata, senza conferme, l’ipotesi di una commemorazione nuziale.",
+    "soggetto": "Prima camera: caccia continua alla lepre, al cervo e al cinghiale con battitore, cani e ghepardi; coppia cortese che si scambia doni (frutti, fiori, una melagrana). Seconda camera: giovane a cavallo con il falcone che caccia anatre in una palude; dama dall’elaborata acconciatura presso una fontana marmorea; caccia al cervo sotto una Crocifissione entro sole raggiato, accanto allo stemma.",
+    "iconografia": "Le scene si svolgono entro una recinzione di grandi fiori e richiamano il giardino d’amore cortese, con la fontana e lo scambio di doni come allusione al fidanzamento; il monogramma bernardiniano IHS nella prima camera e la Crocifissione nella seconda sono gli unici elementi devozionali. I costumi trovano i confronti più vicini nella sala dei Vizi e delle Virtù del castello di Masnago; la scheda richiama anche la sala dei Giochi di palazzo Borromeo, la Bicocca degli Arcimboldi, Oreno, Cassine e Pallanza.",
+    "cronologia": "1440-1460 circa",
+    "da": 1440,
+    "a": 1460,
+    "fonti": "Collocazione, soggetti, stemma, ipotesi nuziale, confronti, cronologia, restauro (Giacomo Luzzana, 2009) e bibliografia: Catalogo SIRBeC, scheda OARL LC240-00008 (ciclo «Scene cortesi e di caccia», Casa del Pellegrino). Proprietà e storia dell’edificio: SIRBeC, scheda ARL LC120-00069. Visite: Associazione Luce Nascosta.",
+    "bib": [
+     "*Storie di caccia e d’amore. Gli affreschi cortesi del ’400 scoperti a Civate*, Lecco 2009.",
+     "A. Borghi, scheda, in *Arte e territorio. Restituzioni 2001-2005*, Lecco 2010, pp. 158-161."
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite guidate a cura dell’Associazione Luce Nascosta (di norma la domenica pomeriggio), su prenotazione.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "amore",
+     "araldica",
+     "paesaggio"
+    ]
+   }
+  ]
  }
 ]
