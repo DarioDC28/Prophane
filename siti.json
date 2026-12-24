@@ -19565,5 +19565,51 @@
     ]
    }
   ]
+ },
+ {
+  "id": "clusane-castello-carmagnola",
+  "nome": "Castello Carmagnola (castello Oldofredi)",
+  "comune": "Iseo (Clusane)",
+  "prov": "BS",
+  "regione": "Lombardia",
+  "lat": 45.6608,
+  "lon": 10.0046,
+  "approx": true,
+  "kq": "Clusane castello Carmagnola",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Fregio esterno sottogronda: scene di vita cavalleresca",
+    "collocazione": "Clusane d’Iseo, castello Carmagnola (via Porto): fascia decorativa sotto il tetto delle tre facciate non rivolte verso il lago.",
+    "autore": "Ambito lombardo, non identificato.",
+    "committenza": "Non documentata. Il castello, costruito nel Trecento probabilmente dagli Oldofredi, passò nel 1412 a Pandolfo III Malatesta; nel 1428 Venezia lo donò al conte Francesco Bussone detto il Carmagnola e, dopo la sua esecuzione nel 1432, fu acquistato dalla famiglia bresciana Sala.",
+    "soggetto": "Scene di vita cavalleresca: caccia, vita campestre e vedute di città.",
+    "iconografia": "Il fregio esterno esibiva verso il borgo un repertorio cortese di svaghi signorili e di paesaggio, simile a quello dei fregi interni delle residenze lombarde del Quattrocento.",
+    "cronologia": "XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Collocazione, soggetti, cronologia (su base stilistica), ambito, stato di conservazione (cattivo, con sbiadimenti e cadute di colore): Catalogo generale dei Beni Culturali, scheda ICCD13636663. Storia del castello: Visit Lake Iseo, scheda «Carmagnola Castle in Clusane». Il catalogo cita Treccani 1961, vol. I, p. 905, e Boschi 1980.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Il fregio è visibile dall’esterno; per gli interni verificare con la proprietà.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Castello_Carmagnola_Clusane.JPG/1280px-Castello_Carmagnola_Clusane.JPG",
+      "didascalia": "Veduta del castello dal lato verso il paese.",
+      "crediti": "Lkcl it / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "lavoro",
+     "paesaggio",
+     "fregi"
+    ]
+   }
+  ]
  }
 ]
