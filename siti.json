@@ -19520,5 +19520,50 @@
     ]
    }
   ]
+ },
+ {
+  "id": "conegliano-casa-re-di-cipro",
+  "nome": "Casa Carpani detta casa del Re di Cipro",
+  "comune": "Conegliano",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.8868,
+  "lon": 12.298,
+  "approx": true,
+  "kq": "Conegliano casa del Re di Cipro",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Decorazione dipinta con tralci di melograno e animali",
+    "collocazione": "Conegliano, casa Carpani detta casa del Re di Cipro, nel centro storico; la scheda non specifica se la decorazione si trovi in facciata o sotto il portico.",
+    "autore": "Dario di Giovanni da Treviso (attribuito su base bibliografica).",
+    "committenza": "Non documentata; in facciata una formella lapidea con lo stemma della famiglia Montalban è datata a partire dal 1474.",
+    "soggetto": "Ciclo decorativo con tralci di melograno e animali; un riquadro con motivi geometrici e vegetali stilizzati (150 × 270 cm).",
+    "iconografia": "Il repertorio a tralci di melograno abitati da animali riprende i motivi dei tessuti di lusso del Quattrocento, trasferiti sul muro come parato dipinto.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1440,
+    "a": 1498,
+    "fonti": "Soggetti, attribuzione, tecnica, misure, stato di conservazione (mediocre e cattivo): Catalogo generale dei Beni Culturali, schede ICCD8451604 (ciclo con tralci di melograno e animali), ICCD8451610 (motivi geometrici e vegetali) e ICCD8451618 (stemma Montalban). La lettura del repertorio come parato dipinto è nostra. Il catalogo cita, senza titolo, De Mas 1972 e Caniato, Baldissin Molli 1987.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Proprietà privata; il portico affaccia sulla via pubblica.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Conegliano_-_Casa_del_Re_di_Cipro_-_Foto_di_Paolo_Steffan.jpg",
+      "didascalia": "La facciata con il portico ad archi acuti e la formella con lo stemma Montalban.",
+      "crediti": "Paolo Steffan / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "bestiario",
+     "araldica"
+    ]
+   }
+  ]
  }
 ]
