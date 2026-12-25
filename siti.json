@@ -19350,7 +19350,23 @@
     "motivo": "battaglia",
     "visitabile": "Sì",
     "visita": "La rocca è aperta al pubblico dopo i restauri; informazioni presso il Comune di Montefiore Conca.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Una_battaglia_antica_nella_sala_dell_Imperatore.jpg/1280px-Una_battaglia_antica_nella_sala_dell_Imperatore.jpg",
+      "didascalia": "Sala dell’Imperatore, scena di battaglia, seconda metà del XIV secolo, dipinto murale. Montefiore Conca, Rocca Malatestiana",
+      "crediti": "LaraLally19 / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Un_antico_Imperatore_in_una_antica_sala.jpg/1280px-Un_antico_Imperatore_in_una_antica_sala.jpg",
+      "didascalia": "Sala dell’Imperatore, battaglia e figura entro edicola gotica, seconda metà del XIV secolo, dipinto murale. Montefiore Conca, Rocca Malatestiana",
+      "crediti": "Larabraga19 / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/La_sala_dell_Imperatore.jpg/1280px-La_sala_dell_Imperatore.jpg",
+      "didascalia": "Sala dell’Imperatore, veduta, seconda metà del XIV secolo. Montefiore Conca, Rocca Malatestiana",
+      "crediti": "LaraLally19 / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "battaglia",
