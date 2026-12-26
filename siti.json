@@ -19833,11 +19833,6 @@
     "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
     "foto": [
      {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Chambre_du_pape%2C_par_JM_Rosier.jpg/1280px-Chambre_du_pape%2C_par_JM_Rosier.jpg",
-      "didascalia": "Camera del Papa, veduta con il pergolato di vite e quercia, 1337-1341. Avignone, palazzo dei Papi",
-      "crediti": "Jean-Marc Rosier / Wikimedia Commons, CC BY-SA 3.0"
-     },
-     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Rinceaux_de_vigne_et_de_ch%C3%AAne_parsem%C3%A9s_d%E2%80%99animaux%2C_mur_de_la_chambre_du_pape%2C_par_JM_Rosier.JPG/1280px-Rinceaux_de_vigne_et_de_ch%C3%AAne_parsem%C3%A9s_d%E2%80%99animaux%2C_mur_de_la_chambre_du_pape%2C_par_JM_Rosier.JPG",
       "didascalia": "Camera del Papa, racemi di vite e quercia con uccelli e scoiattoli (particolare)",
       "crediti": "Jean-Marc Rosier / Wikimedia Commons, CC BY-SA 3.0"
@@ -19846,6 +19841,11 @@
       "src": "img/avignone-palazzo-dei-papi/papa1.jpg",
       "didascalia": "Camera del Papa, strombo di finestra con loggia dipinta e voliera in prospettiva",
       "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 11 (p. 72)"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Chambre_du_pape%2C_par_JM_Rosier.jpg/1280px-Chambre_du_pape%2C_par_JM_Rosier.jpg",
+      "didascalia": "Camera del Papa, veduta con il pergolato di vite e quercia, 1337-1341. Avignone, palazzo dei Papi",
+      "crediti": "Jean-Marc Rosier / Wikimedia Commons, CC BY-SA 3.0"
      }
     ],
     "perduto": false,
