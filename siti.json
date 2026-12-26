@@ -19769,5 +19769,704 @@
     ]
    }
   ]
+ },
+ {
+  "id": "avignone-palazzo-dei-papi",
+  "nome": "Palazzo dei Papi",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9508,
+  "lon": 4.8075,
+  "approx": false,
+  "kq": "Palais des Papes Avignon peintures murales chambre du Cerf",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Torre del Papa, camera del Cameriere: racemi su fondo rosso",
+    "collocazione": "Avignone, palazzo dei Papi, palazzo Vecchio, torre del Papa (o degli Angeli): camera del camerlengo, al piano sotto la camera del pontefice, collegata a questa da una scala nello spessore del muro.",
+    "autore": "Bottega francese al servizio di Benedetto XII.",
+    "committenza": "Papa Benedetto XII (1334-1342).",
+    "soggetto": "Racemi azzurri con foglie verdi e rosse su fondo rosso scuro, estesi su tutte le pareti fino al soffitto; sulle travi maestre medaglioni con busti di profeti.",
+    "iconografia": "Scoperta nel 1980 durante lavori di restauro, la decorazione è vicina per stile a quella della camera del Papa, al piano superiore, e dello Studium. Si lega ai pagamenti del giugno 1337 per la pittura dell’intera torre. Sotto Clemente VI la stanza passò agli scudieri, perché il camerlengo ebbe un appartamento nell’ala dei Grandi Dignitari. Non è ancora stata studiata in dettaglio.",
+    "cronologia": "1337",
+    "da": 1337,
+    "a": 1337,
+    "fonti": "Scoperta, descrizione, confronti e datazione: Vingtain 1999, p. 107 (con rinvio a Laclotte, Thiébaut 1983, p. 147).",
+    "bib": [
+     "D. Vingtain, *Avignone. Il palazzo dei papi*, Milano 1999.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "biblico"
+    ]
+   },
+   {
+    "nome": "Torre del Papa, camera del Papa: pergolato di vite e quercia con voliere",
+    "collocazione": "Avignone, palazzo dei Papi, palazzo Vecchio, torre del Papa (o degli Angeli), costruita da Pierre Poisson nel 1335-1337: camera da letto del pontefice, che serviva anche da sala d’udienza privata; finestre con sedili a est e a sud sul giardino.",
+    "autore": "Jean Dalbon e bottega francese per i racemi delle pareti; pittori italiani, forse i senesi Filippo e Duccio, per le architetture prospettiche degli strombi (ipotesi di Castelnuovo).",
+    "committenza": "Papa Benedetto XII (1334-1342).",
+    "soggetto": "Grandi racemi di vite e di quercia ocra chiaro su fondo blu intenso, popolati di scoiattoli e uccelli; in basso falsi drappeggi; sotto il soffitto un fregio di quadrilobi con riquadri in prospettiva fra due fasce cosmatesche; negli strombi delle finestre logge di archi trilobati da cui pendono voliere dipinte, per lo più vuote.",
+    "iconografia": "È il più antico insieme affrescato del palazzo. Il pergolato porta dentro la stanza il giardino su cui si aprono le finestre. Vingtain lega le voliere degli strombi ai modelli di lampade dipinti da Giotto ad Assisi e a Padova. Castelnuovo vi vede un documento del gusto per la natura che Avignone promosse prima delle corti settentrionali. Il decoro, giudicato a lungo troppo allegro per l’austero Benedetto XII e attribuito a Clemente VI, è oggi riportato al 1337-1338 per le analogie con lo Studium e con la camera del Cameriere. Fu liberato dallo scialbo e molto ridipinto dal restauratore Rateau negli anni Trenta del Novecento.",
+    "cronologia": "1337-1341 (probabilmente 1338)",
+    "da": 1337,
+    "a": 1341,
+    "fonti": "Funzione della camera, descrizione, pagamenti a Ugo (21 marzo 1337) e a Jean Dalbon (novembre-dicembre 1336, settembre 1338, marzo 1339, agosto 1341), ipotesi su Filippo e Duccio o Matteo Giovannetti, confronto con Giotto: Vingtain 1999, pp. 107, 119-121; datazione al 1338, restauro Rateau e divisione dei compiti fra francesi e italiani: Castelnuovo 1996, pp. 70-71; sintesi: Castelnuovo 1991.",
+    "bib": [
+     "D. Vingtain, *Avignone. Il palazzo dei papi*, Milano 1999.",
+     "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
+     "E. Castelnuovo, ad vocem *Avignone*, in *Enciclopedia dell’Arte Medievale*, 2, Roma 1991.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983.",
+     "L.-H. Labande, *Le Palais des Papes et les monuments d’Avignon au XIVe siècle*, Marseille 1925."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Chambre_du_pape%2C_par_JM_Rosier.jpg/1280px-Chambre_du_pape%2C_par_JM_Rosier.jpg",
+      "didascalia": "Camera del Papa, veduta con il pergolato di vite e quercia, 1337-1341. Avignone, palazzo dei Papi",
+      "crediti": "Jean-Marc Rosier / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Rinceaux_de_vigne_et_de_ch%C3%AAne_parsem%C3%A9s_d%E2%80%99animaux%2C_mur_de_la_chambre_du_pape%2C_par_JM_Rosier.JPG/1280px-Rinceaux_de_vigne_et_de_ch%C3%AAne_parsem%C3%A9s_d%E2%80%99animaux%2C_mur_de_la_chambre_du_pape%2C_par_JM_Rosier.JPG",
+      "didascalia": "Camera del Papa, racemi di vite e quercia con uccelli e scoiattoli (particolare)",
+      "crediti": "Jean-Marc Rosier / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "img/avignone-palazzo-dei-papi/papa1.jpg",
+      "didascalia": "Camera del Papa, strombo di finestra con loggia dipinta e voliera in prospettiva",
+      "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 11 (p. 72)"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "bestiario",
+     "parati"
+    ]
+   },
+   {
+    "nome": "Torre della Guardaroba, Guardaroba inferiore: fregio di quadrilobi con stemmi",
+    "collocazione": "Avignone, palazzo dei Papi, torre della Guardaroba, costruita per Clemente VI dal 1342 contro la facciata sud della torre del Papa: il primo dei due piani adibiti a guardaroba; la scala a chiocciola che serve i cinque livelli era dipinta a racemi chiari su fondo bruno-rosso.",
+    "autore": "Robin de Romans, pagato il 23 dicembre 1343; per la scala Riccione d’Arezzo, Simonnet de Lyon, Bisson du Gévaudan e Jean Moys (1343-1344).",
+    "committenza": "Papa Clemente VI (1342-1352).",
+    "soggetto": "Nella parte alta delle pareti un fregio di quadrilobi e losanghe con motivi geometrici e piccoli blasoni, sormontato da una fila di perle e fusarole; soffitto a motivi geometrici e floreali. La parte bassa, con le stesse soluzioni della scala su fondo rosso cupo, è perduta.",
+    "iconografia": "Robin de Romans, già attivo per Benedetto XII nella Grande Cappella (1335-1336) e nello Studium (1337), aveva appena dipinto centoventinove sgabelli e sei cattedre. I racemi della scala riprendono quelli della camera del Papa e degli studia di Benedetto XII.",
+    "cronologia": "1343-1344",
+    "da": 1343,
+    "a": 1344,
+    "fonti": "Struttura della torre, pittori della scala, pagamento e opere di Robin de Romans, descrizione del fregio e del soffitto: Vingtain 1999, pp. 254-255 (con rinvio a Labande 1925 e Laclotte, Thiébaut 1983, p. 154).",
+    "bib": [
+     "D. Vingtain, *Avignone. Il palazzo dei papi*, Milano 1999.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983.",
+     "L.-H. Labande, *Le Palais des Papes et les monuments d’Avignon au XIVe siècle*, Marseille 1925."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Torre della Guardaroba, Guardaroba superiore: esagoni, stemmi e corteo di animali",
+    "collocazione": "Avignone, palazzo dei Papi, torre della Guardaroba: il secondo piano adibito a guardaroba, dove grandi armadi per le vesti del papa occupavano la parte bassa delle pareti; nel Settecento l’ambiente fu ridotto in altezza e diviso in stanze.",
+    "autore": "Bernard Escot e Pierre de Castres, pagati il 9 febbraio 1344.",
+    "committenza": "Papa Clemente VI (1342-1352).",
+    "soggetto": "Decoro geometrico di grandi esagoni con un quadrato chiaro al centro, contornati di palmette e collegati da losanghe con croci; in alto, sopra una fascia ondulata, due fregi: una serie di blasoni in quadrilobi e un corteo di animali su fondo rosso, simile a quello della camera del Cervo.",
+    "iconografia": "Il fregio araldico alterna gli stemmi di Clemente VI, d’argento con banda azzurra e sei rose rosse, e lo stemma di Francia a fiordalisi: la stessa associazione della camera del Cervo. Bernard Escot aveva lavorato dal 1336 nella camera del Papa e nel 1337 nello Studium di Benedetto XII; nel 1343-1344 passò al Concistoro con Robin de Romans.",
+    "cronologia": "1343-1344",
+    "da": 1343,
+    "a": 1344,
+    "fonti": "Trasformazioni, pagamento, carriere dei pittori, descrizione del decoro e dei fregi: Vingtain 1999, pp. 255-256 (con rinvio a Laclotte, Thiébaut 1983, p. 154).",
+    "bib": [
+     "D. Vingtain, *Avignone. Il palazzo dei papi*, Milano 1999.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Torre della Guardaroba, camera del Cervo: caccia, pesca e giochi in una foresta",
+    "collocazione": "Avignone, palazzo dei Papi, torre della Guardaroba, terzo livello: lo studium di Clemente VI, sotto la cappella di San Michele, raggiungibile dalla camera del Papa; vi fu sistemato un letto nel 1344. Detta camera cervi nei documenti degli anni 1370-1380.",
+    "autore": "Bottega italo-francese diretta forse da Matteo Giovannetti; si citano Pietro da Viterbo e Rico d’Arezzo, Pierre Resdol, Robin de Romans, Simonnet de Lyon e Bisson du Gévaudan. L’attribuzione a Robin de Romans è respinta.",
+    "committenza": "Papa Clemente VI (1342-1352), Pierre Roger.",
+    "soggetto": "Un bosco ininterrotto copre le pareti: a ovest la caccia al cervo, con due cani e due cacciatori a piedi, e i ragazzi che colgono melagrane; a nord il vivaio fra i contrafforti con quattro pescatori (lenza, rete, guadino, arco), un uccellatore con la civetta e due ragazzi con una gabbia; a est il falconiere a colloquio con un giovane, accanto a un roseto su cui posa un falco libero; a sud i fanciulli che si bagnano nel fiume e la caccia al coniglio con il furetto; sopra le finestre ragazzi arrampicati sugli alberi. Sotto il soffitto due fregi di stemmi in quadrilobi e di animali su fondo rosso.",
+    "iconografia": "Non c’è divisione in scene: la stanza diventa una radura. Le cacce sono ridotte e prive di trionfo (niente cavalli, corni, cinghiali), i personaggi giovanissimi, gli uccelli identificabili per specie, i pesci del vivaio storioni. Blume legge la decorazione come una natura immaginata, opposta alla vita del papa dietro le mura, e la accosta a Petrarca. Vingtain e Mérindol vi vedono un manifesto dell’origine aristocratica del papa. Il fregio araldico ripete gli stemmi di Clemente VI e di Francia, e le travi del soffitto, dipinte prima, portano cacce, la lupa con i gemelli e la chioccia. Il ciclo fu scoperto nel 1906-1907 e molto ritoccato da Yperman; la pulitura del 1971 ha tolto solo in parte le integrazioni. La parte centrale della caccia al cervo è perduta per un camino settecentesco. Re Giovanni il Buono, ad Avignone nel 1342 e nel 1349, ne fece dipingere una replica a Vaudreuil da Jean Coste.",
+    "cronologia": "1343",
+    "da": 1343,
+    "a": 1343,
+    "fonti": "Funzione, documenti, scene, stato di conservazione e lettura iconografica: Blume 2019; collocazione, pittori, completamento entro il 25 novembre 1343, fregi, soffitto, interpretazione araldica e replica di Vaudreuil: Vingtain 1999, pp. 256-260, 279-282 (con rinvio a Mérindol 1993 e Castelnuovo 1996); maestranze e pesante restauro di Yperman: Castelnuovo 1996, pp. 75-76; storiografia e restauri: Vingtain 2015.",
+    "bib": [
+     "D. Blume, *Die imaginierte Natur des Papstes – Die Chambre du Cerf in Avignon*, in “Zeitschrift für Kunstgeschichte”, 82, 2019, pp. 461-475.",
+     "D. Vingtain, *Historiographie des peintures murales du Palais des Papes d’Avignon*, in *Images and words in exile. Avignon and Italy during the first half of the 14th century*, a cura di E. Brilli, L. Fenelli, G. Wolf, Firenze 2015, pp. 307-324.",
+     "É. Anheim, *La Chambre du Cerf. Image, savoir et nature à Avignon au milieu du XIVe siècle*, in “Micrologus”, 16, 2008, pp. 57-124.",
+     "D. Vingtain, *Avignone. Il palazzo dei papi*, Milano 1999.",
+     "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
+     "C. de Mérindol, *Clément VI, seigneur et pape, d’après le témoignage de l’emblématique et de la thématique. La chambre du cerf. L’abbatiale de la Chaise-Dieu*, in “Cahiers de Fanjeaux”, 28, 1993, pp. 331-361.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983.",
+     "F. Enaud, *Les fresques du Palais des Papes à Avignon*, in “Les monuments historiques de la France”, 17, 1971, 2-3, pp. 1-140.",
+     "E. Castelnuovo, *Un pittore italiano alla corte di Avignone. Matteo Giovannetti e la pittura in Provenza nel secolo XIV*, Torino 1962."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Chambre_du_cerf_-_le_bassin.jpg/1280px-Chambre_du_cerf_-_le_bassin.jpg",
+      "didascalia": "Camera del Cervo, il vivaio con i pescatori (parete nord), 1343. Avignone, palazzo dei Papi",
+      "crediti": "Jean-Marc Rosier / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Chambre_du_cerf_-_le_fr%C3%A8re_du_pape_%C3%A0_la_chasse.jpg/1280px-Chambre_du_cerf_-_le_fr%C3%A8re_du_pape_%C3%A0_la_chasse.jpg",
+      "didascalia": "Camera del Cervo, il falconiere e il compagno presso il roseto (parete est)",
+      "crediti": "Jean-Marc Rosier / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Chambre_du_Cerf_%40_Palais_des_Papes_d%27Avignon_01.jpg/1280px-Chambre_du_Cerf_%40_Palais_des_Papes_d%27Avignon_01.jpg",
+      "didascalia": "Camera del Cervo, veduta della foresta dipinta",
+      "crediti": "Rémih / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/14th-century_unknown_painters_-_Scenes_of_Country_Life_-_Fishing_-_WGA23897.jpg",
+      "didascalia": "Camera del Cervo, la pesca nel vivaio (particolare)",
+      "crediti": "Web Gallery of Art / Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "paesaggio",
+     "lavoro",
+     "giochi",
+     "araldica",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Ala del Conclave: architetture dipinte, colonne tortili e tappeti",
+    "collocazione": "Avignone, palazzo dei Papi, parte meridionale del palazzo Vecchio costruito sotto Benedetto XII, detta «ala del Conclave».",
+    "autore": "Pittori di formazione toscana.",
+    "committenza": "Papi Benedetto XII e Clemente VI, di cui compaiono gli stemmi.",
+    "soggetto": "Frammenti di una decorazione pseudoarchitettonica: specchiature di marmo, archi e colonne tortili ornate di motivi cosmateschi, quadrilobi e, dietro gli archi, tappeti distesi.",
+    "iconografia": "I motivi italianeggianti sono troppi per non pensare a pittori toscani. La datazione resta incerta, perché vi compaiono gli stemmi sia di Benedetto XII sia di Clemente VI. I frammenti sono emersi nel 1969.",
+    "cronologia": "1336-1352 circa",
+    "da": 1336,
+    "a": 1352,
+    "fonti": "Descrizione, attribuzione e problema della datazione: Castelnuovo 1996, pp. 71-74; scoperta nel 1969: Castelnuovo 1991.",
+    "bib": [
+     "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
+     "E. Castelnuovo, ad vocem *Avignone*, in *Enciclopedia dell’Arte Medievale*, 2, Roma 1991."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
+    "foto": [
+     {
+      "src": "img/avignone-palazzo-dei-papi/conclave.jpg",
+      "didascalia": "Ala del Conclave, colonna tortile dipinta e finte architetture",
+      "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 10 (p. 71)"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Chiostro di Benedetto XII, galleria nord: reticolo con stemmi e animali",
+    "collocazione": "Avignone, palazzo dei Papi, chiostro di Benedetto XII, galleria settentrionale; un pagamento del 3 aprile 1346 ricorda tre deambulatori dipinti, probabilmente le gallerie nord, est e sud.",
+    "autore": "Pittori del cantiere papale, non nominati.",
+    "committenza": "Papa Clemente VI (1342-1352).",
+    "soggetto": "Decorazione geometrica e araldica in grigio, ocra e rosso: in una rete di arabeschi ortogonali, quadrilobi con il blasone di Clemente VI su fondo bianco o con animali (pappagalli, uccelli, pesci).",
+    "iconografia": "È un esempio della decorazione corrente degli spazi di passaggio, affidata agli stessi pittori dei cantieri maggiori, che altrove è quasi tutta perduta. I resti sono stati riportati alla luce nel 1950-1951 e nel 1967-1968.",
+    "cronologia": "1346",
+    "da": 1346,
+    "a": 1346,
+    "fonti": "Scoperta, pagamento del 1346, descrizione: Vingtain 1999, p. 390 (con rinvio a Laclotte, Thiébaut 1983, p. 193).",
+    "bib": [
+     "D. Vingtain, *Avignone. Il palazzo dei papi*, Milano 1999.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avignone-livrea-ceccano",
+  "nome": "Livrea Ceccano (Médiathèque Ceccano)",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9452,
+  "lon": 4.8072,
+  "approx": true,
+  "kq": "livrée Ceccano Avignon peintures murales plafond",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Grande sala del primo piano: stemmi Ceccano, intrecci e soffitto dipinto",
+    "collocazione": "Avignone, 2 bis rue Laboureur, presso piazza Saint-Didier: livrea cardinalizia iniziata dal cardinale Pierre d’Arrablay e abitata da Annibaldo da Ceccano dal 1333 al 1350, poi collegio dei Gesuiti; sala del primo piano (oggi sala prestiti della biblioteca); decorazione più semplice in una sala del terzo piano.",
+    "autore": "Pittori italiani (Castelnuovo).",
+    "committenza": "Cardinale Annibaldo da Ceccano (morto nel 1350).",
+    "soggetto": "Pareti dipinte direttamente sulla pietra: arcate a conci bicromi, stemmi Ceccano entro reticoli a quadrifogli, grandi intrecci stellari con scudi, fregi di quadrilobi con animali e stemmi sotto il soffitto ligneo a travi e mensole dipinte.",
+    "iconografia": "Castelnuovo sottolinea i singolari effetti di illusionismo spaziale delle pareti, opera di maestri italiani attivi anche nei cantieri del palazzo papale. L’insieme araldico celebra la casata del cardinale, che nel 1343 vi ricevette Clemente VI con un banchetto rimasto famoso.",
+    "cronologia": "Anni Quaranta del XIV secolo",
+    "da": 1333,
+    "a": 1350,
+    "fonti": "Illusionismo e mano italiana: Castelnuovo 1996, p. 88, figg. 2-5; datazione agli anni Quaranta: Castelnuovo 1991; occupanti, sale, pittura su pietra e stemma Ceccano: sito Horizon Provence, pagina «Livrée Ceccano»; ricevimento del 1343: Vingtain 1999, pp. 247-250.",
+    "bib": [
+     "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
+     "E. Castelnuovo, ad vocem *Avignone*, in *Enciclopedia dell’Arte Medievale*, 2, Roma 1991.",
+     "D. Vingtain, *Avignone. Il palazzo dei papi*, Milano 1999."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Médiathèque Ceccano, ingresso libero negli orari della biblioteca; la sala dipinta è la sala prestiti.",
+    "foto": [
+     {
+      "src": "img/avignone-livrea-ceccano/ceccano1.jpg",
+      "didascalia": "Livrea Ceccano, parete con arcata dipinta e stemma Ceccano",
+      "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 2 (p. 61)"
+     },
+     {
+      "src": "img/avignone-livrea-ceccano/ceccano2.jpg",
+      "didascalia": "Livrea Ceccano, intreccio stellare con scudi",
+      "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 3 (p. 61)"
+     },
+     {
+      "src": "img/avignone-livrea-ceccano/ceccano3.jpg",
+      "didascalia": "Livrea Ceccano, fregio di quadrilobi con animali e stemmi sotto il soffitto dipinto",
+      "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 4 (p. 61)"
+     },
+     {
+      "src": "img/avignone-livrea-ceccano/ceccano4.jpg",
+      "didascalia": "Livrea Ceccano, veduta della sala con il soffitto ligneo",
+      "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 5 (p. 61)"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avignone-livrea-gaillard-de-la-mothe",
+  "nome": "Livrea Gaillard de la Mothe (livrea di Viviers, poi palazzo del re Renato)",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9443,
+  "lon": 4.8094,
+  "approx": true,
+  "kq": "livrée Gaillard de la Motte Viviers Collège de la Croix roi René Avignon",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Tinello: fregio di ventisei stemmi e caccia a cavallo",
+    "collocazione": "Avignone, 5 rue du Collège-de-la-Croix: grande sala di rappresentanza (tinel) all’ultimo livello della livrea, lunga più di 30 metri e alta 6, con soffitto a travi dipinte a chevron rossi e neri; la decorazione corre nella parte alta delle pareti.",
+    "autore": "Maestri francesi per le scene di caccia; pittori italiani per la decorazione pseudoarchitettonica con colonne tortili.",
+    "committenza": "Cardinale Gaillard de la Mothe (morto nel 1356), nipote di Clemente V. Georges de Loye pensava invece alla livrea del Puy e al cardinale Guillaume de Pierre.",
+    "soggetto": "Ventisei stemmi dipinti sulle travi e sui muri del lato nord: al centro Benedetto XII, affiancato da Francia e Angiò di Napoli, poi, alternati, re e cardinali (Portogallo, Aragona, Castiglia, Maiorca, Navarra, Inghilterra, Boemia, Scozia, Svezia, Armenia, Cipro, l’imperatrice titolare di Costantinopoli; i cardinali Ceccano, Stefaneschi, Orsini, Talleyrand e altri). Sotto, scene di caccia a cavallo in bruno e grigio su vegetazione stilizzata; in basso grandi colonne tortili.",
+    "iconografia": "L’armoriale, studiato da Hervé Aliquot, data l’insieme al 1336 e lo lega alla riunione di principi promossa da Benedetto XII per la crociata, poi non avvenuta. Castelnuovo distingue la caccia, piatta e francese, dalle colonne di forte rilievo, italiane. Le pitture furono scoperte nel 1973; nel 1983 gli studiosi della Société française d’archéologie le videro appena restaurate per un centro sociale. Attendono ancora un restauro completo.",
+    "cronologia": "1336 (o 1335-1336)",
+    "da": 1335,
+    "a": 1336,
+    "fonti": "Datazione con lo stemma di Benedetto XII, crociata, colonne tortili e divisione fra francesi e italiani: Castelnuovo 1996, p. 71; Castelnuovo 1991; elenco degli stemmi: WappenWiki, «Livery of Gaillard de la Motte»; studio dei ventisei blasoni e data 1336: H. Aliquot, Armorial d’Avignon et du Comtat Venaissin (estratto Numilog); ipotesi de Loye e Aliquot sulla livrea: nota anonima Une frise armoriée dans une «livrée cardinalice» à Avignon, in Bulletin monumental, 142, 1984 (Persée); dimensioni del tinel, soffitto, scoperta del 1973, stato attuale: sito Avignon cité millénaire, «Le roi René»; fregio di caccia («plafond, frise: Chasse à courre», grande salle): base Palissy, PM84000280; protezione: base Mérimée, PA00081916.",
+    "bib": [
+     "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
+     "E. Castelnuovo, ad vocem *Avignone*, in *Enciclopedia dell’Arte Medievale*, 2, Roma 1991."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "L’edificio ospita servizi sociali (centro, nido, ristorante per anziani); il tinel non è aperto regolarmente al pubblico.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "caccia",
+     "storia",
+     "parati"
+    ]
+   },
+   {
+    "nome": "Sala «dei mostri»: soffitto con gli stemmi del re Renato e animali satirici",
+    "collocazione": "Avignone, 6 rue Grivolas (oggi École d’Avignon): carpenteria dipinta del piano superiore dell’antica dimora del re Renato, poi coperta dalla volta della cappella delle Orsoline (1632); circa sessanta closoirs sono visibili a nove metri d’altezza attraverso una breccia nel controsoffitto.",
+    "autore": "Pittore avignonese non identificato (si è fatto il nome di Roumier).",
+    "committenza": "Renato d’Angiò, re di Sicilia e conte di Provenza, che acquistò la livrea nel 1476.",
+    "soggetto": "Closoirs in cui si alternano gli stemmi del re e della regina, separati da due tavolette figurate: istrici, talpe, galli, draghi e molti ibridi, tra cui un vecchio con berretto a sonagli; una tavoletta asportata mostra la volpe che predica alle galline.",
+    "iconografia": "Repertorio satirico e fantastico tipico dei soffitti provenzali del Quattrocento; l’ibrido con il berretto a sonagli potrebbe alludere al re stesso. Lo stemma regio nella forma del 1466-1480 data il soffitto agli anni 1477-1480. Nella stessa dimora Nicolas Froment dipinse il «Combattimento delle navi turche e cristiane» (1476-1480), perduto.",
+    "cronologia": "1477-1480",
+    "da": 1477,
+    "a": 1480,
+    "fonti": "Collocazione, soggetti, datazione, stato e bibliografia precedente: Grenet 2014, scheda 1; affresco perduto di Froment e storia degli edifici: sito Avignon cité millénaire, «Le roi René».",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Su prenotazione",
+    "visita": "Visibile solo dall’interno della cappella dell’École d’Avignon, in occasione di aperture o visite.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avignone-livrea-rue-du-gal",
+  "nome": "Livrea di rue du Gal",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9478,
+  "lon": 4.806,
+  "approx": true,
+  "kq": "Avignon rue du Gal livrée peintures chasse",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala con fregio di caccia e pesca",
+    "collocazione": "Avignone, edificio di rue du Gal appartenuto a un’antica livrea cardinalizia; in un altro ambiente, già cappella, una Carità di san Martino e una Crocifissione di mano italiana.",
+    "autore": "Pittori francesi.",
+    "committenza": "Cardinale non identificato.",
+    "soggetto": "Fregio con animali in corsa (lepri, cani) su fondo rosso e azzurro fra alberi stilizzati, sopra fasce a losanghe e una fila di scudi araldici.",
+    "iconografia": "Castelnuovo cita le pitture di rue du Gal tra le prove che nelle livree lavoravano gli stessi maestri francesi e italiani del palazzo papale: ai francesi la caccia, agli italiani la Crocifissione.",
+    "cronologia": "Metà del XIV secolo circa",
+    "da": 1330,
+    "a": 1370,
+    "fonti": "Edificio, soggetti e mani: Castelnuovo 1991; attribuzione e illustrazioni: Castelnuovo 1996, p. 88, figg. 27-28; datazione approssimativa per analogia con le altre livree del periodo papale.",
+    "bib": [
+     "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
+     "E. Castelnuovo, ad vocem *Avignone*, in *Enciclopedia dell’Arte Medievale*, 2, Roma 1991."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Edificio privato; la collocazione esatta va verificata.",
+    "foto": [
+     {
+      "src": "img/avignone-livrea-rue-du-gal/gal1.jpg",
+      "didascalia": "Livrea di rue du Gal, fregio con scena di caccia",
+      "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 27 (p. 89)"
+     },
+     {
+      "src": "img/avignone-livrea-rue-du-gal/gal2.jpg",
+      "didascalia": "Livrea di rue du Gal, scena di caccia (particolare)",
+      "crediti": "Immagine tratta da E. Castelnuovo, La pittura di Avignone capitale, in Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377, a cura di A. Tomei, Torino 1996, fig. 28 (p. 89)"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "araldica",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avignone-livrea-saint-ange",
+  "nome": "Livrea di Saint-Ange (frammenti)",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9497,
+  "lon": 4.8088,
+  "approx": true,
+  "kq": "Avignon livrée Saint-Ange fragments peintures chasse palais des papes",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Frammenti con scene di caccia e animali",
+    "collocazione": "Frammenti staccati da una casa distrutta di Avignone, forse l’antica livrea di Saint-Ange; oggi esposti nel palazzo dei Papi. Il segnaposto indica il palazzo.",
+    "autore": "Maestri francesi.",
+    "committenza": "Cardinale non identificato.",
+    "soggetto": "Scene di caccia con animali.",
+    "iconografia": "Castelnuovo li accosta ai fregi venatori delle altre livree, opera di pittori francesi attivi anche nel palazzo papale.",
+    "cronologia": "XIV secolo",
+    "da": 1320,
+    "a": 1380,
+    "fonti": "Provenienza, soggetto, mano francese e collocazione attuale: Castelnuovo 1996, p. 88; Castelnuovo 1991.",
+    "bib": [
+     "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
+     "E. Castelnuovo, ad vocem *Avignone*, in *Enciclopedia dell’Arte Medievale*, 2, Roma 1991."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Le sale sono comprese nel percorso di visita del palazzo dei Papi (Avignon Tourisme); alcuni ambienti delle torri sono accessibili solo in occasione di visite guidate.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avignone-petit-palais",
+  "nome": "Petit Palais (antico palazzo vescovile)",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9529,
+  "lon": 4.8076,
+  "approx": false,
+  "kq": "Petit Palais Avignon plafonds peints closoirs Coëtivy della Rovere",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitti dipinti del vescovo Alain de Coëtivy",
+    "collocazione": "Avignone, piazza del Palazzo dei Papi, Musée du Petit Palais: soffitti a closoirs e coprigiunti dipinti in cinque sale del percorso museale (sale 3, 4, 6, 15 e 16).",
+    "autore": "Bottega dei Dombet.",
+    "committenza": "Alain de Coëtivy, vescovo di Avignone (1437-1474).",
+    "soggetto": "Lo stemma Coëtivy, fasciato d’oro e di nero, alterna con foglie d’acanto su fondo rosso; i coprigiunti portano fregi a triangoli.",
+    "iconografia": "Il contratto del 3 novembre 1457 con la bottega Dombet, confermato dalla dendrocronologia, data il lavoro. Le sale 3 e 4 sono molto frammentarie, nella sala 6 molti closoirs sono stati sostituiti da tavole nude; la sala 15 conserva la pittura originale.",
+    "cronologia": "1457",
+    "da": 1457,
+    "a": 1457,
+    "fonti": "Collocazione, soggetti, contratto, dendrocronologia, stato e restauri dal 1961: Grenet 2014, scheda 2.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Nelle sale del Musée du Petit Palais.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Soffitti dipinti dell’arcivescovo Giuliano della Rovere",
+    "collocazione": "Avignone, Musée du Petit Palais: alcune delle sale dai soffitti a closoirs, nel palazzo ricostruito da Giuliano della Rovere.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Giuliano della Rovere, arcivescovo di Avignone dal 1475, poi papa Giulio II.",
+    "soggetto": "Lo stemma della Rovere, una rovere d’oro, alterna con putti tra il fogliame.",
+    "iconografia": "La data dei soffitti dei della Rovere non è documentata; cade negli anni in cui il prelato trasformò il palazzo vescovile.",
+    "cronologia": "Ultimo quarto del XV secolo",
+    "da": 1475,
+    "a": 1499,
+    "fonti": "Soggetti e committenza: Grenet 2014, scheda 2.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Nelle sale del Musée du Petit Palais.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avignone-palais-du-roure",
+  "nome": "Palazzo Baroncelli, detto Palais du Roure",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9482,
+  "lon": 4.8058,
+  "approx": true,
+  "kq": "Palais du Roure Avignon plafond peint Baroncelli closoirs",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Grande sala del primo piano: soffitto con gli stemmi Baroncelli",
+    "collocazione": "Avignone, 3 rue Collège-du-Roure: carpenteria a otto cassettoni della grande sala del primo piano; un altro soffitto in una stanza del sottotetto.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Pierre Baroncelli, banchiere fiorentino, che acquistò il sito nel 1469.",
+    "soggetto": "Dei 192 closoirs, 22 conservano la pittura: 18 stemmi (Baroncelli, de Sade, Pazzi, Firenze, Avignone), un animale, un cartiglio e coppie a mezzo busto; nel sottotetto lo stemma di Giuliano della Rovere.",
+    "iconografia": "Gli stemmi tracciano la rete di alleanze del banchiere, legato alla comunità fiorentina e al servizio dell’arcivescovo della Rovere. I colori sono ben conservati perché coperti da un controsoffitto settecentesco, rimosso nel 1943.",
+    "cronologia": "1485-1499",
+    "da": 1485,
+    "a": 1499,
+    "fonti": "Collocazione, soggetti, datazione, committenza, stato e scoperta del 1943: Grenet 2014, scheda 3.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Su prenotazione",
+    "visita": "Palais du Roure, sede di collezioni e archivi; visite secondo gli orari dei musei di Avignone.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "amore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pernes-tour-ferrande",
+  "nome": "Tour Ferrande",
+  "comune": "Pernes-les-Fontaines",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 44.0029,
+  "lon": 5.059,
+  "approx": true,
+  "kq": "Tour Ferrande Pernes fresques Charles d'Anjou",
+  "tipo": "torre",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala del terzo piano: la conquista angioina della Sicilia e Guglielmo d’Orange",
+    "collocazione": "Pernes-les-Fontaines, rue Victor-Hugo: casaforte quadrata a tre piani attribuita agli Ospitalieri di San Giovanni; le pitture occupano la sala alta del terzo piano, con altre figure nella scala.",
+    "autore": "Pittore provenzale non identificato.",
+    "committenza": "Forse un membro della casata dei Baux, cavaliere dell’Ordine, il cui stemma compare al secondo piano.",
+    "soggetto": "Clemente IV consegna a Carlo d’Angiò inginocchiato la bolla di investitura del regno di Sicilia (iscrizione CLEMENS PP. IIII - KAROLVS PRIMVS REX SICILIE); la battaglia di Benevento, con i gigli contro l’aquila imperiale; la morte di Manfredi e il suo corpo trascinato davanti a Carlo; la cattura e la decapitazione di Corradino. Sulla parete ovest Guglielmo d’Orange esce da Orange (AVREGA) e uccide il gigante saraceno Isoré; una scena cortese con un nobile e una dama. Sopra la porta san Cristoforo, nella scala la Vergine con il Bambino.",
+    "iconografia": "È uno dei rari cicli di storia contemporanea del Duecento: celebra la vittoria angioina del 1266-1268 e la investitura papale, accostandola all’epopea di Guglielmo d’Orange. Castelnuovo lo giudica più interessante per i soggetti che per la qualità. Le Deschault de Monredon (2015) ne ha proposto una nuova lettura del programma, Garrigou Grandchamp (2018) lo ha riesaminato con l’architettura.",
+    "cronologia": "Ultimo quarto del XIII secolo",
+    "da": 1270,
+    "a": 1300,
+    "fonti": "Datazione al quarto quarto del XIII secolo, restauro di Thaddée Wilczynski (1996), protezione del 1862: base Palissy, PM84000496; edificio, committenza ipotetica, scene, iscrizioni e bibliografia: Wikipedia francese, «Tour Ferrande»; giudizio e soggetti principali: Castelnuovo 1996, p. 61.",
+    "bib": [
+     "P. Garrigou Grandchamp, *Pernes-les-Fontaines, la tour Ferrande. Architecture, décor, programme*, in “Congrès archéologique de France”, 175, 2018, pp. 131-154.",
+     "T. Le Deschault de Monredon, *La tour Ferrande à Pernes-les-Fontaines, Vaucluse. Nouvelle lecture du programme iconographique*, in “Bulletin monumental”, 173, 2015, 4, pp. 333-347.",
+     "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
+     "P. Deschamps, *Les peintures murales de la tour Ferrande à Pernes*, in “Congrès archéologique de France”, 121, 1963, pp. 337-347."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Su prenotazione",
+    "visita": "Solo con visita guidata, tramite l’ufficio del turismo di Pernes-les-Fontaines.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Tour_Ferrande_-_Cl%C3%A9ment_IV_%26_Charles_1er_de_Sicile.JPG",
+      "didascalia": "Tour Ferrande, Clemente IV investe Carlo d’Angiò del regno di Sicilia, ultimo quarto del XIII secolo. Pernes-les-Fontaines",
+      "crediti": "Véronique Pagnier / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Tour_Ferrande_-_Charge_des_Chevaliers.JPG/1280px-Tour_Ferrande_-_Charge_des_Chevaliers.JPG",
+      "didascalia": "Tour Ferrande, la carica dei cavalieri a Benevento",
+      "crediti": "Véronique Pagnier / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Tour_Ferrande_-_Cadavre_de_Manfred_train%C3%A9.JPG/1280px-Tour_Ferrande_-_Cadavre_de_Manfred_train%C3%A9.JPG",
+      "didascalia": "Tour Ferrande, il corpo di Manfredi trascinato davanti a Carlo d’Angiò",
+      "crediti": "Véronique Pagnier / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Tour_Ferrande_-_l%C3%A9gende_de_Guillaume_d%27Orange.JPG/1280px-Tour_Ferrande_-_l%C3%A9gende_de_Guillaume_d%27Orange.JPG",
+      "didascalia": "Tour Ferrande, la leggenda di Guglielmo d’Orange",
+      "crediti": "Véronique Pagnier / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "storia",
+     "battaglia",
+     "dinastia",
+     "arturiano",
+     "amore",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "villeneuve-livrea-canillac",
+  "nome": "Livrea del cardinale di Canillac",
+  "comune": "Villeneuve-lès-Avignon",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9664,
+  "lon": 4.7968,
+  "approx": true,
+  "kq": "Villeneuve-lès-Avignon livrée Canillac fresques Abegg Bodmer",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Frammenti staccati con scene di natura",
+    "collocazione": "Villeneuve-lès-Avignon, place de l’Oratoire: livrea cardinalizia di Canillac, poi ospedale e oggi Musée Pierre-de-Luxembourg; due frammenti staccati sono conservati alla Abegg-Stiftung di Riggisberg e alla Fondation Bodmer di Ginevra.",
+    "autore": "Pittori avignonesi non identificati.",
+    "committenza": "Un cardinale della famiglia Canillac.",
+    "soggetto": "Due piccoli frammenti con scene di natura.",
+    "iconografia": "Blume vi riconosce un concetto affine alla camera del Cervo, ma ne ricorda la datazione più tarda, all’ultimo quarto del Trecento, come per i frammenti di Sorgues al Petit Palais: testimonianze che ribadiscono l’eccezionalità della camera papale.",
+    "cronologia": "Ultimo quarto del XIV secolo",
+    "da": 1375,
+    "a": 1400,
+    "fonti": "Provenienza, collocazione attuale, rapporto con la camera del Cervo e datazione: Blume 2019, p. 473 e nota 20 (con rinvio ad Aliquot, Harispe 2006, pp. 69-70, e Laclotte, Thiébaut 1983, p. 207); edificio: base Mérimée, PA00103307.",
+    "bib": [
+     "D. Blume, *Die imaginierte Natur des Papstes – Die Chambre du Cerf in Avignon*, in “Zeitschrift für Kunstgeschichte”, 82, 2019, pp. 461-475.",
+     "H. Aliquot, C. Harispe, *Avignon au XIVe siècle. Palais et décors*, Avignon 2006.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "I frammenti sono in collezioni svizzere, non sul posto.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "paesaggio",
+     "caccia"
+    ]
+   }
+  ]
  }
 ]
