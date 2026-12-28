@@ -11739,6 +11739,16 @@
     "visita": "Villa aperta per eventi e visite: verificare.",
     "foto": [
      {
+      "src": "img/volargne-villa-del-bene/bontempo-30.jpg",
+      "didascalia": "Loggia: clipei con girandola tra racemi",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 30"
+     },
+     {
+      "src": "img/volargne-villa-del-bene/bontempo-31.jpg",
+      "didascalia": "Ambiente attiguo alla loggia: clipei tra racemi e stemma",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 31"
+     },
+     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Villa_Del_Bene%2C_Volargne_%28Verona%29._Loggiato.jpg/960px-Villa_Del_Bene%2C_Volargne_%28Verona%29._Loggiato.jpg",
       "didascalia": "Veduta dell’edificio",
       "crediti": "Giuseppeconforti / Wikimedia Commons, CC BY-SA 4.0"
@@ -11814,6 +11824,11 @@
     "visita": "Visite guidate della villa, oggi della cantina Allegrini.",
     "foto": [
      {
+      "src": "img/fumane-villa-della-torre/bontempo-23.jpg",
+      "didascalia": "Sala al pianterreno: racemi quattrocenteschi sopra la decorazione geometrica del primo Trecento",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 23"
+     },
+     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Villa_Della_Torre_%28Fumane%29.jpg/960px-Villa_Della_Torre_%28Fumane%29.jpg",
       "didascalia": "Veduta dell’edificio",
       "crediti": "Adert / Wikimedia Commons, CC BY-SA 4.0"
@@ -11880,7 +11895,23 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Proprietà privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/gargagnago-casa-serego-alighieri/bontempo-26.jpg",
+      "didascalia": "Porzione sinistra del corteo con i musici e parte della decorazione geometrica",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 26"
+     },
+     {
+      "src": "img/gargagnago-casa-serego-alighieri/bontempo-25.jpg",
+      "didascalia": "Porzione destra del corteo con i personaggi a cavallo",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 25"
+     },
+     {
+      "src": "img/gargagnago-casa-serego-alighieri/bontempo-27.jpg",
+      "didascalia": "I tre musici, particolare",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 27"
+     }
+    ],
     "perduto": false,
     "temi": [
      "musica",
@@ -11922,7 +11953,13 @@
     "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "Verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/san-pietro-cariano-villa-buri-avanzi/bontempo-28a.jpg",
+      "didascalia": "Clipeo con girandola bicroma, vano scala",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 28"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati",
@@ -11947,7 +11984,18 @@
     "motivo": "stoffe",
     "visitabile": "Da verificare",
     "visita": "Verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/san-pietro-cariano-villa-buri-avanzi/bontempo-29.jpg",
+      "didascalia": "Tappezzeria a gradoni tra due fregi vegetali, stanza al primo piano",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 29"
+     },
+     {
+      "src": "img/san-pietro-cariano-villa-buri-avanzi/bontempo-28b.jpg",
+      "didascalia": "Tappezzeria a gradoni e fregio vegetale, stanza al primo piano",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 28"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati",
@@ -12034,7 +12082,13 @@
     "motivo": "stoffe",
     "visitabile": "No",
     "visita": "Proprietà privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/castelrotto-villa-betteloni/bontempo-34.jpg",
+      "didascalia": "Parete del corridoio con tappezzeria a polilobi, velario di vaio e fregio vegetale",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 34"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati",
@@ -12076,7 +12130,23 @@
     "motivo": "stoffe",
     "visitabile": "Da verificare",
     "visita": "Verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/pescantina-antica-canonica/bontempo-36.jpg",
+      "didascalia": "Parete nord con tappezzeria a gradoni, fregio e nicchie",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 36"
+     },
+     {
+      "src": "img/pescantina-antica-canonica/bontempo-39.jpg",
+      "didascalia": "Parete est con tappezzeria a punte e fregio a racemi",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 39"
+     },
+     {
+      "src": "img/pescantina-antica-canonica/bontempo-37.jpg",
+      "didascalia": "Nicchia sinistra della parete nord con alberelli",
+      "crediti": "Immagine tratta da E. Bontempo, Pitture murali medievali (XIII-XV secolo) in edifici residenziali della Valpolicella, in “Annuario Storico della Valpolicella”, 30, 2014, p. 37"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati",
@@ -26713,6 +26783,57 @@
      "amore",
      "musica",
      "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sant-ambrogio-valpolicella-case-trivelli-zavarise",
+  "nome": "Case Trivelli Zavarise, poi villa Brenzoni Bassani",
+  "comune": "Sant'Ambrogio di Valpolicella",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.5205,
+  "lon": 10.8365,
+  "approx": true,
+  "kq": "Sant'Ambrogio di Valpolicella villa Brenzoni Bassani affreschi medievali",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Due grandi sale sovrapposte: finti parati",
+    "collocazione": "Nucleo più antico del complesso, all’estremità settentrionale verso la parrocchiale, e corpo quattrocentesco affiancato.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Famiglia veronese dei Trivelli, poi Zavarise.",
+    "soggetto": "Finte tappezzerie o finti marmi a scacchiera, a rombi e a riquadri, in rosso e verde intensi; in alto una fascia con girali e fiori rossi e verdi su fondo bianco.",
+    "iconografia": "Repertorio delle case signorili veronesi trasferito in una residenza di campagna, come nelle vicine ville di Fumane, San Pietro in Cariano e Castelrotto.",
+    "cronologia": "XIV e XV secolo",
+    "da": 1350,
+    "a": 1450,
+    "fonti": "Vicende della casa, sale, motivi, colori e datazione al Tre e Quattrocento: Brugnoli 2005-2006, pp. 291-293. Gli estremi numerici 1350-1450 e il confronto con le altre ville sono indicativi e del curatore.",
+    "bib": [
+     "P. Brugnoli, *Le case Trivelli Zavarise a Sant’Ambrogio poi villa Volpini Brenzoni Bassani*, in “Annuario Storico della Valpolicella”, 22, 2005-2006, pp. 289-304."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Edificio di proprietà comunale; verificare l’accesso.",
+    "foto": [
+     {
+      "src": "img/sant-ambrogio-valpolicella-case-trivelli-zavarise/brugnoli-292.jpg",
+      "didascalia": "Lacerto di finta tappezzeria",
+      "crediti": "Immagine tratta da P. Brugnoli, Le case Trivelli Zavarise a Sant’Ambrogio, in “Annuario Storico della Valpolicella”, 22, 2005-2006, p. 292"
+     },
+     {
+      "src": "img/sant-ambrogio-valpolicella-case-trivelli-zavarise/brugnoli-293.jpg",
+      "didascalia": "Fascia a girali sopra un lacerto di finto parato",
+      "crediti": "Immagine tratta da P. Brugnoli, Le case Trivelli Zavarise a Sant’Ambrogio, in “Annuario Storico della Valpolicella”, 22, 2005-2006, p. 293"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
     ]
    }
   ]
