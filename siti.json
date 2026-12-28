@@ -21065,5 +21065,2175 @@
     ]
    }
   ]
+ },
+ {
+  "id": "foligno-palazzo-trinci",
+  "nome": "Palazzo Trinci",
+  "comune": "Foligno",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 42.956,
+  "lon": 12.7035,
+  "approx": false,
+  "kq": "Foligno Palazzo Trinci",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia con le storie di Romolo e Remo",
+    "collocazione": "Primo piano, loggia di accesso agli ambienti di rappresentanza.",
+    "autore": "Gentile da Fabriano e bottega, sulla base delle ricevute di pagamento dell’agosto 1411 e del gennaio 1412 viste nel Settecento da Ludovico Coltellini. Salmi, nel 1919, pensava invece all’ambito di Ottaviano Nelli.",
+    "committenza": "Ugolino III Trinci, signore di Foligno.",
+    "soggetto": "Le Vestali, Marte e Rea Silvia, la nascita dei gemelli, la lupa, Faustolo che raccoglie i bambini e li porta ad Acca Larenzia, la caduta di Amulio e la fondazione di Roma. Dove l’intonaco è caduto restano le sinopie.",
+    "iconografia": "Le origini di Roma introducono al programma romano dell’intero appartamento, che lega la casata dei Trinci alla storia antica. Le scene erano accompagnate da versi, trascritti in appendice da Salmi.",
+    "cronologia": "1411-1412",
+    "da": 1411,
+    "a": 1412,
+    "fonti": "Soggetti, disposizione, versi e stato di conservazione: Salmi 1919; ricevute del 1411-1412 e attribuzione a Gentile: Benazzi, Mancini 2001 e Caleca, Toscano 2009; accettazione della cronologia: Zappasodi 2019.",
+    "bib": [
+     "M. Salmi, *Gli affreschi del Palazzo Trinci a Foligno*, in “Bollettino d’arte”, 13, 1919, pp. 139-180.",
+     "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
+     "*Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "E. Zappasodi, *L’autunno del Medioevo a Perugia. La pittura da Gentile da Fabriano a Benedetto Bonfigli*, in *L’autunno del Medioevo in Umbria. Cofani nuziali in gesso dorato e una bottega perugina dimenticata*, catalogo della mostra (Perugia, 2019-2020), a cura di A. De Marchi e M. Mazzalupi, Cinisello Balsamo 2019."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Sede dei Musei Civici di Foligno.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Loggia_di_romolo_e_remo_03_rea_silvia_rapita_da_marte_e_le_vestali.jpg/1280px-Loggia_di_romolo_e_remo_03_rea_silvia_rapita_da_marte_e_le_vestali.jpg",
+      "didascalia": "Marte, Rea Silvia e le Vestali",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Loggia_di_romolo_e_remo_17_faustolo_raccoglie_romolo_e_remo.JPG/1280px-Loggia_di_romolo_e_remo_17_faustolo_raccoglie_romolo_e_remo.JPG",
+      "didascalia": "Faustolo raccoglie Romolo e Remo",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Loggia_di_romolo_e_remo_04_nascita_di_romolo_e_remo.JPG/1280px-Loggia_di_romolo_e_remo_04_nascita_di_romolo_e_remo.JPG",
+      "didascalia": "Nascita di Romolo e Remo",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Loggia_di_romolo_e_remo_19_deposizione_di_re_amulio.JPG",
+      "didascalia": "Deposizione di re Amulio",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/loggia-nascita.jpg",
+      "didascalia": "La nascita dei gemelli prima dei restauri",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 4"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/loggia-storie.jpg",
+      "didascalia": "Affreschi e sinopie nel 1919",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 5"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "storia"
+    ]
+   },
+   {
+    "nome": "Sala delle Arti liberali e dei Pianeti (camera delle Rose)",
+    "collocazione": "Primo piano, camera adiacente alla loggia.",
+    "autore": "Gentile da Fabriano e bottega, sulla base delle ricevute di pagamento dell’agosto 1411 e del gennaio 1412 viste nel Settecento da Ludovico Coltellini. Salmi, nel 1919, pensava invece all’ambito di Ottaviano Nelli.",
+    "committenza": "Ugolino III Trinci, signore di Foligno.",
+    "soggetto": "Le sette Arti liberali in trono con la Filosofia, ciascuna in un’edicola gotica; i sette Pianeti alternati a tondi con le età dell’uomo; nello zoccolo un finto drappo fiorito.",
+    "iconografia": "Il sapere, i cieli e il corso della vita sono messi in rapporto in un solo ambiente. Gli epigrammi dipinti spiegavano ogni figura.",
+    "cronologia": "1411-1412",
+    "da": 1411,
+    "a": 1412,
+    "fonti": "Soggetti, disposizione ed epigrammi: Salmi 1919; attribuzione e cronologia: Benazzi, Mancini 2001 e Caleca, Toscano 2009.",
+    "bib": [
+     "M. Salmi, *Gli affreschi del Palazzo Trinci a Foligno*, in “Bollettino d’arte”, 13, 1919, pp. 139-180.",
+     "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
+     "*Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Sala_delle_arti_liberali_e_dei_pianeti_01.JPG/1280px-Sala_delle_arti_liberali_e_dei_pianeti_01.JPG",
+      "didascalia": "Veduta della sala",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Sala_delle_arti_liberali_e_dei_pianeti_12_filosofia.JPG/1280px-Sala_delle_arti_liberali_e_dei_pianeti_12_filosofia.JPG",
+      "didascalia": "La Filosofia",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Sala_delle_arti_liberali_e_dei_pianeti_15_retorica.JPG/1280px-Sala_delle_arti_liberali_e_dei_pianeti_15_retorica.JPG",
+      "didascalia": "La Retorica",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sala_delle_arti_liberali_e_dei_pianeti_27_sole.JPG/1280px-Sala_delle_arti_liberali_e_dei_pianeti_27_sole.JPG",
+      "didascalia": "Il Sole",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sala_delle_arti_liberali_e_dei_pianeti_21.5_infanzia.JPG/1280px-Sala_delle_arti_liberali_e_dei_pianeti_21.5_infanzia.JPG",
+      "didascalia": "L’Infanzia",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/arti-grammatica.jpg",
+      "didascalia": "La Grammatica nel 1919",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 6"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "cosmo",
+     "virtu",
+     "parati"
+    ]
+   },
+   {
+    "nome": "Corridoio con i Prodi e le età dell’uomo",
+    "collocazione": "Primo piano, passaggio coperto verso il complesso della cattedrale.",
+    "autore": "Bottega di Gentile da Fabriano per i Prodi; per le più antiche età dell’uomo a monocromo si sono fatti i nomi di Giovanni di Corraduccio e Paolo Nocchi.",
+    "committenza": "Ugolino III Trinci, signore di Foligno.",
+    "soggetto": "Entro arcate, gli eroi: Romolo, Scipione, Giosuè, Davide, Giuda Maccabeo, Ettore, Cesare, Alessandro, Artù, Carlo Magno e Goffredo di Buglione. Sulla parete opposta le età dell’uomo, con cartigli in versi francesi.",
+    "iconografia": "Il tema cavalleresco dei Nove Prodi è ampliato con due eroi romani, Romolo e Scipione, in accordo con le altre sale. I versi francesi confermano la conoscenza di modelli d’oltralpe.",
+    "cronologia": "1407 circa (età dell’uomo a monocromo); 1411-1412 circa (Prodi)",
+    "da": 1407,
+    "a": 1412,
+    "fonti": "Personaggi, iscrizioni francesi e descrizione: Salmi 1919, pp. 156-160; due fasi e proposte attributive: Benazzi, Mancini 2001; Dunlop 2009.",
+    "bib": [
+     "M. Salmi, *Gli affreschi del Palazzo Trinci a Foligno*, in “Bollettino d’arte”, 13, 1919, pp. 139-180.",
+     "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [
+     {
+      "src": "img/foligno-palazzo-trinci/corridoio-1919.jpg",
+      "didascalia": "Il corridoio nel 1919",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 10"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/corridoio-maccabeo.jpg",
+      "didascalia": "Giuda Maccabeo",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 16"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/corridoio-romolo.jpg",
+      "didascalia": "Romolo",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 14"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/corridoio-vecchiaia.jpg",
+      "didascalia": "La Vecchiaia, con il cartiglio in francese",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 13"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "arturiano",
+     "antico",
+     "biblico"
+    ]
+   },
+   {
+    "nome": "Sala dei Giganti o degli Imperatori",
+    "collocazione": "Primo piano, la sala più ampia del palazzo, verso piazza della Repubblica.",
+    "autore": "Gentile da Fabriano e bottega, sulla base delle ricevute di pagamento dell’agosto 1411 e del gennaio 1412 viste nel Settecento da Ludovico Coltellini. Salmi, nel 1919, pensava invece all’ambito di Ottaviano Nelli.",
+    "committenza": "Ugolino III Trinci e, dopo di lui, il figlio Niccolò, che nel 1417 vi rogava atti.",
+    "soggetto": "Figure più grandi del vero di Romani illustri entro un loggiato ad archi acuti: Romolo e Cesare (perduti), Augusto in trono, Tiberio, Furio Camillo, Fabrizio, Curio Dentato, Manlio Torquato, Cincinnato, Marcello, Scipione Africano, Sceva, Catone, Mario, Publio Decio, Claudio Nerone, Fabio Massimo, e in origine Caligola, Pompeo e Traiano. Sul lato corto una finta loggia con spettatori in abiti di corte. Sotto le figure, epigrammi latini; nello zoccolo, finti marmi e scacchi.",
+    "iconografia": "Gli epigrammi sono di Francesco da Fiano, umanista della curia romana vicino a Petrarca e a Salutati. Per Galassi il nome «sala Imperatorum» va inteso in senso militare: gli eroi sono modelli di comando, non di sola morale, e la serie ha un significato politico. Verso il 1477 gli stemmi di Sisto IV coprirono i monogrammi dei Trinci.",
+    "cronologia": "1411-1417 (la sala è citata per la prima volta nel 1417)",
+    "da": 1411,
+    "a": 1417,
+    "fonti": "Primo documento del 1417, elenco e descrizione delle figure, epigrammi e lettura politica: Galassi 1990, pp. 155-172; data MCCCCXXIIII letta sulla gamba di Scipione, che Salmi riteneva quella del ciclo: Salmi 1919; attribuzione a Gentile e bottega: Benazzi, Mancini 2001.",
+    "bib": [
+     "C. Galassi, *La Sala dei Giganti di Palazzo Trinci: iconologia di un ciclo “politico”*, in “Bollettino storico della città di Foligno”, 14, 1990, pp. 155-182.",
+     "M. Salmi, *Gli affreschi del Palazzo Trinci a Foligno*, in “Bollettino d’arte”, 13, 1919, pp. 139-180.",
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152.",
+     "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
+     "*Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [
+     {
+      "src": "img/foligno-palazzo-trinci/giganti-parete.jpg",
+      "didascalia": "Fabrizio, Curio Dentato, Manlio Torquato, Cincinnato e Marcello",
+      "crediti": "Immagine tratta da C. Galassi, La Sala dei Giganti di Palazzo Trinci, in “Bollettino storico della città di Foligno”, 1990, fig. 2"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/giganti-parete-scipione.jpg",
+      "didascalia": "Parete corta con Scipione Africano, la finta loggia e Sceva",
+      "crediti": "Immagine tratta da C. Galassi, La Sala dei Giganti di Palazzo Trinci, in “Bollettino storico della città di Foligno”, 1990, fig. 7"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/giganti-parete-mario.jpg",
+      "didascalia": "Catone, Mario, Publio Decio, Claudio Nerone e Fabio Massimo",
+      "crediti": "Immagine tratta da C. Galassi, La Sala dei Giganti di Palazzo Trinci, in “Bollettino storico della città di Foligno”, 1990, fig. 9"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/giganti-scipione.jpg",
+      "didascalia": "Scipione Africano",
+      "crediti": "Immagine tratta da C. Galassi, La Sala dei Giganti di Palazzo Trinci, in “Bollettino storico della città di Foligno”, 1990, fig. 6"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/giganti-augusto.jpg",
+      "didascalia": "Ottaviano Augusto, Tiberio e Furio Camillo",
+      "crediti": "Immagine tratta da C. Galassi, La Sala dei Giganti di Palazzo Trinci, in “Bollettino storico della città di Foligno”, 1990, fig. 1"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/giganti-mario-decio.jpg",
+      "didascalia": "Caio Mario e Publio Decio nel 1919",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 18"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/giganti-1919.jpg",
+      "didascalia": "La sala nel 1919",
+      "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 17"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "storia",
+     "virtu"
+    ]
+   },
+   {
+    "nome": "Sala di Sisto IV: soffitto araldico",
+    "collocazione": "Primo piano.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Governo pontificio sotto Sisto IV della Rovere, dopo la fine della signoria dei Trinci.",
+    "soggetto": "Soffitto ligneo dipinto con le armi di papa Sisto IV.",
+    "iconografia": "Segna il passaggio del palazzo dai Trinci alla Chiesa, come gli stemmi rovereschi sovrapposti nella Sala dei Giganti.",
+    "cronologia": "1477-1482",
+    "da": 1477,
+    "a": 1482,
+    "fonti": "Datazione e committenza: Benazzi, Mancini 2001; stemmi di Sisto IV nella Sala dei Giganti verso il 1477: Galassi 1990, p. 156.",
+    "bib": [
+     "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
+     "C. Galassi, *La Sala dei Giganti di Palazzo Trinci: iconologia di un ciclo “politico”*, in “Bollettino storico della città di Foligno”, 14, 1990, pp. 155-182."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "perugia-palazzo-stocchi",
+  "nome": "Palazzo Isidori, poi Stocchi",
+  "comune": "Perugia",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 43.1133,
+  "lon": 12.3868,
+  "approx": false,
+  "kq": "Perugia Palazzo Stocchi Isidori Petruccioli Budapest",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Allegorie delle Virtù, dei Vizi e della Vita attiva e contemplativa (staccate, a Budapest)",
+    "collocazione": "Da una sala del palazzo in piazza Morlacchi, oggi dell’Università. Le figure staccate nell’Ottocento sono al Szépművészeti Múzeum di Budapest; frammenti con Ercole e le Arti sono riemersi sul posto nel 1993.",
+    "autore": "Cola Petruccioli, secondo Previtali; per Mancini, invece, il figlio Policleto di Cola.",
+    "committenza": "Sono stati proposti i della Corgna.",
+    "soggetto": "Figure femminili entro edicole gotiche, con iscrizioni in volgare: le quattro Virtù cardinali, Fede e Speranza, Vita attiva e Vita contemplativa, Avarizia, Prodigalità, Castità con l’ermellino, una figura coronata con il globo e lo scettro gigliato, e forse la Lussuria. Nei pennacchi e sulle pareti rimaste, storie di Ercole e Arti. Dallo stesso palazzo un’Annunciazione.",
+    "iconografia": "Previtali ha corretto le letture di Salmi sulla base delle iscrizioni: la presunta Primavera è la Vita attiva, la Povertà è l’Avarizia, la Ricchezza è la Prodigalità. Le rosette dei frontoni cambiano secondo la classe di allegorie. Zappasodi vi vede il precedente diretto di palazzo Trinci a Foligno.",
+    "cronologia": "Nono decennio del XIV secolo (Boskovits); verso il 1391 (Zappasodi); dopo il 1416 (Mancini)",
+    "da": 1380,
+    "a": 1393,
+    "fonti": "Soggetti, iscrizioni e attribuzione a Cola: Previtali 1966, pp. 35-41; prima pubblicazione: Salmi 1954; datazione ai primi anni ottanta: Boskovits 1973; Storie di Ercole, Arti e datazione vicina al dittico di Spello del 1391: Zappasodi 2020, pp. 36-37; ipotesi di Policleto, committenza e ritrovamento del 1993: letteratura riassunta da Dunlop 2009 e Zappasodi 2019.",
+    "bib": [
+     "G. Previtali, *Affreschi di Cola Petruccioli*, in “Paragone”, 193, 1966, pp. 33-43.",
+     "M. Salmi, *Un ciclo di affreschi umbri nella Galleria Nazionale di Budapest*, in “Bollettino della Deputazione di Storia Patria per l’Umbria”, 1954, pp. 79-82.",
+     "M. Boskovits, *Pittura umbra e marchigiana fra Medioevo e Rinascimento*, Firenze 1973.",
+     "E. Zappasodi, *Prima e dopo Taddeo. La pittura a Perugia al passaggio tra Tre e Quattrocento*, in *Taddeo di Bartolo*, catalogo della mostra (Perugia, 2020), a cura di G.E. Solberg, Cinisello Balsamo 2020.",
+     "E. Zappasodi, *L’autunno del Medioevo a Perugia. La pittura da Gentile da Fabriano a Benedetto Bonfigli*, in *L’autunno del Medioevo in Umbria. Cofani nuziali in gesso dorato e una bottega perugina dimenticata*, catalogo della mostra (Perugia, 2019-2020), a cura di A. De Marchi e M. Mazzalupi, Cinisello Balsamo 2019.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Il palazzo è sede universitaria; le figure staccate sono a Budapest.",
+    "foto": [
+     {
+      "src": "img/perugia-palazzo-stocchi/vita-contemplativa-attiva.jpg",
+      "didascalia": "Vita contemplativa e Vita attiva",
+      "crediti": "Immagine tratta da G. Previtali, Affreschi di Cola Petruccioli, in “Paragone”, 193, 1966, tav. 11a-b"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/speranza.jpg",
+      "didascalia": "La Speranza",
+      "crediti": "Immagine tratta da E. Zappasodi, L’autunno del Medioevo a Perugia, 2019, ill. 2"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/sapienza-giustizia-fortezza.jpg",
+      "didascalia": "Sapienza, Giustizia e Fortezza",
+      "crediti": "Immagine tratta da G. Previtali, Affreschi di Cola Petruccioli, in “Paragone”, 193, 1966, tav. 8a-c"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/temperanza-castita.jpg",
+      "didascalia": "Temperanza, la figura con lo scettro e Castità",
+      "crediti": "Immagine tratta da G. Previtali, Affreschi di Cola Petruccioli, in “Paragone”, 193, 1966, tav. 9a-c"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/prodigalita-avarizia.jpg",
+      "didascalia": "Prodigalità e Avarizia",
+      "crediti": "Immagine tratta da G. Previtali, Affreschi di Cola Petruccioli, in “Paragone”, 193, 1966, tav. 10a-b"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/annunciazione.jpg",
+      "didascalia": "Annunciazione",
+      "crediti": "Immagine tratta da E. Zappasodi, Prima e dopo Taddeo, in Taddeo di Bartolo, 2020, fig. 3"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "perugia-palazzo-priori",
+  "nome": "Palazzo dei Priori",
+  "comune": "Perugia",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 43.1121,
+  "lon": 12.3886,
+  "approx": false,
+  "kq": "Perugia Palazzo dei Priori Sala dei Notari",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dei Notari: favole, storie bibliche e stemmi",
+    "collocazione": "Primo piano, salone delle adunanze popolari, coperto da otto arconi.",
+    "autore": "Pittori umbri della fine del Duecento, tra cui il Maestro del Farneto e il Maestro espressionista di Santa Chiara; ampie ridipinture ottocentesche di Matteo Tassi.",
+    "committenza": "Il Comune di Perugia.",
+    "soggetto": "Nei pennacchi degli arconi, favole di Esopo, episodi dell’Antico Testamento e proverbi figurati; sulle pareti, gli stemmi dei podestà e dei capitani del popolo.",
+    "iconografia": "Favole e Bibbia offrono insieme esempi di giustizia e di prudenza nel luogo dove si riuniva il popolo. È uno dei più antichi cicli civici dell’Italia centrale.",
+    "cronologia": "1297 circa; stemmi aggiunti in seguito",
+    "da": 1293,
+    "a": 1300,
+    "fonti": "Datazione, soggetti, attribuzioni e restauri di Tassi: Boskovits 1981.",
+    "bib": [
+     "M. Boskovits, *Gli affreschi della Sala dei Notari a Perugia e la pittura in Umbria alla fine del XIII secolo*, in “Bollettino d’arte”, 66, 1981, 9, pp. 1-42."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Palacio_de_los_Priores%2C_Perugia%2C_Italia%2C_2022-09-20%2C_DD_20-22_HDR.jpg/1280px-Palacio_de_los_Priores%2C_Perugia%2C_Italia%2C_2022-09-20%2C_DD_20-22_HDR.jpg",
+      "didascalia": "La Sala dei Notari",
+      "crediti": "Diego Delso / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Perugia%2C_Palazzo_dei_Priori%2C_Sala_dei_Notari_02.jpg/1280px-Perugia%2C_Palazzo_dei_Priori%2C_Sala_dei_Notari_02.jpg",
+      "didascalia": "Gli arconi dipinti",
+      "crediti": "Parsifall / Wikimedia Commons, CC BY 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Perugia%2C_Palazzo_dei_Priori%2C_Sala_dei_Notari_01.jpg/1280px-Perugia%2C_Palazzo_dei_Priori%2C_Sala_dei_Notari_01.jpg",
+      "didascalia": "Veduta della sala",
+      "crediti": "Parsifall / Wikimedia Commons, CC BY 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "biblico",
+     "novella"
+    ]
+   },
+   {
+    "nome": "Collegio del Cambio: Virtù, eroi antichi e Pianeti",
+    "collocazione": "Piano terreno, Sala dell’Udienza dell’Arte del Cambio.",
+    "autore": "Pietro Perugino e bottega.",
+    "committenza": "L’Arte del Cambio.",
+    "soggetto": "Prudenza e Giustizia, Fortezza e Temperanza in cielo sopra eroi e savi antichi con i nomi iscritti; Catone; sulla volta i Pianeti sui carri tra grottesche; alle pareti di fondo scene sacre; autoritratto di Perugino.",
+    "iconografia": "Le iscrizioni e il programma sono legati a Francesco Maturanzio. La sala chiude la serie perugina degli uomini famosi aperta dal cortile di Braccio Baglioni.",
+    "cronologia": "1496-1500",
+    "da": 1496,
+    "a": 1500,
+    "fonti": "Programma, ruolo di Maturanzio e rapporto con il ciclo Baglioni: Teza 2008; Donati 2021. Il cantiere si conclude nel 1500, al limite dell’arco cronologico dell’atlante.",
+    "bib": [
+     "L. Teza, *Pietro Vannucci, Maturanzio e gli uomini famosi nella Perugia dei Baglioni. Fra ei poggi e l’aqque al laco Transimeno*, Perugia 2008.",
+     "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Perugino%2C_Fortitude_and_Temperance_with_Six_Antique_Heroes_00.jpg/1280px-Perugino%2C_Fortitude_and_Temperance_with_Six_Antique_Heroes_00.jpg",
+      "didascalia": "Fortezza e Temperanza con eroi antichi",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Pietro_Perugino_-_View_of_the_Sala_di_Udienza_-_WGA17224.jpg",
+      "didascalia": "La Sala dell’Udienza",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "antico",
+     "cosmo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "perugia-casa-braccio-baglioni",
+  "nome": "Casa di Braccio Baglioni",
+  "comune": "Perugia",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 43.1083,
+  "lon": 12.388,
+  "approx": true,
+  "kq": "Perugia Braccio Baglioni uomini illustri",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Cortile con gli uomini illustri di Perugia (perduto)",
+    "collocazione": "Atrio quadrangolare della casa a Porta San Pietro, inglobata nel 1540 nella Rocca Paolina. Ne resta un frammento negli uffici della Galleria Nazionale dell’Umbria.",
+    "autore": "Non accertato. Vasari ricordava Domenico Veneziano; Donati indica un pittore vicino ad Andrea del Castagno.",
+    "committenza": "Braccio Baglioni (1419-1479).",
+    "soggetto": "L’allegoria di Perugia, il fondatore Euliste, condottieri (tra cui Vinciolo Vincioli, Boldrino da Panicale, Biordo Michelotti, Braccio, Oddo e Carlo Fortebracci, Niccolò, Francesco e Jacopo Piccinino) e giuristi (Bartolo da Sassoferrato, Baldo, Pietro e Angelo degli Ubaldi).",
+    "iconografia": "Al posto degli eroi antichi compaiono le glorie moderne della città, in armi e in lettere. Il committente si presentava così come erede dei condottieri perugini.",
+    "cronologia": "1458-1463 circa",
+    "da": 1458,
+    "a": 1463,
+    "fonti": "Edificio, elenco, datazione, trascrizioni nel codice H 47 della Biblioteca Augusta (cc. 141v-143v) e frammento superstite: Donati 2021, pp. 97-99.",
+    "bib": [
+     "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131.",
+     "L. Teza, *Pietro Vannucci, Maturanzio e gli uomini famosi nella Perugia dei Baglioni. Fra ei poggi e l’aqque al laco Transimeno*, Perugia 2008."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "img/perugia-casa-braccio-baglioni/uomo-arme.jpg",
+      "didascalia": "Uomo d’arme, frammento superstite",
+      "crediti": "Immagine tratta da A. Donati, Cicli perduti di Uomini e Donne Illustri, in “Il capitale culturale”, 24, 2021, fig. 1"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "storia",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spoleto-rocca-albornoziana",
+  "nome": "Rocca Albornoziana, Camera Pinta",
+  "comune": "Spoleto",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 42.7352,
+  "lon": 12.7415,
+  "approx": false,
+  "kq": "Spoleto Camera Pinta Rocca Albornoziana",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Ambiente settentrionale: ciclo cavalleresco",
+    "collocazione": "Torre maestra, primo dei due ambienti divisi da un arco, forse anticamera o studiolo.",
+    "autore": "Maestro della Dormitio di Terni e bottega.",
+    "committenza": "Marino Tomacelli, castellano e rettore del Ducato (1392-1416), parente di Bonifacio IX; i suoi stemmi sono nella finestra e nel fregio.",
+    "soggetto": "Tredici episodi su due registri: incontri a corte, accoglienza di cavalieri davanti a un re, torneo in un anfiteatro merlato con spettatori, un disarcionamento.",
+    "iconografia": "Fiori vi leggeva la storia dei genitori di Tristano secondo Goffredo di Strasburgo. Per De Luca la fonte è il Teseida di Boccaccio: il torneo sarebbe quello dell’ottavo libro ad Atene e il cavaliere caduto Arcita.",
+    "cronologia": "1396-1416",
+    "da": 1396,
+    "a": 1416,
+    "fonti": "Struttura, datazione, stemmi, inventario del 1444 e restauri: scheda ICCD 10/00196838; ipotesi di Benazzi, Fiori e De Luca: schede ICCD degli episodi; Benazzi 2000; Dunlop 2009, pp. 140-141.",
+    "bib": [
+     "G. Benazzi, *Storie cortesi e cavalleresche nella Camera Pinta della Rocca albornoziana di Spoleto*, in *Patrimonium in festa. Cortei, tornei, artifici e feste alla fine del Medioevo*, a cura di A. Modigliani, Orte 2000.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Museo Nazionale del Ducato di Spoleto.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "novella",
+     "giochi",
+     "amore",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Ambiente meridionale: scene d’amore e il bagno nella fontana",
+    "collocazione": "Torre maestra, secondo ambiente, probabile camera da letto.",
+    "autore": "Maestro della Dormitio di Terni e bottega.",
+    "committenza": "Marino Tomacelli.",
+    "soggetto": "Il bagno di dame nella fontana entro un paesaggio, Cupido, un gioco, la raccolta di fiori e frutti, una dama che intreccia un serto; nella zona bassa resti di finti parati geometrici e di drappi con uccelli affrontati.",
+    "iconografia": "Le scene sono estranee al ciclo cavalleresco dell’altro ambiente e appartengono al repertorio del giardino d’amore.",
+    "cronologia": "1396-1416",
+    "da": 1396,
+    "a": 1416,
+    "fonti": "Descrizione, finti tessili, sovrapposizione del Bagno a pitture più antiche: scheda ICCD 10/00196838; Benazzi 2000; Dunlop 2009, pp. 140-141.",
+    "bib": [
+     "G. Benazzi, *Storie cortesi e cavalleresche nella Camera Pinta della Rocca albornoziana di Spoleto*, in *Patrimonium in festa. Cortei, tornei, artifici e feste alla fine del Medioevo*, a cura di A. Modigliani, Orte 2000.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "parati",
+     "giochi",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "siena-palazzo-pubblico",
+  "nome": "Palazzo Pubblico",
+  "comune": "Siena",
+  "prov": "SI",
+  "regione": "Toscana",
+  "lat": 43.3182,
+  "lon": 11.3317,
+  "approx": false,
+  "kq": "Siena Palazzo Pubblico Buon Governo",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dei Nove: il Buono e il Cattivo Governo",
+    "collocazione": "Primo piano, sala di riunione dei Nove.",
+    "autore": "Ambrogio Lorenzetti.",
+    "committenza": "Il governo dei Nove.",
+    "soggetto": "L’allegoria del Buon Governo con il Bene comune, la Giustizia, la Concordia, la Pace e le Virtù; gli effetti in città, con la danza, le botteghe e i cantieri, e in campagna, con i lavori agricoli e la caccia; di fronte la Tirannide con i vizi e la città in rovina.",
+    "iconografia": "È il più celebre manifesto politico dipinto del Medioevo italiano, con iscrizioni in volgare rivolte ai governanti. Il paesaggio e la vita quotidiana vi hanno uno spazio senza precedenti.",
+    "cronologia": "1338-1339",
+    "da": 1338,
+    "a": 1339,
+    "fonti": "Datazione e soggetti sono dati acquisiti dalla letteratura; per il quadro dei cicli civici: Dunlop 2009.",
+    "bib": [
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Civico di Siena.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg/1280px-Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg",
+      "didascalia": "Allegoria del Buon Governo",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Ambrogio_Lorenzetti_-_Effets_du_bon_gouvernement.jpg/1280px-Ambrogio_Lorenzetti_-_Effets_du_bon_gouvernement.jpg",
+      "didascalia": "Effetti del Buon Governo, particolare",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Ambrogio_Lorenzetti_-_Effets_du_bon_gouvernement_1.jpg/1280px-Ambrogio_Lorenzetti_-_Effets_du_bon_gouvernement_1.jpg",
+      "didascalia": "Effetti del Buon Governo, altro particolare",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ambrogio_lorenzetti%2C_effetti_del_cattivo_governo%2C_siena%2C_palazzo_pubblico%2C_1337-1340.jpg",
+      "didascalia": "Effetti del Cattivo Governo",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "paesaggio",
+     "lavoro",
+     "caccia",
+     "storia"
+    ]
+   },
+   {
+    "nome": "Sala del Mappamondo: castelli conquistati e battaglie",
+    "collocazione": "Primo piano, sala del Consiglio.",
+    "autore": "Simone Martini (Guidoriccio, attribuzione discussa); Lippo Vanni (battaglia della Val di Chiana).",
+    "committenza": "Il Comune di Siena.",
+    "soggetto": "Guidoriccio da Fogliano all’assedio di Montemassi; la consegna di un castello, dipinta verso il 1314; la vittoria senese in Val di Chiana del 1363 a monocromo; una seconda battaglia a monocromo.",
+    "iconografia": "Le pitture formavano una cronaca figurata delle conquiste del Comune, aggiornata nel tempo.",
+    "cronologia": "1314-1330 circa; dopo il 1363",
+    "da": 1314,
+    "a": 1373,
+    "fonti": "Soggetti e cronologia secondo la letteratura; la battaglia di Lippo Vanni è datata 1363 o 1372 a seconda degli studi; la paternità del Guidoriccio è discussa dagli anni settanta.",
+    "bib": [
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Sì",
+    "visita": "Museo Civico di Siena.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Simone_Martini_-_Guidoriccio_da_Fogliano_-_Google_Art_Project.jpg/1280px-Simone_Martini_-_Guidoriccio_da_Fogliano_-_Google_Art_Project.jpg",
+      "didascalia": "Guidoriccio da Fogliano",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Vanni_Lippo_-_Victory_of_the_Sienese_Troops_at_Val_di_Chiana_in_1363_-_WGA24274.jpg/1280px-Vanni_Lippo_-_Victory_of_the_Sienese_Troops_at_Val_di_Chiana_in_1363_-_WGA24274.jpg",
+      "didascalia": "Lippo Vanni, La battaglia della Val di Chiana",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "storia",
+     "paesaggio"
+    ]
+   },
+   {
+    "nome": "Anticappella: uomini illustri e divinità",
+    "collocazione": "Primo piano, passaggio tra la Sala del Mappamondo e la cappella.",
+    "autore": "Taddeo di Bartolo.",
+    "committenza": "Il Comune di Siena.",
+    "soggetto": "Eroi della Roma repubblicana a figura intera, tra cui Cicerone, Catone, Scipione Nasica, Curio Dentato, Furio Camillo e Scipione Africano, con Cesare e Pompeo; Virtù, divinità pagane, Aristotele e una veduta di Roma.",
+    "iconografia": "Le iscrizioni propongono gli eroi repubblicani come modelli per i governanti; Cesare e Pompeo ammoniscono contro la discordia.",
+    "cronologia": "1413-1414",
+    "da": 1413,
+    "a": 1414,
+    "fonti": "Contesto dei primi cicli di uomini famosi: Donato 1985; datazione secondo la letteratura.",
+    "bib": [
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Civico di Siena.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Ancient_Romans_by_Taddeo_di_Bartolo_-_Palazzo_Pubblico_-_Siena_2016.jpg/1280px-Ancient_Romans_by_Taddeo_di_Bartolo_-_Palazzo_Pubblico_-_Siena_2016.jpg",
+      "didascalia": "Eroi romani",
+      "crediti": "José Luiz / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ancient_Romans_by_Taddeo_di_Bartolo_-_Palazzo_Pubblico_-_Siena_2016_%282%29.jpg/1280px-Ancient_Romans_by_Taddeo_di_Bartolo_-_Palazzo_Pubblico_-_Siena_2016_%282%29.jpg",
+      "didascalia": "Altri eroi romani",
+      "crediti": "José Luiz / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Cicero_by_Taddeo_di_Bartolo_-_Palazzo_Pubblico_-_Siena_2016.jpg",
+      "didascalia": "Cicerone",
+      "crediti": "José Luiz / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cesar-and-pompey-_1414._Palazzo_Pubblico.jpg",
+      "didascalia": "Cesare e Pompeo",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "virtu",
+     "storia"
+    ]
+   },
+   {
+    "nome": "Sala di Balìa: Virtù e storie di papa Alessandro III",
+    "collocazione": "Primo piano.",
+    "autore": "Martino di Bartolomeo (volta con le Virtù) e Spinello Aretino con il figlio Parri (storie).",
+    "committenza": "Il Comune di Siena.",
+    "soggetto": "Sedici Virtù sulla volta; sulle pareti la vita di Alessandro III, il papa senese, e la sua lotta con Federico Barbarossa, con la battaglia navale di Punta Salvore.",
+    "iconografia": "La storia del pontefice cittadino celebra insieme Siena, la Chiesa e l’alleanza con Venezia.",
+    "cronologia": "1407-1408",
+    "da": 1407,
+    "a": 1408,
+    "fonti": "Autori, soggetti e datazione secondo la letteratura sul palazzo; per il contesto: Dunlop 2009.",
+    "bib": [
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Sì",
+    "visita": "Museo Civico di Siena.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Siena_Palazzo_Pubblico_Interno_Sala_di_Balia_Affreschi_1.jpg/1280px-Siena_Palazzo_Pubblico_Interno_Sala_di_Balia_Affreschi_1.jpg",
+      "didascalia": "Veduta della sala",
+      "crediti": "Zairon / Wikimedia Commons, CC0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Siena_Palazzo_Pubblico_Interno_Sala_di_Balia_Affresco_3.jpg/1280px-Siena_Palazzo_Pubblico_Interno_Sala_di_Balia_Affresco_3.jpg",
+      "didascalia": "Storie di Alessandro III",
+      "crediti": "Zairon / Wikimedia Commons, CC0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Siena_Palazzo_Pubblico_Interno_Sala_di_Balia_Volta.jpg/1280px-Siena_Palazzo_Pubblico_Interno_Sala_di_Balia_Volta.jpg",
+      "didascalia": "La volta con le Virtù",
+      "crediti": "Zairon / Wikimedia Commons, CC0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "storia",
+     "battaglia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "san-gimignano-palazzo-comunale",
+  "nome": "Palazzo Comunale",
+  "comune": "San Gimignano",
+  "prov": "SI",
+  "regione": "Toscana",
+  "lat": 43.4677,
+  "lon": 11.0432,
+  "approx": false,
+  "kq": "San Gimignano Palazzo Comunale Memmo di Filippuccio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala di Dante: tornei, cacce e Carlo d’Angiò",
+    "collocazione": "Primo piano, sala del Consiglio.",
+    "autore": "Azzo di Masetto.",
+    "committenza": "Il Comune di San Gimignano.",
+    "soggetto": "Scontri di cavalieri, scene di caccia con cani e falconi, stemmi, un omaggio a Carlo d’Angiò.",
+    "iconografia": "Il Comune guelfo si affida al linguaggio cavalleresco della corte angioina. Il nome della sala ricorda l’ambasceria di Dante del 1300.",
+    "cronologia": "1290 circa",
+    "da": 1288,
+    "a": 1292,
+    "fonti": "Autore, soggetti e datazione secondo la letteratura sul palazzo; confronto con gli altri cicli cavallereschi: Dunlop 2009.",
+    "bib": [
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Musei Civici di San Gimignano.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Azzo_di_Masetto_San_Gimignano.jpg/1280px-Azzo_di_Masetto_San_Gimignano.jpg",
+      "didascalia": "Azzo di Masetto, cavalieri",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "giochi",
+     "caccia",
+     "araldica",
+     "battaglia"
+    ]
+   },
+   {
+    "nome": "Camera del Podestà: scene d’amore e di nozze",
+    "collocazione": "Torre Grossa, camera privata del podestà.",
+    "autore": "Memmo di Filippuccio.",
+    "committenza": "Il Comune di San Gimignano.",
+    "soggetto": "Un giovane che lascia la casa, è spogliato e cacciato; Aristotele cavalcato; gli sposi nella tinozza e a letto.",
+    "iconografia": "L’amore venale e quello coniugale sono messi a confronto, come ammonimento per il magistrato forestiero. È tra i primi cicli erotici conservati in un edificio pubblico.",
+    "cronologia": "1303-1310 circa",
+    "da": 1303,
+    "a": 1310,
+    "fonti": "Autore, soggetti e lettura morale secondo la letteratura; per il contesto dei cicli d’amore: Dunlop 2009.",
+    "bib": [
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "Musei Civici di San Gimignano.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Memmo_di_Filippuccio_-_Initiation_amoureuse.jpg/1280px-Memmo_di_Filippuccio_-_Initiation_amoureuse.jpg",
+      "didascalia": "Gli sposi nella tinozza e a letto",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Memmo_Di_Filippuccio_-_Erotic_scenes_-_WGA15023.jpg/1280px-Memmo_Di_Filippuccio_-_Erotic_scenes_-_WGA15023.jpg",
+      "didascalia": "Scene d’amore",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "novella",
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "asciano-palazzo-corboli",
+  "nome": "Palazzo Corboli (già Bandinelli)",
+  "comune": "Asciano",
+  "prov": "SI",
+  "regione": "Toscana",
+  "lat": 43.2345,
+  "lon": 11.5605,
+  "approx": false,
+  "kq": "Asciano Palazzo Corboli Sala di Aristotele",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala di Aristotele: la ruota di Barlaam e le Virtù",
+    "collocazione": "Primo piano, oggi sala VI del museo.",
+    "autore": "Cristoforo di Bindoccio e Meo di Pero, attribuzione di Alessandro Bagnoli.",
+    "committenza": "Famiglia Bandinelli di Siena, proprietaria del palazzo.",
+    "soggetto": "Al centro di una ruota l’apologo dell’uomo inseguito dall’unicorno, dalla leggenda di Barlaam e Josafat; intorno le morti di Nerone, Pompeo, Priamo, Scipione Emiliano, Ciro, Assalonne, Agamennone e Falaride. Il sogno di Nabucodonosor, Aristotele con le Virtù, il giudizio di Salomone.",
+    "iconografia": "La sala oppone la caducità del potere alla saggezza e alla giustizia, con un racconto di origine buddhista arrivato in Occidente attraverso la Leggenda aurea.",
+    "cronologia": "1370 circa",
+    "da": 1365,
+    "a": 1375,
+    "fonti": "Soggetti e attribuzione: Palazzo Corboli 2002; datazione per confronto con la cappella dello Spedale di Santa Maria della Scala (1370).",
+    "bib": [
+     "*Palazzo Corboli. Museo d’arte sacra*, a cura di C. Alessi, Siena 2002.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo civico archeologico e d’arte sacra.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_di_aristotele_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._01.JPG/1280px-Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_di_aristotele_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._01.JPG",
+      "didascalia": "La sala",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_di_aristotele_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._03.JPG/1280px-Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_di_aristotele_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._03.JPG",
+      "didascalia": "Particolare degli affreschi",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_di_aristotele_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._08.JPG/1280px-Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_di_aristotele_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._08.JPG",
+      "didascalia": "La ruota dipinta",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "antico",
+     "biblico",
+     "novella"
+    ]
+   },
+   {
+    "nome": "Sala delle Stagioni",
+    "collocazione": "Primo piano.",
+    "autore": "Cristoforo di Bindoccio e Meo di Pero, attribuzione di Alessandro Bagnoli.",
+    "committenza": "Famiglia Bandinelli di Siena, proprietaria del palazzo.",
+    "soggetto": "Le quattro stagioni personificate entro cornici.",
+    "iconografia": "Il corso dell’anno completa la riflessione sul tempo della sala vicina.",
+    "cronologia": "1370 circa",
+    "da": 1365,
+    "a": 1375,
+    "fonti": "Soggetti, attribuzione e datazione: Palazzo Corboli 2002. Il rapporto con la sala vicina è un’osservazione della redazione.",
+    "bib": [
+     "*Palazzo Corboli. Museo d’arte sacra*, a cura di C. Alessi, Siena 2002."
+    ],
+    "extra": [],
+    "motivo": "mesi",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_delle_4_stagioni_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._01.JPG/1280px-Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_delle_4_stagioni_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._01.JPG",
+      "didascalia": "La sala delle Stagioni",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_delle_4_stagioni_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._inverno.JPG/1280px-Asciano%2C_museo_di_palazzo_corboli%2C_int.%2C_sala_delle_4_stagioni_con_affreschi_attr._a_Cristoforo_di_Bindoccio_e_Meo_di_Pero%2C_XIV_sec._inverno.JPG",
+      "didascalia": "L’Inverno",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "lavoro"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prato-palazzo-datini",
+  "nome": "Palazzo Datini",
+  "comune": "Prato",
+  "prov": "PO",
+  "regione": "Toscana",
+  "lat": 43.88,
+  "lon": 11.0955,
+  "approx": false,
+  "kq": "Prato Palazzo Datini affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Camera delle due letta: il bosco con gli animali",
+    "collocazione": "Piano terreno, a destra dell’ingresso su via ser Lapo Mazzei, in seguito usata come studio.",
+    "autore": "Agnolo Gaddi e Bartolomeo di Bertozzo.",
+    "committenza": "Francesco di Marco Datini, mercante di Prato, con la moglie Margherita Bandini.",
+    "soggetto": "Volta azzurra con gigli d’oro e gli stemmi Datini e Bandini; sulle pareti un bosco di alberi da frutto con cicogne, uccelli, un gatto e altri animali, sopra uno zoccolo con stelle e finti marmi. Sulla porta un Cristo benedicente.",
+    "iconografia": "Il bosco copre tre quarti della parete senza arcate né cornici. Cole lo collega alla camera del Cervo di Avignone, dove Datini visse per trent’anni, e agli arazzi.",
+    "cronologia": "19 settembre - 21 dicembre 1391",
+    "da": 1391,
+    "a": 1391,
+    "fonti": "Conti dei pittori, date, descrizione e confronto con Avignone: Cole 1967, pp. 61-72; nome della camera, funzioni e Cristo di Tommaso del Mazza: Hayez 2018, pp. 83-85. Cole riteneva il Cristo disegnato da Gaddi.",
+    "bib": [
+     "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
+     "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo Casa Francesco Datini.",
+    "foto": [
+     {
+      "src": "img/prato-palazzo-datini/due-letta-veduta.jpg",
+      "didascalia": "La camera delle due letta",
+      "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 7 (© Casa pia dei Ceppi)"
+     },
+     {
+      "src": "img/prato-palazzo-datini/due-letta-animali.jpg",
+      "didascalia": "Il bosco con un gatto e uccelli",
+      "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 8 (© J. Hayez)"
+     },
+     {
+      "src": "img/prato-palazzo-datini/due-letta-bosco.jpg",
+      "didascalia": "Una parete negli anni sessanta",
+      "crediti": "Immagine tratta da B. Cole, The Interior Decoration of the Palazzo Datini in Prato, 1967, fig. 4"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "paesaggio",
+     "bestiario",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Camera dell’uno letto: cacce e finto parato",
+    "collocazione": "Piano terreno, a sinistra dell’ingresso, camera degli ospiti.",
+    "autore": "Dino di Puccio e Jacopo d’Agnolo (prima decorazione, 1389, non conservata); Arrigo di Niccolò (decorazione attuale).",
+    "committenza": "Francesco di Marco Datini, mercante di Prato, con la moglie Margherita Bandini.",
+    "soggetto": "Volta seminata di gigli con un compasso che riunisce gli stemmi Datini e Bandini e quattro teste, dipinte su carta incollata; nelle lunette boschi con cacciatori, cani, uccelli e una tana; sotto, appeso a un’asta, un finto parato a losanghe con corone e gigli.",
+    "iconografia": "Per Cole corone e gigli alludono a Luigi II d’Angiò, ospite di Datini nel 1409-1410. Le lunette riprendono in piccolo il bosco della camera vicina.",
+    "cronologia": "1409 circa",
+    "da": 1409,
+    "a": 1410,
+    "fonti": "Conti del 1389 e del 1409 circa, descrizione e legame con gli Angiò: Cole 1967, pp. 76-82; nome della camera, teste su carta: Hayez 2018, pp. 83-90.",
+    "bib": [
+     "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
+     "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo Casa Francesco Datini.",
+    "foto": [
+     {
+      "src": "img/prato-palazzo-datini/uno-letto-lunetta.jpg",
+      "didascalia": "Lunetta con il bosco e gli animali",
+      "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 10 (© Casa pia dei Ceppi)"
+     },
+     {
+      "src": "img/prato-palazzo-datini/uno-letto-angolo.jpg",
+      "didascalia": "Volta araldica e finto parato",
+      "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 9 (© Casa pia dei Ceppi)"
+     },
+     {
+      "src": "img/prato-palazzo-datini/uno-letto-caccia.jpg",
+      "didascalia": "Cacciatori con una lepre",
+      "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 9 (© Casa pia dei Ceppi)"
+     },
+     {
+      "src": "img/prato-palazzo-datini/uno-letto-teste.jpg",
+      "didascalia": "Due teste della volta, dipinte su carta",
+      "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 15 (© J. Hayez)"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "parati",
+     "araldica",
+     "paesaggio",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Cortile e loggia: eroi, Virtù, Vizi e Scienze",
+    "collocazione": "Lunette del cortile e pareti della loggia; le lunette sono state staccate e sono esposte nel palazzo.",
+    "autore": "Niccolò di Pietro Gerini, con Agnolo Gaddi e Bartolomeo per le incorniciature.",
+    "committenza": "Francesco di Marco Datini, mercante di Prato, con la moglie Margherita Bandini.",
+    "soggetto": "In origine quattordici figure nel cortile; restano un guerriero su due corpi, un armato con l’ascia, un sovrano con spada e globo (Cesare?), una figura coronata con il modello di una città (Romolo?) e la lupa con i gemelli. Nella loggia le sette Virtù con i vizi ai piedi, le sette Scienze con i filosofi, quattro filosofi nella volta. I conti ricordano anche Carlo Magno, Giuditta e Camilla, perduti.",
+    "iconografia": "Le figure del cortile potevano appartenere a una serie dei Nove Prodi. È un programma signorile adottato da un mercante.",
+    "cronologia": "1391",
+    "da": 1391,
+    "a": 1391,
+    "fonti": "Conto di Gerini, numero e identificazione delle figure, programma della loggia: Cole 1967, pp. 72-76; lunetta staccata e uso degli spazi: Hayez 2018, pp. 83-91.",
+    "bib": [
+     "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
+     "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Casa Francesco Datini.",
+    "foto": [
+     {
+      "src": "img/prato-palazzo-datini/cortile-eroi.jpg",
+      "didascalia": "Lunetta con gli uomini illustri",
+      "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 13 (© Casa pia dei Ceppi)"
+     },
+     {
+      "src": "img/prato-palazzo-datini/cortile-eroi-lunetta.jpg",
+      "didascalia": "La lunetta intera",
+      "crediti": "Immagine tratta da B. Cole, The Interior Decoration of the Palazzo Datini in Prato, 1967, fig. 13"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Palazzo_datini%2C_prato%2C_cucina_terrena%2C_uomini_illustri_01.JPG/1280px-Palazzo_datini%2C_prato%2C_cucina_terrena%2C_uomini_illustri_01.JPG",
+      "didascalia": "Uomini illustri, oggi nella cucina terrena",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Prato%2C_palazzo_datini%2C_cortile%2C_virt%C3%B9_e_vizi_della_bottega_del_gerini%2C_1391.jpg/1280px-Prato%2C_palazzo_datini%2C_cortile%2C_virt%C3%B9_e_vizi_della_bottega_del_gerini%2C_1391.jpg",
+      "didascalia": "Virtù e Vizi",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Prato%2C_palazzo_datini%2C_cortile%2C_figura_allegorica_della_bottega_del_gerini%2C_1391.jpg/1280px-Prato%2C_palazzo_datini%2C_cortile%2C_figura_allegorica_della_bottega_del_gerini%2C_1391.jpg",
+      "didascalia": "Figura allegorica",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "virtu",
+     "antico"
+    ]
+   },
+   {
+    "nome": "Camera a vai: soffitto dipinto",
+    "collocazione": "Primo piano, verso via ser Lapo Mazzei.",
+    "autore": "Pittori di camere non identificati.",
+    "committenza": "Francesco di Marco Datini, mercante di Prato, con la moglie Margherita Bandini.",
+    "soggetto": "Soffitto ligneo con rosette entro riquadri e fasce rosse e verdi; la camera prendeva il nome dal motivo a vaio delle pareti.",
+    "iconografia": "Il finto vaio è lo stesso motivo delle case fiorentine del tempo e delle tele dipinte che Datini vendeva ad Avignone.",
+    "cronologia": "1383-1391 circa",
+    "da": 1383,
+    "a": 1391,
+    "fonti": "Nome, motivo e soffitto: Hayez 2018, pp. 82-90; tele con verdure, vaio, uomo selvatico e re Artù vendute ad Avignone: ivi, p. 88. La datazione è ricavata dalle fasi della casa.",
+    "bib": [
+     "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [
+     {
+      "src": "img/prato-palazzo-datini/camera-vai.jpg",
+      "didascalia": "Il soffitto della camera a vai",
+      "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 14 (© J. Hayez)"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   },
+   {
+    "nome": "Facciate: storie di Francesco Datini",
+    "collocazione": "Esterno su via Rinaldesca e via ser Lapo Mazzei; staccate negli anni cinquanta, restano le sinopie.",
+    "autore": "Un gruppo di pittori chiamati dal Ceppo.",
+    "committenza": "Il Ceppo dei poveri di Francesco di Marco, erede del mercante.",
+    "soggetto": "Una dozzina di scene in cui compare Datini in veste scarlatta, entro finti marmi e ornati.",
+    "iconografia": "Il ciclo celebra la beneficenza di un laico, non i suoi affari. Per Hayez, nell’Italia del tempo, appare unico.",
+    "cronologia": "1411",
+    "da": 1411,
+    "a": 1411,
+    "fonti": "Data, committenza, soggetti e lettura: Hayez 2018, pp. 83, 89-91.",
+    "bib": [
+     "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
+     "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Casa Francesco Datini.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "storia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-palazzo-davanzati",
+  "nome": "Palazzo Davanzati (già Davizzi)",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7703,
+  "lon": 11.2528,
+  "approx": false,
+  "kq": "Firenze Palazzo Davanzati Castellana di Vergy",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dei Pappagalli",
+    "collocazione": "Primo piano.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Famiglia Davizzi.",
+    "soggetto": "Finto parato foderato di vaio con formelle geometriche e pappagalli; sopra, un loggiato oltre il quale si vedono alberi e vasi fioriti.",
+    "iconografia": "La sala appare come se vi fossero appesi tessuti preziosi, con il giardino dipinto al di là della parete.",
+    "cronologia": "Seconda metà del XIV secolo",
+    "da": 1350,
+    "a": 1395,
+    "fonti": "Tipologia e datazione: Königer 1990; Dachs 1993. Il palazzo fu restaurato dall’antiquario Elia Volpi dopo il 1904, con integrazioni.",
+    "bib": [
+     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
+     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Davanzati.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Firenze%2C_palazzo_davanzati%2C_primo_piano%2C_sala_dei_pappagalli%2C_01.jpg/1280px-Firenze%2C_palazzo_davanzati%2C_primo_piano%2C_sala_dei_pappagalli%2C_01.jpg",
+      "didascalia": "La Sala dei Pappagalli",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Palazzo_Davanzati_sala_dei_pappagalli_1.JPG/1280px-Palazzo_Davanzati_sala_dei_pappagalli_1.JPG",
+      "didascalia": "Il finto parato con i pappagalli",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 2.5"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "bestiario",
+     "paesaggio"
+    ]
+   },
+   {
+    "nome": "Camera dei Pavoni",
+    "collocazione": "Primo piano, camera da letto.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Famiglia Davizzi.",
+    "soggetto": "Finto parato a rombi con gigli e corone; in alto, tra colonnine, alberi, vasi e pavoni; stemmi delle famiglie imparentate con i Davizzi.",
+    "iconografia": "Cole la porta a esempio del paesaggio a fascia delle case fiorentine, diverso dal bosco a tutta parete di palazzo Datini.",
+    "cronologia": "Seconda metà del XIV secolo",
+    "da": 1350,
+    "a": 1395,
+    "fonti": "Datazione e tipologia: Königer 1990; Dachs 1993; confronto con Prato: Cole 1967, p. 68.",
+    "bib": [
+     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
+     "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
+     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Davanzati.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Firenze_Palazzo_Davanzani_Interno_Primo_Piano_Sala_dei_Pavoni_1.jpg/1280px-Firenze_Palazzo_Davanzani_Interno_Primo_Piano_Sala_dei_Pavoni_1.jpg",
+      "didascalia": "La camera dei Pavoni",
+      "crediti": "Zairon / Wikimedia Commons, CC BY 4.0"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/pavoni-fregio.jpg",
+      "didascalia": "Particolare del fregio con gli alberi e gli stemmi",
+      "crediti": "Immagine tratta da B. Cole, The Interior Decoration of the Palazzo Datini in Prato, 1967, fig. 8"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "araldica",
+     "bestiario",
+     "paesaggio"
+    ]
+   },
+   {
+    "nome": "Camera della Castellana di Vergy",
+    "collocazione": "Secondo piano, camera nuziale.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Famiglia Davizzi; si è pensato alle nozze di Francesco Davizzi con Catelana degli Alberti nel 1395 o, prima, a un’unione degli anni settanta.",
+    "soggetto": "Fregio continuo con la storia della Castellana di Vergy: l’amore segreto con il cavaliere Guglielmo, la passione e la vendetta della duchessa, la morte degli amanti. Sotto, finto parato con gli stemmi Davizzi e Alberti; nel fregio anche Baroncelli, Del Rosso e la città di Firenze.",
+    "iconografia": "La fonte è il poemetto francese del Duecento, nella versione toscana del codice Riccardiano 1733. Per Königer i temi cortesi danno dignità nobiliare al ceto mercantile.",
+    "cronologia": "1370-1378 (scheda ICCD); 1395 (Bombe)",
+    "da": 1370,
+    "a": 1395,
+    "fonti": "Soggetto, stemmi, codice Riccardiano e datazione prima del 1378 per lo stemma di Gregorio XI: schede ICCD del ciclo; ipotesi delle nozze del 1395: Bombe 1912; lettura sociale: Königer 1990.",
+    "bib": [
+     "W. Bombe, *Die Novelle der Kastellanin von Vergi in einer Freskenfolge des Palazzo Davizzi-Davanzati zu Florenz*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 2, 1912, pp. 1-20.",
+     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971."
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Davanzati.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Camera_Castellana_di_Vergy_05.JPG/1280px-Camera_Castellana_di_Vergy_05.JPG",
+      "didascalia": "Il fregio con la storia della Castellana",
+      "crediti": "Miguel Hermoso Cuesta / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Camera_Castellana_di_Vergy_11.JPG/1280px-Camera_Castellana_di_Vergy_11.JPG",
+      "didascalia": "Altro particolare del fregio",
+      "crediti": "Miguel Hermoso Cuesta / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Camera_della_castellana_di_vergy%2C_veduta_01.JPG/1280px-Camera_della_castellana_di_vergy%2C_veduta_01.JPG",
+      "didascalia": "Veduta della camera",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "novella",
+     "amore",
+     "araldica",
+     "parati"
+    ]
+   },
+   {
+    "nome": "Camera delle Impannate",
+    "collocazione": "Terzo piano, camera da letto.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Famiglia Davizzi.",
+    "soggetto": "Finto parato con gigli, leonesse e animali fantastici; in alto un loggiato con alberi, vasi di fiori e uccelli; scudi araldici.",
+    "iconografia": "Trova confronti a villa Lemmi Tornabuoni a Careggi, a villa Beccari in via di Ripoli e negli affreschi staccati delle case dei Lamberti.",
+    "cronologia": "1350-1399",
+    "da": 1350,
+    "a": 1399,
+    "fonti": "Descrizione, misure, datazione e confronti: scheda ICCD; Königer 1990, pp. 246-247; Dachs 1993, pp. 71-80.",
+    "bib": [
+     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Davanzati.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "bestiario",
+     "araldica",
+     "paesaggio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-case-centro-antico",
+  "nome": "Case del centro antico (affreschi staccati)",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7709,
+  "lon": 11.2532,
+  "approx": true,
+  "kq": "Firenze antica affreschi staccati San Marco Lamberti",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Casa dei Lamberti: loggiato con alberi e uccelli",
+    "collocazione": "Da una stanza al primo piano di via Pellicceria 18, demolita verso il 1894. Frammenti al Museo di Palazzo Davanzati e nella Foresteria del Museo di San Marco.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Famiglia Lamberti.",
+    "soggetto": "Archetti acuti trilobati su colonne, alberi, cespugli, uccelli, rosoni e uno stemma non identificato.",
+    "iconografia": "È il giardino dipinto delle case fiorentine, lo stesso di palazzo Davanzati.",
+    "cronologia": "1350-1399",
+    "da": 1350,
+    "a": 1399,
+    "fonti": "Provenienza, descrizione e datazione: scheda ICCD 09/00284672; confronto: Cole 1967, p. 68, fig. 6, che pubblica un frammento allora a San Marco senza indicarne la casa.",
+    "bib": [
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
+     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
+     "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Davanzati e Museo di San Marco.",
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/frammento-loggia.jpg",
+      "didascalia": "Frammento dal vecchio centro di Firenze, già a San Marco",
+      "crediti": "Immagine tratta da B. Cole, The Interior Decoration of the Palazzo Datini in Prato, 1967, fig. 6"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "paesaggio",
+     "bestiario",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Casa dei Davanzati: finto tendaggio araldico",
+    "collocazione": "Da una casa di via Porta Rossa 12-14, demolita dopo il 1887; oggi al Museo di Palazzo Davanzati.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Famiglia Davanzati.",
+    "soggetto": "Tendaggio con gigli di Francia, fasce con caratteri cufici e racemi d’acanto, tre stemmi non identificati; in alto alberi e piante.",
+    "iconografia": "I caratteri pseudo-cufici imitano i bordi delle stoffe orientali importate a Firenze.",
+    "cronologia": "XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Provenienza, descrizione e bibliografia: scheda ICCD, inventario San Marco e Comune 1925, n. 285. Il rapporto con i tessuti orientali è un’osservazione della redazione.",
+    "bib": [
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Davanzati.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Casa dei Teri o dei Pescioni: dame e cavalieri",
+    "collocazione": "Da una casa demolita nel 1887; sette frammenti tra il Museo di Palazzo Davanzati e la Foresteria di San Marco.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Discussa: case dei Pescioni per Carocci, dei Teri per gli studi successivi. Vi compare lo stemma Altoviti.",
+    "soggetto": "Dame e cavalieri in abiti contemporanei, forse storie di Tristano e Isotta, con reti geometriche, cervi, cani, struzzi, aquile e scudi.",
+    "iconografia": "Schiaparelli lo segnalò perché riunisce tutti i generi della pittura domestica fiorentina: ornato, araldica, animali e racconto. Lo stato del dipinto non permette di confermare il soggetto tristaniano.",
+    "cronologia": "1350-1399",
+    "da": 1350,
+    "a": 1399,
+    "fonti": "Provenienza, descrizione, stemma e giudizio di Schiaparelli: scheda ICCD, inventario San Marco e Comune 1925, n. 274.",
+    "bib": [
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
+     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Museo di Palazzo Davanzati.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "araldica",
+     "bestiario",
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-palazzo-vecchio",
+  "nome": "Palazzo Vecchio, Sala dei Gigli",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7693,
+  "lon": 11.2562,
+  "approx": false,
+  "kq": "Firenze Palazzo Vecchio Sala dei Gigli Ghirlandaio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dei Gigli: eroi romani",
+    "collocazione": "Secondo piano, appartamento dei Priori.",
+    "autore": "Domenico Ghirlandaio e bottega.",
+    "committenza": "La Signoria di Firenze, con incarico del 5 ottobre 1482.",
+    "soggetto": "Entro un arco trionfale dipinto Bruto, Muzio Scevola e Furio Camillo; Decio Mure, Scipione e Cicerone; san Zanobi in trono; medaglioni con teste di imperatori; sulle altre pareti gigli d’oro in campo azzurro.",
+    "iconografia": "Gli eroi della Repubblica romana sono proposti ai governanti di Firenze; i gigli ricordano il legame con la corona di Francia.",
+    "cronologia": "1482-1484",
+    "da": 1482,
+    "a": 1484,
+    "fonti": "Incarico, soggetti e datazione secondo la letteratura sul palazzo; contesto dei cicli di uomini famosi: Donato 1985.",
+    "bib": [
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Vecchio.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Sala_dei_gigli%2C_affreschi_ghirlandaio_01.JPG/1280px-Sala_dei_gigli%2C_affreschi_ghirlandaio_01.JPG",
+      "didascalia": "La parete dipinta da Ghirlandaio",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Domenico_Ghirlandaio_-_Trois_h%C3%A9ros_antiques.jpg/1280px-Domenico_Ghirlandaio_-_Trois_h%C3%A9ros_antiques.jpg",
+      "didascalia": "Tre eroi antichi",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "araldica",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-villa-carducci-legnaia",
+  "nome": "Villa Carducci Pandolfini a Legnaia",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.769,
+  "lon": 11.206,
+  "approx": true,
+  "kq": "Firenze Villa Carducci Legnaia Andrea del Castagno",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia con uomini e donne illustri",
+    "collocazione": "Dalla loggia della villa di Legnaia; le figure staccate sono alle Gallerie degli Uffizi, sul posto restano parti dell’incorniciatura.",
+    "autore": "Andrea del Castagno.",
+    "committenza": "Filippo Carducci.",
+    "soggetto": "Pippo Spano, Farinata degli Uberti, Niccolò Acciaioli; la Sibilla cumana, Ester, Tomiri; Dante, Petrarca, Boccaccio; un fregio di putti e festoni; Adamo ed Eva con la Madonna sul lato corto.",
+    "iconografia": "Capitani, donne e poeti formano tre terne. Accanto alle eroine della tradizione entrano i Fiorentini celebri, come nella vicina sede dei Giudici e Notai.",
+    "cronologia": "1448-1451 circa",
+    "da": 1448,
+    "a": 1451,
+    "fonti": "Committenza, figure e collocazione: Sposato 2020, pp. 180-201; quadro generale: Donato 1985.",
+    "bib": [
+     "G. Sposato, *Gli uomini illustri di Andrea del Castagno alle Gallerie degli Uffizi. Vicende conservative, collezionistiche e museografiche*, in “Imagines”, 4, 2020, pp. 180-201.",
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Le figure sono agli Uffizi.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Andrea_del_castagno%2C_uomini_illustri%2C_1448-52_ca.%2C_02.jpg/1280px-Andrea_del_castagno%2C_uomini_illustri%2C_1448-52_ca.%2C_02.jpg",
+      "didascalia": "Uno dei capitani",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Andrea_del_castagno%2C_uomini_illustri%2C_1448-52_ca.%2C_04_pippo_spano.jpg/1280px-Andrea_del_castagno%2C_uomini_illustri%2C_1448-52_ca.%2C_04_pippo_spano.jpg",
+      "didascalia": "Pippo Spano",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Andrea_del_castagno%2C_uomini_illustri%2C_1448-52_ca.%2C_11_tomiris_1.jpg/1280px-Andrea_del_castagno%2C_uomini_illustri%2C_1448-52_ca.%2C_11_tomiris_1.jpg",
+      "didascalia": "La regina Tomiri",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Andrea_del_castagno%2C_uomini_illustri%2C_1448-52_ca.%2C_15_dante.jpg/1280px-Andrea_del_castagno%2C_uomini_illustri%2C_1448-52_ca.%2C_15_dante.jpg",
+      "didascalia": "Dante",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "storia",
+     "antico",
+     "biblico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-arte-giudici-notai",
+  "nome": "Palazzo dell’Arte dei Giudici e Notai",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.771,
+  "lon": 11.2577,
+  "approx": false,
+  "kq": "Firenze Arte dei Giudici e Notai affreschi Boccaccio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dell’udienza: Firenze, le Virtù e i poeti",
+    "collocazione": "Via del Proconsolo, sala al piano terreno.",
+    "autore": "Jacopo di Cione (?) per la volta; Ambrogio di Baldese o Niccolò di Pietro Gerini per i poeti.",
+    "committenza": "L’Arte dei Giudici e Notai.",
+    "soggetto": "Sulla volta la città di Firenze con le insegne dei quartieri e delle Arti, e le Virtù; nelle lunette i poeti: Dante, Boccaccio, Petrarca e Zanobi da Strada.",
+    "iconografia": "È il primo ciclo conosciuto con i poeti fiorentini moderni e conserva tra i più antichi ritratti di Boccaccio e Dante.",
+    "cronologia": "1366 (?) e fine del XIV secolo",
+    "da": 1366,
+    "a": 1406,
+    "fonti": "Attribuzioni e datazioni sono proposte della letteratura; contesto degli uomini famosi: Donato 1985.",
+    "bib": [
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Edificio privato con attività di ristorazione; verificare l’accesso.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "storia",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bracciano-castello-orsini",
+  "nome": "Castello Orsini-Odescalchi",
+  "comune": "Bracciano",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 42.1036,
+  "lon": 12.1762,
+  "approx": false,
+  "kq": "Bracciano castello Orsini affreschi",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Cavalcata di Gentil Virginio Orsini e incontro con Piero de’ Medici",
+    "collocazione": "Già nel portico di accesso al cortile; staccata negli anni sessanta e conservata nel castello.",
+    "autore": "Antoniazzo Romano e bottega.",
+    "committenza": "Gentil Virginio Orsini, signore di Bracciano.",
+    "soggetto": "Il condottiero a cavallo con il suo seguito e l’accoglienza a Piero de’ Medici.",
+    "iconografia": "È un fatto di attualità celebrato come un’impresa: l’alleanza tra gli Orsini e i Medici.",
+    "cronologia": "1491",
+    "da": 1491,
+    "a": 1491,
+    "fonti": "Lettera di Antoniazzo a Gentil Virginio del 1° gennaio 1491, soggetto e stacco: Bracciano e gli Orsini 1981.",
+    "bib": [
+     "*Bracciano e gli Orsini nel ’400*, catalogo della mostra (Bracciano, Castello Odescalchi, 1981), a cura di A. Cavallaro, A. Mignosi Tantillo, R. Siligato, Roma 1981."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Museo del castello.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Antoniazzo_Romano_-_Cavalcata_di_Gentil_Virginio_Orsini_e_l%27incontro_con_Piero_de_Medici_Castello_di_Bracciano.jpg/1280px-Antoniazzo_Romano_-_Cavalcata_di_Gentil_Virginio_Orsini_e_l%27incontro_con_Piero_de_Medici_Castello_di_Bracciano.jpg",
+      "didascalia": "La cavalcata e l’incontro",
+      "crediti": "IlSistemone / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "storia",
+     "dinastia"
+    ]
+   },
+   {
+    "nome": "Sala con le imprese di Ercole",
+    "collocazione": "Aula rettangolare con il fregio sotto il soffitto.",
+    "autore": "Pittore anonimo di cultura fiorentina, vicino ai modelli di Maso Finiguerra e Pollaiolo; esclusa l’attribuzione di Borsari ad Antoniazzo Romano.",
+    "committenza": "Gentil Virginio Orsini, signore di Bracciano.",
+    "soggetto": "Diciotto episodi divisi da candelabre e tende: Ercole bambino e i serpenti, il leone nemeo, l’idra, il cinghiale, Busiride, i Centauri, il rogo sull’Eta, le Arpie, il toro di Creta, un Centauro, Prometeo, il toro Fetonte, Anteo, Cerbero, le cavalle di Diomede, il drago delle Esperidi, il globo celeste, le Colonne.",
+    "iconografia": "Ercole parla in prima persona nelle iscrizioni latine, come un attore, e le tende fanno del fregio una scena teatrale. Il catalogo del 1981 vi legge la celebrazione di Gentil Virginio, in coppia con il ciclo femminile. I sarcofagi antichi e il De laboribus Herculis di Salutati sono tra le fonti.",
+    "cronologia": "Ultimo ventennio del XV secolo (1491 per Borsari)",
+    "da": 1480,
+    "a": 1497,
+    "fonti": "Episodi, iscrizioni, rifacimenti, autore, modelli e lettura: Bracciano e gli Orsini 1981, pp. 95-115; la forchetta cronologica è ricavata dalla redazione dal ruolo di Gentil Virginio, morto nel 1497.",
+    "bib": [
+     "*Bracciano e gli Orsini nel ’400*, catalogo della mostra (Bracciano, Castello Odescalchi, 1981), a cura di A. Cavallaro, A. Mignosi Tantillo, R. Siligato, Roma 1981."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo del castello.",
+    "foto": [
+     {
+      "src": "img/bracciano-castello-orsini/ercole-busiride.jpg",
+      "didascalia": "Ercole e Busiride",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 6"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-idra.jpg",
+      "didascalia": "Ercole e l’idra",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 4"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-centauri-rogo.jpg",
+      "didascalia": "Ercole e i Centauri; il rogo sull’Eta",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 7"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-arpie-toro.jpg",
+      "didascalia": "Ercole e le Arpie; il toro di Creta",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 8"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-prometeo.jpg",
+      "didascalia": "Ercole libera Prometeo; Ercole e il toro Fetonte",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 10"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-anteo.jpg",
+      "didascalia": "Ercole e Anteo",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 11"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-cerbero.jpg",
+      "didascalia": "Ercole e Cerbero",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 12"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-leone.jpg",
+      "didascalia": "Ercole e il leone nemeo",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 3"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-serpenti.jpg",
+      "didascalia": "Ercole fanciullo e i serpenti",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 2"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-globo.jpg",
+      "didascalia": "Ercole con il globo; le Colonne d’Ercole",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, fig. 14"
+     },
+     {
+      "src": "img/bracciano-castello-orsini/ercole-rilievo.jpg",
+      "didascalia": "Rilievo della terza parete, con i rifacimenti",
+      "crediti": "Immagine tratta da Bracciano e gli Orsini nel ’400, catalogo della mostra, Roma 1981, tav. 3"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "virtu"
+    ]
+   },
+   {
+    "nome": "Sala con il ciclo delle figure femminili",
+    "collocazione": "Piano nobile.",
+    "autore": "Lo stesso pittore del ciclo di Ercole, o uno a lui vicino.",
+    "committenza": "Gentil Virginio Orsini; il ciclo è letto come omaggio a Bartolomea Orsini.",
+    "soggetto": "Scene con sole figure femminili, tra cui un bagno e tre donne in passo di danza.",
+    "iconografia": "Il catalogo del 1981 propone un legame con i bagni termali del feudo e con la virtù femminile, a riscontro dell’Ercole maschile.",
+    "cronologia": "Ultimo ventennio del XV secolo",
+    "da": 1480,
+    "a": 1497,
+    "fonti": "Soggetti, interpretazione e rapporto con il ciclo di Ercole: Bracciano e gli Orsini 1981, pp. 95, 102, 114.",
+    "bib": [
+     "*Bracciano e gli Orsini nel ’400*, catalogo della mostra (Bracciano, Castello Odescalchi, 1981), a cura di A. Cavallaro, A. Mignosi Tantillo, R. Siligato, Roma 1981."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "viterbo-palazzo-spreca",
+  "nome": "Palazzo Spreca",
+  "comune": "Viterbo",
+  "prov": "VT",
+  "regione": "Lazio",
+  "lat": 42.415,
+  "lon": 12.103,
+  "approx": true,
+  "kq": "Viterbo Palazzo Spreca affreschi Virtù",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala delle Virtù",
+    "collocazione": "Piano superiore, sala.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Domenico Spreca, cittadino di Viterbo.",
+    "soggetto": "Ciclo di Virtù.",
+    "iconografia": "Schulte vi legge un’allegoria del buon governo: il cittadino ricorda all’autorità del papa e del rettore le condizioni dell’obbedienza della città.",
+    "cronologia": "Ottavo decennio del XV secolo",
+    "da": 1470,
+    "a": 1479,
+    "fonti": "Committenza, datazione, soggetto e lettura politica: Schulte 2021, pp. 348-374 (riassunto; il testo completo resta da consultare).",
+    "bib": [
+     "P. Schulte, *Die Fresken des Palazzo Spreca. Oder: Päpstliche Autorität und kommunaler Gehorsam im Viterbo des 15. Jahrhunderts*, in “Quellen und Forschungen aus italienischen Archiven und Bibliotheken”, 101, 2021, pp. 348-374."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Edificio oggetto di contenzioso tra 2012 e 2018; verificare l’accesso.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tarquinia-palazzo-vitelleschi",
+  "nome": "Palazzo Vitelleschi",
+  "comune": "Tarquinia",
+  "prov": "VT",
+  "regione": "Lazio",
+  "lat": 42.254,
+  "lon": 11.756,
+  "approx": false,
+  "kq": "Tarquinia Palazzo Vitelleschi storie di Lucrezia",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Anticappella o studiolo: storie di Lucrezia e Virtù",
+    "collocazione": "Secondo piano.",
+    "autore": "Seguace di Bartolomeo di Tommaso da Foligno per Zeri; in precedenza cerchia dei Salimbeni (Bertini Calosso), poi ambito padovano (Schumacher).",
+    "committenza": "Cardinale Giovanni Vitelleschi, il cui stemma compare nella decorazione.",
+    "soggetto": "Sei episodi della storia di Lucrezia a monocromo e le quattro Virtù cardinali sulle pareti lunghe.",
+    "iconografia": "La fonte è Livio, forse con Boccaccio. Per Schumacher la sala oppone la virtù civile alla sapienza della scena di Cristo tra i dottori.",
+    "cronologia": "1437-1439",
+    "da": 1437,
+    "a": 1439,
+    "fonti": "Datazione tra il cardinalato e la fine del palazzo, attribuzioni e fonti: scheda ICCD; Bertini Calosso 1920; Zeri 1961, p. 62.",
+    "bib": [
+     "F. Zeri, *Bartolomeo di Tommaso da Foligno*, in “Bollettino d’arte”, 46, 1961, pp. 41-64.",
+     "A. Bertini Calosso, *Le origini della pittura del Quattrocento intorno a Roma*, in “Bollettino d’arte”, 14, 1920."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Archeologico Nazionale Tarquiniense.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Anonimo_laziale%2C_storie_di_Lucrezia_e_virt%C3%B9_Cardinali%2C_1437-39_ca._01.jpg/1280px-Anonimo_laziale%2C_storie_di_Lucrezia_e_virt%C3%B9_Cardinali%2C_1437-39_ca._01.jpg",
+      "didascalia": "Storie di Lucrezia",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Anonimo_laziale%2C_storie_di_Lucrezia_e_virt%C3%B9_Cardinali%2C_1437-39_ca._05.jpg/1280px-Anonimo_laziale%2C_storie_di_Lucrezia_e_virt%C3%B9_Cardinali%2C_1437-39_ca._05.jpg",
+      "didascalia": "Storie di Lucrezia, altro episodio",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Anonimo_laziale%2C_storie_di_Lucrezia_e_virt%C3%B9_Cardinali%2C_1437-39_ca._10.jpg/1280px-Anonimo_laziale%2C_storie_di_Lucrezia_e_virt%C3%B9_Cardinali%2C_1437-39_ca._10.jpg",
+      "didascalia": "Storie di Lucrezia, particolare",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Anonimo_laziale%2C_storie_di_Lucrezia_e_virt%C3%B9_Cardinali%2C_1437-39_ca._09_giustizia.jpg/1280px-Anonimo_laziale%2C_storie_di_Lucrezia_e_virt%C3%B9_Cardinali%2C_1437-39_ca._09_giustizia.jpg",
+      "didascalia": "La Giustizia",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "virtu",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-palazzo-orsini-monte-giordano",
+  "nome": "Palazzo Orsini di Monte Giordano",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.8995,
+  "lon": 12.469,
+  "approx": true,
+  "kq": "Roma Monte Giordano Masolino uomini famosi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala teatro con gli uomini famosi (perduta)",
+    "collocazione": "Sala destinata alle rappresentazioni nel palazzo di Monte Giordano; distrutta nel 1485.",
+    "autore": "Masolino da Panicale.",
+    "committenza": "Cardinale Giordano Orsini.",
+    "soggetto": "Oltre trecento figure in ordine cronologico, da Adamo a Tamerlano, divise secondo le sei età del mondo.",
+    "iconografia": "È la più grande cronaca universale dipinta del Quattrocento, conosciuta attraverso la Cronaca Crespi miniata da Leonardo da Besozzo e altre copie. Filarete la propose come modello per la sala del signore.",
+    "cronologia": "1432 circa",
+    "da": 1430,
+    "a": 1432,
+    "fonti": "Data, funzione, distruzione del 1485 nell’assalto dei Colonna e copia di Leonardo da Besozzo: Bracciano e gli Orsini 1981, p. 114, note 1 e 5; Mode 1972; passo di Filarete: Bracciano e gli Orsini 1981, p. 22.",
+    "bib": [
+     "R.L. Mode, *Masolino, Uccello and the Orsini “Uomini famosi”*, in “The Burlington Magazine”, 114, 1972, pp. 368-378.",
+     "*Bracciano e gli Orsini nel ’400*, catalogo della mostra (Bracciano, Castello Odescalchi, 1981), a cura di A. Cavallaro, A. Mignosi Tantillo, R. Siligato, Roma 1981.",
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "antico",
+     "biblico",
+     "storia",
+     "prodi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "camerino-palazzo-ducale",
+  "nome": "Palazzo Ducale dei Da Varano",
+  "comune": "Camerino",
+  "prov": "MC",
+  "regione": "Marche",
+  "lat": 43.1355,
+  "lon": 13.069,
+  "approx": false,
+  "kq": "Camerino Palazzo Ducale affreschi Giovanni Angelo d'Antonio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala degli Sposi: conversazioni cortesi e uomini illustri",
+    "collocazione": "Piano terreno, accanto alla cancelleria.",
+    "autore": "Giovanni Angelo d’Antonio.",
+    "committenza": "Giulio Cesare da Varano, signore di Camerino.",
+    "soggetto": "Nelle volte e nelle lunette finte logge con dame e gentiluomini in conversazione, sovrani ed eroi antichi in abiti moderni, motivi vegetali; stemmi Varano e Malatesta.",
+    "iconografia": "Donati riferisce il programma a Francesco Filelfo. Gli stemmi rimandano a Giulio Cesare e alla moglie Giovanna Malatesta.",
+    "cronologia": "Dopo il 1464, entro il 1470 circa",
+    "da": 1464,
+    "a": 1470,
+    "fonti": "Soggetti, scoperta sotto lo scialbo nel 1985, attribuzione e programma: Donati 2021, p. 112; stemmi, restauri e committenza: scheda ICCD.",
+    "bib": [
+     "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131.",
+     "*Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002.",
+     "*Pittori a Camerino nel Quattrocento*, a cura di A. De Marchi, Milano 2002."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Sede dell’Università di Camerino, danneggiata dal terremoto del 2016; verificare l’accesso.",
+    "foto": [
+     {
+      "src": "img/camerino-palazzo-ducale/sala.jpg",
+      "didascalia": "Conversazioni cortesi e un sovrano",
+      "crediti": "Immagine tratta da A. Donati, Cicli perduti di Uomini e Donne Illustri, in “Il capitale culturale”, 24, 2021, fig. 3"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Giovanni_Angelo_d%27Antonio._Fresco_in_Palazzo_Ducale_%28Camerino%29.jpg",
+      "didascalia": "Particolare degli affreschi",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "antico",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Sala della Fortuna (perduta)",
+    "collocazione": "Nel palazzo, in posizione non accertata.",
+    "autore": "Pittore non accertato.",
+    "committenza": "Giulio Cesare da Varano, signore di Camerino.",
+    "soggetto": "Francesco Sforza e Jacopo Piccinino, quest’ultimo su un carro tirato dalla Fortuna.",
+    "iconografia": "I due maggiori capitani del tempo sono messi a confronto sotto il segno della Fortuna.",
+    "cronologia": "Terzo quarto del XV secolo",
+    "da": 1464,
+    "a": 1475,
+    "fonti": "Descrizione di Camillo Lilii del 1652, riportata in Donati 2021, pp. 112-113; la datazione è ricavata dal contesto.",
+    "bib": [
+     "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "storia",
+     "virtu"
+    ]
+   },
+   {
+    "nome": "Quadriportico: divinità, Muse e fatiche di Ercole",
+    "collocazione": "Portico del cortile costruito da Baccio Pontelli.",
+    "autore": "Decoratori non identificati.",
+    "committenza": "Giulio Cesare da Varano, signore di Camerino.",
+    "soggetto": "A graffito, Venere con le Grazie, Mercurio, Minerva, Apollo, le Muse, le fatiche di Ercole, l’Aurora e la Fortuna.",
+    "iconografia": "La mitologia prende il posto della cavalleria nella parte più nuova del palazzo.",
+    "cronologia": "Fine del XV secolo",
+    "da": 1489,
+    "a": 1499,
+    "fonti": "Soggetti e ruolo di Pontelli: Donati 2021, p. 112; la datazione è ricavata dal cantiere di Pontelli.",
+    "bib": [
+     "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131.",
+     "*Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Sede dell’Università di Camerino, danneggiata dal terremoto del 2016; verificare l’accesso.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "musica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "urbino-palazzo-ducale",
+  "nome": "Palazzo Ducale",
+  "comune": "Urbino",
+  "prov": "PU",
+  "regione": "Marche",
+  "lat": 43.7241,
+  "lon": 12.6364,
+  "approx": false,
+  "kq": "Urbino Palazzo Ducale Boccati uomini d'arme",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala degli uomini d’arme (camera picta)",
+    "collocazione": "Piano nobile, appartamento della Jole.",
+    "autore": "Giovanni Boccati.",
+    "committenza": "Federico da Montefeltro.",
+    "soggetto": "Uomini illustri dell’antichità in armatura, tra cui Bruto e Muzio Scevola, con putti e stemmi.",
+    "iconografia": "È l’unica sala affrescata del palazzo. La decorazione è legata alle nozze di Federico con Battista Sforza, celebrate nel 1460.",
+    "cronologia": "1459-1460 circa",
+    "da": 1459,
+    "a": 1460,
+    "fonti": "Soggetti, ritrovamento del 1939 e bibliografia: Fototeca Zeri, scheda 20204; occasione nuziale: guida del Palazzo Ducale (Electa 2021). La Fototeca propone una datazione tra 1460 e 1470.",
+    "bib": [
+     "F. Zeri, *Due dipinti, la filologia e un nome. Il Maestro delle Tavole Barberini*, Torino 1961.",
+     "*Pittori a Camerino nel Quattrocento*, a cura di A. De Marchi, Milano 2002."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Galleria Nazionale delle Marche.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Appartamento_della_jole%2C_sala_02%2C_sala_delle_nozze%2C_affreschi_di_giovanni_boccati_da_camerino%2C_01.JPG/1280px-Appartamento_della_jole%2C_sala_02%2C_sala_delle_nozze%2C_affreschi_di_giovanni_boccati_da_camerino%2C_01.JPG",
+      "didascalia": "Uomini d’arme",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Appartamento_della_jole%2C_sala_02%2C_sala_delle_nozze%2C_camino_e_affreschi_di_giovanni_boccati_da_camerino%2C_01.JPG/1280px-Appartamento_della_jole%2C_sala_02%2C_sala_delle_nozze%2C_camino_e_affreschi_di_giovanni_boccati_da_camerino%2C_01.JPG",
+      "didascalia": "Il camino con gli affreschi",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gradara-rocca",
+  "nome": "Rocca di Gradara",
+  "comune": "Gradara",
+  "prov": "PU",
+  "regione": "Marche",
+  "lat": 43.9402,
+  "lon": 12.772,
+  "approx": false,
+  "kq": "Gradara rocca ciclo troiano perduto Malatesta",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Ciclo troiano e uomini illustri (perduto)",
+    "collocazione": "Vestibolo, sala interna (la «sala de le Battaglie» del 1465) e una stanza più riposta della rocca.",
+    "autore": "Pittore non documentato.",
+    "committenza": "Malatesta «dei Sonetti», signore di Pesaro.",
+    "soggetto": "Scipione Africano nel vestibolo; nella sala le battaglie tra Troiani e Laurenti e il duello di Enea e Turno; nella stanza interna gli uomini illustri.",
+    "iconografia": "I Malatesta si dicevano discendenti di Scipione. Il ciclo riprende e amplia quello di Montefiore Conca, dipinto nel tardo Trecento da Jacopo Avanzi.",
+    "cronologia": "Primi decenni del XV secolo, entro il 1430",
+    "da": 1400,
+    "a": 1430,
+    "fonti": "Carme anonimo In laudem Gradarie (Vat. Lat. 3134), sale, committenza, atto del 1465 e confronto con Montefiore: Giorgi 2002, pp. 231-233.",
+    "bib": [
+     "S. Giorgi, *Pittura e miniatura del primo Quattrocento nei territori malatestiani*, in *Le arti figurative nelle corti dei Malatesti*, a cura di L. Bellosi, Rimini 2002, pp. 163-258.",
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "No",
+    "visita": "La rocca è visitabile, il ciclo è perduto.",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "antico",
+     "battaglia",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "esanatoglia-palazzo-comunale",
+  "nome": "Palazzo Comunale (già rocca varanesca)",
+  "comune": "Esanatoglia",
+  "prov": "MC",
+  "regione": "Marche",
+  "lat": 43.252,
+  "lon": 12.948,
+  "approx": true,
+  "kq": "Esanatoglia dipinti murali cavalieri Varano",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Corteo di cavalieri della corte dei Varano",
+    "collocazione": "Sottotetto, in un ambiente diviso in due piani che ha tagliato le figure.",
+    "autore": "Antonio di Giovanni da Esanatoglia (?), attivo tra il 1466 e il 1471.",
+    "committenza": "Giulio Cesare da Varano, signore di Camerino.",
+    "soggetto": "Cavalieri in armatura con cavalli e uccelli, forse membri della famiglia Varano.",
+    "iconografia": "Un signore dal naso adunco potrebbe essere Giulio Cesare. Il ciclo era parente di quello del castello di Beldiletto.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Collocazione, soggetti, attribuzione, stato e confronti: scheda ICCD.",
+    "bib": [
+     "A. De Marchi, M. Mazzalupi, *Prosopografie cortesi per i Da Varano, nel castello di Beldiletto*, in *Medioevo: i committenti*, a cura di A.C. Quintavalle, Milano 2011, pp. 657-672."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Ambiente danneggiato dal terremoto; verificare l’accesso.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valfornace-castello-beldiletto",
+  "nome": "Castello di Beldiletto",
+  "comune": "Valfornace",
+  "prov": "MC",
+  "regione": "Marche",
+  "lat": 43.065,
+  "lon": 13.105,
+  "approx": true,
+  "kq": "Beldiletto castello Varano affreschi",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala con i re e i cavalieri (perduta)",
+    "collocazione": "Castello di villeggiatura dei Da Varano, presso Pievebovigliana.",
+    "autore": "Pittore camerte; Boccanera proponeva Antonio di Giovanni da Esanatoglia.",
+    "committenza": "I Da Varano di Camerino.",
+    "soggetto": "Una serie di re e grandi cavalieri, conosciuta solo da fotografie.",
+    "iconografia": "Per Paino le figure celebrano un’epopea di re, mentre quelle di Esanatoglia rimandano alla corte. Un frammento di caccia della stessa mano è emerso nel castello di Lanciano.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Fotografie, attribuzioni e confronti: scheda ICCD dei dipinti di Esanatoglia; studio monografico: De Marchi, Mazzalupi 2011, pp. 657-672, da consultare per intero.",
+    "bib": [
+     "A. De Marchi, M. Mazzalupi, *Prosopografie cortesi per i Da Varano, nel castello di Beldiletto*, in *Medioevo: i committenti*, a cura di A.C. Quintavalle, Milano 2011, pp. 657-672."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "dinastia"
+    ]
+   }
+  ]
  }
 ]
