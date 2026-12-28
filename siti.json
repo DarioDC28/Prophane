@@ -2344,7 +2344,13 @@
     "motivo": "frammenti",
     "visitabile": "No",
     "visita": "Proprietà privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Naturns_Dornsberg.jpg/960px-Naturns_Dornsberg.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "ManfredK / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -4788,7 +4794,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Decorazione perduta: il castello attuale è di età sforzesca.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Cusago_-_Castello_Visconteo_-_panoramio.jpg/960px-Cusago_-_Castello_Visconteo_-_panoramio.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Andrea Albini / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "araldica",
@@ -4879,7 +4891,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Decorazione perduta, nota dai documenti.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Il_castello_di_Bereguardo_vista.JPG/960px-Il_castello_di_Bereguardo_vista.JPG",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Paperkat / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "araldica"
@@ -5123,7 +5141,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Decorazione perduta.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Brescia_Castello_vasca_mastio_Visconteo.jpg/960px-Brescia_Castello_vasca_mastio_Visconteo.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Wolfgang Moroder / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "araldica"
@@ -11713,7 +11737,13 @@
     "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "Villa aperta per eventi e visite: verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Villa_Del_Bene%2C_Volargne_%28Verona%29._Loggiato.jpg/960px-Villa_Del_Bene%2C_Volargne_%28Verona%29._Loggiato.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Giuseppeconforti / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -11782,7 +11812,13 @@
     "motivo": "frammenti",
     "visitabile": "Su prenotazione",
     "visita": "Visite guidate della villa, oggi della cantina Allegrini.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Villa_Della_Torre_%28Fumane%29.jpg/960px-Villa_Della_Torre_%28Fumane%29.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Adert / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "fregi"
@@ -12079,7 +12115,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Cortile del vescovado: verificare l'accesso.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Palazzo_del_Vescovado_%28Verona%29.jpg/960px-Palazzo_del_Vescovado_%28Verona%29.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Didier Descouens / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -12830,7 +12872,13 @@
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Abbazia visitabile.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sesto_al_Reghena_Abbazia_di_Santa_Maria_in_Silvis_Chiesa_Portale_1.jpg/960px-Sesto_al_Reghena_Abbazia_di_Santa_Maria_in_Silvis_Chiesa_Portale_1.jpg",
+      "didascalia": "La facciata con la loggetta al piano superiore",
+      "crediti": "Zairon / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "virtu",
@@ -13429,7 +13477,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Perdute.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Antico_palazzo_dei_Principi_d_Acaja_Pinerolo.jpg/960px-Antico_palazzo_dei_Principi_d_Acaja_Pinerolo.jpg",
+      "didascalia": "Il palazzo dei principi d’Acaia in un’incisione dell’Ottocento",
+      "crediti": "Giuseppe Barberis / Wikimedia Commons, pubblico dominio"
+     }
+    ],
     "perduto": true,
     "temi": []
    }
@@ -13603,7 +13657,13 @@
     "motivo": "racconto",
     "visitabile": "No",
     "visita": "Perduto.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/CastelloRivoli.JPG/960px-CastelloRivoli.JPG",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Georgius LXXXIX / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "prodi"
@@ -13990,7 +14050,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Pitture perdute.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bergamo_Palazzo_della_Ragione_facciata.jpg/960px-Bergamo_Palazzo_della_Ragione_facciata.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Vitold Muratov / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "araldica"
@@ -14029,7 +14095,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/MI_Cassano_d%27Adda_Castello_particolare.jpg/960px-MI_Cassano_d%27Adda_Castello_particolare.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Lauramagri712 / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -14092,7 +14164,13 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Palazzo Comunale: da lunedì a sabato 9–18, festivi 10–17, ingresso gratuito; verificare l'accesso alle singole sale (fonte: mappa turistica del Comune di Cremona).",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Palazzo_Comunale_a_Cremona.JPG/960px-Palazzo_Comunale_a_Cremona.JPG",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Andrewrabbott / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -14479,7 +14557,13 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Castello visitabile.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Castello_di_Monselice_1.jpg/960px-Castello_di_Monselice_1.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Avalda / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -14518,7 +14602,13 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Visibile.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Bassano_del_Grappa_-_Porta_Dieda.jpg/960px-Bassano_del_Grappa_-_Porta_Dieda.jpg",
+      "didascalia": "La facciata con gli strati di pitture araldiche; in primo piano il leone di San Marco",
+      "crediti": "Syrio / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -15536,12 +15626,12 @@
     "collocazione": "Castiglione Olona, cosiddetta Corte del Doro, appartenuta in antico a un ramo minore dei Castiglioni.",
     "autore": "Pittore lombardo.",
     "committenza": "Castiglioni di Monteruzzo.",
-    "soggetto": "Motivi geometrici, tendaggi con uccelli e fiori, massime morali, scene di caccia.",
+    "soggetto": "Motivi geometrici, tendaggi con uccelli e fiori, massime morali, scene di caccia. In una sala grandi alberi su fondo rosso, con conigli, cani e uccelli, sotto un fregio di fiori e tondi araldici; in un’altra un tendaggio appeso lascia vedere sopra il bordo un paesaggio di colline con animali.",
     "iconografia": "Ambienti affrescati con motivi geometrici, tendaggi decorati con uccelli e fiori legati da nastri con massime morali e scene di caccia; Galletti ne propone una data posteriore a Masnago, non oltre il terzo quarto del secolo, e nota affinità nei fregi geometrici dei due edifici.",
     "cronologia": "Terzo quarto del XV secolo",
     "da": 1450,
     "a": 1475,
-    "fonti": "Viotto s.d., pp. 50–51 e nota 23.",
+    "fonti": "Viotto s.d., pp. 50–51 e nota 23; sala con alberi e sala con tendaggio: riscontro sulle fotografie di Wikimedia Commons.",
     "bib": [
      "P. Viotto, *Masnago e dintorni. Considerazioni sui rapporti tra gli affreschi del Castello e la pittura profana del ’400 nel territorio di Varese*, in *Contributi e ricerche per il Castello di Masnago*, Varese s.d., pp. 39-60.",
      "G. Galletti, *Un ignorato edificio castiglionese: la casa dei Castiglioni di Monteruzzo detta “Corte del Doro”*, in “Arte Lombarda”, 80/81/82, 1987, p. 60.",
@@ -15551,7 +15641,33 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0197.JPG/960px-Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0197.JPG",
+      "didascalia": "Alberi, conigli e uccelli su fondo rosso",
+      "crediti": "Phyrexian / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0195.JPG/960px-Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0195.JPG",
+      "didascalia": "Un cane insegue un coniglio sotto un albero",
+      "crediti": "Phyrexian / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0201.JPG/1280px-Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0201.JPG",
+      "didascalia": "Tendaggio dipinto e paesaggio con un cane in corsa",
+      "crediti": "Phyrexian / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0186.JPG/1280px-Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0186.JPG",
+      "didascalia": "Riquadri a motivi geometrici",
+      "crediti": "Phyrexian / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0222.JPG/1280px-Castiglione_Olona_-_Palazzo_dei_Castiglioni_di_Monteruzzo_0222.JPG",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Phyrexian / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "caccia",
@@ -15594,7 +15710,13 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Verificare lo stato attuale.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Castello_Visconteo_di_Legnano.jpg/960px-Castello_Visconteo_di_Legnano.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Ocia87 / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore"
@@ -16485,7 +16607,13 @@
     "motivo": "stoffe",
     "visitabile": "No",
     "visita": "Abitazione privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/4348PordenonePalazzoGregoris.JPG/960px-4348PordenonePalazzoGregoris.JPG",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Geobia / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "caccia",
@@ -16819,7 +16947,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Perduto.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/3825_-_Milano_-_Palazzo_Reale_-_Campanile_S._Gottardo_-_Foto_Giovanni_Dall%27Orto_9-July-2007.jpg/960px-3825_-_Milano_-_Palazzo_Reale_-_Campanile_S._Gottardo_-_Foto_Giovanni_Dall%27Orto_9-July-2007.jpg",
+      "didascalia": "Il campanile di San Gottardo, già cappella del palazzo di Azzone",
+      "crediti": "Giovanni Dall’Orto / Wikimedia Commons, uso libero con attribuzione"
+     }
+    ],
     "perduto": true,
     "temi": [
      "prodi"
@@ -17221,7 +17355,13 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Palazzo Zoppi; frammento a Torino, Galleria Sabauda.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Palazzo_Zoppi.jpg/960px-Palazzo_Zoppi.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Commodoro47 / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "virtu",
@@ -17403,7 +17543,13 @@
     "motivo": "stoffe",
     "visitabile": "Su prenotazione",
     "visita": "Visite guidate dell'abbazia a orari fissi, con prenotazione obbligatoria; verificare se il percorso comprende questi ambienti (fonte: cultura.gov.it, consultato dicembre 2026).",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Chiostro_dell%27Abbazia_di_Novalesa_02.jpg/960px-Chiostro_dell%27Abbazia_di_Novalesa_02.jpg",
+      "didascalia": "Il chiostro dell’abbazia",
+      "crediti": "Mongolo1984 / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati"
@@ -17635,7 +17781,13 @@
     "motivo": "frammenti",
     "visitabile": "Sì",
     "visita": "Palazzo Madama – Museo Civico d'Arte Antica; le decorazioni medievali sono perdute.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Retro_Palazzo_Madama_-_Piazza_Castello%2C_Torino.jpg/960px-Retro_Palazzo_Madama_-_Piazza_Castello%2C_Torino.jpg",
+      "didascalia": "Il retro medievale di Palazzo Madama",
+      "crediti": "Chriturba / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": true,
     "temi": []
    }
@@ -17674,7 +17826,13 @@
     "motivo": "battaglia",
     "visitabile": "Da verificare",
     "visita": "Casa Roero, Asti.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Casa_Roero_dei_giochi_equestri.jpg/960px-Casa_Roero_dei_giochi_equestri.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Neq00 / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "battaglia",
@@ -17972,7 +18130,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Perdute.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Palazzo_dei_Trecento.jpg/960px-Palazzo_dei_Trecento.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Didier Descouens / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "araldica"
@@ -18165,7 +18329,13 @@
     "motivo": "battaglia",
     "visitabile": "No",
     "visita": "Perduta.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Palazzo_Comunale_d%27Accursio%2C_particolare_del_corpo_di_fabbrica_nord_della_facciata_principale.jpg/960px-Palazzo_Comunale_d%27Accursio%2C_particolare_del_corpo_di_fabbrica_nord_della_facciata_principale.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "battaglia",
@@ -18802,7 +18972,13 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Il castello, del Collegio Ghislieri, è usato per attività culturali; informazioni presso la segreteria del castello.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Castello_lardirago.jpg/960px-Castello_lardirago.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Markkv / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "paesaggio",
@@ -18844,7 +19020,13 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Edificio privato; la camera è stata presentata al pubblico dalla Comunità Montana Valtellina di Sondrio nel 2025.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/montagna-valtellina-prada/tesori-2025.jpg",
+      "didascalia": "La parete con danzatori, alberi e tendaggio",
+      "crediti": "Fotografia C. Petto, tratta da Tesori nascosti. Scoperte inattese nel mandamento di Sondrio, Comunità Montana Valtellina di Sondrio, 2025"
+     }
+    ],
     "perduto": false,
     "temi": [
      "musica",
@@ -18885,7 +19067,13 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Edificio privato.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/chiuro-palazzo-quadrio-cilichini/tesori-2025.jpg",
+      "didascalia": "Danzatori e suonatori di bombarda",
+      "crediti": "Fotografia C. Petto, tratta da Tesori nascosti. Scoperte inattese nel mandamento di Sondrio, Comunità Montana Valtellina di Sondrio, 2025"
+     }
+    ],
     "perduto": false,
     "temi": [
      "musica",
@@ -19518,7 +19706,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Frammenti nella Pinacoteca civica di Palazzo Volpi a Como; verificare se esposti.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Broletto_in_Como_%282%29.jpg/960px-Broletto_in_Como_%282%29.jpg",
+      "didascalia": "Il Broletto, luogo di provenienza degli affreschi",
+      "crediti": "Tournasol7 / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -19603,7 +19797,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "La torre ospita la Biblioteca comunale; verificare l’accesso alla sala negli orari di apertura o tramite Valle di Susa. Tesori di arte e cultura alpina.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Santambrogio_TO_torre_comunale.JPG/960px-Santambrogio_TO_torre_comunale.JPG",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Bunet1981 / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20150,7 +20350,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "L’edificio ospita servizi sociali (centro, nido, ristorante per anziani); il tinel non è aperto regolarmente al pubblico.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Avignon_-_Livr%C3%A9e_de_Viviers_2.JPG/960px-Avignon_-_Livr%C3%A9e_de_Viviers_2.JPG",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Marianne Casamance / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20177,7 +20383,23 @@
     "motivo": "araldica",
     "visitabile": "Su prenotazione",
     "visita": "Visibile solo dall’interno della cappella dell’École d’Avignon, in occasione di aperture o visite.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/avignone-livrea-gaillard-de-la-mothe/grenet-74.jpg",
+      "didascalia": "Il soffitto con stemmi e ibridi, 1476-1480",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 74"
+     },
+     {
+      "src": "img/avignone-livrea-gaillard-de-la-mothe/grenet-54.jpg",
+      "didascalia": "Due ibridi affrontati",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 54"
+     },
+     {
+      "src": "img/avignone-livrea-gaillard-de-la-mothe/grenet-85.jpg",
+      "didascalia": "Ibrido con berretto",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 85 (foto E. Bouticourt)"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20338,7 +20560,13 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Nelle sale del Musée du Petit Palais.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/avignone-petit-palais/grenet-76.jpg",
+      "didascalia": "Il soffitto della sala 15 con lo stemma Coëtivy, 1457",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 76"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20363,7 +20591,13 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Nelle sale del Musée du Petit Palais.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/avignone-petit-palais/grenet-46.jpg",
+      "didascalia": "La carpenteria della sala 3",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 46"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20403,7 +20637,18 @@
     "motivo": "araldica",
     "visitabile": "Su prenotazione",
     "visita": "Palais du Roure, sede di collezioni e archivi; visite secondo gli orari dei musei di Avignone.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/avignone-palais-du-roure/grenet-71.jpg",
+      "didascalia": "Coppia a mezzo busto, sala del primo piano",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 71"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Palais_du_Roure_04.jpg/960px-Palais_du_Roure_04.jpg",
+      "didascalia": "Il cortile",
+      "crediti": "Peccadille / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20555,7 +20800,18 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Al Petit Palais; verificare se le tavolette sono esposte.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/avignone-saunerie-closoirs/grenet-72.jpg",
+      "didascalia": "Sei closoirs: stemmi, giovane sul cervo, vecchio in cattedra, armato",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 72"
+     },
+     {
+      "src": "img/avignone-saunerie-closoirs/grenet-64.jpg",
+      "didascalia": "Altri sei closoirs: stemmi, levriero e drago, lotta con il leone",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 64"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20633,7 +20889,28 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Casa privata; i closoirs sono in parte dispersi.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/avignone-hotel-infirmieres/grenet-50.jpg",
+      "didascalia": "Quindici closoirs; al centro in alto lo stemma di Martino V",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 50"
+     },
+     {
+      "src": "img/avignone-hotel-infirmieres/grenet-57.jpg",
+      "didascalia": "Ibrido musicante",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 57"
+     },
+     {
+      "src": "img/avignone-hotel-infirmieres/grenet-65.jpg",
+      "didascalia": "Suonatrice con il suo cane",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 65"
+     },
+     {
+      "src": "img/avignone-hotel-infirmieres/grenet-66.jpg",
+      "didascalia": "Fanciullo a cavallo di un pesce",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 66"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20678,7 +20955,23 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "In deposito al Musée Auguste-Jacquet di Beaucaire; verificare se sono esposti.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/beaucaire-closoirs-desmoulins/grenet-39.jpg",
+      "didascalia": "Closoir con un folle e un cagnolino",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 39"
+     },
+     {
+      "src": "img/beaucaire-closoirs-desmoulins/grenet-68.jpg",
+      "didascalia": "La battitura del grano",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 68"
+     },
+     {
+      "src": "img/beaucaire-closoirs-desmoulins/grenet-80.jpg",
+      "didascalia": "Stemma della regina Maria d’Angiò",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 80"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20722,7 +21015,28 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Proprietà privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/tarascon-hotel-leautaud/grenet-75.jpg",
+      "didascalia": "Il soffitto della sala dei Consoli",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 75"
+     },
+     {
+      "src": "img/tarascon-hotel-leautaud/grenet-70.jpg",
+      "didascalia": "Donna al telaio",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 70"
+     },
+     {
+      "src": "img/tarascon-hotel-leautaud/grenet-69.jpg",
+      "didascalia": "La costruzione di una torre",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 69"
+     },
+     {
+      "src": "img/tarascon-hotel-leautaud/grenet-79.jpg",
+      "didascalia": "Closoir araldico",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 79"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -20755,6 +21069,11 @@
       "src": "img/tarascon-hotel-leautaud/closoir1.jpg",
       "didascalia": "Closoir con un ibrido, hôtel Léautaud-de-Mas-Blanc, camera del primo piano. Tarascon",
       "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, copertina"
+     },
+     {
+      "src": "img/tarascon-hotel-leautaud/grenet-53.jpg",
+      "didascalia": "Il soffitto della camera del primo piano",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 53"
      }
     ],
     "perduto": false,
@@ -20906,7 +21225,13 @@
     "motivo": "frammenti",
     "visitabile": "No",
     "visita": "Negli uffici del castello, non esposti.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/tarascon-castello/grenet-1.jpg",
+      "didascalia": "Il centauro arciere, già nella dimora avignonese del re Renato",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 1"
+     }
+    ],
     "perduto": false,
     "temi": [
      "bestiario"
@@ -20947,7 +21272,18 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Edificio privato nel settore salvaguardato di Arles.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/arles-hotel-arlatan/grenet-78.jpg",
+      "didascalia": "I quattordici closoirs staccati nella sala del piano terra",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, tomo III, fig. 78"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/H%C3%B4tel_d%27Arlatan.jpg/960px-H%C3%B4tel_d%27Arlatan.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Finoskov / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -23646,7 +23982,13 @@
     "motivo": "racconto",
     "visitabile": "Da verificare",
     "visita": "Foresteria dell’abbazia; verificare l’accesso.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Tre_Fontane_Roma_fc01.jpg/960px-Tre_Fontane_Roma_fc01.jpg",
+      "didascalia": "L’abbazia, luogo di provenienza delle pitture",
+      "crediti": "Fczarnowski / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "virtu",
@@ -26196,7 +26538,13 @@
     "motivo": "frammenti",
     "visitabile": "No",
     "visita": "",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Castel_Capuano%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_108.jpg/960px-Castel_Capuano%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_108.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Diego Delso / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "dinastia",
@@ -26253,6 +26601,118 @@
     "temi": [
      "caccia",
      "novella"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sorgues-maison-des-fresques",
+  "nome": "Casa degli affreschi, detta della regina Giovanna",
+  "comune": "Sorgues",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 44.0128,
+  "lon": 4.8725,
+  "approx": true,
+  "kq": "Sorgues fresques maison de la reine Jeanne Petit Palais Avignon",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Camera grande: fregio di caccia e tendaggio",
+    "collocazione": "Sorgues, 27 rue de la Tour, camera maggiore dell’ultimo piano. Gli affreschi, scoperti nel 1936, furono staccati e venduti al Louvre nel 1936-1937; sono in deposito ad Avignone, Musée du Petit Palais.",
+    "autore": "Pittori provenzali non identificati.",
+    "committenza": "Ignota. Jamot credeva la casa parte del palazzo dei papi; Coville la collegò a Maria di Bretagna, moglie di Luigi d’Angiò, a Sorgues nel 1382; altri all’ospedaliero Juan Fernández de Heredia, capitano generale del Comtat. Luttrell e Blagg respingono le tre ipotesi: era una dimora familiare modesta.",
+    "soggetto": "In alto un fregio di caccia alto 1,35 metri. Sulla parete sud uomini e cani in corsa si avvicinano a una giovane; accanto un cavaliere e due uomini, uno con il falcone, davanti a un castello. Sulla parete nord, sopra il camino, donne attorno a una fontana. Sotto il fregio un tendaggio azzurro a losanghe rosa pende da un’asta con ganci; tra i due correva una fascia di uccelli. Sulla parete ovest uno scudo rosso con tre castelli d’oro a tre torri.",
+    "iconografia": "Il fregio porta in una casa di provincia il tema della caccia già dipinto nella camera del Cervo del palazzo dei papi, sopra un finto parato. Lo stemma non è identificato con sicurezza: Vergereau lo accosta alle monete di Heredia, senza però concludere che la casa fosse sua.",
+    "cronologia": "1380-1390 circa",
+    "da": 1380,
+    "a": 1390,
+    "fonti": "Struttura della casa, disposizione delle scene, misure e discussione sulla committenza: Luttrell, Blagg 1997, con rinvio a Jamot 1938, Coville 1941 e Laclotte, Thiébaut 1983, n. 34; stemma: X. Vergereau, Études Sorguaises; inventari del Louvre RF 3975-3979 e RF 1937 12-15 e datazione: base Joconde e catalogo in linea del Louvre.",
+    "bib": [
+     "P. Jamot, *Les fresques de Sorgues*, in “Monuments et mémoires publiés par l’Académie des Inscriptions et Belles-Lettres. Fondation Eugène Piot”, 36, 1938, pp. 137-172.",
+     "A. Coville, *Sur les fresques de Sorgues*, in “Comptes rendus des séances de l’Académie des Inscriptions et Belles-Lettres”, 85, 5, 1941.",
+     "*Les Fastes du gothique. Le siècle de Charles V*, catalogo della mostra (Parigi, 1981-1982), Paris 1981.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983.",
+     "A.T. Luttrell, T.F.C. Blagg, *Le palais papal du XIVe siècle à Sorgues*, Sorgues 1997 (“Études Sorguaises”, 10)."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Le pitture sono esposte ad Avignone, Musée du Petit Palais; la casa di rue de la Tour è privata.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Petit_Palais_-_fresque_Maison_Reine_Jeanne_%28Sorgues%29_4.jpg/1280px-Petit_Palais_-_fresque_Maison_Reine_Jeanne_%28Sorgues%29_4.jpg",
+      "didascalia": "La caccia: uomo tra gli alberi con i cani (Louvre, RF 3975)",
+      "crediti": "Marianne Casamance / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Petit_Palais_-_fresque_Maison_Reine_Jeanne_%28Sorgues%29_1.jpg/1280px-Petit_Palais_-_fresque_Maison_Reine_Jeanne_%28Sorgues%29_1.jpg",
+      "didascalia": "Cavaliere e falconiere davanti a un castello (Louvre, RF 3976)",
+      "crediti": "Marianne Casamance / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Petit_Palais_-_fresque_Maison_Reine_Jeanne_%28Sorgues%29_2.jpg/1280px-Petit_Palais_-_fresque_Maison_Reine_Jeanne_%28Sorgues%29_2.jpg",
+      "didascalia": "Donne alla fontana",
+      "crediti": "Marianne Casamance / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Petit_Palais_-_fresque_Maison_Reine_Jeanne_%28Sorgues%29_3.jpg/1280px-Petit_Palais_-_fresque_Maison_Reine_Jeanne_%28Sorgues%29_3.jpg",
+      "didascalia": "Due frammenti d’angolo con il fregio e il tendaggio",
+      "crediti": "Marianne Casamance / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "parati",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Camera piccola: scene cortesi nel bosco",
+    "collocazione": "Sorgues, 27 rue de la Tour, camera minore dell’ultimo piano, verso est, con finestre a est e a sud. Pitture staccate, Louvre, in deposito ad Avignone, Musée du Petit Palais.",
+    "autore": "Pittori provenzali non identificati.",
+    "committenza": "Ignota. Jamot credeva la casa parte del palazzo dei papi; Coville la collegò a Maria di Bretagna, moglie di Luigi d’Angiò, a Sorgues nel 1382; altri all’ospedaliero Juan Fernández de Heredia, capitano generale del Comtat. Luttrell e Blagg respingono le tre ipotesi: era una dimora familiare modesta.",
+    "soggetto": "Sotto un fregio di stemmi, già illeggibile nel 1936, figure grandi tra gli alberi. A sinistra della finestra orientale una dama guarda un uccello su un albero; a destra giovani che si tengono per mano danzano la carola al suono di un flauto; tra l’angolo e la finestra sud il Bacio, due figure strette guancia a guancia.",
+    "iconografia": "Danza, musica e incontri nel giardino traducono il repertorio del romanzo cortese. Coville vi cercò allusioni alla vita del giovane Luigi II d’Angiò, lettura che Luttrell e Blagg non accolgono.",
+    "cronologia": "1380-1390 circa",
+    "da": 1380,
+    "a": 1390,
+    "fonti": "Struttura della casa, disposizione delle scene, misure e discussione sulla committenza: Luttrell, Blagg 1997, con rinvio a Jamot 1938, Coville 1941 e Laclotte, Thiébaut 1983, n. 34; stemma: X. Vergereau, Études Sorguaises; inventari del Louvre RF 3975-3979 e RF 1937 12-15 e datazione: base Joconde e catalogo in linea del Louvre.",
+    "bib": [
+     "P. Jamot, *Les fresques de Sorgues*, in “Monuments et mémoires publiés par l’Académie des Inscriptions et Belles-Lettres. Fondation Eugène Piot”, 36, 1938, pp. 137-172.",
+     "A. Coville, *Sur les fresques de Sorgues*, in “Comptes rendus des séances de l’Académie des Inscriptions et Belles-Lettres”, 85, 5, 1941.",
+     "*Les Fastes du gothique. Le siècle de Charles V*, catalogo della mostra (Parigi, 1981-1982), Paris 1981.",
+     "M. Laclotte, D. Thiébaut, *L’École d’Avignon*, Paris 1983.",
+     "A.T. Luttrell, T.F.C. Blagg, *Le palais papal du XIVe siècle à Sorgues*, Sorgues 1997 (“Études Sorguaises”, 10)."
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "Le pitture sono esposte ad Avignone, Musée du Petit Palais; la casa di rue de la Tour è privata.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Avignon_-_Mus%C3%A9e_du_Petit_Palais_-_Sc%C3%A8ne_dans_la_for%C3%AAt_ou_Sc%C3%A8ne_courtoise_-_la_carole_%28Louvre%2C_RF_1937_12%29.jpg/960px-Avignon_-_Mus%C3%A9e_du_Petit_Palais_-_Sc%C3%A8ne_dans_la_for%C3%AAt_ou_Sc%C3%A8ne_courtoise_-_la_carole_%28Louvre%2C_RF_1937_12%29.jpg",
+      "didascalia": "La carola (Louvre, RF 1937 12)",
+      "crediti": "Romainbehar / Wikimedia Commons, CC0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Maison_de_la_reine_Jeanne-le_baiser.jpg/960px-Maison_de_la_reine_Jeanne-le_baiser.jpg",
+      "didascalia": "Il Bacio",
+      "crediti": "Rvalette / Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Maison_de_la_reine_Jeanne-Dame_%C3%A0_l%27oiseau.jpg/960px-Maison_de_la_reine_Jeanne-Dame_%C3%A0_l%27oiseau.jpg",
+      "didascalia": "La dama con l’uccello",
+      "crediti": "Rvalette / Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "araldica"
     ]
    }
   ]
