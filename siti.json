@@ -20143,7 +20143,7 @@
     "cronologia": "1477-1480",
     "da": 1477,
     "a": 1480,
-    "fonti": "Collocazione, soggetti, datazione, stato e bibliografia precedente: Grenet 2014, scheda 1; affresco perduto di Froment e storia degli edifici: sito Avignon cité millénaire, «Le roi René».",
+    "fonti": "Collocazione, soggetti, datazione, stato e bibliografia precedente: Grenet 2014, scheda 2; affresco perduto di Froment e storia degli edifici: sito Avignon cité millénaire, «Le roi René».",
     "bib": [
      "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
     ],
@@ -20156,6 +20156,33 @@
     "temi": [
      "araldica",
      "bestiario"
+    ]
+   },
+   {
+    "nome": "Seconda galleria del re Renato: combattimento di navi turche e cristiane (perduto)",
+    "collocazione": "Avignone, 6 rue Grivolas: la seconda galleria fatta costruire dal re Renato nella sua dimora avignonese, oggi École d’Avignon.",
+    "autore": "Nicolas Froment, «paintre d’Avignon», con un suo garzone.",
+    "committenza": "Renato d’Angiò, re di Sicilia e conte di Provenza.",
+    "soggetto": "Un combattimento navale tra navi turche e cristiane («le combat de naves turquesques et chrestiennes»), con due grandi navi e un «tabernacolo turco»; nel 1478 gli stemmi della regina sui due archi di fronte alla casa.",
+    "iconografia": "È uno dei rari soggetti di attualità documentati nella Provenza del Quattrocento, negli anni della minaccia ottomana sul Mediterraneo. I conti chiamano il pittore soprattutto «Nicolas, paintre»; l’identificazione con Froment si fonda sulla registrazione dell’ottobre 1478, che lo nomina per intero.",
+    "cronologia": "1477-1478",
+    "da": 1477,
+    "a": 1478,
+    "fonti": "Conti di Jean de Vaulx, Archives départementales des Bouches-du-Rhône, B 2481 (27 giugno, 8 luglio e 20 agosto 1477), B 2482 (novembre 1477), B 2483 (27 giugno 1478), B 2484 (5 ottobre 1478), trascritti in Grenet 2014, corpus dei testi.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "F. Robin, *La cour d’Anjou-Provence. La vie artistique sous le règne de René*, Paris 1985."
+    ],
+    "extra": [],
+    "motivo": "nave",
+    "visitabile": "No",
+    "visita": "Dipinto perduto, noto solo dai conti.",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "battaglia",
+     "storia",
+     "araldica"
     ]
    }
   ]
@@ -20465,6 +20492,576 @@
     "temi": [
      "paesaggio",
      "caccia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avignone-saunerie-closoirs",
+  "nome": "Case della Saunerie (closoirs al Petit Palais)",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.947,
+  "lon": 4.804,
+  "approx": true,
+  "kq": "Avignon rue Saunerie closoirs Petit Palais Calvet",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Primo gruppo di dodici closoirs: stemmi, levrieri ed età dell’uomo",
+    "collocazione": "Avignone, Musée du Petit Palais, deposito del Musée Calvet (dono Biret, 1918); provengono da una casa di rue Saulnerie, puliti nel 2002 e montati in cornice.",
+    "autore": "Pittore avignonese non identificato.",
+    "committenza": "Famiglia non identificata, con un levriero d’oro collarinato nello stemma.",
+    "soggetto": "Campi araldici porpora e rossi con bande, un levriero rampante d’oro su fondo nero; un levriero che abbatte un drago; un uomo barbuto in abito di corte con due rami; un guerriero con spada e abaco e una lumaca ai piedi; un armato con lancia e scudo che combatte un leone; un guerriero con scimitarra; un bambino nudo a cavallo di un cervo; un maestro in veste rossa con il cartiglio «veillesse»; un uomo in armatura con il cartiglio «home».",
+    "iconografia": "I cartigli «veillesse» e «home» fanno pensare a una serie di età dell’uomo accostata a figure di armati e a scene di mondo alla rovescia (il bambino sul cervo, il guerriero e la lumaca). Il levriero che vince il drago è un caso unico di emblema familiare trasformato in scena narrativa.",
+    "cronologia": "Fine della prima metà del XV secolo",
+    "da": 1430,
+    "a": 1450,
+    "fonti": "Provenienza, numerazione (da Mérindol 2001, p. 184), soggetti, analisi araldica, datazione vicina ai soffitti delle Infirmières e bibliografia precedente (Labande 1932, pp. 165-166; Aliquot 1993, pp. 92-93; Mérindol 2001; Moench 2005, pp. 174-176): Grenet 2014, scheda 6; lettura delle età dell’uomo: interpretazione della redazione dai cartigli.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "H. Aliquot, *Montfavet, Le Pontet, Sorgues, Avignon. Les palais gothiques aux XIVe et XVe siècles*, Marguerittes 1993.",
+     "L.-H. Labande, *Les primitifs français. Peintres et peintres-verriers de la Provence occidentale*, Marseille 1932."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Al Petit Palais; verificare se le tavolette sono esposte.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "virtu",
+     "battaglia"
+    ]
+   },
+   {
+    "nome": "Secondo gruppo di dodici closoirs: busti di personaggi",
+    "collocazione": "Avignone, Musée du Petit Palais, deposito del Musée Calvet (dono Biret, 1918, inv. Calvet 13); provengono da una casa di rue Petite-Saulnerie, puliti nel 2002 e montati in cornice.",
+    "autore": "Pittore avignonese non identificato.",
+    "committenza": "Non identificata.",
+    "soggetto": "Dieci busti: un borghese con cappello, una donna laureata, una donna con elmo, un diavolo cornuto, una monaca dal velo bianco, un villano con berretto orlato, due uomini con elmo, un vescovo, un borghese; a parte una cicogna che infila il becco in un vaso dal collo lungo e un bevitore con il bicchiere davanti a una botte.",
+    "iconografia": "Galleria di tipi sociali, dal vescovo al villano, con il diavolo e la monaca: un repertorio di teste tipico dei soffitti dipinti della fine del Quattrocento. La cicogna e il bevitore, di serie diversa, rinviano alla favola e alla satira.",
+    "cronologia": "Fine del XV secolo",
+    "da": 1480,
+    "a": 1499,
+    "fonti": "Provenienza, soggetti, distinzione delle due serie, datazione vicina ai decori del castello di Pomas (1492-1493) e bibliografia precedente (Labande 1932; Aliquot 1993, p. 93; Mérindol 2001, p. 184; Moench 2005; Bernardi 2009, p. 57): Grenet 2014, scheda 7; numero di inventario e mostra Mirabilis (2018-2019): Wikimedia Commons, scheda della fotografia.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "*Plafonds peints médiévaux en Languedoc*, a cura di P. Bernardi e M. Bourin, Perpignan 2009.",
+     "H. Aliquot, *Montfavet, Le Pontet, Sorgues, Avignon. Les palais gothiques aux XIVe et XVe siècles*, Marguerittes 1993.",
+     "L.-H. Labande, *Les primitifs français. Peintres et peintres-verriers de la Provence occidentale*, Marseille 1932."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Esposti nella mostra Mirabilis al palazzo dei Papi (2018-2019); verificare l’esposizione attuale al Petit Palais.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Closoirs_Petit_Palais.jpg/1280px-Closoirs_Petit_Palais.jpg",
+      "didascalia": "Dieci closoirs con busti di personaggi, fine del XV secolo, da una casa di rue Petite-Saulnerie. Avignone, Musée du Petit Palais",
+      "crediti": "Johanna Daniel (Peccadille) / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "bestiario",
+     "lavoro",
+     "novella"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avignone-hotel-infirmieres",
+  "nome": "Casa detta hôtel des Infirmières",
+  "comune": "Avignone",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.9518,
+  "lon": 4.814,
+  "approx": true,
+  "kq": "Avignon hôtel des Infirmières rue Palapharnerie closoirs Martin V",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Tre sale in infilata del piano terra: stemmi di Martino V, animali, musici e cacciatori",
+    "collocazione": "Avignone, rue Palapharnerie: soffitti in carpenteria di tre sale in infilata al piano terra; quattro closoirs sono in una collezione privata di Cavaillon, una trentina, ritrovati nel 2005, sono stati rilevati e restituiti al proprietario.",
+    "autore": "Pittore avignonese non identificato.",
+    "committenza": "Un ecclesiastico non identificato legato ai Rocamaura, a giudicare dagli stemmi.",
+    "soggetto": "Stemmi di Martino V (colonna d’argento coronata con le chiavi), dei Rocamaura in due varianti, della città di Avignone e altri non identificati; elefante, cervo, civetta, cerbiatta e riccio, sparviero che ghermisce un coniglio, gatto che soffia con il mantice, due cerve dai colli intrecciati, cavallo alato; musici (uno con la cornamusa), un unicorno che suona la ciaramella, una volpe che suona il liuto con l’archetto, un ibrido con testa di cornamusa; un cacciatore che trafigge un cinghiale e uno con il levriero, un pastore con il montone, dame riccamente vestite, un monaco che legge, un corteggiatore, uomini selvatici, un uomo che lotta a mani nude con un orso, bambini a cavallo di uno storione e di una lumaca gigante, un uomo che mostra le natiche.",
+    "iconografia": "È il più antico soffitto dipinto datato di Avignone schedato da Grenet: unisce l’omaggio araldico al papa Colonna e alla città a un repertorio di musici animali, cacce, uomini selvatici e mondo alla rovescia che si diffonderà nelle case solo verso il 1450.",
+    "cronologia": "1417-1431",
+    "da": 1417,
+    "a": 1431,
+    "fonti": "Collocazione, vicende (pubblicazione di Aliquot 1993, scomparsa nel 2003, ritrovamento e deposito nel 2005), stemmi, soggetti (numerazione da Gaumez-Bonnet 2005), committenza e datazione dagli stemmi di Martino V e dai costumi: Grenet 2014, scheda 8, con rinvio ad Aliquot 1993, pp. 87-91, Mérindol 2001, p. 181, Gaumez-Bonnet 2005 e Guyonnet 2012; giudizio sulla precocità: Grenet 2014, scheda 8.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "H. Aliquot, *Montfavet, Le Pontet, Sorgues, Avignon. Les palais gothiques aux XIVe et XVe siècles*, Marguerittes 1993."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Casa privata; i closoirs sono in parte dispersi.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "musica",
+     "caccia",
+     "lavoro",
+     "amore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "beaucaire-closoirs-desmoulins",
+  "nome": "Casa di rue Camille-Desmoulins (closoirs al Musée Auguste-Jacquet)",
+  "comune": "Beaucaire",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.8082,
+  "lon": 4.643,
+  "approx": true,
+  "kq": "Beaucaire closoirs rue Camille Desmoulins Charles VII musée Auguste Jacquet",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Grande sala del piano terra: stemmi reali, mietitori, danze e un folle",
+    "collocazione": "Beaucaire (Gard), rue Camille-Desmoulins: soffitto della grande sala al piano terra; dopo infiltrazioni e un incendio nel 2000 i closoirs furono smontati nel marzo 2009 e depositati al Musée Auguste-Jacquet. Dei 52 rilevati nel 1991 ne restano leggibili 35.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Non documentata; gli stemmi reali potrebbero legarsi ai favori del delfino Luigi verso Beaucaire.",
+    "soggetto": "Stemmi di Carlo VII, della regina Maria d’Angiò, del delfino Luigi e della delfina Carlotta di Savoia; melagrane chiuse e aperte, cardi, fiori; teste grottesche e di profilo, una coppia che si bacia; un quadrupede peloso, animali che combattono, due teste di rapace affrontate; due battitori con il correggiato; un folle con berretto a sonagli che si avvicina a un gatto; una sirena che tende l’arco; una scena di pasto e di bagno con una donna; danzatori.",
+    "iconografia": "L’omaggio alla famiglia reale francese si accompagna a scene di lavoro dei campi, danze, amore e satira; il folle che morde il gatto trova un riscontro nel soffitto dell’abbazia di Lagrasse.",
+    "cronologia": "1453-1461, probabilmente verso il 1457",
+    "da": 1453,
+    "a": 1461,
+    "fonti": "Collocazione, conservazione, numero dei closoirs, soggetti, tecnica, datazione dagli stemmi di Carlo VII e Maria d’Angiò e bibliografia precedente (Reboul 1991; Mérindol 1998, 2000, 2001, pp. 189-190): Grenet 2014, scheda 9; confronto con Lagrasse: Grenet 2014, tomo I, figg. 39-40.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "D. Grenet, *Le décor peint des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "In deposito al Musée Auguste-Jacquet di Beaucaire; verificare se sono esposti.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia",
+     "lavoro",
+     "musica",
+     "amore",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tarascon-hotel-leautaud",
+  "nome": "Hôtel Léautaud-de-Mas-Blanc",
+  "comune": "Tarascon",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.8058,
+  "lon": 4.6598,
+  "approx": true,
+  "kq": "Tarascon hôtel Léautaud de Mas Blanc plafond peint salle des consuls Raousset",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala detta dei Consoli: stemmi Raousset, lavori e danza",
+    "collocazione": "Tarascon, 3 rue Clerc-de-Mollières, ala ovest, primo piano: soffitto in carpenteria (tredici travicelli su cinque travi), a lungo coperto da intonaco; il nome viene dai Léautaud, primi consoli della città, proprietari dal 1555.",
+    "autore": "Bottega provenzale non identificata (uso di mascherine per i fondi).",
+    "committenza": "Forse la famiglia Raousset, di cui compaiono gli stemmi.",
+    "soggetto": "Scudi triangolari su fondo verde, di rosso al drago verde e partiti con il drago e la croce patente, attribuiti ai Raousset, alternati a mostri zoomorfi, ibridi antropomorfi e scene di vita quotidiana: la tessitura della lana, un cantiere, una danza.",
+    "iconografia": "Le scene di lavoro, rare nei soffitti provenzali, accostano il mondo della manifattura tessile e dell’edilizia all’araldica della famiglia; le tavolette sono state adattate sul posto, attorno al camino.",
+    "cronologia": "Fine del XIV - inizio del XV secolo",
+    "da": 1390,
+    "a": 1420,
+    "fonti": "Collocazione, struttura, stemmi, soggetti, tecnica, stato e datazione a una prima campagna: Grenet 2014, scheda 10, con rinvio a Fumey 1990, pp. 49-51, e Renard 1990, p. 52.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "lavoro",
+     "musica",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Camera del primo piano e portico: ibridi, danzatori e acrobati",
+    "collocazione": "Tarascon, 3 rue Clerc-de-Mollières, ala sud: camera del primo piano (61 closoirs, 30 ancora dipinti) e portico del piano terra aperto sul cortile (24 closoirs, nove con tracce di pittura).",
+    "autore": "Bottega provenzale non identificata.",
+    "committenza": "Non identificata.",
+    "soggetto": "Piccole figure maschili, danzatori e acrobati, un volto che fa una smorfia, animali reali (cervo, cavallo) e immaginari (unicorno, drago), ibridi antropomorfi con le sole zampe posteriori di un quadrupede; un mostro che attira lo sguardo delle figure vicine; nel portico ibridi e figurine molto frammentari, con fasce a piramidi bianche e nere e fregio di fiori su fondo rosso.",
+    "iconografia": "Repertorio di ibridi e di giochi del soffitto provenzale della seconda metà del Quattrocento; Grenet segnala nella camera tipi nuovi di ibridi, confrontabili con il castello di Tarascon.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Collocazione, numero dei closoirs, soggetti, stato e datazione: Grenet 2014, scheda 10; confronti con Tarascon: Grenet 2014, tomo I, figg. 55-56.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "D. Grenet, *Le décor peint des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": [
+     {
+      "src": "img/tarascon-hotel-leautaud/closoir1.jpg",
+      "didascalia": "Closoir con un ibrido, hôtel Léautaud-de-Mas-Blanc, camera del primo piano. Tarascon",
+      "crediti": "Immagine tratta da D. Grenet, Corpus des décors peints des édifices civils en Provence au XVe siècle, tesi di Master 2, Université Paris IV-Sorbonne, 2014, copertina"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "bestiario",
+     "musica",
+     "giochi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tarascon-castello",
+  "nome": "Castello del re Renato",
+  "comune": "Tarascon",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.8063,
+  "lon": 4.6553,
+  "approx": false,
+  "kq": "château de Tarascon plafonds peints closoirs roi René salle des festins",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dei banchetti: bestiario e ibridi alati",
+    "collocazione": "Tarascon, castello, ala ovest, piano terra (sala 9): soffitto a cassettoni in larice con sette travi principali e quattro secondarie; molti closoirs sono sbiaditi.",
+    "autore": "Pittori al servizio del re Renato; Mérindol ha proposto la direzione di Barthélemy d’Eyck.",
+    "committenza": "Renato d’Angiò, re di Sicilia e conte di Provenza.",
+    "soggetto": "Su closoirs a fondo rosso: cervo, orso, istrice, cigno, una sirena, tre draghi, un centauro arciere, un angelo, sette ibridi antropomorfi alati e altri due ibridi.",
+    "iconografia": "Il castello fu costruito tra il 1400 e il 1435 da Luigi II e Luigi III d’Angiò; Renato vi condusse lavori nel 1447-1449 e nel 1476-1479. Mérindol lega i soffitti alla prima campagna e al nome di Barthélemy d’Eyck; Robin, seguito da Grenet, li data alla seconda, vicino al soffitto della dimora avignonese del re.",
+    "cronologia": "1447-1449 o 1476-1479",
+    "da": 1447,
+    "a": 1479,
+    "fonti": "Collocazione, struttura, soggetti, stato, protezione (Mérimée PA00081473; Palissy PM13001057), datazione e bibliografia precedente (da Bruguier-Roure 1886 a Mayer 2009, pp. 209-210, con Labande 1932, Mérindol 1983, Robin 1985 e 2005, Moench 2005, Bernardi 2009): Grenet 2014, scheda 11.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "F. Robin, *Le château du roi René à Tarascon*, Paris 2005.",
+     "*Plafonds peints médiévaux en Languedoc*, a cura di P. Bernardi e M. Bourin, Perpignan 2009.",
+     "F. Robin, *La cour d’Anjou-Provence. La vie artistique sous le règne de René*, Paris 1985.",
+     "L.-H. Labande, *Les primitifs français. Peintres et peintres-verriers de la Provence occidentale*, Marseille 1932.",
+     "L. Bruguier-Roure, *Les plafonds du XVe siècle dans la vallée du Rhône*, in “Congrès archéologique de France”, 52, 1886, pp. 309-352."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Il castello è aperto al pubblico tutto l’anno (Château royal de Provence).",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Salone del re: animali araldici e ibridi",
+    "collocazione": "Tarascon, castello, ala ovest, primo piano (sala 11): soffitto a cassettoni della stessa struttura; la campata orientale è la meglio conservata. Travi dipinte, assai danneggiate, anche nella camera del re (sala 12) e in due sale della torre nord.",
+    "autore": "Pittori al servizio del re Renato.",
+    "committenza": "Renato d’Angiò.",
+    "soggetto": "Più di venti ibridi zoomorfi, alcuni con la parte inferiore vegetale; animali che portano oggetti, come un cervo con l’elmo e un cinghiale con lo scettro.",
+    "iconografia": "Il castello fu costruito tra il 1400 e il 1435 da Luigi II e Luigi III d’Angiò; Renato vi condusse lavori nel 1447-1449 e nel 1476-1479. Mérindol lega i soffitti alla prima campagna e al nome di Barthélemy d’Eyck; Robin, seguito da Grenet, li data alla seconda, vicino al soffitto della dimora avignonese del re.",
+    "cronologia": "1447-1449 o 1476-1479",
+    "da": 1447,
+    "a": 1479,
+    "fonti": "Collocazione, struttura, soggetti, stato, protezione (Mérimée PA00081473; Palissy PM13001057), datazione e bibliografia precedente (da Bruguier-Roure 1886 a Mayer 2009, pp. 209-210, con Labande 1932, Mérindol 1983, Robin 1985 e 2005, Moench 2005, Bernardi 2009): Grenet 2014, scheda 11.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "F. Robin, *Le château du roi René à Tarascon*, Paris 2005.",
+     "F. Robin, *La cour d’Anjou-Provence. La vie artistique sous le règne de René*, Paris 1985.",
+     "L. Bruguier-Roure, *Les plafonds du XVe siècle dans la vallée du Rhône*, in “Congrès archéologique de France”, 52, 1886, pp. 309-352."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Il castello è aperto al pubblico tutto l’anno (Château royal de Provence).",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Tarascon_%28Bouches-du-Rh%C3%B4ne%29_-_Le_ch%C3%A2teau_-_Plafond_peint_%28d%C3%A9tail%29.jpg/1280px-Tarascon_%28Bouches-du-Rh%C3%B4ne%29_-_Le_ch%C3%A2teau_-_Plafond_peint_%28d%C3%A9tail%29.jpg",
+      "didascalia": "Castello di Tarascon, salone del re, particolare del soffitto dipinto",
+      "crediti": "Patrick (Flickr) / Wikimedia Commons, CC BY-SA 2.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Tarascon%2Cch%C3%A2teau%2Cplafonds12.jpg/1280px-Tarascon%2Cch%C3%A2teau%2Cplafonds12.jpg",
+      "didascalia": "Castello di Tarascon, salone del re, soffitto dipinto",
+      "crediti": "Finoskov / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Tarascon_%28Bouches-du-Rh%C3%B4ne%29_-_Le_ch%C3%A2teau_-_Plafond_peint.jpg/1280px-Tarascon_%28Bouches-du-Rh%C3%B4ne%29_-_Le_ch%C3%A2teau_-_Plafond_peint.jpg",
+      "didascalia": "Castello di Tarascon, salone del re, veduta del soffitto",
+      "crediti": "Patrick (Flickr) / Wikimedia Commons, CC BY-SA 2.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Tarascon%2Cch%C3%A2teau%2Cplafonds01.jpg/1280px-Tarascon%2Cch%C3%A2teau%2Cplafonds01.jpg",
+      "didascalia": "Castello di Tarascon, salone del re, closoirs",
+      "crediti": "Finoskov / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "bestiario",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Camera di parata della regina Margherita: vita di corte e musici",
+    "collocazione": "Tarascon, castello, ala est, secondo piano (sala 27): soffitto con quattro travi principali e tre secondarie dipinte a bande alterne nero-rosso e nero-verde; i camini recano scudi scolpiti.",
+    "autore": "Pittori al servizio del re Renato.",
+    "committenza": "Renato d’Angiò.",
+    "soggetto": "Scene di vita di corte: due coppie di musici e una dama con il suo cane; ibridi antropomorfi con code di rettile e mostri indefiniti, su fondi a girali vegetali neri.",
+    "iconografia": "A differenza delle altre sale non compaiono stemmi dipinti: il soffitto è dedicato al mondo cortese, con musica e figure femminili. Il castello fu costruito tra il 1400 e il 1435 da Luigi II e Luigi III d’Angiò; Renato vi condusse lavori nel 1447-1449 e nel 1476-1479. Mérindol lega i soffitti alla prima campagna e al nome di Barthélemy d’Eyck; Robin, seguito da Grenet, li data alla seconda, vicino al soffitto della dimora avignonese del re.",
+    "cronologia": "1447-1449 o 1476-1479",
+    "da": 1447,
+    "a": 1479,
+    "fonti": "Collocazione, struttura, soggetti, stato, protezione (Mérimée PA00081473; Palissy PM13001057), datazione e bibliografia precedente (da Bruguier-Roure 1886 a Mayer 2009, pp. 209-210, con Labande 1932, Mérindol 1983, Robin 1985 e 2005, Moench 2005, Bernardi 2009): Grenet 2014, scheda 11.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "F. Robin, *Le château du roi René à Tarascon*, Paris 2005.",
+     "F. Robin, *La cour d’Anjou-Provence. La vie artistique sous le règne de René*, Paris 1985.",
+     "L. Bruguier-Roure, *Les plafonds du XVe siècle dans la vallée du Rhône*, in “Congrès archéologique de France”, 52, 1886, pp. 309-352."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Il castello è aperto al pubblico tutto l’anno (Château royal de Provence).",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "musica",
+     "amore",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Cinque closoirs staccati di provenienza incerta",
+    "collocazione": "Tarascon, castello, uffici dell’amministrazione: cinque closoirs di cui non si conoscono la carpenteria d’origine né la data dello stacco, restaurati nel 1959 dai Monuments historiques a Champs-sur-Marne.",
+    "autore": "Pittori provenzali non identificati.",
+    "committenza": "Forse Renato d’Angiò.",
+    "soggetto": "Un centauro su fondo verde, un drago su fondo rosso, un ibrido con busto di donna velata, un mostro, un uomo maturo seduto su una panca con un libro.",
+    "iconografia": "Due ibridi hanno il formato dei closoirs del castello, gli altri no; i disegni di Bruguier-Roure del soffitto della dimora avignonese del re permettono di riconoscerne due come provenienti da quell’edificio, ma la loro presenza a Tarascon resta senza spiegazione.",
+    "cronologia": "XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Collocazione, restauro, soggetti, misure e provenienza: Grenet 2014, scheda 12, con rinvio a Bruguier-Roure 1886, pp. 346-348, e Mérindol 1983; confronto con la dimora avignonese del re: Grenet 2014, tomo I, figg. 1-4.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "D. Grenet, *Le décor peint des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "L. Bruguier-Roure, *Les plafonds du XVe siècle dans la vallée du Rhône*, in “Congrès archéologique de France”, 52, 1886, pp. 309-352."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Negli uffici del castello, non esposti.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "arles-hotel-arlatan",
+  "nome": "Hôtel d’Arlatan",
+  "comune": "Arles",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 43.6778,
+  "lon": 4.6292,
+  "approx": true,
+  "kq": "Arles hôtel d'Arlatan rue du Sauvage plafond peint closoirs Nicolas Ruffi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitti del piano terra: stemmi delle famiglie arlesiane e mostri",
+    "collocazione": "Arles, 26 rue du Sauvage: carpenteria dipinta della grande sala del piano terra, ala sud (quattordici closoirs ora appesi alla parete), della sala detta «del petit déjeuner» e un gruppo di closoirs staccati, conservati sopra il garage, forse dalla sala del piano terra dell’ala ovest.",
+    "autore": "Secondo Fassin il pittore Nicolas Ruffi, che nel 1449 avrebbe avuto l’incarico di dipingere le carpenterie (contratto non conservato).",
+    "committenza": "Jean d’Arlatan, maestro di casa del re Renato.",
+    "soggetto": "Stemmi degli Arlatan (d’argento a cinque losanghe di rosso in croce), degli Eyguières, dei Porcelet (d’oro al porcello passante di nero), uno all’orso di rosso vicino ai Loques e un leone di nero forse dei Durand, alternati a mostri, ibridi antropomorfi e zoomorfi; stemmi Arlatan anche sulle travi.",
+    "iconografia": "Jean d’Arlatan, di nobiltà recente, si mostra accanto alle antiche famiglie della città; solo le carpenterie del piano terra portano gli stemmi della nobiltà locale, quelle del piano superiore soltanto ibridi.",
+    "cronologia": "Metà del XV secolo (1449?)",
+    "da": 1445,
+    "a": 1455,
+    "fonti": "Edificio, collocazione, soggetti, stemmi, committenza, datazione, contratto di Ruffi citato da Fassin e bibliografia precedente (Fassin 1879, pp. 261-262; Labande 1932, p. 139; Caylux 2000; Mérindol 2001, p. 157; Eggert 2000, p. 86, e 2006; Piot 2014): Grenet 2014, scheda 1.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014.",
+     "O. Caylux, *Les hôtels particuliers d’Arles*, Arles 2000.",
+     "L.-H. Labande, *Les primitifs français. Peintres et peintres-verriers de la Provence occidentale*, Marseille 1932."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Edificio privato nel settore salvaguardato di Arles.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Corridoio del primo piano: ibridi e mostri",
+    "collocazione": "Arles, 26 rue du Sauvage, ala est, primo piano: carpenteria di diciannove travicelli trasversali, restaurata con la sostituzione di parte del tavolato e di molti closoirs; non fu coperta da intonaco.",
+    "autore": "Lo stesso ambito del piano terra.",
+    "committenza": "Jean d’Arlatan.",
+    "soggetto": "Fra i closoirs leggibili due ibridi zoomorfi e quattro mostri.",
+    "iconografia": "Il repertorio, omogeneo, di ibridi e mostri continua quello del piano terra senza gli stemmi.",
+    "cronologia": "Metà del XV secolo",
+    "da": 1445,
+    "a": 1455,
+    "fonti": "Collocazione, restauro, soggetti e datazione: Grenet 2014, scheda 1.",
+    "bib": [
+     "D. Grenet, *Corpus des décors peints des édifices civils en Provence au XVe siècle*, tesi di Master 2, Université Paris IV-Sorbonne, 2014."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Edificio privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pont-saint-esprit-maison-des-chevaliers",
+  "nome": "Maison des Chevaliers (casa Piolenc)",
+  "comune": "Pont-Saint-Esprit",
+  "prov": "",
+  "regione": "Provenza (Francia)",
+  "lat": 44.2567,
+  "lon": 4.6479,
+  "approx": true,
+  "kq": "Pont-Saint-Esprit Maison des Chevaliers plafonds peints Piolenc",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Corte regia di giustizia: stemmi e bestiario fantastico",
+    "collocazione": "Pont-Saint-Esprit (Gard), 2 rue Saint-Jacques: grande sala del piano terra costruita dai Piolenc, con carpenteria dipinta alta circa otto metri.",
+    "autore": "Pittore non identificato.",
+    "committenza": "La famiglia di mercanti Piolenc, a capo della fazione che nel 1301 fece passare la città al dominio regio.",
+    "soggetto": "Stemmi, un bestiario fantastico e figure umane, animali e vegetali su tutta la carpenteria.",
+    "iconografia": "Il nome di «corte regia di giustizia» lega la sala all’esercizio della giustizia del re nella città, passata al dominio reale; l’araldica dei Piolenc vi si accosta al repertorio fantastico dei soffitti meridionali.",
+    "cronologia": "1337-1343 circa",
+    "da": 1337,
+    "a": 1343,
+    "fonti": "Data della sala, committenza, altezza e soggetti: Wikipedia francese, «Maison des Chevaliers (Pont-Saint-Esprit)»; data dei soffitti al 1337: Objectif Gard, 15 giugno 2019; famiglia Piolenc e 1301: medieval.eu, «Painted ceiling Pont-Saint-Esprit».",
+    "bib": [
+     "C. de Mérindol, *Images du royaume de France au Moyen Âge. Décors monumentaux peints et armoriés*, Pont-Saint-Esprit 2013.",
+     "C. de Mérindol, *La Maison des Chevaliers de Pont-Saint-Esprit*, II, *Les décors peints*, Pont-Saint-Esprit 2001.",
+     "A. Girard, *La Maison des Chevaliers de Pont-Saint-Esprit*, I, Pont-Saint-Esprit 2001.",
+     "A. Girard, *La maison des Chevaliers de Pont-Saint-Esprit*, in “Congrès archéologique de France”, 157, 1999, pp. 213-232."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "La Maison des Chevaliers ospita il Musée d’art sacré du Gard ed è aperta al pubblico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Maison_des_chevaliers_Cour_royale_de_justice.JPG/1280px-Maison_des_chevaliers_Cour_royale_de_justice.JPG",
+      "didascalia": "Pont-Saint-Esprit, Maison des Chevaliers, corte regia di giustizia",
+      "crediti": "Garrigou / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Sale di parata di Guillaume de Piolenc: Carlo VII, stemmi, animali esotici e scene di vita",
+    "collocazione": "Pont-Saint-Esprit, 2 rue Saint-Jacques: edificio sul fondo del cortile costruito nel 1450, con due sale di parata sovrapposte affacciate sul Rodano; la sala superiore conserva anche la decorazione geometrica delle pareti.",
+    "autore": "Pittore non identificato, che secondo la tradizione tornava dalla Toscana.",
+    "committenza": "Guillaume de Piolenc.",
+    "soggetto": "Programma araldico alternato ad animali esotici, esseri fantastici e scene di vita quotidiana; ritratti, tra cui quello di Carlo VII, un ritratto femminile, un unicorno; nella sala superiore un closoir con una giovane che accetta l’invito a danzare del suo cavaliere.",
+    "iconografia": "Nei soffitti Guillaume de Piolenc rappresenta l’ideale di una Francia riunita attorno a Carlo VII, sovrano più che signore feudale: un programma politico in una casa di mercanti, all’indomani della fine della guerra dei Cent’anni in Normandia. Una campagna degli anni Novanta ha rivelato decorazioni fino ad allora ignote in entrambe le sale.",
+    "cronologia": "1450",
+    "da": 1450,
+    "a": 1450,
+    "fonti": "Costruzione nel 1450, due sale, decorazione geometrica e scoperte degli anni Novanta: Wikipedia francese, «Maison des Chevaliers (Pont-Saint-Esprit)»; programma per Carlo VII: Le réemploi tardif d’une tenture du duc de Bedford en chasuble, OpenEdition Books (Presses universitaires du Midi); repertorio di stemmi, animali esotici, esseri fantastici e scene: Tourisme Gard, scheda del museo; closoir della danza: invito alla mostra Images du Moyen Âge (Pont-Saint-Esprit, 2019); pittore di ritorno dalla Toscana: OpenAgenda, «Une maison dans la ville».",
+    "bib": [
+     "C. de Mérindol, *Images du royaume de France au Moyen Âge. Décors monumentaux peints et armoriés*, Pont-Saint-Esprit 2013.",
+     "C. de Mérindol, *La Maison des Chevaliers de Pont-Saint-Esprit*, II, *Les décors peints*, Pont-Saint-Esprit 2001.",
+     "A. Girard, *La Maison des Chevaliers de Pont-Saint-Esprit*, I, Pont-Saint-Esprit 2001.",
+     "A. Girard, *La maison des Chevaliers de Pont-Saint-Esprit*, in “Congrès archéologique de France”, 157, 1999, pp. 213-232."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "La Maison des Chevaliers ospita il Musée d’art sacré du Gard ed è aperta al pubblico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Pont-Saint-Esprit_Portraiit_de_Charles_VII_Maison_des_Chevaliers_1450.jpg/1280px-Pont-Saint-Esprit_Portraiit_de_Charles_VII_Maison_des_Chevaliers_1450.jpg",
+      "didascalia": "Ritratto di Carlo VII su un closoir, 1450. Pont-Saint-Esprit, Maison des Chevaliers",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Maison_des_chevaliers_Salle_d%27apparat_rdc.JPG/1280px-Maison_des_chevaliers_Salle_d%27apparat_rdc.JPG",
+      "didascalia": "Pont-Saint-Esprit, Maison des Chevaliers, sala di parata del piano terra",
+      "crediti": "Garrigou / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Salle_d%27apparat_1er_%C3%A9tage.JPG",
+      "didascalia": "Pont-Saint-Esprit, Maison des Chevaliers, sala di parata del primo piano",
+      "crediti": "Garrigou / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Pont-Saint-Esprit_Portrait_de_femme_Maison_des_Chevaliers_1450.jpg/1280px-Pont-Saint-Esprit_Portrait_de_femme_Maison_des_Chevaliers_1450.jpg",
+      "didascalia": "Ritratto femminile su un closoir, 1450. Pont-Saint-Esprit, Maison des Chevaliers",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Maison_des_chevaliers%2C_Pont-Saint-Esprit%2C_Gard%2C_France_-_d%C3%A9tail_licorne.JPG",
+      "didascalia": "Unicorno sul soffitto della sala superiore, 1450. Pont-Saint-Esprit, Maison des Chevaliers",
+      "crediti": "Garrigou / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pont-Saint-Esprit_Maison_des_Chevaliers_185.JPG/1280px-Pont-Saint-Esprit_Maison_des_Chevaliers_185.JPG",
+      "didascalia": "Pont-Saint-Esprit, Maison des Chevaliers, soffitto dipinto",
+      "crediti": "Reinhardhauke / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia",
+     "bestiario",
+     "amore",
+     "musica",
+     "lavoro"
     ]
    }
   ]
