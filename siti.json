@@ -21615,13 +21615,20 @@
     "bib": [
      "S. De Luca, *Gli affreschi della Camera Pinta a Spoleto. Fonti letterarie e filologia artistica*, 2013.",
      "G. Benazzi, *Storie cortesi e cavalleresche nella Camera Pinta della Rocca albornoziana di Spoleto*, in *Patrimonium in festa. Cortei, tornei, artifici e feste alla fine del Medioevo*, a cura di A. Modigliani, Orte 2000.",
-     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "G. Benazzi, *Storie cortesi e cavalleresche nella “Camera Pinta” della Rocca Albornoziana di Spoleto*, in *I lunedì della Galleria. Atti delle conferenze maggio-giugno/ottobre-novembre 1996*, Perugia 1997, pp. 27-58."
     ],
     "extra": [],
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Museo Nazionale del Ducato di Spoleto.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/spoleto-rocca-albornoziana/dunlop-128.jpg",
+      "didascalia": "Danza, torneo, sacrificio a Venere e cavaliere alla fonte",
+      "crediti": "Immagine tratta da A. Dunlop, Painted palaces, University Park 2009, fig. 128"
+     }
+    ],
     "perduto": false,
     "temi": [
      "novella",
@@ -21644,13 +21651,20 @@
     "bib": [
      "S. De Luca, *Gli affreschi della Camera Pinta a Spoleto. Fonti letterarie e filologia artistica*, 2013.",
      "G. Benazzi, *Storie cortesi e cavalleresche nella Camera Pinta della Rocca albornoziana di Spoleto*, in *Patrimonium in festa. Cortei, tornei, artifici e feste alla fine del Medioevo*, a cura di A. Modigliani, Orte 2000.",
-     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "G. Benazzi, *Storie cortesi e cavalleresche nella “Camera Pinta” della Rocca Albornoziana di Spoleto*, in *I lunedì della Galleria. Atti delle conferenze maggio-giugno/ottobre-novembre 1996*, Perugia 1997, pp. 27-58."
     ],
     "extra": [],
     "motivo": "amore",
     "visitabile": "Sì",
     "visita": "",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/spoleto-rocca-albornoziana/dunlop-127.jpg",
+      "didascalia": "Veduta della Camera Pinta",
+      "crediti": "Immagine tratta da A. Dunlop, Painted palaces, University Park 2009, fig. 127"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -23016,7 +23030,13 @@
     "motivo": "racconto",
     "visitabile": "No",
     "visita": "",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Ponte_-_palazzo_Taverna_degli_Orsini_a_Monte_Giordano_-_cortile_e_fontana_dell%27acqua_Paola_00607.JPG/960px-Ponte_-_palazzo_Taverna_degli_Orsini_a_Monte_Giordano_-_cortile_e_fontana_dell%27acqua_Paola_00607.JPG",
+      "didascalia": "Il cortile del palazzo",
+      "crediti": "Lalupa / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "antico",
@@ -23209,6 +23229,7 @@
     "a": 1430,
     "fonti": "Carme anonimo In laudem Gradarie (Vat. Lat. 3134), sale, committenza, atto del 1465 e confronto con Montefiore: Giorgi 2002, pp. 231-233.",
     "bib": [
+     "A. Campana, *Poesie umanistiche sul castello di Gradara*, in “Studi romagnoli”, 20, 1969, pp. 501-520.",
      "S. Giorgi, *Pittura e miniatura del primo Quattrocento nei territori malatestiani*, in *Le arti figurative nelle corti dei Malatesti*, a cura di L. Bellosi, Rimini 2002, pp. 163-258.",
      "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152."
     ],
@@ -23216,7 +23237,13 @@
     "motivo": "battaglia",
     "visitabile": "No",
     "visita": "La rocca è visitabile, il ciclo è perduto.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Castello_di_Gradara_%28fronte%29.jpg/1280px-Castello_di_Gradara_%28fronte%29.jpg",
+      "didascalia": "La rocca",
+      "crediti": "Giacomo Alessandroni / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "antico",
@@ -23257,7 +23284,13 @@
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Ambiente danneggiato dal terremoto; verificare l’accesso.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Palazzo_comunale_-_Esanatoglia_01.jpg/1280px-Palazzo_comunale_-_Esanatoglia_01.jpg",
+      "didascalia": "Il palazzo",
+      "crediti": "Diego Baglieri / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "dinastia",
@@ -23297,7 +23330,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Cammino_Francescano_della_Marca%2C_Valfornace%2C_Pievebovigliana%2C_Castello_di_Beldiletto_01.jpg/1280px-Cammino_Francescano_della_Marca%2C_Valfornace%2C_Pievebovigliana%2C_Castello_di_Beldiletto_01.jpg",
+      "didascalia": "Il castello",
+      "crediti": "Mongolo1984 / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": true,
     "temi": [
      "prodi",
@@ -23631,22 +23670,38 @@
   "wikidata": "",
   "ambienti": [
    {
-    "nome": "Sala delle Oche: uccelli entro cerchi",
+    "nome": "Sala delle Oche",
     "collocazione": "Piano nobile.",
     "autore": "Pittore laziale.",
     "committenza": "Discussa tra i Conti, famiglia di Gregorio IX, e i Caetani.",
-    "soggetto": "Coppie di uccelli, affrontati o divergenti, in una doppia fascia di cerchi, con cornici vegetali, finti marmi e pilastrini dipinti; circa dodici specie riconoscibili.",
-    "iconografia": "La scheda ICCD confronta gli uccelli con quelli del piviale detto di Bonifacio VIII nel tesoro del duomo: la parete imita un tessuto prezioso. Altri rimandano al De arte venandi cum avibus di Federico II.",
-    "cronologia": "Fine del XIII secolo (scheda ICCD); per il palazzo è proposto anche il secondo quarto del secolo",
+    "soggetto": "Sulla parete ovest un reticolo di losanghe a fondi rossi, verdi, bruni e neri, bordate di perle, ciascuna con un uccello bianco in posa diversa; se ne riconoscono circa dodici specie. Accanto, grandi tondi con girandole di foglie, cornici vegetali e pilastrini dipinti.",
+    "iconografia": "La lettura araldica è stata superata da quella naturalistica: un campionario di volatili vicino al De arte venandi cum avibus di Federico II, che nel 1230 fu ricevuto ad Anagni da Gregorio IX. Il reticolo perlato imita un tessuto.",
+    "cronologia": "XIII secolo, forse secondo quarto",
     "da": 1225,
     "a": 1299,
-    "fonti": "Descrizione, confronto con il piviale e datazione: scheda ICCD 12/00239773, riferita alla Sala I; lettura naturalistica: scheda del museo. La corrispondenza tra la Sala I e la Sala delle Oche è proposta dalla redazione in base al soggetto.",
+    "fonti": "Losanghe, parete e lettura araldica: Ciociaria Turismo; specie e De arte venandi: Comune di Anagni e Rete delle dimore storiche del Lazio; descrizione: riscontro sulle fotografie. La scheda precedente riferiva a questa sala gli uccelli entro cerchi, che stanno invece nella Sala delle Scacchiere.",
     "bib": [],
     "extra": [],
     "motivo": "stoffe",
     "visitabile": "Sì",
     "visita": "Palazzo dei Conti, passato ai Caetani; oggi Casa madre delle Cistercensi della Carità e museo.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Palazzo_di_Bonifacio_VIII_-_Anagni_08.jpg/1280px-Palazzo_di_Bonifacio_VIII_-_Anagni_08.jpg",
+      "didascalia": "La parete con gli uccelli",
+      "crediti": "Diego Baglieri / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Palazzo_di_Bonifacio_VIII_-_Anagni_14.jpg/960px-Palazzo_di_Bonifacio_VIII_-_Anagni_14.jpg",
+      "didascalia": "Particolare",
+      "crediti": "Diego Baglieri / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Palazzo_di_Bonifacio_VIII_-_Anagni_13.jpg/960px-Palazzo_di_Bonifacio_VIII_-_Anagni_13.jpg",
+      "didascalia": "I tondi a girandola",
+      "crediti": "Diego Baglieri / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati",
@@ -23654,26 +23709,33 @@
     ]
    },
    {
-    "nome": "Sala delle Scacchiere",
+    "nome": "Sala delle Scacchiere (o dello Schiaffo)",
     "collocazione": "Piano nobile.",
     "autore": "Pittore laziale.",
     "committenza": "Discussa tra i Conti e i Caetani.",
-    "soggetto": "Quadrilobi che racchiudono scacchiere.",
-    "iconografia": "Il gioco degli scacchi richiama la strategia di guerra e il passatempo di corte.",
-    "cronologia": "Secondo quarto del XIII secolo",
+    "soggetto": "Sulla parete est quadrilobi che racchiudono scacchiere, con fiori a otto petali negli intervalli; su un’altra parete coppie di uccelli, affrontati o divergenti, entro cerchi.",
+    "iconografia": "Gli scacchi richiamano la strategia di guerra e il passatempo di corte. Gli uccelli entro ruote riprendono i ricami in oro del piviale di Bonifacio VIII nel tesoro del duomo: la parete imita un parato prezioso.",
+    "cronologia": "XIII secolo; per la scheda ICCD gli uccelli entro cerchi sono della fine del secolo",
     "da": 1225,
-    "a": 1250,
-    "fonti": "Datazione della costruzione e della decorazione: scheda ICCD del palazzo; soggetto e lettura: scheda del museo.",
+    "a": 1299,
+    "fonti": "Scacchiere e fiori: Ciociaria Turismo e scheda del museo; uccelli entro cerchi, datazione e confronto con il piviale: scheda ICCD 12/00239773 e Rete delle dimore storiche del Lazio.",
     "bib": [],
     "extra": [],
     "motivo": "scacchi",
     "visitabile": "Sì",
     "visita": "Palazzo dei Conti, passato ai Caetani; oggi Casa madre delle Cistercensi della Carità e museo.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Cosiddetta_Sala_dello_Schiaffo%2C_Palazzo_di_Bonifacio_VIII%2C_Anagni_%28FR%29.jpg/1280px-Cosiddetta_Sala_dello_Schiaffo%2C_Palazzo_di_Bonifacio_VIII%2C_Anagni_%28FR%29.jpg",
+      "didascalia": "La sala",
+      "crediti": "Saverio.G / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "giochi",
-     "parati"
+     "parati",
+     "bestiario"
     ]
    }
   ]
@@ -23894,10 +23956,2303 @@
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "Museo Diocesano di Albenga.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Museo_diocesano_di_Albenga_-_Facciata_02.jpg/960px-Museo_diocesano_di_Albenga_-_Facciata_02.jpg",
+      "didascalia": "Il riquadro con gli stemmi sulla facciata",
+      "crediti": "Superchilum / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "colle-val-delsa-palazzo-vescovile",
+  "nome": "Palazzo Vescovile (già Galganetti)",
+  "comune": "Colle di Val d’Elsa",
+  "prov": "SI",
+  "regione": "Toscana",
+  "lat": 43.4225,
+  "lon": 11.1204,
+  "approx": false,
+  "kq": "Colle Val d'Elsa Palazzo Vescovile sala di Sant'Alberto affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala di Sant’Alberto",
+    "collocazione": "Palazzo di via del Castello, sala detta di Sant’Alberto. Le pitture furono liberate dallo scialbo all’inizio degli anni Trenta del Novecento.",
+    "autore": "Cerchia dei Lorenzetti, prima metà del Trecento, per Bacci; bottega di Ambrogio Lorenzetti per De Cristofaro; Bartolo di Fredi, anni Cinquanta, per Dunlop.",
+    "committenza": "Non documentata.",
+    "soggetto": "Sotto le travi un fregio di teste e stemmi: Francia, Castiglia, Aragona, papa Clemente, il conte di Brabante, i Colonna, gli Orsini. Alle pareti una caccia al cinghiale con cavalieri e cani, Fillide che cavalca Aristotele, il Saladino seguito da duchi, conti e cavalieri con iscrizioni in gotica, tra cui il conte di Savoia, uno sposalizio, san Giorgio e il drago presso il camino, san Cristoforo sopra la porta. Sotto le finestre un cavaliere inginocchiato davanti alla dama che gli tiene l’elmo. Nello zoccolo finti marmi e losanghe con figurine a monocromo: una danzatrice, un suonatore di viella, un bambino a cavallo di una scopa, un uomo selvatico, o una scimmia, con lo specchio, animali fantastici.",
+    "iconografia": "Le storie del Saladino rimandano alla novella di Torello (Decameron, X, 9) e alla fama cortese del sultano. Bacci riconosceva nel conte di Savoia Amedeo III. La figurina con lo specchio è una scimmia per Zachmann, un Homo selvaticus per De Cristofaro, che la dice identica a quella di casa Minerbi-Dal Sale a Ferrara; anche il bambino sulla scopa ritorna nei due cicli.",
+    "cronologia": "Metà del XIV secolo circa",
+    "da": 1330,
+    "a": 1360,
+    "fonti": "Scoperta, soggetti, iscrizioni e stemmi: Bacci 1932-1933; attribuzione a Bartolo di Fredi e disposizione: Dunlop 2009, pp. 106-108; novella di Torello: Baskins 2005; confronto con Ferrara e lettura delle figurine: De Cristofaro 2023, pp. 107-109; studio complessivo: Zachmann 2016, pp. 147-206.",
+    "bib": [
+     "P. Bacci, *Il ritratto del conte Amedeo III di Savoia e la scoperta di preziosi affreschi del Trecento a Colle Val d’Elsa*, in “Bollettino d’arte”, s. III, 26, 1932-1933, pp. 535 sgg.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "C.L. Baskins, *Scenes from a Marriage: Hospitality and Commerce in Boccaccio’s Tale of Saladin and Torello*, in *The Medieval Marriage Scene. Prudence, Passion, Policy*, Tempe 2005, pp. 81-99.",
+     "D. Zachmann, *Wandmalerei in Wohnhäusern toskanischer Städte im 14. Jahrhundert. Zwischen elitärem Selbstverständnis und kommunalen Wertesystemen*, Berlin-München 2016, pp. 147-206.",
+     "D. De Cristofaro, *I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento*, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Palazzo di proprietà ecclesiastica; aperture occasionali.",
+    "foto": [
+     {
+      "src": "img/colle-val-delsa-palazzo-vescovile/dunlop-98.jpg",
+      "didascalia": "La parete con le storie e lo zoccolo",
+      "crediti": "Immagine tratta da A. Dunlop, Painted palaces, University Park 2009, fig. 98"
+     },
+     {
+      "src": "img/colle-val-delsa-palazzo-vescovile/dunlop-99.jpg",
+      "didascalia": "Fillide cavalca Aristotele",
+      "crediti": "Immagine tratta da A. Dunlop, Painted palaces, University Park 2009, fig. 99"
+     },
+     {
+      "src": "img/colle-val-delsa-palazzo-vescovile/tesi-fig542.jpg",
+      "didascalia": "Scena di caccia",
+      "crediti": "Immagine tratta da D. De Cristofaro, tesi di dottorato, 2023, fig. 542"
+     },
+     {
+      "src": "img/colle-val-delsa-palazzo-vescovile/tesi-fig316.jpg",
+      "didascalia": "Uomo selvatico, o scimmia, con lo specchio",
+      "crediti": "Immagine tratta da D. De Cristofaro, tesi di dottorato, 2023, fig. 316"
+     },
+     {
+      "src": "img/colle-val-delsa-palazzo-vescovile/tesi-fig323.jpg",
+      "didascalia": "Bambino a cavallo di una scopa",
+      "crediti": "Immagine tratta da D. De Cristofaro, tesi di dottorato, 2023, fig. 323"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "novella",
+     "amore",
+     "caccia",
+     "araldica",
+     "bestiario",
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "san-miniato-palazzo-comunale",
+  "nome": "Palazzo Comunale",
+  "comune": "San Miniato",
+  "prov": "PI",
+  "regione": "Toscana",
+  "lat": 43.6797,
+  "lon": 10.8505,
+  "approx": false,
+  "kq": "San Miniato Palazzo Comunale Sala delle Sette Virtù Cenni di Francesco",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala delle Sette Virtù",
+    "collocazione": "Sala delle adunanze del Comune.",
+    "autore": "Cenni di Francesco di ser Cenni.",
+    "committenza": "Il Comune, sotto i vicari fiorentini.",
+    "soggetto": "La Vergine in trono che allatta, tra le Virtù teologali e cardinali sedute in un unico scranno architettonico. Sulle altre pareti gli stemmi dipinti dei vicari e delle loro famiglie: Guasconi, Corbinelli, Serragli, Vecchietti, Baronci, Buonaparte.",
+    "iconografia": "Le Virtù indicano ai reggitori come governare, con la Vergine a garanzia. La serie degli stemmi, cresciuta nel tempo, fa della sala un registro dipinto dei vicari.",
+    "cronologia": "1393; stemmi del XIV-XV secolo e successivi",
+    "da": 1393,
+    "a": 1393,
+    "fonti": "Soggetto, autore e data: letteratura corrente e didascalie di Wikimedia Commons, da riscontrare su uno studio specifico; stemmi: riscontro sulle fotografie.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Palazzo Comunale, sala visitabile.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Palazzo_comunale_di_s._miniato%2C_sala_delle_sette_virt%C3%B9_01.JPG/1280px-Palazzo_comunale_di_s._miniato%2C_sala_delle_sette_virt%C3%B9_01.JPG",
+      "didascalia": "La Vergine tra le Virtù",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Palazzo_comunale_di_s._miniato%2C_sala_delle_sette_virt%C3%B9_02.JPG/1280px-Palazzo_comunale_di_s._miniato%2C_sala_delle_sette_virt%C3%B9_02.JPG",
+      "didascalia": "Le Virtù, particolare",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Palazzo_comunale_di_s._miniato%2C_sala_delle_sette_virt%C3%B9_03.JPG/1280px-Palazzo_comunale_di_s._miniato%2C_sala_delle_sette_virt%C3%B9_03.JPG",
+      "didascalia": "Le Virtù, altro particolare",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Palazzo_comunale_di_s._miniato%2C_sala_delle_sette_virt%C3%B9%2C_stemma_buonaparte.jpg",
+      "didascalia": "Stemma Buonaparte",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "massa-marittima-fonte-abbondanza",
+  "nome": "Fonte dell’Abbondanza",
+  "comune": "Massa Marittima",
+  "prov": "GR",
+  "regione": "Toscana",
+  "lat": 43.05,
+  "lon": 10.89,
+  "approx": false,
+  "kq": "Massa Marittima Fonte dell'Abbondanza Albero della fecondità",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Arcata della fonte: l’Albero della Fecondità",
+    "collocazione": "Parete di fondo di una delle arcate della fonte pubblica.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Il Comune. La fonte fu costruita nel 1265 dal podestà Ildebrando Malcondime di Pisa.",
+    "soggetto": "Un grande albero i cui frutti sono falli; ai piedi alcune donne, di cui due si accapigliano; tra le fronde volano uccelli neri, forse aquile.",
+    "iconografia": "Letto come augurio di fertilità legato all’acqua. Ferzoco vi vede invece un manifesto politico guelfo contro i ghibellini, accusati di portare disordine e sterilità.",
+    "cronologia": "1265 circa",
+    "da": 1265,
+    "a": 1270,
+    "fonti": "Costruzione della fonte, scoperta nel 1999 e letture: Ferzoco 2004 e Massa Marittima 2000; descrizione: riscontro sulle fotografie.",
+    "bib": [
+     "*Massa Marittima. L’albero della fecondità*, Massa Marittima 2000.",
+     "G. Ferzoco, *Il murale di Massa Marittima*, Firenze 2004."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Fonte pubblica nel centro storico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Massa_marittima%2C_fonte_e_palazzo_dell%27abbondanza%2C_albero_della_fecondit%C3%A0%2C_1265_circa_01.JPG/1280px-Massa_marittima%2C_fonte_e_palazzo_dell%27abbondanza%2C_albero_della_fecondit%C3%A0%2C_1265_circa_01.JPG",
+      "didascalia": "L’Albero della Fecondità",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Massa_marittima%2C_fonte_e_palazzo_dell%27abbondanza%2C_albero_della_fecondit%C3%A0%2C_1265_circa_12_litigio.JPG/1280px-Massa_marittima%2C_fonte_e_palazzo_dell%27abbondanza%2C_albero_della_fecondit%C3%A0%2C_1265_circa_12_litigio.JPG",
+      "didascalia": "Le donne che litigano",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Massa_marittima%2C_fonte_e_palazzo_dell%27abbondanza%2C_albero_della_fecondit%C3%A0%2C_1265_circa_07_falli.JPG/1280px-Massa_marittima%2C_fonte_e_palazzo_dell%27abbondanza%2C_albero_della_fecondit%C3%A0%2C_1265_circa_07_falli.JPG",
+      "didascalia": "I frutti dell’albero",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-arte-della-lana",
+  "nome": "Palazzo dell’Arte della Lana",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7707,
+  "lon": 11.2546,
+  "approx": false,
+  "kq": "Firenze Palazzo dell'Arte della Lana Udienza Bruto affresco",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Udienza: il Giudizio di Bruto",
+    "collocazione": "Sala dell’Udienza della corporazione.",
+    "autore": "Attribuito a Jacopo del Casentino o a Nardo di Cione; attribuzioni discusse.",
+    "committenza": "L’Arte della Lana.",
+    "soggetto": "Bruto, primo console, siede come giudice tra le quattro Virtù cardinali che scacciano i cattivi consiglieri. Altre Virtù sulla volta.",
+    "iconografia": "Un eroe romano è proposto come modello ai consoli dell’Arte che giudicavano nella sala: uno dei primi casi fiorentini di storia antica usata in chiave civica.",
+    "cronologia": "1345 circa",
+    "da": 1340,
+    "a": 1350,
+    "fonti": "Soggetto e lettura: Morpurgo 1933; stato e attribuzioni: Bricoli Spagnesi 1992; contesto della pittura pubblica fiorentina: Bent 2017.",
+    "bib": [
+     "S. Morpurgo, *Bruto, “il buon giudice”, nell’Udienza dell’Arte della Lana in Firenze*, in *Miscellanea di storia dell’arte in onore di Igino Benvenuto Supino*, Firenze 1933, pp. 141-163.",
+     "A. Bricoli Spagnesi, *Su alcune pitture nella Sala d’Udienza del palazzo dell’Arte della Lana a Firenze*, in “Antichità viva”, 31, 1992, pp. 5-10.",
+     "G.R. Bent, *Public Painting and Visual Culture in Early Republican Florence*, New York 2017.",
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Sede della Società Dantesca Italiana.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Palazzo_dell%27arte_della_lana%2C_scalinata%2C_stemmi_firenze.JPG/1280px-Palazzo_dell%27arte_della_lana%2C_scalinata%2C_stemmi_firenze.JPG",
+      "didascalia": "La scalinata con gli stemmi",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 2.5"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-carcere-stinche",
+  "nome": "Carcere delle Stinche",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7697,
+  "lon": 11.2608,
+  "approx": false,
+  "kq": "Firenze Orcagna Cacciata del duca d'Atene Stinche",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "La Cacciata del duca d’Atene",
+    "collocazione": "In origine nel carcere delle Stinche, demolito nell’Ottocento; l’affresco staccato è in Palazzo Vecchio.",
+    "autore": "Andrea di Cione, detto l’Orcagna.",
+    "committenza": "Il Comune di Firenze.",
+    "soggetto": "Entro un tondo sant’Anna in trono affida le insegne del Comune ai cavalieri inginocchiati e protegge Palazzo Vecchio; a destra il tiranno fugge dal trono spezzato, con in braccio un essere mostruoso.",
+    "iconografia": "Ricorda la cacciata di Gualtieri di Brienne, il 26 luglio 1343, giorno di sant’Anna. È una pittura politica che unisce la santa del giorno, il ritratto del palazzo e l’infamia del tiranno.",
+    "cronologia": "1343-1349 circa",
+    "da": 1343,
+    "a": 1349,
+    "fonti": "Autore e contesto: Kreytenberg 2000; pittura pubblica: Bent 2017; descrizione: riscontro sulle fotografie.",
+    "bib": [
+     "G. Kreytenberg, *Orcagna. Andrea di Cione. Ein universeller Künstler der Gotik in Florenz*, Mainz 2000.",
+     "G.R. Bent, *Public Painting and Visual Culture in Early Republican Florence*, New York 2017."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Affresco staccato, Museo di Palazzo Vecchio.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Orcagna%2C_cacciata_del_duca_d%27atene%2C_1343-49_ca.%2C_da_carcere_stinche_%28pal._vecchio%29_01.jpg/1280px-Orcagna%2C_cacciata_del_duca_d%27atene%2C_1343-49_ca.%2C_da_carcere_stinche_%28pal._vecchio%29_01.jpg",
+      "didascalia": "Veduta d’insieme",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Orcagna%2C_cacciata_del_duca_d%27atene%2C_1343-49_ca.%2C_da_carcere_stinche_%28pal._vecchio%29_02.jpg/1280px-Orcagna%2C_cacciata_del_duca_d%27atene%2C_1343-49_ca.%2C_da_carcere_stinche_%28pal._vecchio%29_02.jpg",
+      "didascalia": "Sant’Anna e Palazzo Vecchio",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Orcagna%2C_cacciata_del_duca_d%27atene%2C_1343-49_ca.%2C_da_carcere_stinche_%28pal._vecchio%29_03.jpg/1280px-Orcagna%2C_cacciata_del_duca_d%27atene%2C_1343-49_ca.%2C_da_carcere_stinche_%28pal._vecchio%29_03.jpg",
+      "didascalia": "Il duca in fuga",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "storia",
+     "infamante",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-villa-lemmi",
+  "nome": "Villa Lemmi (già Tornabuoni)",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.801,
+  "lon": 11.249,
+  "approx": false,
+  "kq": "Firenze Villa Lemmi Botticelli Louvre Tornabuoni",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggetta con le Grazie e le Arti liberali",
+    "collocazione": "Villa presso Careggi, loggia al primo piano. Gli affreschi, trovati sotto lo scialbo nel 1873, furono staccati nel 1882 e sono al Louvre.",
+    "autore": "Sandro Botticelli.",
+    "committenza": "I Tornabuoni; le due scene si legano di solito alle nozze di Lorenzo Tornabuoni e Giovanna degli Albizzi, nel 1486.",
+    "soggetto": "Venere e le tre Grazie offrono fiori a una giovane; un giovane è condotto davanti alle Arti liberali riunite intorno alla Prudenza, o Filosofia.",
+    "iconografia": "Amore e sapere fanno da corredo alla coppia. L’identificazione dei due giovani è discussa.",
+    "cronologia": "1483-1486",
+    "da": 1483,
+    "a": 1486,
+    "fonti": "Scoperta, distacco e datazione: Lightbown 1978; didascalie del Louvre.",
+    "bib": [
+     "R. Lightbown, *Sandro Botticelli*, London 1978."
+    ],
+    "extra": [],
+    "motivo": "amore",
+    "visitabile": "Sì",
+    "visita": "Paris, Musée du Louvre; la villa è privata.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sandro_botticelli%2C_ciclo_di_villa_lemmi%2C_venere_e_le_grazie_offrono_doni_a_una_giovane%2C_1483-85_ca._01.JPG/1280px-Sandro_botticelli%2C_ciclo_di_villa_lemmi%2C_venere_e_le_grazie_offrono_doni_a_una_giovane%2C_1483-85_ca._01.JPG",
+      "didascalia": "Venere e le Grazie con una giovane",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sandro_botticelli%2C_ciclo_di_villa_lemmi%2C_venere_presenta_un_giovane_alle_sette_arti_liberali%2C_1483-85_ca._01.JPG/1280px-Sandro_botticelli%2C_ciclo_di_villa_lemmi%2C_venere_presenta_un_giovane_alle_sette_arti_liberali%2C_1483-85_ca._01.JPG",
+      "didascalia": "Un giovane davanti alle Arti liberali",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "antico",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-villa-gallina",
+  "nome": "Villa La Gallina",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.75,
+  "lon": 11.253,
+  "approx": false,
+  "kq": "Firenze Villa La Gallina Pollaiolo nudi danzanti",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "I nudi danzanti",
+    "collocazione": "Villa ad Arcetri, sala al piano terreno; pitture riscoperte alla fine dell’Ottocento.",
+    "autore": "Antonio del Pollaiolo.",
+    "committenza": "La famiglia Lanfredini.",
+    "soggetto": "Uomini e donne nudi che danzano in pose concitate, in un fregio di figure grandi quasi al vero.",
+    "iconografia": "Le figure derivano dallo studio dei sarcofagi e dei vasi antichi. È uno dei primi fregi di soggetto pagano, senza racconto, in una casa fiorentina.",
+    "cronologia": "1470-1480 circa",
+    "da": 1465,
+    "a": 1480,
+    "fonti": "Autore, committenza e modelli antichi: Wright 2005.",
+    "bib": [
+     "A. Wright, *The Pollaiuolo Brothers. The Arts of Florence and Rome*, New Haven-London 2005."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Antonio_del_pollaiolo%2C_nudi_danzanti.jpg",
+      "didascalia": "Due danzatori",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Antionio_del_Pollaiolo%2C_Nudi_danzanti%2C_villa_la_gallina.jpg",
+      "didascalia": "Il fregio",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "musica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "poggio-a-caiano-villa-medici",
+  "nome": "Villa Medici",
+  "comune": "Poggio a Caiano",
+  "prov": "PO",
+  "regione": "Toscana",
+  "lat": 43.8176,
+  "lon": 11.0563,
+  "approx": false,
+  "kq": "Poggio a Caiano Villa Medici Filippino Lippi Laocoonte",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia: la morte di Laocoonte",
+    "collocazione": "Parete della loggia d’ingresso, al primo piano.",
+    "autore": "Filippino Lippi, opera rimasta incompiuta.",
+    "committenza": "Avviata da Lorenzo il Magnifico, proseguita sotto Piero de’ Medici.",
+    "soggetto": "Laocoonte assalito dai serpenti durante il sacrificio, tra architetture all’antica. Restano le architetture e poche figure; un disegno agli Uffizi documenta la composizione.",
+    "iconografia": "Il tema viene dal secondo libro dell’Eneide ed è dipinto più di dieci anni prima del ritrovamento, nel 1506, del gruppo marmoreo.",
+    "cronologia": "1493-1494",
+    "da": 1493,
+    "a": 1494,
+    "fonti": "Autore, data e disegno preparatorio: Zambrano, Nelson 2004; Vasari 1568.",
+    "bib": [
+     "P. Zambrano, J.K. Nelson, *Filippino Lippi*, Milano 2004.",
+     "G. Vasari, *Le vite de’ più eccellenti pittori, scultori e architettori*, Firenze 1568."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Villa medicea, museo statale.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Villa_di_Poggio_a_Caiano%2C_loggia_al_primo_piano.JPG/1280px-Villa_di_Poggio_a_Caiano%2C_loggia_al_primo_piano.JPG",
+      "didascalia": "La loggia con l’affresco sulla parete di fondo",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 2.5"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Filippino_lippi%2C_morte_di_laocoonte%2C_1493-94_%28gdsu%29.jpg/1280px-Filippino_lippi%2C_morte_di_laocoonte%2C_1493-94_%28gdsu%29.jpg",
+      "didascalia": "Il disegno agli Uffizi",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lajatico-spedaletto",
+  "nome": "Villa dello Spedaletto",
+  "comune": "Lajatico",
+  "prov": "PI",
+  "regione": "Toscana",
+  "lat": 43.476,
+  "lon": 10.717,
+  "approx": true,
+  "kq": "Spedaletto villa Lorenzo il Magnifico affreschi Ghirlandaio Botticelli",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Storie di Vulcano e altre favole antiche (perdute)",
+    "collocazione": "Villa di Lorenzo il Magnifico presso Volterra; loggia e sala.",
+    "autore": "Domenico Ghirlandaio, Sandro Botticelli, Filippino Lippi e Pietro Perugino.",
+    "committenza": "Lorenzo il Magnifico.",
+    "soggetto": "Vasari ricorda del Ghirlandaio la storia di Vulcano, con molti nudi che fabbricano a martellate le saette di Giove. Degli altri pittori non si conoscono i soggetti.",
+    "iconografia": "È il più importante ciclo mitologico fiorentino del Quattrocento di cui resti notizia: quattro grandi pittori riuniti in una villa, negli stessi anni di Poggio a Caiano.",
+    "cronologia": "1487-1491",
+    "da": 1487,
+    "a": 1491,
+    "fonti": "Pittori e soggetto di Vulcano: Vasari 1568; contesto: Lightbown 1978; la perdita si deve a un incendio dell’inizio dell’Ottocento.",
+    "bib": [
+     "G. Vasari, *Le vite de’ più eccellenti pittori, scultori e architettori*, Firenze 1568.",
+     "R. Lightbown, *Sandro Botticelli*, London 1978."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Villa_di_spedaletto%2C_03.JPG/1280px-Villa_di_spedaletto%2C_03.JPG",
+      "didascalia": "La villa",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sansepolcro-casa-piero",
+  "nome": "Casa di Piero della Francesca",
+  "comune": "Sansepolcro",
+  "prov": "AR",
+  "regione": "Toscana",
+  "lat": 43.5713,
+  "lon": 12.1407,
+  "approx": false,
+  "kq": "Sansepolcro casa Piero della Francesca Ercole Boston",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Ercole",
+    "collocazione": "Dalla casa del pittore a Sansepolcro; staccato nell’Ottocento, è all’Isabella Stewart Gardner Museum di Boston.",
+    "autore": "Piero della Francesca.",
+    "committenza": "Dipinto dal pittore per la propria casa.",
+    "soggetto": "Ercole giovane, con la clava e la pelle di leone, in piedi entro l’inquadratura di una porta.",
+    "iconografia": "L’eroe si affaccia come una figura vera nella stanza. È l’unico affresco di soggetto profano rimasto di Piero.",
+    "cronologia": "1470 circa",
+    "da": 1465,
+    "a": 1475,
+    "fonti": "Provenienza, soggetto e data: Lightbown 1992; didascalia del museo.",
+    "bib": [
+     "R. Lightbown, *Piero della Francesca*, London 1992."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Boston, Isabella Stewart Gardner Museum; la casa di Sansepolcro è sede della Fondazione Piero della Francesca.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Piero%2C_hercules.jpg/1280px-Piero%2C_hercules.jpg",
+      "didascalia": "Ercole",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pisa-palazzo-gambacorti",
+  "nome": "Palazzo Gambacorti",
+  "comune": "Pisa",
+  "prov": "PI",
+  "regione": "Toscana",
+  "lat": 43.7153,
+  "lon": 10.4022,
+  "approx": false,
+  "kq": "Pisa Palazzo Gambacorti stemma asino Jacopo d'Appiano",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Lo stemma e l’asino in trono (perduti)",
+    "collocazione": "Palazzo sul Lungarno, oggi municipio.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Pietro Gambacorti; dopo il 1392 Jacopo d’Appiano.",
+    "soggetto": "Il grande stemma dei Gambacorti, sostituito dopo l’uccisione di Pietro da un asino seduto, con un motto in rima sul potere che siede mentre i sapienti stanno in piedi.",
+    "iconografia": "Un’immagine satirica che cancella le insegne del signore caduto, vicina per funzione alla pittura infamante.",
+    "cronologia": "1370 circa; dopo il 1392",
+    "da": 1370,
+    "a": 1398,
+    "fonti": "Tradizione cittadina riportata da Turismo Pisa; da riscontrare sulle cronache.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Pisa%2C_palazzo_Gambacorti_%2801%29.jpg/1280px-Pisa%2C_palazzo_Gambacorti_%2801%29.jpg",
+      "didascalia": "Il palazzo",
+      "crediti": "Gianni Careddu / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Pisa_Palazzo_Gambacorti_%28xilografia%29.jpg/1280px-Pisa_Palazzo_Gambacorti_%28xilografia%29.jpg",
+      "didascalia": "Il palazzo in una xilografia",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "araldica",
+     "infamante"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "certaldo-palazzo-pretorio",
+  "nome": "Palazzo Pretorio (o Vicariale)",
+  "comune": "Certaldo",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.5478,
+  "lon": 11.0441,
+  "approx": false,
+  "kq": "Certaldo Palazzo Pretorio stemmi vicari Sala del Vicario",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala del Vicario e logge: stemmi e pitture dei vicari",
+    "collocazione": "Primo piano, Sala del Vicario; cortile, logge e facciata.",
+    "autore": "Pittori fiorentini diversi.",
+    "committenza": "I vicari fiorentini, tra cui Giannozzo Manetti, Filippo Montebuoni e, nella loggetta, Tommaso Ciacchi nel 1449.",
+    "soggetto": "Stemmi con nomi e date degli ufficiali, finte incorniciature architettoniche e immagini sacre con le insegne del vicario che le fece dipingere.",
+    "iconografia": "Ogni vicario lasciava la propria insegna: il palazzo è un archivio dipinto del governo fiorentino nel contado, che continua fino al Settecento.",
+    "cronologia": "XV secolo, con aggiunte successive",
+    "da": 1415,
+    "a": 1499,
+    "fonti": "Stemmi, committenti e fasi: schede ICCD 14201607, 14201630, 14201648 e 14201655.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Museo civico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Palazzo_vicariale_di_certaldo%2C_primo_piano%2C_sala_del_vicario%2C_affresco_con_stemma_lapi.JPG/1280px-Palazzo_vicariale_di_certaldo%2C_primo_piano%2C_sala_del_vicario%2C_affresco_con_stemma_lapi.JPG",
+      "didascalia": "Sala del Vicario, parete con stemmi e pitture votive",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-canto-dei-pecori",
+  "nome": "Casa al Canto dei Pecori, al Boldrone",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.804,
+  "lon": 11.238,
+  "approx": true,
+  "kq": "Firenze Canto dei Pecori Boldrone affreschi Trecento",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Il giardino di virtù",
+    "collocazione": "Edificio nella zona di Castello, a nord-ovest di Firenze.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "La famiglia Pecori, da cui il nome del luogo.",
+    "soggetto": "Ciclo murale di tema morale e profano, ambientato in un giardino. La descrizione è da completare sul volume del 2005.",
+    "iconografia": "",
+    "cronologia": "XIV secolo",
+    "da": 1330,
+    "a": 1399,
+    "fonti": "Esistenza, luogo, tema e datazione generale: titolo e scheda di Branca, Carrara, Neri Lusanna 2005; trattazione in Zachmann 2016.",
+    "bib": [
+     "M. Branca, F. Carrara, E. Neri Lusanna, *Percorrendo giardini di virtù. Affreschi del Trecento a Firenze nel Canto dei Pecori al Boldrone*, Perugia 2005.",
+     "D. Zachmann, *Wandmalerei in Wohnhäusern toskanischer Städte im 14. Jahrhundert. Zwischen elitärem Selbstverständnis und kommunalen Wertesystemen*, Berlin-München 2016, pp. 147-206."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "paesaggio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "todi-palazzo-del-popolo",
+  "nome": "Palazzo del Popolo",
+  "comune": "Todi",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 42.782,
+  "lon": 12.4069,
+  "approx": false,
+  "kq": "Todi Palazzo del Popolo Sala delle Pietre affreschi Savelli",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala delle Pietre: torneo e corteo di dame",
+    "collocazione": "Grande sala del Consiglio generale, oggi detta delle Pietre.",
+    "autore": "Pittore di cultura orvietana.",
+    "committenza": "Pandolfo Savelli, podestà nel 1267; i suoi stemmi sono sui pilastri.",
+    "soggetto": "Sopra la porta un corteo di dame; a sinistra in alto due cavalieri disarcionati in torneo; più in basso un uomo inginocchiato, forse il Savelli; l’omaggio di due coppie di figure a un personaggio in trono, forse la Vergine.",
+    "iconografia": "Come a San Gimignano, una sala comunale porta giochi cavallereschi e cerimonie di corte. È tra gli esempi più antichi di pittura civica profana in Umbria.",
+    "cronologia": "1267",
+    "da": 1267,
+    "a": 1285,
+    "fonti": "Data, committente e soggetto profano: voci Todi e Orvieto, Enciclopedia dell’Arte Medievale; elenco delle scene e datazione 1267-1285: Iacopone 2006; disposizione sulle pareti: Umbria Domani, 2016.",
+    "bib": [
+     "*Iacopone da Todi e l’arte in Umbria nel Duecento*, catalogo della mostra (Todi, 2006-2007), a cura di F. Bisogni e E. Menestò, Milano 2006."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Musei comunali di Todi; sala usata anche per mostre.",
+    "foto": [
+     {
+      "src": "img/todi-palazzo-del-popolo/sala-pietre.jpg",
+      "didascalia": "La Sala delle Pietre dopo il restauro del 2016",
+      "crediti": "Immagine tratta da Umbria Domani, 2016"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "giochi",
+     "araldica",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "assisi-palazzo-capitano-popolo",
+  "nome": "Palazzo del Capitano del Popolo",
+  "comune": "Assisi",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 43.0713,
+  "lon": 12.6148,
+  "approx": false,
+  "kq": "Assisi Pinacoteca comunale affreschi Palazzo Capitano del Popolo",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Cavalieri e Mesi (staccati)",
+    "collocazione": "Dal palazzo in piazza del Comune; frammenti staccati nella Pinacoteca comunale, Palazzo Vallemani.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Il Comune di Assisi.",
+    "soggetto": "Un cavaliere con i gigli angioini sulla gualdrappa, una dama coronata e un paggio, tutti a cavallo, su una fascia di girali; due scene dai Lavori dei Mesi, una con l’iscrizione di Novembre.",
+    "iconografia": "I gigli hanno fatto pensare al passaggio di Carlo d’Angiò ad Assisi nel 1267. I Mesi affiancano al fasto dei cavalieri il tempo del lavoro.",
+    "cronologia": "Terzo quarto del XIII secolo",
+    "da": 1260,
+    "a": 1282,
+    "fonti": "Soggetti, datazione e distacco: Iacopone 2006; gigli angioini e visita del 1267: Key to Umbria.",
+    "bib": [
+     "*Iacopone da Todi e l’arte in Umbria nel Duecento*, catalogo della mostra (Todi, 2006-2007), a cura di F. Bisogni e E. Menestò, Milano 2006."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Pinacoteca comunale, via San Francesco 12.",
+    "foto": [
+     {
+      "src": "img/assisi-palazzo-capitano-popolo/cavalieri.jpg",
+      "didascalia": "I tre cavalieri",
+      "crediti": "Immagine tratta da keytoumbria.com"
+     },
+     {
+      "src": "img/assisi-palazzo-capitano-popolo/mese.jpg",
+      "didascalia": "Scena dai Mesi",
+      "crediti": "Immagine tratta da keytoumbria.com"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "mesi",
+     "lavoro",
+     "storia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "perugia-collegio-cambio",
+  "nome": "Collegio del Cambio",
+  "comune": "Perugia",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 43.1121,
+  "lon": 12.388,
+  "approx": false,
+  "kq": "Perugia Collegio del Cambio Perugino Udienza",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dell’Udienza",
+    "collocazione": "Sede dell’arte dei cambiatori, dentro il Palazzo dei Priori.",
+    "autore": "Pietro Perugino e bottega.",
+    "committenza": "Il Collegio del Cambio.",
+    "soggetto": "Sulla volta i Pianeti sui loro carri, tra grottesche; alle pareti Prudenza e Giustizia, Fortezza e Temperanza, ciascuna con sei savi ed eroi antichi; Catone; Profeti e Sibille; Trasfigurazione e Natività; l’autoritratto del pittore con l’iscrizione.",
+    "iconografia": "Il programma, attribuito all’umanista Francesco Maturanzio, porta i cambiatori dalle virtù degli antichi alla rivelazione cristiana. Gli eroi riprendono la tradizione perugina degli uomini famosi.",
+    "cronologia": "1496-1500",
+    "da": 1496,
+    "a": 1500,
+    "fonti": "Contratto del 1496, iscrizione del 1500 e soggetti: Scarpellini 1984; Maturanzio e gli uomini famosi: Teza 2008.",
+    "bib": [
+     "P. Scarpellini, *Perugino*, Milano 1984.",
+     "L. Teza, *Pietro Vannucci, Maturanzio e gli uomini famosi nella Perugia dei Baglioni. Fra ei poggi e l’aqque al laco Transimeno*, Perugia 2008."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo del Collegio del Cambio, corso Vannucci.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Collegio_del_cambio%2C_Perugia_2023.jpg/1280px-Collegio_del_cambio%2C_Perugia_2023.jpg",
+      "didascalia": "La sala",
+      "crediti": "Messer Amanuense Perusino / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Perugino%2C_prudenza_e_giustizia_01.jpg/1280px-Perugino%2C_prudenza_e_giustizia_01.jpg",
+      "didascalia": "Prudenza e Giustizia, particolare",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Perugino%2C_apollo.jpg",
+      "didascalia": "Il carro di Apollo, volta",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "antico",
+     "cosmo",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gubbio-palazzo-beni",
+  "nome": "Palazzo Beni",
+  "comune": "Gubbio",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 43.352,
+  "lon": 12.574,
+  "approx": false,
+  "kq": "Gubbio Palazzo Beni Ottaviano Nelli Vizi Virtù",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala delle allegorie (staccate)",
+    "collocazione": "Sala del piano nobile, quartiere di San Martino. Staccate nel 1898, le pitture passarono alla raccolta Cagnola di Gazzada; il Comune di Gubbio ne ha ricomprato i frammenti.",
+    "autore": "Ottaviano Nelli.",
+    "committenza": "I Beni. Nella loggetta ricorre il monogramma di Guidantonio da Montefeltro.",
+    "soggetto": "Vizi e Virtù a monocromo entro arcate gotiche, su tutte le pareti; restano l’Umiltà, la Liberalità, la Vanità e la Fortezza.",
+    "iconografia": "Il ciclo riprende quello di Palazzo Isidori a Perugia, di cui ripete le figure.",
+    "cronologia": "Dopo il 1424; per Rossi 1431-1447",
+    "da": 1424,
+    "a": 1447,
+    "fonti": "Ciclo, derivazione da Perugia e datazione: Rossi 1966; Dunlop 2009, pp. 109-113; vicende collezionistiche: Umbria e Cultura, 2020; mostra di Gubbio: De Marchi, Silvestrelli 2021.",
+    "bib": [
+     "F. Rossi, *Un ciclo di affreschi allegorici di Ottaviano Nelli*, in “Arte antica e moderna”, 36, 1966, pp. 197-209.",
+     "*Ottaviano Nelli e il ’400 a Gubbio*, catalogo della mostra (Gubbio, 2021-2022), a cura di A. De Marchi e M.R. Silvestrelli, Cinisello Balsamo 2021.",
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Frammenti del Comune di Gubbio; verificare l’esposizione a Palazzo dei Consoli.",
+    "foto": [
+     {
+      "src": "img/gubbio-palazzo-beni/allegoria.jpg",
+      "didascalia": "Una delle allegorie, prima del restauro",
+      "crediti": "Immagine tratta da Umbria e Cultura, 2020"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "castelraimondo-lanciano",
+  "nome": "Castello di Lanciano",
+  "comune": "Castelraimondo",
+  "prov": "MC",
+  "regione": "Marche",
+  "lat": 43.185,
+  "lon": 13.044,
+  "approx": false,
+  "kq": "Castelraimondo castello di Lanciano Giovanna Malatesta affreschi",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala delle donne illustri (perduta)",
+    "collocazione": "Gran sala della residenza di Giovanna Malatesta.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Giovanna Malatesta, figlia di Sigismondo Pandolfo e moglie di Giulio Cesare da Varano.",
+    "soggetto": "Pitture e ritratti delle donne illustri, ricordati da Camillo Lilii nel Seicento.",
+    "iconografia": "È uno dei rari cicli italiani di sole donne voluti da una donna. A Camerino il marito aveva avuto i suoi eroi antichi.",
+    "cronologia": "Dopo il 1489, entro la fine del XV secolo",
+    "da": 1489,
+    "a": 1499,
+    "fonti": "Passo di Lilii: davarano.it e I. Tozzi, I Varano; donazione del 1489 o 1492 e lavori: Regione Marche e Case Museo Marche.",
+    "bib": [
+     "C. Lilii, *Dell’historia di Camerino*, Macerata 1649-1652."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "Il castello è sede museale, la sala dipinta è perduta.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Castelraimondo_-_Castello_di_Lanciano.jpg/1280px-Castelraimondo_-_Castello_di_Lanciano.jpg",
+      "didascalia": "Il castello",
+      "crediti": "Paulacastelli / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "dinastia"
+    ]
+   },
+   {
+    "nome": "Sala terrena con cacce e animali esotici",
+    "collocazione": "Piano terreno; sotto il portico un resto con la rosa malatestiana.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Forse Giovanna Malatesta.",
+    "soggetto": "Scene di caccia e animali esotici, venute in luce nei restauri dopo il 1997; in una cucina una donna seduta a tavola, molto rovinata.",
+    "iconografia": "Una residenza di campagna presentata attraverso i suoi svaghi.",
+    "cronologia": "Fine del XV secolo (?)",
+    "da": 1489,
+    "a": 1499,
+    "fonti": "Soggetti e collocazione: Corriere Proposte; La Rucola, 26 gennaio 2017. Manca uno studio: la datazione è da verificare.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Verificare la riapertura dopo il sisma del 2016.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "bestiario",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pesaro-corte-malatestiana",
+  "nome": "Residenza dei Malatesta",
+  "comune": "Pesaro",
+  "prov": "PU",
+  "regione": "Marche",
+  "lat": 43.9102,
+  "lon": 12.913,
+  "approx": true,
+  "kq": "Pesaro corte Malatesta Ghiberti camera guardacamera Ettore",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "La camera dipinta da Ghiberti (perduta)",
+    "collocazione": "Residenza dei signori di Pesaro.",
+    "autore": "Lorenzo Ghiberti con un «egregio pittore» non nominato.",
+    "committenza": "Malatesta dei Malatesti, signore di Pesaro.",
+    "soggetto": "Non noto. Ghiberti ricorda solo di avere dipinto una camera per il signore di Pesaro.",
+    "iconografia": "",
+    "cronologia": "1400 circa",
+    "da": 1400,
+    "a": 1401,
+    "fonti": "Notizia: Ghiberti, Commentari; contesto malatestiano: Giorgi 2002.",
+    "bib": [
+     "L. Ghiberti, *I commentarii*, a cura di L. Bartoli, Firenze 1998.",
+     "S. Giorgi, *Pittura e miniatura del primo Quattrocento nei territori malatestiani*, in *Le arti figurative nelle corti dei Malatesti*, a cura di L. Bellosi, Rimini 2002, pp. 163-258."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Pesaro_Palazzo_Ducale.JPG/1280px-Pesaro_Palazzo_Ducale.JPG",
+      "didascalia": "Il Palazzo Ducale, sorto sulle case dei Malatesta",
+      "crediti": "Limoncellista / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "dinastia"
+    ]
+   },
+   {
+    "nome": "Guardacamera con le storie di Ettore (perduta)",
+    "collocazione": "«Guardacamera» del signore. Eiche la colloca a Pesaro, Campana nella rocca di Gradara.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Malatesta dei Malatesti.",
+    "soggetto": "Figure di Ettore e degli eroi troiani, accompagnate da versi trascritti in un codice Vaticano.",
+    "iconografia": "Il tema troiano lega i due luoghi malatestiani di Pesaro e Gradara.",
+    "cronologia": "Entro il 1430 circa",
+    "da": 1400,
+    "a": 1430,
+    "fonti": "Versi del Vat. Lat. 3134: Campana 1969; ubicazione a Pesaro: Eiche 1986; quadro d’insieme: Giorgi 2002.",
+    "bib": [
+     "A. Campana, *Poesie umanistiche sul castello di Gradara*, in “Studi romagnoli”, 20, 1969, pp. 501-520.",
+     "S. Eiche, *La corte di Pesaro dalle case malatestiane alla residenza roveresca*, in *La corte di Pesaro. Storia di una residenza signorile*, a cura di M.R. Valazzi, Modena 1986, pp. 13-55.",
+     "S. Giorgi, *Pittura e miniatura del primo Quattrocento nei territori malatestiani*, in *Le arti figurative nelle corti dei Malatesti*, a cura di L. Bellosi, Rimini 2002, pp. 163-258."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "antico",
+     "prodi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-palazzo-penitenzieri",
+  "nome": "Palazzo dei Penitenzieri (di Domenico della Rovere)",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.9021,
+  "lon": 12.4609,
+  "approx": false,
+  "kq": "Roma Palazzo dei Penitenzieri Pinturicchio soffitto dei Semidei",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dei Semidei",
+    "collocazione": "Piano nobile, soffitto ligneo.",
+    "autore": "Pinturicchio.",
+    "committenza": "Il cardinale Domenico della Rovere.",
+    "soggetto": "Sessantatré formelle dipinte su carta e applicate al soffitto: sirene, tritoni, centauri, sfingi, satiri, lotte di mostri marini, la Fortuna.",
+    "iconografia": "Un repertorio di creature ibride che unisce i sarcofagi antichi e i bestiari medievali.",
+    "cronologia": "1490",
+    "da": 1490,
+    "a": 1490,
+    "fonti": "Autore, data e programma: Aurigemma, Cavallaro 1999; La Malfa 2009.",
+    "bib": [
+     "M.G. Aurigemma, A. Cavallaro, *Il Palazzo di Domenico della Rovere in Borgo*, Roma 1999.",
+     "C. La Malfa, *Pintoricchio a Roma. La seduzione dell’antico*, Cinisello Balsamo 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Su prenotazione",
+    "visita": "Dentro un albergo e la sede dell’Ordine del Santo Sepolcro; visite su prenotazione.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Palazzo_dei_penitenzieri%2C_sala_dei_semidei%2C_soffitto_02.JPG/1280px-Palazzo_dei_penitenzieri%2C_sala_dei_semidei%2C_soffitto_02.JPG",
+      "didascalia": "Il soffitto",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Pinturicchio%2C_soffitto_dei_semidei%2C_1490%2C_roma%2C_palazzo_dei_penitenzieri_02_fortuna.jpg",
+      "didascalia": "La Fortuna",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Soffito_dei_semidei_11_lotta_di_capricorni_marini.jpg",
+      "didascalia": "Lotta di capricorni marini",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Sala dei Mesi",
+    "collocazione": "Piano nobile.",
+    "autore": "Scuola del Pinturicchio.",
+    "committenza": "Il cardinale Domenico della Rovere.",
+    "soggetto": "I Mesi, con i segni dello zodiaco e i miti collegati, entro finte logge; si leggono meglio marzo, giugno e ottobre.",
+    "iconografia": "Il tema medievale dei Mesi è rivestito di favole antiche.",
+    "cronologia": "1490 circa",
+    "da": 1485,
+    "a": 1495,
+    "fonti": "Soggetti e ambito: Aurigemma, Cavallaro 1999.",
+    "bib": [
+     "M.G. Aurigemma, A. Cavallaro, *Il Palazzo di Domenico della Rovere in Borgo*, Roma 1999."
+    ],
+    "extra": [],
+    "motivo": "mesi",
+    "visitabile": "Su prenotazione",
+    "visita": "Dentro un albergo e la sede dell’Ordine del Santo Sepolcro; visite su prenotazione.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Palazzo_dei_penitenzieri%2C_sala_dei_mesi%2C_marzo_di_scuola_del_pinturicchio_01.JPG/1280px-Palazzo_dei_penitenzieri%2C_sala_dei_mesi%2C_marzo_di_scuola_del_pinturicchio_01.JPG",
+      "didascalia": "Marzo",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Palazzo_dei_penitenzieri%2C_sala_dei_mesi%2C_giugno_di_scuola_del_pinturicchio_01.JPG/1280px-Palazzo_dei_penitenzieri%2C_sala_dei_mesi%2C_giugno_di_scuola_del_pinturicchio_01.JPG",
+      "didascalia": "Giugno",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Palazzo_dei_penitenzieri%2C_sala_dei_mesi%2C_ottobre_di_scuola_del_pinturicchio_01.JPG/1280px-Palazzo_dei_penitenzieri%2C_sala_dei_mesi%2C_ottobre_di_scuola_del_pinturicchio_01.JPG",
+      "didascalia": "Ottobre",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "cosmo",
+     "antico"
+    ]
+   },
+   {
+    "nome": "Salone del Gran Maestro: finta loggia",
+    "collocazione": "Piano nobile, sala maggiore.",
+    "autore": "Bottega del Pinturicchio.",
+    "committenza": "Il cardinale Domenico della Rovere.",
+    "soggetto": "Finta architettura di pilastri e colonne aperta su vedute, con le insegne e il motto del cardinale.",
+    "iconografia": "La sala diventa una loggia, secondo il gusto romano di fine secolo.",
+    "cronologia": "1485-1490 circa",
+    "da": 1485,
+    "a": 1495,
+    "fonti": "Aurigemma, Cavallaro 1999; La Malfa 2009.",
+    "bib": [
+     "M.G. Aurigemma, A. Cavallaro, *Il Palazzo di Domenico della Rovere in Borgo*, Roma 1999.",
+     "C. La Malfa, *Pintoricchio a Roma. La seduzione dell’antico*, Cinisello Balsamo 2009."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Su prenotazione",
+    "visita": "Dentro un albergo e la sede dell’Ordine del Santo Sepolcro; visite su prenotazione.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Palazzo_dei_penitenzieri%2C_salone_del_gran_maestro_07.JPG/1280px-Palazzo_dei_penitenzieri%2C_salone_del_gran_maestro_07.JPG",
+      "didascalia": "La finta loggia",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "araldica",
+     "paesaggio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-palazzo-venezia",
+  "nome": "Palazzo Venezia",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.8966,
+  "lon": 12.4818,
+  "approx": false,
+  "kq": "Roma Palazzo Venezia Sala delle Fatiche di Ercole",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala delle Fatiche di Ercole (o dei Paramenti)",
+    "collocazione": "Appartamento Barbo, settima sala; fregio alla sommità delle pareti.",
+    "autore": "Pittore vicino a Mantegna. Si sono fatti i nomi di Girolamo da Cremona e di Giuliano Amadei.",
+    "committenza": "Papa Paolo II, Pietro Barbo.",
+    "soggetto": "Una finta loggia di dodici arcate: in quattro fontane con putti che giocano, nelle altre otto le imprese di Ercole con il leone nemeo, Anteo, i buoi di Gerione, Gerione, il drago Ladone, la cerva di Cerinea, gli uccelli stinfalidi e Nesso.",
+    "iconografia": "L’eroe antico, letto come figura della virtù che vince il vizio, è ammesso nella stanza dei paramenti del papa.",
+    "cronologia": "Dopo il 1467, entro il 1471",
+    "da": 1467,
+    "a": 1471,
+    "fonti": "Data, disposizione, attribuzioni e restauro del 2016-2017: VIVE, scheda del fregio; storia del palazzo: Casanova Uccella 1980.",
+    "bib": [
+     "M.L. Casanova Uccella, *Palazzo Venezia. Paolo II e le fabbriche di S. Marco*, catalogo della mostra (Roma, Museo di Palazzo Venezia, 1980), Roma 1980."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Nazionale del Palazzo di Venezia.",
+    "foto": [
+     {
+      "src": "img/roma-palazzo-venezia/fatiche-parete-ovest.jpg",
+      "didascalia": "Parete ovest",
+      "crediti": "Immagine tratta da VIVE – Vittoriano e Palazzo Venezia, Ministero della Cultura"
+     },
+     {
+      "src": "img/roma-palazzo-venezia/ercole-leone.jpg",
+      "didascalia": "Ercole e il leone nemeo",
+      "crediti": "Immagine tratta da VIVE – Vittoriano e Palazzo Venezia, Ministero della Cultura"
+     },
+     {
+      "src": "img/roma-palazzo-venezia/ercole-anteo.jpg",
+      "didascalia": "Ercole e Anteo",
+      "crediti": "Immagine tratta da VIVE – Vittoriano e Palazzo Venezia, Ministero della Cultura"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "fregi",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-palazzo-altemps",
+  "nome": "Palazzo Altemps (già Riario)",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.9012,
+  "lon": 12.4727,
+  "approx": false,
+  "kq": "Roma Palazzo Altemps Sala della Piattaia Melozzo Riario Sforza",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala della Piattaia",
+    "collocazione": "Primo piano.",
+    "autore": "Bottega di Melozzo da Forlì.",
+    "committenza": "Girolamo Riario, in occasione delle nozze con Caterina Sforza, nel 1477.",
+    "soggetto": "Un finto colonnato dietro cui è teso un arazzo millefiori; davanti una credenza con i piatti, le brocche e i doni di nozze.",
+    "iconografia": "La pittura fissa sul muro l’apparato mobile della festa: tessuto di Fiandra e vasellame esposto. È uno dei documenti più chiari dell’uso dei finti parati nel Quattrocento.",
+    "cronologia": "1477-1480",
+    "da": 1477,
+    "a": 1480,
+    "fonti": "Soggetto, occasione e ambito: Scoppola, Vordemann 1997. Il commento sui parati è della redazione.",
+    "bib": [
+     "F. Scoppola, S.D. Vordemann, *Museo Nazionale Romano. Palazzo Altemps*, Milano 1997."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo Nazionale Romano, Palazzo Altemps.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/1P-22_-_Palazzo_Altemps%2C_Sala_della_piattaia_%28allestimento_2024%29_-FG1.jpg/1280px-1P-22_-_Palazzo_Altemps%2C_Sala_della_piattaia_%28allestimento_2024%29_-FG1.jpg",
+      "didascalia": "La sala",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/1P-22_-_Palazzo_Altemps%2C_Sala_della_piattaia_%28allestimento_2024%29_-FG2.jpg/1280px-1P-22_-_Palazzo_Altemps%2C_Sala_della_piattaia_%28allestimento_2024%29_-FG2.jpg",
+      "didascalia": "Il colonnato e l’arazzo dipinti",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Tracce_di_stanze_antiche_2.jpg/1280px-Tracce_di_stanze_antiche_2.jpg",
+      "didascalia": "La credenza con i doni",
+      "crediti": "Lalupa / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "dinastia",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-casa-cavalieri-rodi",
+  "nome": "Casa dei Cavalieri di Rodi",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.8945,
+  "lon": 12.4866,
+  "approx": false,
+  "kq": "Roma Casa dei Cavalieri di Rodi loggia Marco Barbo",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia sui Fori: giardino e veduta di Rodi",
+    "collocazione": "Loggia ad arcate affacciata sul Foro di Augusto.",
+    "autore": "Pittore non documentato; Danesi Squarzina ha proposto il Pinturicchio.",
+    "committenza": "Il cardinale Marco Barbo, amministratore del priorato.",
+    "soggetto": "Zoccolo di finto marmo verde, lesene, un fregio d’acanto e teste di Cesari; tra le lesene un paesaggio di alberi sottili con animali esotici e la veduta della città di Rodi.",
+    "iconografia": "Il giardino dipinto risponde alla vista vera sui Fori, e Rodi ricorda la sede dell’Ordine.",
+    "cronologia": "Dopo il marzo 1471; per Danesi Squarzina fine degli anni Ottanta",
+    "da": 1471,
+    "a": 1490,
+    "fonti": "Descrizione, stemma con la croce di Aquileia come termine del 1471 e attribuzioni: Dessì 2013; Danesi Squarzina 1989.",
+    "bib": [
+     "A. Dessì, *La committenza Barbo nella Casa dei Cavalieri di Rodi*, in “BTA – Bollettino telematico dell’arte”, 682, 2013.",
+     "S. Danesi Squarzina, *La Casa dei Cavalieri di Rodi: architettura e decorazione*, in *Roma centro ideale della cultura dell’Antico nei secoli XV e XVI*, a cura di S. Danesi Squarzina, Milano 1989.",
+     "G. Fiorini, *La casa dei Cavalieri di Rodi al Foro di Augusto*, Roma 1951."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite su richiesta al Sovrano Ordine di Malta e alla Sovrintendenza capitolina.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Monti_-_palazzo_dei_cavalieri_di_Rodi_-_loggia_1220910.JPG/1280px-Monti_-_palazzo_dei_cavalieri_di_Rodi_-_loggia_1220910.JPG",
+      "didascalia": "La loggia",
+      "crediti": "Lalupa / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "img/roma-casa-cavalieri-rodi/loggia-rodi.jpg",
+      "didascalia": "La veduta di Rodi",
+      "crediti": "Foto di A. Dessì, tratta da “BTA”, 682, 2013"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "paesaggio",
+     "bestiario",
+     "antico",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Salone d’onore: fregio",
+    "collocazione": "Primo piano, parte alta delle pareti.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Il cardinale Marco Barbo, amministratore del priorato.",
+    "soggetto": "In basso festoni retti da bucrani su fondo ocra; in alto girali d’acanto che finiscono in sfingi, con clipei di Cesari e lo stemma Barbo con le chiavi della Chiesa.",
+    "iconografia": "Lo stemma con le chiavi allude a Paolo II e all’intera casata.",
+    "cronologia": "Prima del 1471-1474",
+    "da": 1466,
+    "a": 1474,
+    "fonti": "Descrizione e datazione proposta: Dessì 2013.",
+    "bib": [
+     "A. Dessì, *La committenza Barbo nella Casa dei Cavalieri di Rodi*, in “BTA – Bollettino telematico dell’arte”, 682, 2013.",
+     "G. Fiorini, *La casa dei Cavalieri di Rodi al Foro di Augusto*, Roma 1951."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite su richiesta al Sovrano Ordine di Malta e alla Sovrintendenza capitolina.",
+    "foto": [
+     {
+      "src": "img/roma-casa-cavalieri-rodi/salone-fregio.jpg",
+      "didascalia": "Il fregio del salone",
+      "crediti": "Foto di A. Dessì, tratta da “BTA”, 682, 2013"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "antico",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-casina-bessarione",
+  "nome": "Casina del cardinal Bessarione",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.8774,
+  "lon": 12.4988,
+  "approx": false,
+  "kq": "Roma Casina del cardinal Bessarione affreschi Zeno",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala regia, camera e loggia",
+    "collocazione": "Villa suburbana presso San Cesareo, piano nobile.",
+    "autore": "Pittore non identificato.",
+    "committenza": "I vescovi di Tuscolo. Nelle sale ricorre lo stemma di Giovanni Battista Zeno, titolare dal 1479 al 1501; nella loggia quello di Marcello Crescenzi, cardinale dal 1542.",
+    "soggetto": "Nella sala un fregio di girali d’acanto con stemmi, sopra finte mensole a cui sono annodati nastri, trofei d’armi, fontane e coppe; nella camera da letto fiori e melograni; nella loggia finte aperture su paesaggi.",
+    "iconografia": "Decorazione vegetale di gusto ancora tardogotico, nata per una residenza di campagna. I paesaggi della loggia, per lo stemma Crescenzi, sono almeno in parte del Cinquecento.",
+    "cronologia": "Seconda metà del XV secolo; loggia rinnovata dopo il 1542",
+    "da": 1455,
+    "a": 1499,
+    "fonti": "Stemmi, ambienti e fasi: Medioevo.Roma e Roma Segreta; committenza dei vescovi di Tuscolo: Bova 2019.",
+    "bib": [
+     "S. Bova, *La casina dei vescovi di Tuscolo sulla via Appia. Modelli e committenti di una “residenza umanistica” suburbana a Roma nel Quattrocento*, in “Opus incertum”, 5, 2019, pp. 122-137."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Su prenotazione",
+    "visita": "Visite tramite la Sovrintendenza capitolina.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Roma_-_Casina_del_Cardinale_Bessarione_-_2026-09-06_15-18-18_001.JPG/1280px-Roma_-_Casina_del_Cardinale_Bessarione_-_2026-09-06_15-18-18_001.JPG",
+      "didascalia": "La loggia dipinta",
+      "crediti": "Rita_batacchi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Casina_Bessarione_2937.JPG/1280px-Casina_Bessarione_2937.JPG",
+      "didascalia": "La casina dal giardino",
+      "crediti": "Lalupa / Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "araldica",
+     "paesaggio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vaticano-belvedere",
+  "nome": "Palazzetto del Belvedere di Innocenzo VIII",
+  "comune": "Città del Vaticano",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.9063,
+  "lon": 12.4546,
+  "approx": false,
+  "kq": "Vaticano Belvedere Innocenzo VIII Pinturicchio vedute città",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia con le vedute di città",
+    "collocazione": "Oggi Galleria delle Statue del Museo Pio Clementino.",
+    "autore": "Pinturicchio.",
+    "committenza": "Papa Innocenzo VIII.",
+    "soggetto": "Vedute di Roma, Milano, Genova, Firenze, Venezia e Napoli entro finte aperture; nelle lunette putti con le insegne del papa. Delle vedute restano pochi brani.",
+    "iconografia": "Vasari le dice alla maniera dei fiamminghi, novità per Roma. Le città ritratte sono le potenze d’Italia con cui il papa trattava.",
+    "cronologia": "1487-1489 circa",
+    "da": 1487,
+    "a": 1489,
+    "fonti": "Elenco delle città: Vasari 1568; data e resti: La Malfa 2009; Musei Vaticani.",
+    "bib": [
+     "G. Vasari, *Le vite de’ più eccellenti pittori, scultori e architettori*, Firenze 1568.",
+     "C. La Malfa, *Pintoricchio a Roma. La seduzione dell’antico*, Cinisello Balsamo 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Musei Vaticani, Museo Pio Clementino.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Musei_vaticani_-_galleria_delle_statue_01156.JPG/1280px-Musei_vaticani_-_galleria_delle_statue_01156.JPG",
+      "didascalia": "La Galleria delle Statue, con le lunette",
+      "crediti": "Lalupa / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "paesaggio",
+     "storia",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-castel-sant-angelo",
+  "nome": "Castel Sant’Angelo",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.9031,
+  "lon": 12.4663,
+  "approx": false,
+  "kq": "Roma Castel Sant'Angelo Alessandro VI Pinturicchio appartamento perduto",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Appartamento e torrione di Alessandro VI (perduti)",
+    "collocazione": "Torrione verso il ponte e stanze del giardino, distrutti nel Seicento.",
+    "autore": "Pinturicchio.",
+    "committenza": "Papa Alessandro VI Borgia.",
+    "soggetto": "Grottesche nelle stanze; nel torrione le storie contemporanee del papa: l’incontro con Carlo VIII, il re che gli bacia il piede e gli serve la messa, i cardinali creati, la partenza con Cesare Borgia e Gem.",
+    "iconografia": "È un raro ciclo di storia contemporanea: la discesa francese del 1494-1495 raccontata come trionfo del papa. Le iscrizioni furono copiate da Lorenz Behaim.",
+    "cronologia": "1495-1498",
+    "da": 1495,
+    "a": 1498,
+    "fonti": "Soggetti: Vasari 1568 e trascrizioni di Behaim, in La Malfa 2009; perdita totale: I luoghi di Pintoricchio a Roma, Musei Capitolini.",
+    "bib": [
+     "G. Vasari, *Le vite de’ più eccellenti pittori, scultori e architettori*, Firenze 1568.",
+     "C. La Malfa, *Pintoricchio a Roma. La seduzione dell’antico*, Cinisello Balsamo 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "Il castello è visitabile, il ciclo è perduto.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Castillo_de_Sant%27Angelo%2C_Roma%2C_Italia%2C_2022-09-14%2C_DD_55-57_HDR.jpg/1280px-Castillo_de_Sant%27Angelo%2C_Roma%2C_Italia%2C_2022-09-14%2C_DD_55-57_HDR.jpg",
+      "didascalia": "Il castello dal ponte",
+      "crediti": "Diego Delso / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "storia",
+     "dinastia",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-palazzo-colonna",
+  "nome": "Palazzo Colonna, palazzina della Rovere",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.8982,
+  "lon": 12.484,
+  "approx": false,
+  "kq": "Roma Palazzo Colonna Sala della Fontana Pinturicchio Giuliano della Rovere",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala della Fontana",
+    "collocazione": "Palazzina ai Santi Apostoli, piano terreno.",
+    "autore": "Pinturicchio e bottega.",
+    "committenza": "Il cardinale Giuliano della Rovere, poi papa Giulio II.",
+    "soggetto": "Sulla volta, entro ottagoni a finto mosaico d’oro, scene bibliche e di storia antica, tra cui Davide e Golia; intorno tondi a monocromo, sirene, satiri, divinità fluviali, trofei e girali. Le battaglie nelle lunette sono più tarde.",
+    "iconografia": "Eroi ed eroine antichi stanno accanto a quelli biblici, secondo il gusto degli esempi appaiati.",
+    "cronologia": "1490 circa",
+    "da": 1485,
+    "a": 1492,
+    "fonti": "I luoghi di Pintoricchio a Roma, Musei Capitolini; La Malfa 2009.",
+    "bib": [
+     "C. La Malfa, *Pintoricchio a Roma. La seduzione dell’antico*, Cinisello Balsamo 2009."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Su prenotazione",
+    "visita": "Appartamento Principessa Isabelle, visite guidate.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Palazzo_colonna%2C_appartamento_della_principessa_isabelle%2C_sala_della_fontana%2C_affreschi_del_pinturicchio_e_bottega_11.JPG/1280px-Palazzo_colonna%2C_appartamento_della_principessa_isabelle%2C_sala_della_fontana%2C_affreschi_del_pinturicchio_e_bottega_11.JPG",
+      "didascalia": "Davide e Golia tra satiri e sirene",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Palazzo_colonna%2C_appartamento_della_principessa_isabelle%2C_sala_della_fontana%2C_affreschi_del_pinturicchio_e_bottega_03.JPG/1280px-Palazzo_colonna%2C_appartamento_della_principessa_isabelle%2C_sala_della_fontana%2C_affreschi_del_pinturicchio_e_bottega_03.JPG",
+      "didascalia": "La volta, particolare",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "biblico",
+     "fregi",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fondi-palazzo-caetani",
+  "nome": "Palazzo Caetani",
+  "comune": "Fondi",
+  "prov": "LT",
+  "regione": "Lazio",
+  "lat": 41.3576,
+  "lon": 13.428,
+  "approx": false,
+  "kq": "Fondi Palazzo Caetani camera picta Enea Evandro",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Camera picta",
+    "collocazione": "Primo piano, «camera supra iardenum» dell’inventario del 1491, in origine coperta da un tetto a due spioventi.",
+    "autore": "Pittore non identificato, di cultura tra Roma e Napoli.",
+    "committenza": "Roffredo III Caetani, conte di Fondi.",
+    "soggetto": "Sulla parete sud-ovest, entro colonne tortili, un vecchio re coronato siede in trono con un armigero accanto e accenna a un giovane re che gli viene incontro con il seguito. Tutto intorno, girali d’acanto e pavoni su fondo azzurro, come una stoffa; sotto, un finto cornicione ad arcatelle con anfore e uccelli bianchi ad ali aperte.",
+    "iconografia": "Per D’Onofrio è l’incontro di Enea con il re Evandro, dall’ottavo libro dell’Eneide; la figura perduta al centro sarebbe Pallante. Altri vi avevano visto Salomone. Gli uccelli possono alludere ai dell’Aquila, la famiglia della moglie di Roffredo.",
+    "cronologia": "Anni Venti del XIV secolo",
+    "da": 1320,
+    "a": 1330,
+    "fonti": "Lettura virgiliana, data e committente: D’Onofrio 2016, ripreso nella tesi di Macchiarelli (Università di Cassino); prima menzione della «camera picta» nel 1369: Savelli, tesi di dottorato, Roma Tre; descrizione: I.G. Furia, 2017, e riscontro sulle fotografie.",
+    "bib": [
+     "M. D’Onofrio, *I murali della camera picta nel Palazzo Caetani di Fondi*, in *Fondi nel Medioevo*, a cura di M. Gianandrea e M. D’Onofrio, Roma 2016, pp. 255 sgg.",
+     "*Il Palazzo Caetani di Fondi. Cantiere di studi*, a cura di G. Pesiri e P.F. Pistilli, Roma 2012."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Palazzo della Regione Lazio, gestito dal Parco dei Monti Ausoni.",
+    "foto": [
+     {
+      "src": "img/fondi-palazzo-caetani/camera-picta-parete.jpg",
+      "didascalia": "La parete sud-ovest",
+      "crediti": "Foto di I.G. Furia, tratta dal blog Il cappello Bohémien, 2017"
+     },
+     {
+      "src": "img/fondi-palazzo-caetani/camera-picta-enea.jpg",
+      "didascalia": "Il giovane re, forse Enea",
+      "crediti": "Foto di I.G. Furia, tratta dal blog Il cappello Bohémien, 2017"
+     },
+     {
+      "src": "img/fondi-palazzo-caetani/camera-picta-evandro.jpg",
+      "didascalia": "Il vecchio re, forse Evandro, e i girali con il pavone",
+      "crediti": "Foto di I.G. Furia, tratta dal blog Il cappello Bohémien, 2017"
+     },
+     {
+      "src": "img/fondi-palazzo-caetani/camera-picta-zoccolo.jpg",
+      "didascalia": "Il finto cornicione con anfore e uccelli",
+      "crediti": "Foto di I.G. Furia, tratta dal blog Il cappello Bohémien, 2017"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "parati",
+     "bestiario",
+     "dinastia"
+    ]
+   },
+   {
+    "nome": "Sala grande: nicchia con Carlo di Blois",
+    "collocazione": "Nicchia nella sala di rappresentanza.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Onorato I Caetani.",
+    "soggetto": "Un signore con la cotta d’armellino, incoronato da due angeli; sopra, Cristo con il libro.",
+    "iconografia": "L’armellino di Bretagna ha permesso a Federica Savelli di riconoscervi Carlo di Blois, parente degli Angiò. L’immagine mostra l’alleanza dei Caetani con la casa angioina.",
+    "cronologia": "Dopo il 1364, entro il XIV secolo",
+    "da": 1364,
+    "a": 1400,
+    "fonti": "Identificazione di F. Savelli riportata da I.G. Furia, 2017; Pesiri, Pistilli 2012.",
+    "bib": [
+     "*Il Palazzo Caetani di Fondi. Cantiere di studi*, a cura di G. Pesiri e P.F. Pistilli, Roma 2012."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Palazzo della Regione Lazio, gestito dal Parco dei Monti Ausoni.",
+    "foto": [
+     {
+      "src": "img/fondi-palazzo-caetani/sala-grande-beato-carlo.jpg",
+      "didascalia": "Carlo di Blois incoronato dagli angeli",
+      "crediti": "Foto di I.G. Furia, tratta dal blog Il cappello Bohémien, 2017"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "storia",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tagliacozzo-palazzo-orsini",
+  "nome": "Palazzo Orsini (o Ducale)",
+  "comune": "Tagliacozzo",
+  "prov": "AQ",
+  "regione": "Abruzzo",
+  "lat": 42.069,
+  "lon": 13.254,
+  "approx": false,
+  "kq": "Tagliacozzo Palazzo Orsini Lorenzo da Viterbo uomini illustri",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia degli uomini illustri (staccata)",
+    "collocazione": "Loggia del secondo piano. Gli affreschi, staccati tra il 1979 e il 1983, sono nel Museo d’Arte Sacra della Marsica, a Celano.",
+    "autore": "Lorenzo da Viterbo, dal monogramma LAURENTIUS.",
+    "committenza": "Napoleone e Roberto Orsini.",
+    "soggetto": "Uomini e donne famosi a coppie, entro nicchie a conchiglia: Cesare e Ottaviano, Ovidio e Varrone, Scipione e Flaminio, Pentesilea e Troilo, Bruto, Alessandro, forse Catone Uticense.",
+    "iconografia": "Il ciclo deriva da quello, perduto, degli Orsini a Monte Giordano, in Roma. Ovidio, nato a Sulmona, vi rappresenta la gloria locale.",
+    "cronologia": "1464-1465 circa",
+    "da": 1464,
+    "a": 1465,
+    "fonti": "Autore, monogramma, elenco, disposizione, data e distacco: de Simone 2011. Il commento su Ovidio è della redazione.",
+    "bib": [
+     "G. de Simone, *Per Lorenzo da Viterbo, dal Palazzo Orsini di Tagliacozzo alla cappella Mazzatosta*, in “Predella”, 30, 2011, pp. 29-79.",
+     "R. Longhi, *Primizie di Lorenzo da Viterbo*, in “Vita artistica”, 1, 1926, pp. 109-114.",
+     "M.P. Fina, *Il Palazzo Orsini di Tagliacozzo*, 2004."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Celano, Castello Piccolomini, Museo d’Arte Sacra della Marsica.",
+    "foto": [
+     {
+      "src": "img/tagliacozzo-palazzo-orsini/scipione-flaminio.jpg",
+      "didascalia": "Scipione e Flaminio, prima dello stacco",
+      "crediti": "Immagine tratta da G. de Simone, Per Lorenzo da Viterbo, in “Predella”, 30, 2011"
+     },
+     {
+      "src": "img/tagliacozzo-palazzo-orsini/pentesilea-troilo.jpg",
+      "didascalia": "Pentesilea e Troilo",
+      "crediti": "Immagine tratta da G. de Simone, Per Lorenzo da Viterbo, in “Predella”, 30, 2011"
+     },
+     {
+      "src": "img/tagliacozzo-palazzo-orsini/ovidio-varrone.jpg",
+      "didascalia": "Ovidio e Varrone",
+      "crediti": "Immagine tratta da G. de Simone, Per Lorenzo da Viterbo, in “Predella”, 30, 2011"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "antico",
+     "dinastia"
+    ]
+   },
+   {
+    "nome": "Prima sala e salone: guerriero a cavallo e finto portico",
+    "collocazione": "Primo piano.",
+    "autore": "Lorenzo da Viterbo e altri.",
+    "committenza": "Napoleone e Roberto Orsini.",
+    "soggetto": "Un guerriero a cavallo, oggi perduto; nel salone un finto portico e, sul camino, l’orsa degli Orsini.",
+    "iconografia": "Il finto portico è stato accostato a quello di Andrea del Castagno a villa Carducci.",
+    "cronologia": "1460-1470 circa",
+    "da": 1460,
+    "a": 1470,
+    "fonti": "de Simone 2011.",
+    "bib": [
+     "G. de Simone, *Per Lorenzo da Viterbo, dal Palazzo Orsini di Tagliacozzo alla cappella Mazzatosta*, in “Predella”, 30, 2011, pp. 29-79."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Palazzo in restauro a più riprese; verificare le aperture.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sulmona-casa-caracciolo",
+  "nome": "Casa Caracciolo",
+  "comune": "Sulmona",
+  "prov": "AQ",
+  "regione": "Abruzzo",
+  "lat": 42.048,
+  "lon": 13.926,
+  "approx": false,
+  "kq": "Sulmona Casa Caracciolo Paride affresco Museo Civico",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Paride con il pomo (staccato)",
+    "collocazione": "Dalla demolizione di casa Caracciolo, nel dicembre 1909; frammento di 202 × 71 cm nel Museo Civico.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Non documentata.",
+    "soggetto": "Un giovane biondo, con berretto azzurro e veste foderata di giallo, tiene un globo dorato e una mela, su un fondo a quadrilobi. Dalla stessa casa viene una figura virile entro un tondo.",
+    "iconografia": "Pietro Piccirilli lo credette re Ladislao, Mattiocco un sovrano svevo, forse Manfredi. Donatella Piccirilli vi ha riconosciuto Paride; se così, sarebbe per di Simone la più antica immagine medievale italiana del tema.",
+    "cronologia": "Fine del XIII – inizio del XIV secolo",
+    "da": 1270,
+    "a": 1320,
+    "fonti": "Ritrovamento, misure e storia delle letture: di Simone 2019; datazione alla prima età angioina: di Simone 2012, p. 51; seconda figura: Polo museale civico di Sulmona.",
+    "bib": [
+     "D. Piccirilli, *Committenza francese in Abruzzo nella prima età angioina*, in *L’Abruzzo in età angioina. Arte di frontiera tra Medioevo e Rinascimento*, atti del convegno (Chieti, 2004), a cura di D. Benati e A. Tomei, Cinisello Balsamo 2005, pp. 49-65.",
+     "S. Paone, A. Tomei, *La pittura medievale nell’Abruzzo aquilano*, Cinisello Balsamo 2010, p. 31.",
+     "P. Di Simone, *Giotto, Petrarca e il tema degli uomini illustri tra Napoli, Milano e Padova. Prolegomeni a un’indagine – 1*, in “Rivista d’Arte”, s. V, 2, 2012.",
+     "P. di Simone, *Il Giudizio di Paride nell’arte e nella letteratura del Medioevo. Relazione al V Simposi Internacional del Grup Emac*, Barcelona 2019."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Civico, complesso dell’Annunziata.",
+    "foto": [
+     {
+      "src": "img/sulmona-casa-caracciolo/paride.jpg",
+      "didascalia": "Paride",
+      "crediti": "Immagine tratta da P. di Simone, Giotto, Petrarca e il tema degli uomini illustri, in “Rivista d’arte”, 2, 2012, fig. 1"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "amore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "napoli-castelnuovo",
+  "nome": "Castelnuovo, Sala Grande",
+  "comune": "Napoli",
+  "prov": "NA",
+  "regione": "Campania",
+  "lat": 40.8385,
+  "lon": 14.2527,
+  "approx": false,
+  "kq": "Napoli Castelnuovo Giotto uomini famosi Sala Grande",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Gli eroi e le loro donne (perduti)",
+    "collocazione": "Sala Grande angioina, demolita e ricostruita da Alfonso d’Aragona nel 1453-1457.",
+    "autore": "Giotto e bottega, secondo Ghiberti e Vasari; l’attribuzione non si può provare.",
+    "committenza": "Roberto d’Angiò, re di Napoli.",
+    "soggetto": "Nove eroi con le loro donne: Alessandro e Rossane, Salomone, Ettore e Pentesilea, Enea e Didone, Achille e Polissena, Paride ed Elena, Ercole e Deianira, Sansone e Dalila, Cesare e Cleopatra.",
+    "iconografia": "Il ciclo è noto dai sonetti di Giovanni da Firenze, detto Malizia Barattone. Accanto alla gloria degli eroi c’è la forza d’amore che li vince. È uno dei primi cicli italiani di uomini famosi.",
+    "cronologia": "1328-1333 circa",
+    "da": 1328,
+    "a": 1333,
+    "fonti": "Elenco, fonti, attribuzione e perdita: di Simone 2012; Leone de Castris 2007, pp. 217-233; Bologna 1969, pp. 219-223.",
+    "bib": [
+     "G. De Blasiis, *Immagini di uomini famosi in una sala di Castelnuovo attribuite a Giotto*, in “Napoli nobilissima”, 9, 1900, pp. 65-67.",
+     "F. Bologna, *I pittori alla corte angioina di Napoli. 1266-1414*, Roma 1969, pp. 219-223.",
+     "C.L. Joost-Gaugier, *Giotto’s Hero Cycle in Naples: A Prototype of Donne Illustri and a Possible Literary Connection*, in “Zeitschrift für Kunstgeschichte”, 43, 1980, pp. 311-318.",
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152.",
+     "P. Leone de Castris, *Giotto a Napoli*, Napoli 2007.",
+     "P. Di Simone, *Giotto, Petrarca e il tema degli uomini illustri tra Napoli, Milano e Padova. Prolegomeni a un’indagine – 1*, in “Rivista d’Arte”, s. V, 2, 2012."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "Il castello è museo; la sala angioina non esiste più.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Napoli_Castel_Nuovo_sala_dei_baroni_1060658.JPG/1280px-Napoli_Castel_Nuovo_sala_dei_baroni_1060658.JPG",
+      "didascalia": "La Sala dei Baroni, sul luogo della sala angioina",
+      "crediti": "Lalupa / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "prodi",
+     "antico",
+     "amore",
+     "biblico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "casaluce-castello",
+  "nome": "Castello di Casaluce",
+  "comune": "Casaluce",
+  "prov": "CE",
+  "regione": "Campania",
+  "lat": 41.006,
+  "lon": 14.196,
+  "approx": false,
+  "kq": "Casaluce castello Niccolò di Tommaso San Guglielmo di Gellone",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Storie di Guglielmo d’Orange (staccate)",
+    "collocazione": "Da una cappella del castello, fondazione celestina. Staccate nel 1971-1972, sono a Napoli, in Castel Nuovo.",
+    "autore": "Niccolò di Tommaso.",
+    "committenza": "Raimondo del Balzo, gran camerario del Regno, ritratto nel ciclo.",
+    "soggetto": "Il duello di Guglielmo con il gigante Ysoré, la rinuncia alle armi, la costruzione dell’eremo; il ritratto del committente.",
+    "iconografia": "Il luogo è sacro, ma l’eroe è quello delle canzoni di gesta. I del Balzo, signori di Orange, si dicevano suoi discendenti.",
+    "cronologia": "1371-1375 circa",
+    "da": 1371,
+    "a": 1375,
+    "fonti": "Soggetti, fonte epica e committenza: Meneghetti 2015, pp. 94-97; Strinati 2007; distacco e provenienza: Strinati 2007.",
+    "bib": [
+     "T. Strinati, *Casaluce. Un ciclo trecentesco in terra angioina*, Milano 2007.",
+     "M.L. Meneghetti, *Storie al muro. Temi e personaggi della letteratura profana nell’arte medievale*, Torino 2015, pp. 94-97."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Napoli, Museo civico di Castel Nuovo.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/San_Guglielmo_di_Gellone_Castel_Nuovo_Napoli_n01.jpg/1280px-San_Guglielmo_di_Gellone_Castel_Nuovo_Napoli_n01.jpg",
+      "didascalia": "Storie di san Guglielmo",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/San_Guglielmo_di_Gellone_Castel_Nuovo_Napoli_n02.jpg/1280px-San_Guglielmo_di_Gellone_Castel_Nuovo_Napoli_n02.jpg",
+      "didascalia": "Storie di san Guglielmo, altra scena",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Raimondo_del_Balzo_Castel_Nuovo_Napoli.jpg/1280px-Raimondo_del_Balzo_Castel_Nuovo_Napoli.jpg",
+      "didascalia": "Raimondo del Balzo",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "novella",
+     "battaglia",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "napoli-poggioreale",
+  "nome": "Villa di Poggioreale",
+  "comune": "Napoli",
+  "prov": "NA",
+  "regione": "Campania",
+  "lat": 40.868,
+  "lon": 14.289,
+  "approx": true,
+  "kq": "Napoli Poggioreale villa Alfonso Congiura dei baroni Donzello",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "La congiura dei baroni (perduta)",
+    "collocazione": "Villa dell’erede al trono, dipinta dentro e fuori.",
+    "autore": "Pietro e Polito del Donzello.",
+    "committenza": "Alfonso, duca di Calabria, poi re.",
+    "soggetto": "La guerra e la punizione dei baroni ribelli a re Ferrante.",
+    "iconografia": "Storia contemporanea a pochi anni dai fatti (1485-1487): la villa di piacere porta la memoria della vittoria.",
+    "cronologia": "Dopo il 1487",
+    "da": 1487,
+    "a": 1494,
+    "fonti": "Notizia di Camillo Tutini e contesto delle delizie aragonesi: Visone 2020; pittori: Sricchia Santoro 2015.",
+    "bib": [
+     "F. Sricchia Santoro, *in “Prospettiva”, 159-160*, 2015, pp. 25-109.",
+     "M. Visone, *Napoli aragonese e le delizie di Campovecchio*, in *La Corona d’Aragona e l’Italia*, II/2, Roma 2020, pp. 1457-1477."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sebastiano_serlio%2C_trattato_di_architettura%2C_spaccato_e_pianta_della_villa_di_poggioreale%2C_napoli%2C_1540.jpg",
+      "didascalia": "La villa nel trattato di Sebastiano Serlio, 1540",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "storia",
+     "battaglia",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avigliano-lagopesole",
+  "nome": "Castello di Lagopesole",
+  "comune": "Avigliano",
+  "prov": "PZ",
+  "regione": "Basilicata",
+  "lat": 40.8066,
+  "lon": 15.733,
+  "approx": false,
+  "kq": "Lagopesole castello cappella affresco cavaliere dama scudo",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Cappella: cavaliere e dama davanti allo scudo",
+    "collocazione": "Cappella del castello.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Una coppia di signori non identificata.",
+    "soggetto": "Un cavaliere e una dama in preghiera ai lati di un grande scudo azzurro con una croce carica di cinque conchiglie.",
+    "iconografia": "Più che un’immagine devota è un ritratto araldico: al centro non c’è un santo, ma l’insegna, con le conchiglie del pellegrinaggio a San Giacomo.",
+    "cronologia": "XIII secolo, tra età sveva e prima età angioina",
+    "da": 1240,
+    "a": 1290,
+    "fonti": "Soggetto e cronologia discussa: voce Lagopesole, Federiciana; Per una storia dell’arte in Basilicata tra XII e XIII secolo, Università di Foggia. Il commento sul ritratto araldico è della redazione.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Castello visitabile.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Affresco_nella_cappella.jpg/1280px-Affresco_nella_cappella.jpg",
+      "didascalia": "Il cavaliere e la dama",
+      "crediti": "Luigi Catalani / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "palermo-palazzo-chiaromonte-steri",
+  "nome": "Palazzo Chiaromonte, detto lo Steri",
+  "comune": "Palermo",
+  "prov": "PA",
+  "regione": "Sicilia",
+  "lat": 38.1175,
+  "lon": 13.3705,
+  "approx": false,
+  "kq": "Palermo Steri Palazzo Chiaromonte soffitto Sala Magna",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala Magna: il soffitto dipinto",
+    "collocazione": "Piano nobile. Soffitto ligneo di circa 27,5 × 8,5 m, con ventiquattro travi dipinte su ogni faccia, mensole e lacunari.",
+    "autore": "Cecco di Naro, Simone da Corleone e Pellegrino Darena da Palermo. Bologna distingue più mani, tra cui il maestro del Giudizio di Salomone.",
+    "committenza": "Manfredi III Chiaromonte.",
+    "soggetto": "Più di trecento scene: Giudizio di Salomone, Susanna, Giuditta e Oloferne, David e Betsabea; la guerra di Troia, il Giudizio di Paride, Giasone e Medea, Didone, Alessandro; Tristano e Isotta che giocano a scacchi, spiati al convegno, in fuga nella foresta; Elena di Narbona; Aristotele cavalcato; tornei, crociati e saraceni; uomini selvatici, sirene, animali; gli stemmi Chiaromonte e Ventimiglia.",
+    "iconografia": "È la più vasta raccolta di storie profane del Trecento italiano. La Bibbia, l’antico, i romanzi e le novelle francesi sono disposti senza gerarchia sulle travi, con un filo comune nelle donne e nella forza d’amore; ornati di tradizione islamica e spagnola incorniciano le scene.",
+    "cronologia": "1377-1380",
+    "da": 1377,
+    "a": 1380,
+    "fonti": "Iscrizione, pittori, soggetti e mani: Bologna 1975; Gabrici, Levi 1929; Bresc-Bautier 1979; Tristano, Elena di Narbona e fonti letterarie: Meneghetti 2015, pp. 150-154; Alessandro: Bendinelli Predelli 1986; i due Giudizi di Paride: di Simone 2019; repertorio completo: Vergara Caffarelli 2009.",
+    "bib": [
+     "E. Gabrici, E. Levi, *Lo Steri di Palermo e le sue pitture*, Milano 1929.",
+     "F. Bologna, *Il soffitto della Sala Magna allo Steri di Palermo e la cultura feudale siciliana nell’autunno del Medioevo*, Palermo 1975.",
+     "G. Bresc-Bautier, *Le décor du plafond de la grande salle du “Steri” à Palerme* (*1377-1380*), in “Journal des savants”, 1979, pp. 116-123.",
+     "M. Bendinelli Predelli, *La storia di Alessandro Magno nel palazzo Chiaromonte di Palermo*, in “Prospettiva”, 46, 1986, pp. 13-21.",
+     "L. Buttà, *Storie per governare: iconografia giuridica e del potere nel soffitto dipinto della Sala Magna del palazzo Chiaromonte Steri di Palermo*, in *Narrazione, exempla, retorica. Studi sull’iconografia dei soffitti dipinti nel Medioevo mediterraneo*, a cura di L. Buttà, Palermo 2013.",
+     "F. Vergara Caffarelli, *Il soffitto dello Steri di Palermo*, Palermo 2009.",
+     "M.L. Meneghetti, *Storie al muro. Temi e personaggi della letteratura profana nell’arte medievale*, Torino 2015, pp. 150-154.",
+     "P. di Simone, *Il Giudizio di Paride nell’arte e nella letteratura del Medioevo. Relazione al V Simposi Internacional del Grup Emac*, Barcelona 2019."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Rettorato dell’Università di Palermo; visite guidate allo Steri.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Palermo_-_Palazzo_Chiaramonte_2852.jpg/1280px-Palermo_-_Palazzo_Chiaramonte_2852.jpg",
+      "didascalia": "Il soffitto",
+      "crediti": "Phyrexian / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Palermo_-_Palazzo_Chiaramonte_2853.jpg/1280px-Palermo_-_Palazzo_Chiaramonte_2853.jpg",
+      "didascalia": "Il soffitto, altra veduta",
+      "crediti": "Phyrexian / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "img/palermo-palazzo-chiaromonte-steri/bologna-crociati.jpg",
+      "didascalia": "Crociati e nemici vinti",
+      "crediti": "Immagine tratta da F. Bologna, Il soffitto della Sala Magna allo Steri di Palermo, Palermo 1975, tavola a colori"
+     },
+     {
+      "src": "img/palermo-palazzo-chiaromonte-steri/bologna-uomini-silvani.jpg",
+      "didascalia": "Lotta di uomini selvatici",
+      "crediti": "Immagine tratta da F. Bologna, Il soffitto della Sala Magna allo Steri di Palermo, Palermo 1975, tavola a colori"
+     },
+     {
+      "src": "img/palermo-palazzo-chiaromonte-steri/bologna-fig7.jpg",
+      "didascalia": "Uomo selvatico con clava e scudo",
+      "crediti": "Immagine tratta da F. Bologna, Il soffitto della Sala Magna allo Steri di Palermo, Palermo 1975, fig. 7"
+     },
+     {
+      "src": "img/palermo-palazzo-chiaromonte-steri/bologna-fig8.jpg",
+      "didascalia": "Trave con Giuditta e Oloferne, e lacunari",
+      "crediti": "Immagine tratta da F. Bologna, Il soffitto della Sala Magna allo Steri di Palermo, Palermo 1975, fig. 8"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Frammento_di_soffitto_da_Palazzo_Chiaramonte-Steri_a_Palermo%2C_1377-80_-FG.jpg/1280px-Frammento_di_soffitto_da_Palazzo_Chiaramonte-Steri_a_Palermo%2C_1377-80_-FG.jpg",
+      "didascalia": "Frammento del soffitto",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Steri_PA_06_04_2019_28.jpg/1280px-Steri_PA_06_04_2019_28.jpg",
+      "didascalia": "Travi dipinte",
+      "crediti": "Effems / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "novella",
+     "antico",
+     "biblico",
+     "amore",
+     "giochi",
+     "battaglia",
+     "araldica",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "palermo-palazzo-sclafani",
+  "nome": "Palazzo Sclafani",
+  "comune": "Palermo",
+  "prov": "PA",
+  "regione": "Sicilia",
+  "lat": 38.1118,
+  "lon": 13.359,
+  "approx": false,
+  "kq": "Palermo Palazzo Sclafani Trionfo della Morte Abatellis",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Cortile: il Trionfo della Morte (staccato)",
+    "collocazione": "Cortile del palazzo, dal 1435 ospedale. Staccato, è a Palazzo Abatellis.",
+    "autore": "Maestro del Trionfo della Morte, forse di formazione catalana o franco-borgognona.",
+    "committenza": "L’Ospedale Grande e Nuovo, forse con il favore di Alfonso d’Aragona.",
+    "soggetto": "La Morte su un cavallo scheletrico scaglia frecce in un giardino: cadono papi, re, frati, giuristi e giovani eleganti; intorno a una fontana i cortigiani suonano, conversano e cacciano ignari; a sinistra i poveri la invocano invano.",
+    "iconografia": "È un ammonimento morale in un ospedale, ma il giardino, la fontana, la musica e i cani vengono dal repertorio cortese, qui rovesciato.",
+    "cronologia": "1440-1450 circa",
+    "da": 1440,
+    "a": 1450,
+    "fonti": "Contesto ospedaliero, datazione e cultura figurativa: Paolini 1963; storia critica: Cometa 2017; descrizione: riscontro sulle fotografie.",
+    "bib": [
+     "M.G. Paolini, *Il Trionfo della Morte di Palermo e la cultura internazionale*, in “Rivista dell’Istituto nazionale d’archeologia e storia dell’arte”, n.s., 11-12, 1963, pp. 301-369.",
+     "M. Cometa, *Il Trionfo della morte di Palermo. Un’allegoria della modernità*, Macerata 2017."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Galleria regionale della Sicilia, Palazzo Abatellis.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Trionfo_della_morte%2C_gi%C3%A0_a_palazzo_sclafani%2C_galleria_regionale_di_Palazzo_Abbatellis%2C_palermo_%281446%29_%2C_affresco_staccato.jpg/1280px-Trionfo_della_morte%2C_gi%C3%A0_a_palazzo_sclafani%2C_galleria_regionale_di_Palazzo_Abbatellis%2C_palermo_%281446%29_%2C_affresco_staccato.jpg",
+      "didascalia": "Veduta d’insieme",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Ignoto_pittore_del_gotico_internazionale%2C_Trionfo_della_Morte%2C_1440-50_circa_-FG01.jpg/1280px-Ignoto_pittore_del_gotico_internazionale%2C_Trionfo_della_Morte%2C_1440-50_circa_-FG01.jpg",
+      "didascalia": "La Morte a cavallo",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ignoto_pittore_del_gotico_internazionale%2C_Trionfo_della_Morte%2C_1440-50_circa_-FG05.jpg/1280px-Ignoto_pittore_del_gotico_internazionale%2C_Trionfo_della_Morte%2C_1440-50_circa_-FG05.jpg",
+      "didascalia": "Particolare",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Ignoto_pittore_del_gotico_internazionale%2C_Trionfo_della_Morte%2C_1440-50_circa_-FG14.jpg/1280px-Ignoto_pittore_del_gotico_internazionale%2C_Trionfo_della_Morte%2C_1440-50_circa_-FG14.jpg",
+      "didascalia": "Altro particolare",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "musica",
+     "amore",
+     "caccia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "carini-castello",
+  "nome": "Castello La Grua Talamanca",
+  "comune": "Carini",
+  "prov": "PA",
+  "regione": "Sicilia",
+  "lat": 38.1335,
+  "lon": 13.182,
+  "approx": false,
+  "kq": "Carini Castello La Grua Talamanca soffitto ligneo dipinto",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Salone: il soffitto a cassettoni",
+    "collocazione": "Piano nobile.",
+    "autore": "Pittore non identificato.",
+    "committenza": "I La Grua Talamanca, signori di Carini.",
+    "soggetto": "Soffitto dipinto con pendenti a muqarnas, stemmi della famiglia, versetti di salmi e il motto «In medio consistit virtus».",
+    "iconografia": "Le insegne e la massima morale prendono posto in una struttura di tradizione islamica, ancora viva in Sicilia alla fine del Quattrocento.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Tipologia e confronti siciliani: Lugaro 1986; motto, salmi e committenza: materiale divulgativo del castello, da riscontrare.",
+    "bib": [
+     "E. Lugaro, *Tetti e soffitti lignei siciliani tra Quattro e Cinquecento*, in “Storia dell’arte”, 56, 1986, pp. 7-19."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Castello comunale visitabile.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Castello_La_Grua_Talamanca_17.jpg/1280px-Castello_La_Grua_Talamanca_17.jpg",
+      "didascalia": "Il soffitto del salone",
+      "crediti": "Vito Addalli / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "napoli-castel-capuano",
+  "nome": "Castel Capuano",
+  "comune": "Napoli",
+  "prov": "NA",
+  "regione": "Campania",
+  "lat": 40.8533,
+  "lon": 14.2642,
+  "approx": false,
+  "kq": "Napoli Castel Capuano Costanzo de Moysis pitture 1488",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Pitture per il duca di Calabria (perdute)",
+    "collocazione": "Appartamenti del castello, residenza dell’erede al trono.",
+    "autore": "Costanzo de Moysis, «pictore veniciano», alla guida di vari ornatisti.",
+    "committenza": "Alfonso d’Aragona, duca di Calabria.",
+    "soggetto": "Decorazione delle stanze; i soggetti non sono noti.",
+    "iconografia": "",
+    "cronologia": "1488",
+    "da": 1488,
+    "a": 1488,
+    "fonti": "Documento del 1488 e ruolo del pittore: voce Costanzo, Dizionario Biografico degli Italiani, 30, 1984; Lavori eseguiti in Castelcapuano 1975.",
+    "bib": [
+     "*Lavori eseguiti in Castelcapuano nell’anno 1488*, a cura di F. Strazzullo, in “Napoli nobilissima”, 14, 1975."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "dinastia",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bosa-castello-serravalle",
+  "nome": "Castello di Serravalle, cappella di Nostra Signora de sos Regnos Altos",
+  "comune": "Bosa",
+  "prov": "OR",
+  "regione": "Sardegna",
+  "lat": 40.2958,
+  "lon": 8.5052,
+  "approx": false,
+  "kq": "Bosa castello Serravalle Regnos Altos tre vivi tre morti",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "L’Incontro dei tre vivi e dei tre morti",
+    "collocazione": "Cappella palatina dentro le mura del castello; pitture scoperte nel 1972-1973.",
+    "autore": "Pittore toscano, secondo gli studi più recenti; altri hanno pensato a una bottega catalana.",
+    "committenza": "Giovanni d’Arborea, signore di Bosa, fratello del giudice Mariano IV.",
+    "soggetto": "Tre giovani nobili, di ritorno dalla caccia, si trovano davanti a tre cadaveri nelle loro bare, con un eremita. Nel resto del ciclo, sacro, due santi cavalieri, Giorgio e Martino.",
+    "iconografia": "La scena viene da un testo francese del Duecento, il Dit di Baudouin de Condé, ed è l’unico esempio sardo. Entra nell’atlante per il soggetto cortese e morale, in un contesto sacro e castrense.",
+    "cronologia": "1340-1345 circa",
+    "da": 1338,
+    "a": 1349,
+    "fonti": "Soggetto e lettura: Usai 2011; committenza e datazione: Usai 2018, Monumenti Aperti; il confronto con la fonte francese è riportato da R. Carboni, Me and Sardinia.",
+    "bib": [
+     "N. Usai, *Un episodio pittorico del XIV secolo in Sardegna: l’incontro dei tre vivi e dei tre morti nei dipinti della chiesa di Nostra Signora de Sos Regnos Altos a Bosa*, in “Ikon”, 4, 2011.",
+     "N. Usai, *La pittura nella Sardegna del Trecento*, Perugia 2018, pp. 29-60."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Castello di Serravalle, o dei Malaspina, aperto alle visite.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Scuola_del_maestro_di_soriguerola%2C_affreschi_di_n.s._de_regnos_altos%2C_1300-50_ca.%2C_12_incrontro_dei_3_vivi_e_3_morti.JPG/1280px-Scuola_del_maestro_di_soriguerola%2C_affreschi_di_n.s._de_regnos_altos%2C_1300-50_ca.%2C_12_incrontro_dei_3_vivi_e_3_morti.JPG",
+      "didascalia": "L’Incontro dei tre vivi e dei tre morti",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Scuola_del_maestro_di_soriguerola%2C_affreschi_di_n.s._de_regnos_altos%2C_1300-50_ca.%2C_10_incrontro_dei_3_vivi_e_3_morti.JPG/1280px-Scuola_del_maestro_di_soriguerola%2C_affreschi_di_n.s._de_regnos_altos%2C_1300-50_ca.%2C_10_incrontro_dei_3_vivi_e_3_morti.JPG",
+      "didascalia": "Altra veduta della scena",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "novella"
     ]
    }
   ]
