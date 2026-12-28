@@ -16824,6 +16824,32 @@
     "temi": [
      "prodi"
     ]
+   },
+   {
+    "nome": "Corte dell’Arengo: eroi ed eroine di Francesco Sforza (perduti)",
+    "collocazione": "Corte dell’Arengo, la residenza ducale presso il duomo.",
+    "autore": "Bonifacio Bembo e altri pittori.",
+    "committenza": "Francesco Sforza; programma di Francesco Filelfo.",
+    "soggetto": "Sei eroi: Nino, Ciro, Alessandro, Cesare, Annibale, Scipione. Dodici eroine: Semiramide, Tomiri, Mirina, Pentesilea, Pantea, Policrita, Erisso, Senocrita, Camma, Megisto, Stratonice, Timoclea.",
+    "iconografia": "Le eroine sono il doppio degli eroi, e quasi tutte vengono da fonti greche rare: l’erudizione di Filelfo prende il posto della serie cortese dei Prodi.",
+    "cronologia": "1456-1461 circa",
+    "da": 1456,
+    "a": 1461,
+    "fonti": "Programma, elenco, pittori e lettera del 13 novembre 1456 (Archivio di Stato di Milano, Autografi, 127): Donati 2021. Il commento sulle fonti greche è della redazione.",
+    "bib": [
+     "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "antico",
+     "prodi",
+     "virtu"
+    ]
    }
   ]
  },
@@ -21587,6 +21613,7 @@
     "a": 1416,
     "fonti": "Struttura, datazione, stemmi, inventario del 1444 e restauri: scheda ICCD 10/00196838; ipotesi di Benazzi, Fiori e De Luca: schede ICCD degli episodi; Benazzi 2000; Dunlop 2009, pp. 140-141.",
     "bib": [
+     "S. De Luca, *Gli affreschi della Camera Pinta a Spoleto. Fonti letterarie e filologia artistica*, 2013.",
      "G. Benazzi, *Storie cortesi e cavalleresche nella Camera Pinta della Rocca albornoziana di Spoleto*, in *Patrimonium in festa. Cortei, tornei, artifici e feste alla fine del Medioevo*, a cura di A. Modigliani, Orte 2000.",
      "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
     ],
@@ -21615,6 +21642,7 @@
     "a": 1416,
     "fonti": "Descrizione, finti tessili, sovrapposizione del Bagno a pitture più antiche: scheda ICCD 10/00196838; Benazzi 2000; Dunlop 2009, pp. 140-141.",
     "bib": [
+     "S. De Luca, *Gli affreschi della Camera Pinta a Spoleto. Fonti letterarie e filologia artistica*, 2013.",
      "G. Benazzi, *Storie cortesi e cavalleresche nella Camera Pinta della Rocca albornoziana di Spoleto*, in *Patrimonium in festa. Cortei, tornei, artifici e feste alla fine del Medioevo*, a cura di A. Modigliani, Orte 2000.",
      "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
     ],
@@ -21658,6 +21686,7 @@
     "a": 1339,
     "fonti": "Datazione e soggetti sono dati acquisiti dalla letteratura; per il quadro dei cicli civici: Dunlop 2009.",
     "bib": [
+     "N. Rubinstein, *Political Ideas in Sienese Art: the Frescoes by Ambrogio Lorenzetti and Taddeo di Bartolo in the Palazzo Pubblico*, in “Journal of the Warburg and Courtauld Institutes”, 21, 1958, pp. 179-207.",
      "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
     ],
     "extra": [],
@@ -21742,8 +21771,9 @@
     "cronologia": "1413-1414",
     "da": 1413,
     "a": 1414,
-    "fonti": "Contesto dei primi cicli di uomini famosi: Donato 1985; datazione secondo la letteratura.",
+    "fonti": "Lettura politica del ciclo: Rubinstein 1958; contesto dei primi cicli di uomini famosi: Donato 1985; elenco e datazione secondo la letteratura.",
     "bib": [
+     "N. Rubinstein, *Political Ideas in Sienese Art: the Frescoes by Ambrogio Lorenzetti and Taddeo di Bartolo in the Palazzo Pubblico*, in “Journal of the Warburg and Courtauld Institutes”, 21, 1958, pp. 179-207.",
      "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152.",
      "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
     ],
@@ -22329,7 +22359,7 @@
     "cronologia": "1370-1378 (scheda ICCD); 1395 (Bombe)",
     "da": 1370,
     "a": 1395,
-    "fonti": "Soggetto, stemmi, codice Riccardiano e datazione prima del 1378 per lo stemma di Gregorio XI: schede ICCD del ciclo; ipotesi delle nozze del 1395: Bombe 1912; lettura sociale: Königer 1990.",
+    "fonti": "Soggetto, codice Riccardiano e datazione 1370-1378, per gli stemmi di Gregorio XI (morto nel 1378) e di Luigi d’Ungheria (morto nel 1382): scheda ICCD 09/00281135; ipotesi delle nozze del 1395: Bombe 1912; lettura sociale: Königer 1990.",
     "bib": [
      "W. Bombe, *Die Novelle der Kastellanin von Vergi in einer Freskenfolge des Palazzo Davizzi-Davanzati zu Florenz*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 2, 1912, pp. 1-20.",
      "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
@@ -22551,6 +22581,34 @@
      "araldica",
      "virtu"
     ]
+   },
+   {
+    "nome": "Aula minore: ventidue uomini illustri (perduti)",
+    "collocazione": "Aula minore, da identificare con ogni probabilità con l’attuale Sala dei Gigli.",
+    "autore": "Pittore non documentato.",
+    "committenza": "La Signoria di Firenze; programma ed epigrammi del cancelliere Coluccio Salutati.",
+    "soggetto": "Bruto, Camillo, Scipione, Curio Dentato, Dante, Pirro, Annibale, Petrarca, Fabio Massimo, Marcello, Nino, Alessandro, Claudiano, Zanobi da Strada, Boccaccio, Cesare, Ottaviano, Costantino, Carlo Magno, Cicerone, Fabrizio, Catone.",
+    "iconografia": "Nove eroi della Roma repubblicana e cinque poeti fiorentini, accanto a condottieri e sovrani. Il modello è la Sala virorum illustrium di Padova, ma i poeti ne fanno un manifesto della città.",
+    "cronologia": "Ultimi decenni del XIV secolo; distrutto negli anni settanta del XV",
+    "da": 1380,
+    "a": 1399,
+    "fonti": "Elenco, datazione agli anni ottanta e collocazione: Dante Alighieri, gli Uomini illustri e il Bene comune, MUS.E, Firenze 2021; perdita e codice Conv. Soppr. 79 della Laurenziana (cc. 102v-104r): L. Tanzini, Giovanni Boccaccio, MUS.E, Firenze 2025; edizione degli epigrammi: Hankey 1959.",
+    "bib": [
+     "T. Hankey, *Salutati’s Epigrams for the Palazzo Vecchio at Florence*, in “Journal of the Warburg and Courtauld Institutes”, 22, 1959, pp. 363-365.",
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152.",
+     "M.M. Donato, *Famosi Cives: testi, frammenti e cicli perduti a Firenze fra Tre e Quattrocento*, in “Ricerche di storia dell’arte”, 30, 1986, pp. 27-42."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "antico",
+     "storia",
+     "virtu"
+    ]
    }
   ]
  },
@@ -22633,22 +22691,34 @@
    {
     "nome": "Sala dell’udienza: Firenze, le Virtù e i poeti",
     "collocazione": "Via del Proconsolo, sala al piano terreno.",
-    "autore": "Jacopo di Cione (?) per la volta; Ambrogio di Baldese o Niccolò di Pietro Gerini per i poeti.",
+    "autore": "Jacopo di Cione (?) per la volta; Niccolò di Pietro Gerini (?) per il Boccaccio; Ambrogio di Baldese per Claudiano e Salutati, aggiunti nel 1406.",
     "committenza": "L’Arte dei Giudici e Notai.",
-    "soggetto": "Sulla volta la città di Firenze con le insegne dei quartieri e delle Arti, e le Virtù; nelle lunette i poeti: Dante, Boccaccio, Petrarca e Zanobi da Strada.",
+    "soggetto": "Sulla volta Firenze come città circolare, con le insegne del Comune, dei quartieri e delle Arti, tra le Virtù cardinali, il Diritto civile e il Diritto canonico; nelle lunette Arti in trono; una galleria di poeti di cui restano Dante e Boccaccio.",
     "iconografia": "È il primo ciclo conosciuto con i poeti fiorentini moderni e conserva tra i più antichi ritratti di Boccaccio e Dante.",
-    "cronologia": "1366 (?) e fine del XIV secolo",
+    "cronologia": "1366 (?); ultimo decennio del XIV secolo; aggiunte del 1406",
     "da": 1366,
     "a": 1406,
-    "fonti": "Attribuzioni e datazioni sono proposte della letteratura; contesto degli uomini famosi: Donato 1985.",
+    "fonti": "Titolo della volta, attribuzioni e date: didascalie in L. Tanzini, Giovanni Boccaccio, MUS.E, Firenze 2025; aggiunte del 1406 e altre figure: letteratura divulgativa, da riscontrare; contesto degli uomini famosi: Donato 1985 e 1986.",
     "bib": [
-     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152."
+     "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152.",
+     "M.M. Donato, *Famosi Cives: testi, frammenti e cicli perduti a Firenze fra Tre e Quattrocento*, in “Ricerche di storia dell’arte”, 30, 1986, pp. 27-42."
     ],
     "extra": [],
     "motivo": "racconto",
     "visitabile": "Da verificare",
-    "visita": "Edificio privato con attività di ristorazione; verificare l’accesso.",
-    "foto": [],
+    "visita": "La sala è dentro un ristorante di via del Proconsolo; verificare l’accesso.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Palazzo_dell%27arte_dei_giudici_e_notai%2C_letterati_illustri%2C_boccaccio.JPG/1280px-Palazzo_dell%27arte_dei_giudici_e_notai%2C_letterati_illustri%2C_boccaccio.JPG",
+      "didascalia": "Giovanni Boccaccio",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Palazzo_dell%27Arte_dei_giudici_e_notai%2C_dante_alighieri.JPG/1280px-Palazzo_dell%27Arte_dei_giudici_e_notai%2C_dante_alighieri.JPG",
+      "didascalia": "Dante",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 2.5"
+     }
+    ],
     "perduto": false,
     "temi": [
      "virtu",
@@ -22868,12 +22938,12 @@
     "collocazione": "Secondo piano.",
     "autore": "Seguace di Bartolomeo di Tommaso da Foligno per Zeri; in precedenza cerchia dei Salimbeni (Bertini Calosso), poi ambito padovano (Schumacher).",
     "committenza": "Cardinale Giovanni Vitelleschi, il cui stemma compare nella decorazione.",
-    "soggetto": "Sei episodi della storia di Lucrezia a monocromo e le quattro Virtù cardinali sulle pareti lunghe.",
-    "iconografia": "La fonte è Livio, forse con Boccaccio. Per Schumacher la sala oppone la virtù civile alla sapienza della scena di Cristo tra i dottori.",
+    "soggetto": "Sulle pareti lunghe storie di Lucrezia a monocromo, tra cui Lucrezia che scrive al marito, alternate alle quattro Virtù cardinali; sulle pareti corte Cristo tra i dottori e lo stemma Vitelleschi.",
+    "iconografia": "La storia è quella raccontata da Livio. L’esempio della virtù romana e il Cristo sapiente stanno nello stesso ambiente, usato dal cardinale come studiolo.",
     "cronologia": "1437-1439",
     "da": 1437,
     "a": 1439,
-    "fonti": "Datazione tra il cardinalato e la fine del palazzo, attribuzioni e fonti: scheda ICCD; Bertini Calosso 1920; Zeri 1961, p. 62.",
+    "fonti": "Virtù, datazione tra il cardinalato e la fine del palazzo, attribuzioni e stemma: scheda ICCD dell’anticappella; Bertini Calosso 1920, pp. 196 sgg.; Zeri 1961, p. 62; episodi di Lucrezia: scheda ICCD 12/00239464A; disposizione sulle pareti: Tarquinia Turismo.",
     "bib": [
      "F. Zeri, *Bartolomeo di Tommaso da Foligno*, in “Bollettino d’arte”, 46, 1961, pp. 41-64.",
      "A. Bertini Calosso, *Le origini della pittura del Quattrocento intorno a Roma*, in “Bollettino d’arte”, 14, 1920."
@@ -23232,6 +23302,602 @@
     "temi": [
      "prodi",
      "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sermoneta-castello-caetani",
+  "nome": "Castello Caetani",
+  "comune": "Sermoneta",
+  "prov": "LT",
+  "regione": "Lazio",
+  "lat": 41.5497,
+  "lon": 12.984,
+  "approx": false,
+  "kq": "Sermoneta castello Caetani Camere Pinte",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Seconda Camera Pinta: Virtù trionfanti sui Vizi",
+    "collocazione": "Seconda delle due «Camere Pinte»; quattro lunette.",
+    "autore": "Desiderio da Subiaco, attribuzione di Petrocchi; in passato scuola del Pinturicchio.",
+    "committenza": "Probabilmente Guglielmo Caetani.",
+    "soggetto": "Le quattro Virtù cardinali e le tre teologali in trono, con ai piedi i loro nemici storici. Restano la Fede su Epicuro, con il disco del Credo; la Prudenza con lo specchio su Sardanapalo; la Giustizia su Erode; la Fortezza nelle vesti di Giuditta su Oloferne. Della Temperanza si vede solo un vaso, della Carità forse i putti; la Speranza è perduta.",
+    "iconografia": "Lo schema deriva dalla tradizione bolognese della Canzone delle Virtù e delle Scienze, nota a Roma attraverso il Libro di Giusto, ma semplificata: alcuni nemici sono scambiati, come Erode al posto di Nerone. I troni imitano le Arti liberali dell’Appartamento Borgia; per Pierguidi la scelta sottolineava i buoni rapporti dei Caetani con Alessandro VI, che nel 1499 confiscò loro il feudo.",
+    "cronologia": "Anni novanta del XV secolo",
+    "da": 1492,
+    "a": 1499,
+    "fonti": "Soggetti, stato, fonti iconografiche e committenza: Pierguidi 2003, pp. 43-47; attribuzione e datazione: Petrocchi 1999, citato ivi, p. 47, nota 1. Il termine iniziale 1492 è ricavato dal confronto con l’Appartamento Borgia.",
+    "bib": [
+     "S. Pierguidi, *L’iconografia delle Virtù del Castello di Sermoneta*, in “Arte cristiana”, 814, 2003, pp. 43-48.",
+     "S. Petrocchi, *Desiderio da Subiaco pittore della corte Caetani di Sermoneta*, in *Sermoneta e i Caetani*, atti del convegno (Roma-Sermoneta, 1993), Roma 1999, pp. 301-311."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Fondazione Roffredo Caetani.",
+    "foto": [
+     {
+      "src": "img/sermoneta-castello-caetani/fides.jpg",
+      "didascalia": "La Fede con il disco del Credo",
+      "crediti": "Immagine tratta da S. Pierguidi, L’iconografia delle Virtù del Castello di Sermoneta, in “Arte cristiana”, 814, 2003, fig. 1"
+     },
+     {
+      "src": "img/sermoneta-castello-caetani/prudentia.jpg",
+      "didascalia": "La Prudenza",
+      "crediti": "Immagine tratta da S. Pierguidi, L’iconografia delle Virtù del Castello di Sermoneta, in “Arte cristiana”, 814, 2003, fig. 2"
+     },
+     {
+      "src": "img/sermoneta-castello-caetani/iustitia.jpg",
+      "didascalia": "La Giustizia",
+      "crediti": "Immagine tratta da S. Pierguidi, L’iconografia delle Virtù del Castello di Sermoneta, in “Arte cristiana”, 814, 2003, fig. 3"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "antico",
+     "biblico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vaticano-palazzo-apostolico",
+  "nome": "Palazzo Apostolico Vaticano",
+  "comune": "Città del Vaticano",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.9038,
+  "lon": 12.456,
+  "approx": false,
+  "kq": "Vaticano Appartamento Borgia Sala delle Arti Liberali",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala Vecchia degli Svizzeri: fregio con le Virtù cardinali",
+    "collocazione": "Sala un tempo detta dei Paramenti.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Papa Niccolò V.",
+    "soggetto": "Fregio frammentario con le quattro Virtù cardinali; la Prudenza regge un disco coperto di iscrizioni sulle età e sulle parti della virtù.",
+    "iconografia": "Le figure derivano puntualmente dai codici della Canzone delle Virtù e delle Scienze di Bartolomeo di Bartoli da Bologna. È il tramite romano del tema, ripreso a Sermoneta.",
+    "cronologia": "1447-1455",
+    "da": 1447,
+    "a": 1455,
+    "fonti": "Datazione, soggetti e fonte iconografica: Pierguidi 2003, pp. 45-46, con rinvio a Pascucci 2000.",
+    "bib": [
+     "I. Pascucci, *L’iconografia delle Virtù nella Sala Vecchia degli Svizzeri in Vaticano*, in “Studi romani”, 48, 2000, pp. 26-35.",
+     "S. Pierguidi, *L’iconografia delle Virtù del Castello di Sermoneta*, in “Arte cristiana”, 814, 2003, pp. 43-48."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "img/vaticano-palazzo-apostolico/prudenza-svizzeri.jpg",
+      "didascalia": "La Prudenza",
+      "crediti": "Immagine tratta da S. Pierguidi, L’iconografia delle Virtù del Castello di Sermoneta, in “Arte cristiana”, 814, 2003, fig. 7"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Appartamento Borgia, Sala delle Arti liberali",
+    "collocazione": "Prima delle «camere segrete», forse studio del papa.",
+    "autore": "Pinturicchio e, in gran parte, la sua bottega; il nome «Penturichio» è sul trono della Retorica.",
+    "committenza": "Papa Alessandro VI Borgia.",
+    "soggetto": "Le Arti del Trivio e del Quadrivio in trono, circondate dai loro cultori; sulla volta stemmi e imprese dei Borgia; sull’arco mediano la Giustizia, Traiano e la vedova, episodi biblici.",
+    "iconografia": "Ai piedi dei troni non ci sono più gli «uomini illustri» con il nome, come nella tradizione trecentesca, ma gruppi di «figli» delle discipline. La doppia corona rivolta verso la terra e il toro celebrano la discendenza del papa.",
+    "cronologia": "1492-1494",
+    "da": 1492,
+    "a": 1494,
+    "fonti": "Uso della sala, soggetti, firma e imprese: sito dei Musei Vaticani; datazione e rapporto con la tradizione degli uomini illustri: Pierguidi 2003, pp. 43, 45, 47, nota 4.",
+    "bib": [
+     "C. Cieri Via, *“Sacrae effigies” e “signa arcana”. La decorazione di Pinturicchio e scuola nell’appartamento Borgia in Vaticano*, in *Roma centro ideale della cultura dell’Antico nei secoli XV e XVI*, a cura di S. Danesi Squarzina, Milano 1989, pp. 185-200.",
+     "S. Pierguidi, *L’iconografia delle Virtù del Castello di Sermoneta*, in “Arte cristiana”, 814, 2003, pp. 43-48."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Musei Vaticani.",
+    "foto": [
+     {
+      "src": "img/vaticano-palazzo-apostolico/dialettica.jpg",
+      "didascalia": "La Dialettica e i suoi cultori",
+      "crediti": "Immagine tratta da S. Pierguidi, L’iconografia delle Virtù del Castello di Sermoneta, in “Arte cristiana”, 814, 2003, fig. 4"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Appartamento_borgia%2C_sala_delle_arti_liberali%2C_aritmetica%2C_dettaglio_02.jpg",
+      "didascalia": "L’Aritmetica, particolare",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Appartamento_borgia%2C_sala_delle_arti_liberali%2C_aritmetica%2C_dettaglio_03.jpg",
+      "didascalia": "L’Aritmetica, altro particolare",
+      "crediti": "Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "araldica",
+     "storia"
+    ]
+   },
+   {
+    "nome": "Appartamento Borgia, Sala delle Sibille: i Pianeti e i loro figli",
+    "collocazione": "Torre Borgia, volta della sala.",
+    "autore": "Pinturicchio e aiuti.",
+    "committenza": "Papa Alessandro VI Borgia.",
+    "soggetto": "Saturno, Marte, Venere, Apollo, Mercurio, la Luna, ciascuno con le attività che governa: opere di carità e caccia, guerrieri, amanti, governanti, mercanti, pescatori; un gruppo di astronomi con la sfera armillare. Nelle lunette Sibille e Profeti, di tema sacro.",
+    "iconografia": "I «figli dei pianeti» portano nella volta di una sala papale un tema astrologico diffuso dalle miniature e dalle stampe.",
+    "cronologia": "1492-1494",
+    "da": 1492,
+    "a": 1494,
+    "fonti": "Presenza dei Pianeti con i figli nella volta: Pierguidi 2003, p. 48, nota 20, con rinvio a Saxl; identificazione delle scene: didascalie delle fotografie su Wikimedia Commons. Il rapporto con stampe e miniature è un’osservazione della redazione.",
+    "bib": [
+     "C. Cieri Via, *“Sacrae effigies” e “signa arcana”. La decorazione di Pinturicchio e scuola nell’appartamento Borgia in Vaticano*, in *Roma centro ideale della cultura dell’Antico nei secoli XV e XVI*, a cura di S. Danesi Squarzina, Milano 1989, pp. 185-200.",
+     "S. Pierguidi, *L’iconografia delle Virtù del Castello di Sermoneta*, in “Arte cristiana”, 814, 2003, pp. 43-48."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Musei Vaticani.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pinturicchio_e_aiuti%2C_Venere_e_l%27amore%2C_1492-94._Sala_delle_Sibille_-FG.jpg/1280px-Pinturicchio_e_aiuti%2C_Venere_e_l%27amore%2C_1492-94._Sala_delle_Sibille_-FG.jpg",
+      "didascalia": "Venere e l’amore",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pinturicchio_e_aiuti%2C_Marte_e_i_guerrieri%2C_1492-94._Sala_delle_Sibille_-FG.jpg/1280px-Pinturicchio_e_aiuti%2C_Marte_e_i_guerrieri%2C_1492-94._Sala_delle_Sibille_-FG.jpg",
+      "didascalia": "Marte e i guerrieri",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Pinturicchio_e_aiuti%2C_Saturno_e_i_cacciatori%2C_1492-94._Sala_delle_Sibille_-FG.jpg/1280px-Pinturicchio_e_aiuti%2C_Saturno_e_i_cacciatori%2C_1492-94._Sala_delle_Sibille_-FG.jpg",
+      "didascalia": "I cacciatori",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Pinturicchio_e_aiuti%2C_Mercurio_e_i_mercanti%2C_1492-94._Sala_delle_Sibille_-FG.jpg/1280px-Pinturicchio_e_aiuti%2C_Mercurio_e_i_mercanti%2C_1492-94._Sala_delle_Sibille_-FG.jpg",
+      "didascalia": "Mercurio e i mercanti",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Pinturicchio_e_aiuti%2C_Luna_e_i_pescatori%2C_1492-94._Sala_delle_Sibille_-FG.jpg/1280px-Pinturicchio_e_aiuti%2C_Luna_e_i_pescatori%2C_1492-94._Sala_delle_Sibille_-FG.jpg",
+      "didascalia": "La Luna e i pescatori",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pinturicchio_e_aiuti%2C_Astronomi_con_una_sfera_armillare%2C_1492-94._Sala_delle_Sibille_-FG.jpg/1280px-Pinturicchio_e_aiuti%2C_Astronomi_con_una_sfera_armillare%2C_1492-94._Sala_delle_Sibille_-FG.jpg",
+      "didascalia": "Astronomi con una sfera armillare",
+      "crediti": "Fabrizio Garrisi / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "cosmo",
+     "lavoro",
+     "caccia",
+     "amore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-santi-quattro-coronati",
+  "nome": "Palazzo cardinalizio ai Santi Quattro Coronati",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.8882,
+  "lon": 12.4985,
+  "approx": false,
+  "kq": "Roma Santi Quattro Coronati Aula gotica affreschi",
+  "tipo": "torre",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Aula gotica: Mesi, Arti, Zodiaco, Virtù e Vizi",
+    "collocazione": "Grande sala a due campate nella torre residenziale, poi monastero delle Agostiniane.",
+    "autore": "Pittori legati al cantiere della cripta del duomo di Anagni.",
+    "committenza": "Cardinale Stefano Conti, nipote di Innocenzo III.",
+    "soggetto": "Campata sud: i dodici Mesi con i lavori, Vizi, Stagioni e Venti, Arti liberali nelle lunette, sulla volta Zodiaco, costellazioni e un paesaggio marino. Campata nord: Virtù e Beatitudini in abiti militari che portano sulle spalle personaggi esemplari, tra cui Salomone, con i vizi ai piedi; in alto Mitra che uccide il toro, i Fiumi, il Sole e la Luna sul carro.",
+    "iconografia": "È un’enciclopedia dipinta: tempo, cosmo, sapere e morale si leggono insieme nella sala di rappresentanza del cardinale. Il Mitra e il Giano dai tre volti mostrano la conoscenza diretta di immagini antiche.",
+    "cronologia": "1244-1254",
+    "da": 1244,
+    "a": 1254,
+    "fonti": "Datazione, committenza, legame con Anagni ed estensione del programma: Hauknes 2025, introduzione e cap. 1 (riassunto ed estratti); scoperta nel 1995 e restauro concluso nel 2006: ivi e Draghi 2006; disposizione dei soggetti: letteratura divulgativa sulla base di Draghi 2006, da riscontrare sul volume.",
+    "bib": [
+     "M.B. Hauknes, *Art, Knowledge, and Papal Politics in Medieval Rome. Interpreting the Aula Gotica Fresco Cycle at Santi Quattro Coronati*, Cambridge 2025.",
+     "A. Draghi, *Gli affreschi dell’Aula gotica nel Monastero dei Santi Quattro Coronati. Una storia ritrovata*, Milano 2006."
+    ],
+    "extra": [],
+    "motivo": "mesi",
+    "visitabile": "Su prenotazione",
+    "visita": "Aperture periodiche su prenotazione.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/40.4_Luna_Quattro_Coronati.png/960px-40.4_Luna_Quattro_Coronati.png",
+      "didascalia": "La Luna sul carro",
+      "crediti": "Maurizio Fabre / Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/41.8_Salomo.png/960px-41.8_Salomo.png",
+      "didascalia": "Salomone",
+      "crediti": "Maurizio Fabre / Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/40.7_Janus.png/960px-40.7_Janus.png",
+      "didascalia": "Giano dai tre volti",
+      "crediti": "Maurizio Fabre / Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "cosmo",
+     "virtu",
+     "lavoro",
+     "antico",
+     "biblico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-tre-fontane",
+  "nome": "Abbazia delle Tre Fontane",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.8348,
+  "lon": 12.4836,
+  "approx": false,
+  "kq": "Roma Abbazia Tre Fontane affreschi vita umana",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Ciclo della vita umana (staccato)",
+    "collocazione": "In origine in cima alla facciata est del dormitorio dei monaci; staccato nel 1970, oggi nella foresteria.",
+    "autore": "Bottega romana aggiornata su Assisi, su Siena e sulla pittura d’oltralpe.",
+    "committenza": "Abate Martino I (1283-1306).",
+    "soggetto": "Nove scene allegoriche: il paradiso perduto, l’uomo nell’albero della vita, le aquile, il pescatore, la ruota dei cinque sensi rappresentati da animali, le sette età dell’uomo, la raccolta dei frutti, uccelli e uno scoiattolo con le gabbie; cinque pannelli minori con girali.",
+    "iconografia": "Romano vi legge il cammino terreno dell’anima e la condizione del monaco; Bertelli indicò come fonte Tommaso di Cantimpré. I sensi e le età tornano nelle pitture della torre inglese di Longthorpe. Al piano terreno un calendario, oggi perduto, completava la facciata.",
+    "cronologia": "1300-1306 circa",
+    "da": 1300,
+    "a": 1306,
+    "fonti": "Collocazione, committenza, datazione, scoperta del 1967, stacco e interpretazioni: scheda ICCD 12/00863350 e schede dei singoli pannelli; elenco delle scene: indice di Aavitsland 2012.",
+    "bib": [
+     "M. Mihályi, *I Cistercensi a Roma e la decorazione dell’ala dei monaci nell’abbazia delle Tre Fontane*, in “Arte medievale”, s. II, 5, 1991, 1, pp. 155-189.",
+     "S. Romano, *Eclissi di Roma. Pittura murale a Roma e nel Lazio da Bonifacio VIII a Martino V*, Roma 1992.",
+     "K.B. Aavitsland, *Imagining the Human Condition in Medieval Rome. The Cistercian Fresco Cycle at Abbazia delle Tre Fontane*, Farnham 2012."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Foresteria dell’abbazia; verificare l’accesso.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "bestiario",
+     "lavoro"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "anagni-palazzo-bonifacio",
+  "nome": "Palazzo dei Papi (di Bonifacio VIII)",
+  "comune": "Anagni",
+  "prov": "FR",
+  "regione": "Lazio",
+  "lat": 41.7428,
+  "lon": 13.1608,
+  "approx": false,
+  "kq": "Anagni Palazzo Bonifacio VIII Sala delle Oche",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala delle Oche: uccelli entro cerchi",
+    "collocazione": "Piano nobile.",
+    "autore": "Pittore laziale.",
+    "committenza": "Discussa tra i Conti, famiglia di Gregorio IX, e i Caetani.",
+    "soggetto": "Coppie di uccelli, affrontati o divergenti, in una doppia fascia di cerchi, con cornici vegetali, finti marmi e pilastrini dipinti; circa dodici specie riconoscibili.",
+    "iconografia": "La scheda ICCD confronta gli uccelli con quelli del piviale detto di Bonifacio VIII nel tesoro del duomo: la parete imita un tessuto prezioso. Altri rimandano al De arte venandi cum avibus di Federico II.",
+    "cronologia": "Fine del XIII secolo (scheda ICCD); per il palazzo è proposto anche il secondo quarto del secolo",
+    "da": 1225,
+    "a": 1299,
+    "fonti": "Descrizione, confronto con il piviale e datazione: scheda ICCD 12/00239773, riferita alla Sala I; lettura naturalistica: scheda del museo. La corrispondenza tra la Sala I e la Sala delle Oche è proposta dalla redazione in base al soggetto.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Palazzo dei Conti, passato ai Caetani; oggi Casa madre delle Cistercensi della Carità e museo.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Sala delle Scacchiere",
+    "collocazione": "Piano nobile.",
+    "autore": "Pittore laziale.",
+    "committenza": "Discussa tra i Conti e i Caetani.",
+    "soggetto": "Quadrilobi che racchiudono scacchiere.",
+    "iconografia": "Il gioco degli scacchi richiama la strategia di guerra e il passatempo di corte.",
+    "cronologia": "Secondo quarto del XIII secolo",
+    "da": 1225,
+    "a": 1250,
+    "fonti": "Datazione della costruzione e della decorazione: scheda ICCD del palazzo; soggetto e lettura: scheda del museo.",
+    "bib": [],
+    "extra": [],
+    "motivo": "scacchi",
+    "visitabile": "Sì",
+    "visita": "Palazzo dei Conti, passato ai Caetani; oggi Casa madre delle Cistercensi della Carità e museo.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "giochi",
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lucignano-palazzo-comunale",
+  "nome": "Palazzo Comunale",
+  "comune": "Lucignano",
+  "prov": "AR",
+  "regione": "Toscana",
+  "lat": 43.2745,
+  "lon": 11.746,
+  "approx": false,
+  "kq": "Lucignano Museo Comunale Sala delle Udienze",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala delle Udienze: uomini e donne illustri",
+    "collocazione": "Piano terreno, volte e pareti della sala dove i Priori amministravano la giustizia.",
+    "autore": "Pittori senesi del Quattrocento, non identificati; la Maestà della sala è attribuita ad Agostino di Marsilio.",
+    "committenza": "I Priori e i cancellieri di Lucignano, con nomi, stemmi e date sotto le figure.",
+    "soggetto": "Cesare, Costantino e Noè; Augusto, Giustiniano, Pompeo, Camillo, Bruto, Metello, Muzio Scevola, Catone, Lucrezia, Virgilio; Aristotele e Boezio; Salomone, Sansone, Giuditta, Giuda Maccabeo; Ercole e Giano «primo signore de Italia»; san Paolo.",
+    "iconografia": "Il tema è la giustizia. Molte iscrizioni sono versi della Commedia, e per Joost-Gaugier da Dante viene anche la scelta dei personaggi, pagani, ebrei e cristiani messi sullo stesso piano. La prima terna, Cesare, Costantino e Noè, apre il ciclo nel 1438.",
+    "cronologia": "1438-1479, date nelle iscrizioni",
+    "da": 1438,
+    "a": 1479,
+    "fonti": "Personaggi, date estreme e funzione della sala: Visit Lucignano; lettura dantesca: Joost-Gaugier 1990, I e II; altre identificazioni: Caciorgna, Guerrini 2003, che data 1429-1480. Le iscrizioni con il 1463, il 1464 e il 1475 si leggono nelle fotografie della scheda.",
+    "bib": [
+     "C.L. Joost-Gaugier, *Dante and the History of Art. The Case of a Tuscan Commune. Part I: The First Triumvirate at Lucignano*, in “Artibus et historiae”, 11, 1990, 21.",
+     "E. Hlawitschka-Roth, *Die “Uomini Famosi” der Sala di Udienza im Palazzo Comunale zu Lucignano*, Neuried 1998.",
+     "M. Caciorgna, R. Guerrini, *La virtù figurata. Eroi ed eroine dell’antichità nell’arte senese tra Medioevo e Rinascimento*, Siena 2003."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Comunale di Lucignano.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC_%284%29.jpg/1280px-Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC_%284%29.jpg",
+      "didascalia": "Cesare, Costantino e Noè; a destra Pompeo",
+      "crediti": "Phillip Capper / Wikimedia Commons, CC BY 2.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC.jpg/1280px-Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC.jpg",
+      "didascalia": "Aristotele e Giuditta, con le date 1463 e 1464",
+      "crediti": "Phillip Capper / Wikimedia Commons, CC BY 2.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC_%282%29.jpg/1280px-Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC_%282%29.jpg",
+      "didascalia": "Giano «primo signore de Italia»",
+      "crediti": "Phillip Capper / Wikimedia Commons, CC BY 2.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC_%281%29.jpg/1280px-Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC_%281%29.jpg",
+      "didascalia": "Furio Camillo, 1475",
+      "crediti": "Phillip Capper / Wikimedia Commons, CC BY 2.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC_%283%29.jpg/1280px-Lucignano_frescoes%2C_Tuscany%2C_2009_-_Flickr_-_PhillipC_%283%29.jpg",
+      "didascalia": "Giuda Maccabeo",
+      "crediti": "Phillip Capper / Wikimedia Commons, CC BY 2.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "biblico",
+     "virtu",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fabriano-palazzo-podesta",
+  "nome": "Palazzo del Podestà",
+  "comune": "Fabriano",
+  "prov": "AN",
+  "regione": "Marche",
+  "lat": 43.3358,
+  "lon": 12.9046,
+  "approx": false,
+  "kq": "Fabriano Palazzo del Podestà affreschi voltone",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Voltone: guerrieri, Ruota della Fortuna e finto cielo",
+    "collocazione": "Pareti e volta del passaggio che attraversa il palazzo, iniziato nel 1255.",
+    "autore": "Pittori di epoche diverse; Ventura di Francesco lavorò nel voltone nel 1325-1326.",
+    "committenza": "Il Comune di Fabriano.",
+    "soggetto": "Frammenti con guerrieri in battaglia e una Ruota della Fortuna mossa da una figura femminile; sulla volta un cielo scuro a stelle entro dischi; sulle pareti fasce geometriche con crocette, simili a un parato.",
+    "iconografia": "La mutevolezza della sorte e la guerra si presentavano a chi attraversava la porta del potere cittadino.",
+    "cronologia": "XIII-XIV secolo; intervento del 1325-1326",
+    "da": 1255,
+    "a": 1326,
+    "fonti": "Soggetti: Pinacoteca civica Bruno Molajoli, «Monumenti in città»; data e nome di Ventura di Francesco: Finestre sull’Arte, 2026, notizia da riscontrare sui documenti. Cielo e fasce geometriche sono descritti dalla redazione sulle fotografie.",
+    "bib": [],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Sì",
+    "visita": "Passaggio pubblico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Fabriano%2C_palazzo_del_podest%C3%A0%2C_04.jpg/1280px-Fabriano%2C_palazzo_del_podest%C3%A0%2C_04.jpg",
+      "didascalia": "Parete con i guerrieri, le fasce geometriche e il cielo stellato",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Fabriano%2C_palazzo_del_podest%C3%A0%2C_03.jpg/1280px-Fabriano%2C_palazzo_del_podest%C3%A0%2C_03.jpg",
+      "didascalia": "La parete opposta",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "virtu",
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "siena-santa-maria-della-scala",
+  "nome": "Spedale di Santa Maria della Scala",
+  "comune": "Siena",
+  "prov": "SI",
+  "regione": "Toscana",
+  "lat": 43.3172,
+  "lon": 11.3283,
+  "approx": false,
+  "kq": "Siena Santa Maria della Scala Pellegrinaio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Pellegrinaio: storie e opere dello Spedale",
+    "collocazione": "Grande corsia dei pellegrini, pareti.",
+    "autore": "Domenico di Bartolo, Vecchietta, Priamo della Quercia; volte con santi di Agostino di Marsilio.",
+    "committenza": "Lo Spedale di Santa Maria della Scala.",
+    "soggetto": "Da un lato la storia dell’ospedale: il sogno della madre di Sorore, l’ampliamento, l’investitura del rettore, i privilegi di Celestino III. Dall’altro la vita quotidiana: la cura dei malati, le elemosine, l’accoglienza dei bambini abbandonati e le nozze delle fanciulle, il pranzo dei poveri.",
+    "iconografia": "È un’istituzione che racconta se stessa, con ambienti, abiti e tessuti contemporanei. Il ciclo sta sul confine tra pittura civile e religiosa: è schedato per le scene di vita dell’ospedale.",
+    "cronologia": "1440-1444",
+    "da": 1440,
+    "a": 1444,
+    "fonti": "Autori, disposizione e volte: sito del Complesso di Santa Maria della Scala; soggetti e date delle singole scene: Santa Maria della Scala per Google Arts & Culture; volte del 1440: scheda ICCD del Pellegrinaio.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Complesso museale di Santa Maria della Scala.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Pellegrinaio_di_santa_maria_della_scala_05%2C_domenico_di_bartolo%2C_governo_e_cura_degli_invermi.JPG/1280px-Pellegrinaio_di_santa_maria_della_scala_05%2C_domenico_di_bartolo%2C_governo_e_cura_degli_invermi.JPG",
+      "didascalia": "La cura dei malati",
+      "crediti": "Combusken / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Pellegrinaio_di_santa_maria_della_scala_07%2C_domenico_di_bartolo%2C_accoglienza_educazione_e_matrimonio_di_una_figlia_dell%27ospedale.JPG/1280px-Pellegrinaio_di_santa_maria_della_scala_07%2C_domenico_di_bartolo%2C_accoglienza_educazione_e_matrimonio_di_una_figlia_dell%27ospedale.JPG",
+      "didascalia": "Accoglienza, educazione e matrimonio di una figlia dell’ospedale",
+      "crediti": "Combusken / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Pellegrinaio_di_santa_maria_della_scala_06%2C_domenico_di_bartolo%2C_distribuzione_delle_elemosine.JPG/1280px-Pellegrinaio_di_santa_maria_della_scala_06%2C_domenico_di_bartolo%2C_distribuzione_delle_elemosine.JPG",
+      "didascalia": "La distribuzione delle elemosine",
+      "crediti": "Combusken / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Pellegrinaio_di_santa_maria_della_scala_08%2C_domenico_di_bartolo%2C_pranzo_dei_poveri.JPG/1280px-Pellegrinaio_di_santa_maria_della_scala_08%2C_domenico_di_bartolo%2C_pranzo_dei_poveri.JPG",
+      "didascalia": "Il pranzo dei poveri",
+      "crediti": "Combusken / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Pellegrinaio_di_santa_maria_della_scala_04%2C_domenico_di_bartolo_celestino_III_concede_privilegi_di_autonomia_all%27ospedale.JPG/1280px-Pellegrinaio_di_santa_maria_della_scala_04%2C_domenico_di_bartolo_celestino_III_concede_privilegi_di_autonomia_all%27ospedale.JPG",
+      "didascalia": "Celestino III concede i privilegi all’ospedale",
+      "crediti": "Combusken / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "storia",
+     "lavoro"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "albenga-palazzo-vescovile",
+  "nome": "Palazzo Vescovile",
+  "comune": "Albenga",
+  "prov": "SV",
+  "regione": "Liguria",
+  "lat": 44.0497,
+  "lon": 8.2137,
+  "approx": false,
+  "kq": "Albenga Palazzo Vescovile Museo Diocesano",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata sud: fasce dipinte e stemmi",
+    "collocazione": "Prospetto esterno sud, in corrispondenza della cappella.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Napoleone Fieschi, vescovo di Albenga dal 1459 al 1466.",
+    "soggetto": "Fasce bianche e nere; al centro un riquadro con l’iscrizione del vescovo e la data 4 maggio 1463, con gli stemmi della Chiesa romana, del cardinale Latino Orsini e di Napoleone Fieschi.",
+    "iconografia": "La facciata dichiara il committente e le sue alleanze. La cappella interna, di tema sacro, non è schedata: vi compaiono però un uomo selvatico e dodici Sibille in un giardino, che Rotondi Terminiello accosta ai Prodi e alle Eroine della Manta.",
+    "cronologia": "1463",
+    "da": 1463,
+    "a": 1463,
+    "fonti": "Iscrizione, stemmi, scoperta del 1956 e confronto con la Manta: Rotondi Terminiello 1984, pp. 91-92 e 95, nota 8.",
+    "bib": [
+     "G. Rotondi Terminiello, *Contributo alla storia della pittura tardogotica in Liguria. Gli affreschi della cappella del Palazzo Vescovile di Albenga*, in *Studi in onore di Giulio Carlo Argan*, I, Roma 1984, pp. 91-96.",
+     "N. Lamboglia, *Il restauro dell’antico palazzo vescovile di Albenga*, in “Rivista ingauna e intemelia”, 12, 1957, pp. 91-95."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Museo Diocesano di Albenga.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica"
     ]
    }
   ]
