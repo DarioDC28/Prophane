@@ -11573,7 +11573,8 @@
      "D. De Cristofaro, *I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento*, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023.",
      "E. Cozzi, *Tristano e Isotta in palazzo Ricchieri a Pordenone. Gli affreschi gotici di soggetto cavalleresco e allegorico*, Pordenone 2006.",
      "P. Casadio, *Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione* (*schede I.1-I.17*), in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, a cura di G. Fiaccadori, M. Grattoni d’Arcano, Venezia 1996.",
-     "M.L. Meneghetti, *Storie al muro. Temi e personaggi della letteratura profana nell’arte medievale*, Torino 2015, pp. 122, 126."
+     "M.L. Meneghetti, *Storie al muro. Temi e personaggi della letteratura profana nell’arte medievale*, Torino 2015, pp. 122, 126.",
+     "C. Simonato, *Palazzo Ricchieri a Pordenone: esempi di abbigliamento tra XIV e XV secolo*, in “Filo Forme”, 15, 2008, pp. 2-9."
     ],
     "extra": [
      "Cozzi 2006: monografia sui due cicli scoperti e restaurati tra il 1965 e il 1969; nella sala del primo piano l'autrice riconosce, dal Tristano veneto, il Viaggio per mare di Tristano e Isotta spinto dalla tempesta sull'Isola dei Giganti e, sulla parete adiacente, il Torneo d'Irlanda tra Tristano e Palamede alla presenza di Isotta e Branguina; discute anche le pettenelle dipinte del soffitto e gli altri soffitti tardogotici pordenonesi.",
@@ -19968,6 +19969,11 @@
     "visita": "Proprietà privata; il portico affaccia sulla via pubblica.",
     "foto": [
      {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Conegliano_-_Casa_del_Re_di_Cipro%2C_affresco_del_sottoportico_-_Foto_di_Paolo_Steffan.jpg",
+      "didascalia": "Affresco del sottoportico con mura merlate, torre e teste",
+      "crediti": "Paolo Steffan / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Conegliano_-_Casa_del_Re_di_Cipro_-_Foto_di_Paolo_Steffan.jpg",
       "didascalia": "La facciata con il portico ad archi acuti e la formella con lo stemma Montalban.",
       "crediti": "Paolo Steffan / Wikimedia Commons, CC BY-SA 3.0"
@@ -22948,6 +22954,105 @@
      "araldica",
      "bestiario",
      "parati"
+    ]
+   },
+   {
+    "nome": "Torre dei Visdomini, palazzo arcivescovile: finto tessuto con uccello",
+    "collocazione": "Imbotte di una finestra al primo piano, nel punto dell’antica torre dei Visdomini; staccato dopo il 1887, oggi nella Foresteria del Museo di San Marco.",
+    "autore": "Pittori fiorentini.",
+    "committenza": "Non documentata.",
+    "soggetto": "Motivi da tessuto, partiture geometriche e un uccello; frammento di 150 × 37 cm.",
+    "iconografia": "Anche lo sguancio della finestra era rivestito come una stoffa. La parte bassa è vicina alla decorazione di una casa dei Machiavelli.",
+    "cronologia": "XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Catalogo generale dei beni culturali, scheda ICCD10183078, inventario San Marco e Comune 1925, n. 249; cita Schiaparelli, p. 145, fig. 107, e *Il centro di Firenze restituito* 1989, p. 408, n. 356.",
+    "bib": [
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Casa dei Teri: stemmi con motivi vegetali",
+    "collocazione": "Casa in via dei Pescioni, angolo via degli Zuffanelli; staccato dopo il 1887, oggi nella Foresteria del Museo di San Marco.",
+    "autore": "Pittori fiorentini.",
+    "committenza": "Famiglia Teri.",
+    "soggetto": "Motivi vegetali e geometrici con tre scudi gotici: uno seminato di gigli, uno forse con capo, uno illeggibile. Frammento di 97 × 192 cm.",
+    "iconografia": "Proviene dalla stessa casa delle scene con dame e cavalieri e ne completa l’apparato araldico.",
+    "cronologia": "1400-1410 circa",
+    "da": 1400,
+    "a": 1410,
+    "fonti": "Catalogo generale dei beni culturali, scheda ICCD10183100, inventario San Marco e Comune 1925, nn. 237 e 273; cita *Il centro di Firenze restituito* 1989, p. 168, n. 105.",
+    "bib": [
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Case dei Lamberti in via San Miniato fra le Torri: archi con pennacchi",
+    "collocazione": "Stanza al primo piano; sei frammenti staccati dopo il 1887, oggi nella Foresteria del Museo di San Marco.",
+    "autore": "Pittori fiorentini.",
+    "committenza": "Famiglia Lamberti.",
+    "soggetto": "Finto loggiato, di cui restano un capitello a foglie e un pennacchio.",
+    "iconografia": "Stessa struttura della camera nuziale di Palazzo Davanzati, del 1395, e di una camera terrena di Palazzo Datini a Prato.",
+    "cronologia": "1380-1399",
+    "da": 1380,
+    "a": 1399,
+    "fonti": "Catalogo generale dei beni culturali, scheda ICCD10183178, inventario San Marco e Comune 1925, nn. 260-262, 264, 265; cita *Il centro di Firenze restituito* 1989, p. 305, n. 266.",
+    "bib": [
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Casa in via degli Zuffanelli: finti marmi e rosoni",
+    "collocazione": "Casa demolita dopo il 1887; frammento nella Foresteria del Museo di San Marco.",
+    "autore": "Pittori fiorentini.",
+    "committenza": "Non documentata.",
+    "soggetto": "Specchiature a finto marmo con motivi vegetali e rosoni; frammento di 120 × 99 cm.",
+    "iconografia": "Tipo di zoccolo diffuso tra Firenze e Prato: i confronti sono con Palazzo Davanzati, Palazzo Manassei e Palazzo Datini.",
+    "cronologia": "Prima metà del XV secolo",
+    "da": 1400,
+    "a": 1449,
+    "fonti": "Catalogo generale dei beni culturali, scheda ICCD10183086, inventario San Marco e Comune 1925, n. 247; cita *Il centro di Firenze restituito* 1989, p. 177, n. 130.",
+    "bib": [
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "fregi"
     ]
    }
   ]
@@ -26834,6 +26939,871 @@
     "temi": [
      "parati",
      "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vittorio-veneto-palazzo-comunita",
+  "nome": "Palazzo della Comunità di Serravalle (Loggia), Museo del Cenedese",
+  "comune": "Vittorio Veneto (Serravalle)",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.999,
+  "lon": 12.292,
+  "approx": true,
+  "kq": "Vittorio Veneto Serravalle palazzo della Comunità loggia affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata: finto parato, leone di San Marco e stemmi dei podestà",
+    "collocazione": "Facciata sopra la loggia, in piazza Flaminio.",
+    "autore": "Attribuita per tradizione a Dario da Treviso e bottega.",
+    "committenza": "Comunità di Serravalle con i podestà veneziani: un’iscrizione ricorda Gabriele Venier (1462-1463) come promotore.",
+    "soggetto": "Finto parato policromo a quadrilobi e campi geometrici con fiori aranciati, chiuso in alto da una fascia rossa; sopra il balcone un riquadro con il leone di San Marco, in basso a destra un cavallo bianco su fondo scuro. Tra le pitture sono murati gli stemmi in pietra dei podestà.",
+    "iconografia": "La facciata è trattata come una parete tesa di stoffa, sulla quale si dispongono le insegne del dominio veneziano e quelle dei suoi rappresentanti.",
+    "cronologia": "1462-1476",
+    "da": 1462,
+    "a": 1476,
+    "fonti": "Date di costruzione, iscrizione di Gabriele Venier, data 1476 sul balcone, stemma Venier con le iniziali di Domenico Venier: relazione sul restauro della facciata, Regione Veneto, basata su V. Pianca. La descrizione delle pitture è del curatore, dalle fotografie; l’attribuzione a Dario da Treviso è quella corrente nella letteratura locale.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Facciata visibile dalla piazza; all’interno il Museo del Cenedese.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/4472VittorioVenetoLoggiaSerravalle.jpg",
+      "didascalia": "La facciata dipinta",
+      "crediti": "Geobia / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/4474VittorioVenetoLoggiaSerravalle.jpg",
+      "didascalia": "Il palazzo con la torre civica",
+      "crediti": "Geobia / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Torre civica: quadrante dell’orologio",
+    "collocazione": "Torre annessa al palazzo.",
+    "autore": "Pittore non identificato; le iniziali I D sul quadrante sono state sciolte, per ipotesi, in Iacopo Dondi.",
+    "committenza": "Comunità di Serravalle.",
+    "soggetto": "Resti di decorazione trecentesca e quadrante di orologio dipinto, con la data 1334.",
+    "iconografia": "Se la data è letta correttamente, è tra i più antichi quadranti di orologio pubblico dipinti nel Veneto.",
+    "cronologia": "1334",
+    "da": 1334,
+    "a": 1334,
+    "fonti": "Data, iniziali, ritrovamento del 1993 e restauro del 1995: relazione della Regione Veneto già citata, che dichiara non confermata l’ipotesi Dondi. Il giudizio sull’antichità è del curatore.",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Visibile dall’esterno.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/4476VittorioVenetoLoggiaSerravalle.jpg",
+      "didascalia": "Il palazzo e la torre civica",
+      "crediti": "Geobia / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conegliano-casa-sbarra",
+  "nome": "Casa Sbarra",
+  "comune": "Conegliano",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.888,
+  "lon": 12.297,
+  "approx": true,
+  "kq": "Conegliano casa Sbarra affreschi facciata",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata: fregio con putti e paesaggio marino",
+    "collocazione": "Facciata su via Cima, verso piazza Cima; il fregio corre sotto la gronda.",
+    "autore": "Dario da Treviso, secondo il Catalogo generale dei beni culturali.",
+    "committenza": "Famiglia Sbarra.",
+    "soggetto": "Riquadri con putti e una lunga fascia, oltre 23 metri, con paesaggio marino, motivi ornamentali e un’iscrizione dipinta in capitali.",
+    "iconografia": "Repertorio all’antica diffuso nelle case della Marca dalla bottega di Dario da Treviso.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1440,
+    "a": 1498,
+    "fonti": "Soggetti, misure, attribuzione e date: Catalogo generale dei beni culturali, schede ICCD8451640, ICCD8451658, ICCD8451688, che citano De Mas 1972, *La pittura in Italia. Il Quattrocento* 1987, Caniato e Baldissin Molli 1987. Il committente è dedotto dal nome della casa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "Edificio privato; la facciata si vede dalla strada.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Conegliano_-_Casa_Sbarra_vista_da_Piazza_Cima_-_Foto_di_Paolo_Steffan.jpg",
+      "didascalia": "La casa da piazza Cima, con il fregio sotto la gronda",
+      "crediti": "Paolo Steffan / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "fregi",
+     "paesaggio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-palazzo-forabosco-fagare",
+  "nome": "Palazzo Forabosco Fagarè",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6662,
+  "lon": 12.2462,
+  "approx": true,
+  "kq": "Treviso palazzo Forabosco Fagarè",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata: finti marmi e putti con cornucopie",
+    "collocazione": "Facciata, larga 11,10 metri. L’ultimo piano fu distrutto da una bomba nella seconda guerra mondiale.",
+    "autore": "Dario da Treviso o pittore della sua maniera.",
+    "committenza": "Non documentata nelle fonti consultate.",
+    "soggetto": "Finti marmi venati e putti con cornucopie; nella parte perduta fontane con putti e medaglioni con teste classiche.",
+    "iconografia": "Vocabolario antiquario di ascendenza padovana, tradotto in ornamento per la strada.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Soggetti, misure, restauro di Mario Botter del 1931-1932, distruzione bellica: Catalogo generale dei beni culturali, scheda ICCD2174142, che cita anche Crowe e Cavalcaselle 1912, Netto 1955 e Manzato 1982. La lettura iconografica è del curatore; la posizione sulla mappa è indicativa.",
+    "bib": [
+     "L. Coletti, *Treviso* (*Catalogo delle cose d’arte e di antichità d’Italia*), Roma 1935.",
+     "M. Botter, *Ornati a fresco di case trivigiane. Secoli XIII-XV*, Treviso 1955."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Edificio privato; la facciata si vede dalla strada.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-ca-dei-ricchi",
+  "nome": "Ca’ dei Ricchi",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6662,
+  "lon": 12.244,
+  "approx": true,
+  "kq": "Treviso Ca' dei Ricchi via Barberia",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata: motivi vegetali entro finta architettura",
+    "collocazione": "Facciata su via Barberia 25; resta un frammento di 2,40 metri.",
+    "autore": "Cerchia di Dario da Treviso.",
+    "committenza": "Non documentata nelle fonti consultate.",
+    "soggetto": "Motivi vegetali disposti entro partiture di finta architettura.",
+    "iconografia": "Resto di una decorazione che in origine doveva coprire l’intera fronte, come in altre case della città.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Soggetto, misure, ritrovamento sotto l’intonaco, pulitura del 1948 e restauro del 1956 di Mario e Memi Botter: Catalogo generale dei beni culturali, scheda ICCD2173857, che cita anche Sernagiotto 1871, Mazzotti 1952, Netto 1955 e 1979.",
+    "bib": [
+     "L. Coletti, *Treviso* (*Catalogo delle cose d’arte e di antichità d’Italia*), Roma 1935.",
+     "M. Botter, *Affreschi decorativi di antiche case trivigiane dal XIII al XV secolo*, Treviso 1979."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Proprietà comunale; facciata visibile dalla strada.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Treviso_-_Ca%27_dei_Ricchi.jpeg/960px-Treviso_-_Ca%27_dei_Ricchi.jpeg",
+      "didascalia": "La facciata su via Barberia",
+      "crediti": "Phante / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-casa-spineda-agostini",
+  "nome": "Casa Spineda-Agostini",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6668,
+  "lon": 12.2425,
+  "approx": true,
+  "kq": "Treviso casa Spineda Agostini",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata: fregio a volute con stemma",
+    "collocazione": "Fascia sotto la gronda.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Famiglia non identificata, indicata dallo stemma.",
+    "soggetto": "Volute entro finta architettura e uno stemma d’azzurro allo scaglione d’oro accompagnato da tre fiori dello stesso.",
+    "iconografia": "Lo stemma dipinto in alto dichiara la proprietà della casa verso la strada.",
+    "cronologia": "1390-1410 circa",
+    "da": 1390,
+    "a": 1410,
+    "fonti": "Soggetto, stemma, datazione e restauro del 1945-1946: Catalogo generale dei beni culturali, scheda ICCD2174080, che cita anche Sernagiotto 1871, Forlati 1950, Netto 1955 e 1979, Semenzato 1984. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "L. Coletti, *Treviso* (*Catalogo delle cose d’arte e di antichità d’Italia*), Roma 1935.",
+     "M. Botter, *Ornati a fresco di case trivigiane. Secoli XIII-XV*, Treviso 1955."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Edificio privato; la facciata si vede dalla strada.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-casa-dal-corno",
+  "nome": "Casa dal Corno",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6661,
+  "lon": 12.242,
+  "approx": true,
+  "kq": "Treviso casa dal Corno piazza del Duomo",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata: finti mattoni a losanghe",
+    "collocazione": "Facciata su piazza del Duomo.",
+    "autore": "Pittori di ambito trevigiano.",
+    "committenza": "Non documentata nelle fonti consultate.",
+    "soggetto": "Finti mattoni bicromi disposti a losanghe, con cornici dipinte e rosette attorno alle finestre.",
+    "iconografia": "È il motivo più diffuso sulle case trevigiane: il disegno del laterizio diventa una trama regolare, che la letteratura locale chiama «finta tappezzeria».",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Datazione, ambito e restauro del 1930 (L. Melchiori, M. Botter): Catalogo generale dei beni culturali, schede ICCD2173272 e ICCD2173283, che citano anche Sernagiotto 1870, Netto 1955, Bianchin 1981 e Bellieni 1986. La descrizione delle cornici è del curatore, dalle fotografie.",
+    "bib": [
+     "L. Coletti, *Treviso* (*Catalogo delle cose d’arte e di antichità d’Italia*), Roma 1935.",
+     "M. Botter, *Ornati a fresco di case trivigiane. Secoli XIII-XV*, Treviso 1955.",
+     "M. Botter, *Affreschi decorativi di antiche case trivigiane dal XIII al XV secolo*, Treviso 1979."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Edificio privato; la facciata si vede dalla strada.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/4192TrevisoCasaDalCorno.JPG",
+      "didascalia": "La facciata su piazza del Duomo",
+      "crediti": "Geobia / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/4214TrevisoCasaDalCorno.JPG",
+      "didascalia": "La facciata, particolare",
+      "crediti": "Geobia / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-casa-via-riccati",
+  "nome": "Casa di via Riccati 15 A, già del convento di Ognissanti",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6655,
+  "lon": 12.2385,
+  "approx": true,
+  "kq": "Treviso via Riccati 15",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata: finta tappezzeria con melograni",
+    "collocazione": "Facciata su via Riccati; la superficie dipinta è lunga circa 7 metri.",
+    "autore": "Pittori di ambito trevigiano.",
+    "committenza": "Nel Quattrocento la casa era del capitolo della cattedrale, che la affittava alla famiglia Serravalle.",
+    "soggetto": "Finta stoffa con motivi di melograno, chiusa da fasce geometriche a dentelli.",
+    "iconografia": "Il melograno è il motivo dominante dei velluti e dei damaschi del Quattrocento: qui la facciata imita direttamente un tessuto operato.",
+    "cronologia": "XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Soggetto, misure, passaggi di proprietà dal 1296 al 1582, scoperta del 1949 e restauro del 1951-1952 di Mario Botter: Catalogo generale dei beni culturali, scheda ICCD2148383, che cita Botter 1955, p. 40, figg. 29-31 e 35-37; Botter 1979, p. 146, figg. 57-58; Semenzato 1984, p. 66. Il confronto con i velluti è del curatore.",
+    "bib": [
+     "M. Botter, *Ornati a fresco di case trivigiane. Secoli XIII-XV*, Treviso 1955.",
+     "M. Botter, *Affreschi decorativi di antiche case trivigiane dal XIII al XV secolo*, Treviso 1979."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Sede della Guardia di Finanza; facciata visibile dalla strada.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-case-finto-parato",
+  "nome": "Case private con decorazioni a finto parato",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6665,
+  "lon": 12.2445,
+  "approx": true,
+  "kq": "Treviso case affrescate centro storico",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata a finti mattoni in losanghe, due varianti",
+    "collocazione": "Casa privata nel centro storico; la scheda di catalogo non ne pubblica l’indirizzo. Superficie dipinta di circa 8 × 10,60 metri.",
+    "autore": "Pittori di ambito trevigiano.",
+    "committenza": "Non documentata nelle fonti consultate.",
+    "soggetto": "Finti mattoni a losanghe in due disegni: losanghe scure vuote e losanghe chiare unite attorno a un quadrato scuro. A sinistra finte lesene e modanature con foglie d’acanto arricciate.",
+    "iconografia": "Documenta la forma trecentesca del finto parato cittadino.",
+    "cronologia": "XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Catalogo generale dei beni culturali, scheda ICCD2148271, che registra anche una proposta di datazione al XIX secolo; cita Botter 1979, p. 146, e Manzato 1982, p. 32.",
+    "bib": [
+     "M. Botter, *Affreschi decorativi di antiche case trivigiane dal XIII al XV secolo*, Treviso 1979."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Edificio privato; la facciata si vede dalla strada.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   },
+   {
+    "nome": "Facciata a losanghe di cordelline gialle con rosette",
+    "collocazione": "Casa privata nel centro storico, indirizzo non pubblicato dal catalogo; restano frammenti.",
+    "autore": "Pittori di ambito trevigiano.",
+    "committenza": "Non documentata nelle fonti consultate.",
+    "soggetto": "Finta stoffa a losanghe disegnate da cordelline gialle; in ciascuna una rosetta a quattro petali con nervature rosse e fogliame. Al centro della facciata era un emblema bernardiniano.",
+    "iconografia": "Il monogramma diffuso da san Bernardino era spesso dipinto sulle case come protezione: qui è posto su un fondo di finto tessuto.",
+    "cronologia": "XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Soggetto e restauro del 1957 di Mario Botter: Catalogo generale dei beni culturali, schede ICCD2148473 e ICCD2148475, che citano Botter 1979, p. 150. L’osservazione sul monogramma è del curatore.",
+    "bib": [
+     "M. Botter, *Affreschi decorativi di antiche case trivigiane dal XIII al XV secolo*, Treviso 1979."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Edificio privato; la facciata si vede dalla strada.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   },
+   {
+    "nome": "Portico con sirene, finti marmi e finto cassettonato",
+    "collocazione": "Portico di una casa privata, indirizzo non pubblicato dal catalogo. La pittura della facciata è scomparsa.",
+    "autore": "Pittori di ambito trevigiano.",
+    "committenza": "Non documentata nelle fonti consultate.",
+    "soggetto": "Fregio vegetale con sirene e finti marmi, largo circa 5,50 metri; finto cassettonato con fiori.",
+    "iconografia": "Le sirene tra i girali appartengono al repertorio antiquario entrato nella pittura domestica nella seconda metà del secolo.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Soggetti, misure e restauro del 1978 di Mario Botter: Catalogo generale dei beni culturali, schede ICCD2148207 e ICCD2148209, che rimandano alla tesi di laurea di E. Meneghetti, 1984-1985. Che le due schede riguardino la stessa casa è dedotto dal testo identico delle notizie. La lettura iconografica è del curatore.",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "Edificio privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "portobuffole-casa-gaia",
+  "nome": "Casa di Gaia da Camino",
+  "comune": "Portobuffolè",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.853838,
+  "lon": 12.538671,
+  "approx": false,
+  "kq": "Portobuffolè casa Gaia da Camino museo",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Primo piano: figure entro nicchie, guerrieri e castello",
+    "collocazione": "Sale e corridoio del primo piano.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Famiglia da Camino, secondo la tradizione; Gaia vi abitò tra il 1300 e il 1311.",
+    "soggetto": "Figure entro finte nicchie, interpretate come Arti, Lettere, Teologia, Filosofia, Matematica e Astronomia; guerrieri in armature ornate; il castello di Portobuffolè. Presso una finestra due figure monocrome, che la tradizione locale identifica con Tolberto e Gaia, e l’iscrizione P.E.F.",
+    "iconografia": "Le discipline del sapere e gli uomini d’arme convivono nello stesso apparato, secondo un programma che unisce studio e cavalleria. I nomi delle figure restano da verificare.",
+    "cronologia": "XIV secolo o XIV-XV secolo",
+    "da": 1300,
+    "a": 1450,
+    "fonti": "Soggetti e datazione al XIV-XV secolo: Regione Veneto, pagina «Casa Gaia» del portale Veneto Around Me; datazione al XIV secolo: Catalogo generale dei beni culturali, scheda ICCD14697429. Non è stato trovato in rete uno studio specifico sulle pitture; gli estremi numerici sono del curatore.",
+    "bib": [],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Museo; verificare gli orari, di norma nel fine settimana.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Portobuffol%C3%A8_FoNo.jpg/960px-Portobuffol%C3%A8_FoNo.jpg",
+      "didascalia": "La strada con la casa e le sue bifore",
+      "crediti": "Chfono / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "battaglia",
+     "paesaggio"
+    ]
+   },
+   {
+    "nome": "Piano superiore: Adamo ed Eva, città e barche",
+    "collocazione": "Piano superiore.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Famiglia da Camino, secondo la tradizione.",
+    "soggetto": "Adamo ed Eva, borghi fortificati con ponti levatoi e torri, barche e un cavaliere.",
+    "iconografia": "Le vedute con mura, acque e imbarcazioni richiamano la posizione del borgo, porto fluviale sul Livenza.",
+    "cronologia": "XIV secolo o XIV-XV secolo",
+    "da": 1300,
+    "a": 1450,
+    "fonti": "Soggetti: Regione Veneto, pagina «Casa Gaia» del portale Veneto Around Me. Il rapporto con il porto fluviale è un’osservazione del curatore.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo; verificare gli orari, di norma nel fine settimana.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "paesaggio",
+     "biblico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nola-santa-maria-jacobi",
+  "nome": "Santa Maria Jacobi, aula inferiore",
+  "comune": "Nola",
+  "prov": "NA",
+  "regione": "Campania",
+  "lat": 40.926,
+  "lon": 14.527,
+  "approx": true,
+  "kq": "Nola chiesa Santa Maria Jacobi via Santa Chiara",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Aula inferiore: Aristotele e Fillide, uccelli e stemmi",
+    "collocazione": "Aula inferiore e cappella del coro della chiesa delle clarisse; secondo il FAI lo spazio nacque come palazzo laico.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Niccolò Orsini, conte di Nola, secondo Di Cerbo.",
+    "soggetto": "In basso finti conci a doppia giuntura con uccelli, arbusti e roselline rosse; nel registro mediano girali che racchiudono pellicano, gazza, gru, anatra, ibis e upupa, e Aristotele cavalcato da Fillide sulla parete nord; in alto scudi della Santa Sede, degli Angiò, dei de Capua, dei Caracciolo e dei Sabrano. Nel coro gli scudi pendono da finti ganci. Il FAI segnala anche una scena di caccia con cani sulla parete destra.",
+    "iconografia": "Di Cerbo legge gli uccelli come esempi morali tratti dai bestiari e Aristotele e Fillide come ammonimento contro la lussuria e la superbia; collega gli scudi alla Compagnia del Nodo, l’ordine cavalleresco di Luigi di Taranto. È uno dei rari casi di soggetti cavallereschi e araldici in una chiesa femminile.",
+    "cronologia": "1354-1359 (Di Cerbo); tardo Duecento o età angioina (Solpietro)",
+    "da": 1290,
+    "a": 1359,
+    "fonti": "Registri, soggetti, stemmi, committenza e datazione al 1354-1359: Di Cerbo 2016, pp. 44-60, in particolare pp. 46-52. Origine come palazzo laico, scena di caccia e datazione più alta: A. Solpietro, articolo per il FAI, 13 aprile 2026. Le due cronologie non sono conciliate.",
+    "bib": [
+     "C. Di Cerbo, *La Compagnia del Nodo, o di Santo Spirito, e la committenza di Niccolò Orsini nella chiesa di Santa Maria Jacobi a Nola* (*1354-1359*), in “Intrecci d’arte. Dossier”, 1, 2016, pp. 44-60.",
+     "C. Di Cerbo, *L’insediamento francescano di Santa Chiara in Nola e la devozione a santa Maria Jacobi. Un’ipotesi di lettura*, in “Annali dell’Istituto Italiano per gli Studi Storici”, 23, 2008, pp. 109-215."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "In restauro; aperture occasionali.",
+    "foto": [
+     {
+      "src": "img/nola-santa-maria-jacobi/dicerbo-17.jpg",
+      "didascalia": "Aristotele e Fillide entro un girale",
+      "crediti": "Immagine tratta da C. Di Cerbo, La Compagnia del Nodo, in “Intrecci d’arte. Dossier”, 1, 2016, p. 51, fig. 17"
+     },
+     {
+      "src": "img/nola-santa-maria-jacobi/dicerbo-14.jpg",
+      "didascalia": "Girali con pellicano, gazza, gru e anatra",
+      "crediti": "Immagine tratta da C. Di Cerbo, La Compagnia del Nodo, in “Intrecci d’arte. Dossier”, 1, 2016, p. 49, fig. 14"
+     },
+     {
+      "src": "img/nola-santa-maria-jacobi/dicerbo-18.jpg",
+      "didascalia": "Finti conci con gazze e arbusti",
+      "crediti": "Immagine tratta da C. Di Cerbo, La Compagnia del Nodo, in “Intrecci d’arte. Dossier”, 1, 2016, p. 52, fig. 18"
+     },
+     {
+      "src": "img/nola-santa-maria-jacobi/dicerbo-04.jpg",
+      "didascalia": "Fianco meridionale dell’aula, i registri dipinti",
+      "crediti": "Immagine tratta da C. Di Cerbo, La Compagnia del Nodo, in “Intrecci d’arte. Dossier”, 1, 2016, p. 46, fig. 4"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "novella",
+     "fregi",
+     "caccia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scarperia-palazzo-vicari",
+  "nome": "Palazzo dei Vicari",
+  "comune": "Scarperia e San Piero",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.9965,
+  "lon": 11.3535,
+  "approx": true,
+  "kq": "Scarperia palazzo dei Vicari",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Atrio: stemmi dei vicari e delle podesterie",
+    "collocazione": "Atrio voltato e secondo atrio al piano terreno.",
+    "autore": "Pittori fiorentini non identificati.",
+    "committenza": "Vicari del Mugello, magistrati inviati da Firenze.",
+    "soggetto": "Pareti e volta coperte di stemmi dipinti entro cornici, tondi e formelle, con cimieri, leoni, draghi e figure; un ciclo di dieci scudi delle podesterie entro quadrilobi. Tra i vicari ricordati Tommaso degli Alberti, Matteo Palmieri, i Risaliti, i Della Stufa e i Pandolfini.",
+    "iconografia": "Ogni vicario lasciava la propria arma alla fine del mandato: l’atrio è un registro dipinto dei magistrati e insieme una carta araldica del territorio.",
+    "cronologia": "Dal 1423 alla fine del XV secolo, con aggiunte posteriori",
+    "da": 1423,
+    "a": 1499,
+    "fonti": "Ciclo delle podesterie, 1424-1443, e restauro del 1889 di Gaetano Bianchi: Catalogo generale dei beni culturali, scheda ICCD5180432 e schede collegate, che citano la *Descrizione* degli stemmi del 1902. La descrizione generale è del curatore, dalle fotografie; il restauro ottocentesco ha rinnovato molte parti.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Museo dei Ferri Taglienti e palazzo civico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Palazzo_dei_Vicari%2C_atrio.jpg/1280px-Palazzo_dei_Vicari%2C_atrio.jpg",
+      "didascalia": "L’atrio con le pareti e la volta dipinte",
+      "crediti": "Piero Mazzinghi / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Sala del Consiglio: fascia di stemmi",
+    "collocazione": "Sala del Consiglio, primo piano; fascia di circa 19 metri per 1.",
+    "autore": "Pittori fiorentini non identificati.",
+    "committenza": "Vicari del Mugello.",
+    "soggetto": "Stemmi entro cornici mistilinee, tra gli altri Salviati, Cappelli, Vespucci, Nobili, Ciai, Alberti, Lorini, Albizi e Antella; uno reca la data 1490.",
+    "iconografia": "Prosegue nella sala di governo la serie araldica dell’atrio.",
+    "cronologia": "XV secolo",
+    "da": 1430,
+    "a": 1499,
+    "fonti": "Famiglie, misure e datazione: Catalogo generale dei beni culturali, schede ICCD5180125 e ICCD5180228. La data 1490 si legge nella fotografia pubblicata.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Museo dei Ferri Taglienti e palazzo civico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Scarperia%2C_palazzo_dei_vicari%2C_interno%2C_salone_del_consiglio%2C_portale_con_stemma_05_scali.jpg/960px-Scarperia%2C_palazzo_dei_vicari%2C_interno%2C_salone_del_consiglio%2C_portale_con_stemma_05_scali.jpg",
+      "didascalia": "Stemmi dipinti sopra un portale della sala",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Scarperia%2C_palazzo_dei_vicari%2C_interno%2C_salone_del_consiglio%2C_portale_con_stemma_01_carducci.jpg/960px-Scarperia%2C_palazzo_dei_vicari%2C_interno%2C_salone_del_consiglio%2C_portale_con_stemma_01_carducci.jpg",
+      "didascalia": "Stemma datato 1490 sopra il portale Carducci",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pitigliano-palazzo-orsini",
+  "nome": "Palazzo Orsini",
+  "comune": "Pitigliano",
+  "prov": "GR",
+  "regione": "Toscana",
+  "lat": 42.6344,
+  "lon": 11.666,
+  "approx": true,
+  "kq": "Pitigliano palazzo Orsini museo",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Studio del conte: Totila e la galleria degli Orsini",
+    "collocazione": "Stanza detta degli Orsini o studio del conte, al piano superiore.",
+    "autore": "Pittore di Niccolò Orsini, senese; per Fattorini formato nell’ambiente del Vecchietta.",
+    "committenza": "Niccolò III Orsini, conte di Pitigliano.",
+    "soggetto": "Busti entro clipei in prospettiva con lacunari dipinti: Totila, identificato dall’iscrizione, un giovane biondo con berretto rosso e altri personaggi nei quali Alessi propone di riconoscere Niccolò III, la moglie Elena Conti, il cugino Giampaolo Orsini e uomini della corte. Attorno festoni di frutta, finte cornici e, in basso, un fregio con grifi affrontati e girali.",
+    "iconografia": "Alessi vi riconosce la ripresa in chiave familiare degli uomini famosi dipinti da Masolino per il cardinale Giordano Orsini a Monte Giordano: la storia universale diventa storia della casata. I grifi dipendono dal fregio del tempio di Antonino e Faustina, forse attraverso la cappella di Piazza a Siena.",
+    "cronologia": "Primi anni Settanta del XV secolo",
+    "da": 1470,
+    "a": 1475,
+    "fonti": "Personaggi proposti, modelli, autore e datazione: Fattorini 2013, che riassume Alessi 1994, in particolare pp. 234-241; l’iscrizione di Totila si legge nella fotografia. Le didascalie delle fotografie su Wikimedia Commons indicano invece il 1462.",
+    "bib": [
+     "C. Alessi, *La saga degli Orsini a Pitigliano come “contaminatio” familiare della “storia universale” di Monte Giordano*, in *Umanesimo a Siena. Letteratura, arti figurative, musica*, atti del convegno (Siena, 5-8 giugno 1991), a cura di E. Cioni e D. Fausti, Siena 1994, pp. 231-262.",
+     "G. Fattorini, *Francesco di Giorgio e la cultura urbinate nel “giro” degli Orsini*, in “Predella”, 30, 2013.",
+     "M. Mangiavacchi, *Recuperi e restauri. Pitigliano, palazzo Orsini*, 2009.",
+     "L. Gavillucci, *Arte, politica e potere intorno alla figura di Niccolò III Orsini di Pitigliano*, in “BTA. Bollettino Telematico dell’Arte”, 890, 21 marzo 2020."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Orsini; verificare gli orari.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Pitigliano%2C_palazzo_orsini%2C_interno%2C_studio_del_conte%2C_affreschi_con_medaglioni_di_totila_e_personalit%C3%A0_orsini%2C_1462%2C_03.jpg/1280px-Pitigliano%2C_palazzo_orsini%2C_interno%2C_studio_del_conte%2C_affreschi_con_medaglioni_di_totila_e_personalit%C3%A0_orsini%2C_1462%2C_03.jpg",
+      "didascalia": "Busto di giovane entro clipeo e fregio con grifi",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Pitigliano%2C_palazzo_orsini%2C_interno%2C_studio_del_conte%2C_affreschi_con_medaglioni_di_totila_e_personalit%C3%A0_orsini%2C_1462%2C_13.jpg/960px-Pitigliano%2C_palazzo_orsini%2C_interno%2C_studio_del_conte%2C_affreschi_con_medaglioni_di_totila_e_personalit%C3%A0_orsini%2C_1462%2C_13.jpg",
+      "didascalia": "Totila, «fragellum Dei»",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "storia",
+     "antico",
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Sala d’armi: panoplie e imprese",
+    "collocazione": "Sala al primo piano.",
+    "autore": "Stesso cantiere dello studio del conte, secondo Fattorini.",
+    "committenza": "Niccolò III Orsini, conte di Pitigliano.",
+    "soggetto": "Fregio con teste entro girali e finte cornici; sotto, scudi, spade, faretre ed elmi appesi con nastri a festoni di frutta, con le armi Orsini e l’aquila scaccata dei Conti.",
+    "iconografia": "Le armi appese celebrano il mestiere del conte, condottiero, e il matrimonio con Elena Conti; il confronto è con gli apparati militari di Urbino.",
+    "cronologia": "1470-1490 circa",
+    "da": 1470,
+    "a": 1490,
+    "fonti": "Soggetti e rapporto con lo studio: Fattorini 2013; stemma Orsini-Conti e confronto con Urbino: Gavillucci 2020. La descrizione del fregio è del curatore, dalla fotografia.",
+    "bib": [
+     "G. Fattorini, *Francesco di Giorgio e la cultura urbinate nel “giro” degli Orsini*, in “Predella”, 30, 2013.",
+     "L. Gavillucci, *Arte, politica e potere intorno alla figura di Niccolò III Orsini di Pitigliano*, in “BTA. Bollettino Telematico dell’Arte”, 890, 21 marzo 2020.",
+     "M. Mangiavacchi, *Recuperi e restauri. Pitigliano, palazzo Orsini*, 2009."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Orsini; verificare gli orari.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Pitigliano%2C_palazzo_orsini%2C_interno%2C_sala_araldica_del_xv-xvi_secolo_01.jpg/1280px-Pitigliano%2C_palazzo_orsini%2C_interno%2C_sala_araldica_del_xv-xvi_secolo_01.jpg",
+      "didascalia": "Il fregio e le armi appese",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "antico",
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Salone del primo piano: imprese degli Orsini",
+    "collocazione": "Salone al primo piano.",
+    "autore": "Pittore di Niccolò Orsini o collaboratori.",
+    "committenza": "Niccolò III Orsini, conte di Pitigliano.",
+    "soggetto": "Finto cassettonato rosso con rosette e, su una targa, due mani che stringono una corona di spine attorno alla rosa degli Orsini; festoni e cornici all’antica. Un altro fregio, staccato, unisce il compasso con il motto «Tempus, ordo, numerus et mensura» e il collare chiodato con la rosa.",
+    "iconografia": "Le imprese traducono in immagini le virtù del signore: misura, ordine e costanza.",
+    "cronologia": "1470-1490 circa",
+    "da": 1470,
+    "a": 1490,
+    "fonti": "Motto, compasso e collare: Fattorini 2013. Descrizione della targa e del cassettonato: curatore, dalla fotografia; date indicate dalla didascalia di Wikimedia Commons. La lettura delle imprese è del curatore.",
+    "bib": [
+     "G. Fattorini, *Francesco di Giorgio e la cultura urbinate nel “giro” degli Orsini*, in “Predella”, 30, 2013.",
+     "M. Mangiavacchi, *Recuperi e restauri. Pitigliano, palazzo Orsini*, 2009."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Orsini; verificare gli orari.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Pitigliano%2C_palazzo_orsini%2C_interno%2C_primo_piano%2C_salone_con_affreschi_frammentari_del_1470-1490_ca._03_emblemi_orsini.jpg/960px-Pitigliano%2C_palazzo_orsini%2C_interno%2C_primo_piano%2C_salone_con_affreschi_frammentari_del_1470-1490_ca._03_emblemi_orsini.jpg",
+      "didascalia": "Impresa delle mani con la corona di spine e la rosa",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "antico",
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Sala dei Trionfi o dello Zodiaco",
+    "collocazione": "Volta dell’ambiente d’ingresso del museo.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Orsini di Pitigliano.",
+    "soggetto": "Grande ruota con i segni dello zodiaco e, al centro, carri dei pianeti; lungo il bordo una greca. Nelle lunette medaglioni con ritratti e storie degli Orsini. Le pitture sono molto ridipinte.",
+    "iconografia": "Il cielo e la casata sono messi in parallelo, come in altre sale di condottieri del tardo Quattrocento.",
+    "cronologia": "1488-1494 (Gavillucci); 1515-1520 circa (Fattorini)",
+    "da": 1488,
+    "a": 1519,
+    "fonti": "Datazione al 1488-1494, fondata sullo stemma Farnese: Gavillucci 2020; datazione alla seconda metà degli anni Dieci del Cinquecento per il gusto raffaellesco: Fattorini 2013. Se si accetta la seconda, la sala esce dai limiti cronologici dell’atlante: è inserita perché la data è discussa.",
+    "bib": [
+     "G. Fattorini, *Francesco di Giorgio e la cultura urbinate nel “giro” degli Orsini*, in “Predella”, 30, 2013.",
+     "L. Gavillucci, *Arte, politica e potere intorno alla figura di Niccolò III Orsini di Pitigliano*, in “BTA. Bollettino Telematico dell’Arte”, 890, 21 marzo 2020."
+    ],
+    "extra": [],
+    "motivo": "mesi",
+    "visitabile": "Sì",
+    "visita": "Museo di Palazzo Orsini; verificare gli orari.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Pitigliano%2C_palazzo_orsini%2C_interno%2C_androne%2C_trionfi_orsini_e_zodiaco%2C_xv_secolo_%28ma_molto_ridipinto%29_02.jpg/1280px-Pitigliano%2C_palazzo_orsini%2C_interno%2C_androne%2C_trionfi_orsini_e_zodiaco%2C_xv_secolo_%28ma_molto_ridipinto%29_02.jpg",
+      "didascalia": "La volta con la ruota dello zodiaco",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "cosmo",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roma-palazzo-nardini",
+  "nome": "Palazzo Nardini o del Governo Vecchio",
+  "comune": "Roma",
+  "prov": "RM",
+  "regione": "Lazio",
+  "lat": 41.8985,
+  "lon": 12.4703,
+  "approx": true,
+  "kq": "Roma palazzo Nardini via del Governo Vecchio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia: Convito di Baldassarre",
+    "collocazione": "Salone al pianterreno, in origine loggia aperta e atrio del palazzo; murato dopo un crollo del 1541.",
+    "autore": "Non documentato. Sono stati proposti Perugino, Filippino Lippi, Jacopo Ripanda e Antonio del Massaro detto il Pastura.",
+    "committenza": "Cardinale Stefano Nardini.",
+    "soggetto": "Grande scena monocroma su base di terra verde: Baldassarre al centro della tavola alza l’indice, i convitati portano copricapi esotici, ai lati i servitori e, a destra, vasellame; al centro un cartiglio con «Mane Thechel Phares».",
+    "iconografia": "Il banchetto interrotto dalla scritta divina, posto all’ingresso della casa di un cardinale, ammonisce contro l’abuso dei beni e del potere.",
+    "cronologia": "1475-1481 circa",
+    "da": 1475,
+    "a": 1481,
+    "fonti": "Sala, tecnica, soggetto, scoperta nel cantiere di A. Forcellino e graffito del 1477: Giannini 2025; datazione al 1479-1481 e altri nomi: Il Giornale dell’Arte; ipotesi Pastura: F. Salvemini, in Archeomatica, 28 agosto 2025. La lettura morale è del curatore.",
+    "bib": [
+     "F. Giannini, *L’affresco del ’400 riscoperto e le ultime novità dal cantiere di Palazzo Nardini a Roma*, in “Finestre sull’Arte”, 19 aprile 2025."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Palazzo in restauro; verificare l’apertura.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Jan_Miel_-_The_Courtyard_of_Palazzo_Nardini_in_Rome.jpg",
+      "didascalia": "Il cortile del palazzo in un dipinto di Jan Miel, XVII secolo",
+      "crediti": "Jan Miel / Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "biblico"
+    ]
+   },
+   {
+    "nome": "Piano nobile: storie di Davide, Saul e Gionata",
+    "collocazione": "Sala nell’angolo destro del cortile, nel nucleo più antico; oggi divisa in altezza da un solaio.",
+    "autore": "Magister Petrus, attivo a Subiaco e a Trevi nel Lazio, secondo Petrocchi.",
+    "committenza": "Cardinale Stefano Nardini, il cui stemma è al centro del fregio.",
+    "soggetto": "Trabeazione bicroma con girali d’acanto, festoni e stemma. Sotto, entro portici, due messaggeri armati, due figure nude in preghiera riconosciute come Davide e Samuele, e la mensa di Saul con Gionata che scocca la freccia per avvisare l’amico.",
+    "iconografia": "Episodi del primo libro di Samuele, capitoli 19-20: la gelosia del re e l’amicizia fedele. Petrocchi sottolinea il contrasto fra il fregio classico e le figure ancora tardogotiche, eccezionale nella Roma di Sisto IV.",
+    "cronologia": "1475-1480 circa",
+    "da": 1475,
+    "a": 1480,
+    "fonti": "Soggetti, collocazione, datazione e attribuzione: Petrocchi 2006, con figure consultabili in linea nell’articolo.",
+    "bib": [
+     "S. Petrocchi, *Pittura tardogotica a Roma: gli affreschi ritrovati di palazzo Nardini*, in “BTA. Bollettino Telematico dell’Arte”, 428, 19 aprile 2006.",
+     "T. Strinati, *Brevi note sui restauri di Palazzo Nardini a Roma*, in “MonumentidiRoma”, 1, 2003, pp. 35-43."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Palazzo in restauro; verificare l’apertura.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "biblico",
+     "fregi",
+     "araldica"
     ]
    }
   ]
