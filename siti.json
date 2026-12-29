@@ -27807,5 +27807,117 @@
     ]
    }
   ]
+ },
+ {
+  "id": "pescia-palazzo-vicario",
+  "nome": "Palazzo del Vicario",
+  "comune": "Pescia",
+  "prov": "PT",
+  "regione": "Toscana",
+  "lat": 43.9015,
+  "lon": 10.6895,
+  "approx": true,
+  "kq": "Pescia palazzo del Vicario piazza Mazzini",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Stemmi dei vicari fiorentini con elmi e cimieri",
+    "collocazione": "Scale, ufficio del sindaco e sale del palazzo; alcuni dipinti furono staccati nei lavori del 1936-1938.",
+    "autore": "Pittori toscani non identificati.",
+    "committenza": "Vicari inviati da Firenze: Lorenzo di Bernardo Cigliamochi (1409), Duccio di Taddeo Mancini (1432), Matteo di Giovanni Corsini (1454), Bernardo di Pazzino Lucalberti (1478).",
+    "soggetto": "Grandi pannelli araldici. Il più antico, del 1409, mostra su fondo rosso lo scudo d’oro a tre fasce di vaio con elmo e cimiero a forma di uccello dalla testa umana, tra la croce del Popolo e il giglio di Firenze, entro bordi a stelle e fiori. Quello attribuito ai Corsini ha una colomba con il motto «Fides» sotto una finta cornice a dentelli. Sulla cappa di un camino le armi dei da Filicaia.",
+    "iconografia": "La serie documenta un secolo di governo fiorentino in Valdinievole: l’arma del vicario è dipinta come un’impresa da torneo, sempre accompagnata dalle insegne della Dominante.",
+    "cronologia": "1409-1478",
+    "da": 1409,
+    "a": 1478,
+    "fonti": "Identificazione e date: Catalogo generale dei beni culturali, schede ICCD5112345 (Cigliamochi, 1409), ICCD5112347 (Mancini, 1432), ICCD5112349 (Corsini, 1454), ICCD5112341 (da Filicaia, 1440-1460), ICCD5112355 (Lucalberti, 1478). Il riconoscimento dei due pannelli nelle fotografie è del curatore, dal confronto con le descrizioni del catalogo.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Sede del Comune; accesso negli orari degli uffici.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pescia%2C_palazzo_del_vicario%2C_interno%2C_stemma_del_xiv-xv_secolo.jpg/960px-Pescia%2C_palazzo_del_vicario%2C_interno%2C_stemma_del_xiv-xv_secolo.jpg",
+      "didascalia": "Stemma d’oro a tre fasce di vaio, riferibile al vicario Cigliamochi, 1409",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Pescia%2C_palazzo_del_vicario%2C_interno%2C_stemma_06.jpg/960px-Pescia%2C_palazzo_del_vicario%2C_interno%2C_stemma_06.jpg",
+      "didascalia": "Elmo con colomba e motto «Fides», riferibile al vicario Corsini, 1454",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Volta del Sacrario dei Caduti: ghirlande con stemmi",
+    "collocazione": "Piccola sala voltata, dal 1936-1938 Sacrario dei Caduti.",
+    "autore": "Pittori toscani non identificati.",
+    "committenza": "Vicari fiorentini delle famiglie Pitti, Davanzati, Pescioni e de’ Nobili.",
+    "soggetto": "Stemmi a testa di cavallo entro ghirlande di melograni legate da nastri, con cartigli: Pitti (1481), Davanzati, Pescioni (1492-1493), de’ Nobili (1497, con i nomi dei vicari della famiglia dal 1393).",
+    "iconografia": "Alla fine del secolo l’elmo cavalleresco lascia il posto alla ghirlanda all’antica, sul modello delle robbiane.",
+    "cronologia": "1481-1500 circa, con aggiunte del primo Cinquecento",
+    "da": 1481,
+    "a": 1499,
+    "fonti": "Catalogo generale dei beni culturali, schede ICCD5112281, ICCD5112289, ICCD5112293, ICCD5112295, ICCD5112305 e ICCD5112307, che citano Giusti 1978, p. 62. Restauro del 1936-1938. Il confronto con le robbiane è del curatore.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Sede del Comune; accesso negli orari degli uffici.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-casa-coghetto",
+  "nome": "Casa Coghetto",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.668,
+  "lon": 12.2475,
+  "approx": true,
+  "kq": "Treviso Casa Coghetto San Parisio",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Finto parato con archetti polilobati e melograni",
+    "collocazione": "Edificio dell’ex convento dei Santi Parisio e Cristina.",
+    "autore": "Pittori di ambito trevigiano.",
+    "committenza": "Non documentata nelle fonti consultate.",
+    "soggetto": "Archetti ogivali polilobati che racchiudono il melograno, con motivi architettonici.",
+    "iconografia": "La maglia di archetti con il melograno al centro è lo schema dei velluti operati del Quattrocento.",
+    "cronologia": "XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Soggetto, datazione e restauro del 1954-1966: Catalogo generale dei beni culturali, scheda ICCD2174162, che cita Botter 1979, tav. 46; Netto 1979, p. 59; Polignano 1986. Il confronto con i velluti è del curatore; la posizione sulla mappa è indicativa.",
+    "bib": [
+     "M. Botter, *Ornati a fresco di case trivigiane. Secoli XIII-XV*, Treviso 1955.",
+     "M. Botter, *Affreschi decorativi di antiche case trivigiane dal XIII al XV secolo*, Treviso 1979."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "Edificio privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
  }
 ]
