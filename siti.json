@@ -27924,5 +27924,168 @@
     ]
    }
   ]
+ },
+ {
+  "id": "todi-palazzo-atti-via-del-monte",
+  "nome": "Palazzetto degli Atti, via del Monte",
+  "comune": "Todi",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 42.7822,
+  "lon": 12.4066,
+  "approx": true,
+  "kq": "Todi via del Monte affreschi Meleagro",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Salone al piano terra: storie di Meleagro e Atalanta",
+    "collocazione": "Fascia dipinta lungo le pareti del salone, oltre trenta metri lineari, e arco decorato sui due lati.",
+    "autore": "Pittore non identificato, forse di cultura perugina.",
+    "committenza": "Attribuita alla famiglia degli Atti, a cui il palazzetto è ricondotto dagli storici locali.",
+    "soggetto": "La favola di Meleagro, dal libro VIII delle Metamorfosi di Ovidio: la nascita dell’eroe, la morte del cinghiale calidonio, il dono della pelle ad Atalanta, Altea che getta nel fuoco il tizzone. Nella stessa sala la storia di Tideo e Melanippo, tre teste femminili e un condottiero con elmo. Le figure portano il nome dipinto sotto di sé.",
+    "iconografia": "Il mito è narrato per intero, in riquadri separati da colline, castelli e vedute di città: una scelta precoce, perché nei palazzi le Metamorfosi si diffondono soprattutto nel Cinquecento.",
+    "cronologia": "Fine del XV - inizio del XVI secolo",
+    "da": 1490,
+    "a": 1499,
+    "fonti": "Soggetto, struttura, datazione e proprietà: «Il Tam Tam», 14 maggio 2016, in occasione della presentazione dei restauri con F. Marcelli; soggetti di Tideo e delle teste, iscrizioni: «Sottobanco», 15 marzo 2019. Restauro di M. Castrichini. Non è stato trovato uno studio scientifico: il dato va verificato. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Proprietà del Comune di Todi.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "caccia",
+     "amore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "arezzo-palazzo-pretorio",
+  "nome": "Palazzo Pretorio",
+  "comune": "Arezzo",
+  "prov": "AR",
+  "regione": "Toscana",
+  "lat": 43.4664,
+  "lon": 11.8836,
+  "approx": true,
+  "kq": "Arezzo Palazzo Pretorio via dei Pileati stemmi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Stemmi degli ufficiali fiorentini",
+    "collocazione": "Pianterreno, ex cappella (Ginori); primo piano o pianerottolo (Canigiani).",
+    "autore": "Pittori di ambito toscano.",
+    "committenza": "Federico Ginori, 1423 circa; Simone d’Antonio Canigiani, capitano nel 1454.",
+    "soggetto": "Due grandi affreschi araldici, larghi tra i quattro e i cinque metri. Nel primo lo stemma Ginori è accompagnato da quello di Firenze e da quello aretino della croce; nel secondo sono le armi dei Canigiani.",
+    "iconografia": "Le insegne della Dominante e della città soggetta affiancano quelle dell’ufficiale in carica, come negli altri palazzi del dominio fiorentino.",
+    "cronologia": "1423 circa e 1454 circa",
+    "da": 1423,
+    "a": 1454,
+    "fonti": "Soggetti, date e misure: Catalogo generale dei beni culturali, schede ICCD4911410 (Ginori) e ICCD4911412 (Canigiani), compilate da L.E. Fornasari nel 1996. Il catalogo indica un cattivo stato di conservazione.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Sede della Biblioteca Città di Arezzo.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Palacio_Pretorio%2C_Arezzo%2C_Italia%2C_2022-09-17%2C_DD_65-67_HDR.jpg/960px-Palacio_Pretorio%2C_Arezzo%2C_Italia%2C_2022-09-17%2C_DD_65-67_HDR.jpg",
+      "didascalia": "Veduta dell’edificio",
+      "crediti": "Diego Delso / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "san-giovanni-valdarno-palazzo-pretorio",
+  "nome": "Palazzo Pretorio (palazzo d’Arnolfo)",
+  "comune": "San Giovanni Valdarno",
+  "prov": "AR",
+  "regione": "Toscana",
+  "lat": 43.5645,
+  "lon": 11.5327,
+  "approx": true,
+  "kq": "San Giovanni Valdarno Palazzo d'Arnolfo stemmi dipinti",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Atrio e volte: stemmi dipinti dei vicari",
+    "collocazione": "Pareti e volte del piano terra.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Vicari inviati da Firenze, dall’istituzione del vicariato nel 1409.",
+    "soggetto": "Affreschi e stemmi dipinti del Quattrocento, tra le insegne in pietra e in terracotta invetriata che arrivano al Settecento; in tutto circa duecentocinquanta.",
+    "iconografia": "Come a Scarperia, Certaldo e Pescia, il palazzo del vicario diventa un registro dipinto degli ufficiali fiorentini.",
+    "cronologia": "XV secolo, con aggiunte successive",
+    "da": 1409,
+    "a": 1499,
+    "fonti": "Datazione al Quattrocento: Comune di San Giovanni Valdarno, pagina sul palazzo. Vicariato del 1409: «Valdarno Post». Numero degli stemmi: Visit Tuscany. Mancano nelle fonti consultate le identificazioni dei singoli stemmi dipinti.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Museo delle Terre Nuove.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2018_San_Giovanni_Valdarno_arezzo_138.jpg/960px-2018_San_Giovanni_Valdarno_arezzo_138.jpg",
+      "didascalia": "Stemmi dei vicari, dipinti e in pietra, di epoche diverse",
+      "crediti": "Stefano Sansavini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-palagio-parte-guelfa",
+  "nome": "Palagio di Parte Guelfa",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7702,
+  "lon": 11.2523,
+  "approx": true,
+  "kq": "Firenze Palagio di Parte Guelfa androne primo piano",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Androne del primo piano: onde e foglie d’acanto",
+    "collocazione": "Primo piano, androne, parete destra.",
+    "autore": "Pittori fiorentini non identificati.",
+    "committenza": "Capitani di Parte Guelfa.",
+    "soggetto": "Due strati sovrapposti. Sotto, onde multicolori con fasce, rosette e rombi, del palazzo trecentesco; sopra, riquadri geometrici con foglie d’acanto.",
+    "iconografia": "Un piccolo frammento che mostra il cambio di gusto tra i due secoli. Il finto parato che dà il nome alla vicina sala dei Drappeggi è invece un rifacimento neogotico.",
+    "cronologia": "1323-1380 e 1413-1418 circa",
+    "da": 1323,
+    "a": 1418,
+    "fonti": "Descrizione e datazione dei due strati: Catalogo generale dei beni culturali, schede ICCD14241366 e ICCD14241397, che citano Lenzi 1928, pp. 211-212. Restauro di A. Lenzi, 1921-1923. Sulla sala dei Drappeggi: voce «Palagio di Parte Guelfa» di Wikipedia.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Sale concesse dal Comune di Firenze per eventi.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
+   }
+  ]
  }
 ]
