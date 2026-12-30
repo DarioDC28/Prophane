@@ -20513,7 +20513,7 @@
  },
  {
   "id": "avignone-livrea-rue-du-gal",
-  "nome": "Livrea di rue du Gal",
+  "nome": "Livrea di Guillaume d’Aigrefeuille, rue du Gal",
   "comune": "Avignone",
   "prov": "",
   "regione": "Provenza (Francia)",
@@ -20526,18 +20526,19 @@
   "ambienti": [
    {
     "nome": "Sala con fregio di caccia e pesca",
-    "collocazione": "Avignone, edificio di rue du Gal appartenuto a un’antica livrea cardinalizia; in un altro ambiente, già cappella, una Carità di san Martino e una Crocifissione di mano italiana.",
+    "collocazione": "Avignone, edificio di rue du Gal appartenuto a un’antica livrea cardinalizia; in un altro ambiente, già cappella, una Carità di san Martino e una Crocifissione di mano italiana. Il fregio di caccia è oggi al numero 38 di boulevard Saint-Michel.",
     "autore": "Pittori francesi.",
-    "committenza": "Cardinale non identificato.",
+    "committenza": "Cardinale Guillaume d’Aigrefeuille il Vecchio, il cui stemma è nella fila di scudi.",
     "soggetto": "Fregio con animali in corsa (lepri, cani) su fondo rosso e azzurro fra alberi stilizzati, sopra fasce a losanghe e una fila di scudi araldici.",
     "iconografia": "Castelnuovo cita le pitture di rue du Gal tra le prove che nelle livree lavoravano gli stessi maestri francesi e italiani del palazzo papale: ai francesi la caccia, agli italiani la Crocifissione.",
-    "cronologia": "Metà del XIV secolo circa",
-    "da": 1330,
-    "a": 1370,
-    "fonti": "Edificio, soggetti e mani: Castelnuovo 1991; attribuzione e illustrazioni: Castelnuovo 1996, p. 88, figg. 27-28; datazione approssimativa per analogia con le altre livree del periodo papale.",
+    "cronologia": "1360 circa",
+    "da": 1350,
+    "a": 1369,
+    "fonti": "Edificio, soggetti e mani: Castelnuovo 1991; attribuzione e illustrazioni: Castelnuovo 1996, p. 88, figg. 27-28; committente, data e collocazione attuale: Hayez 2012, p. 185, fig. 8, che pubblica lo stesso dipinto come decorazione del palazzo di Guillaume I d’Aigrefeuille. L’identità dei due è stata riconosciuta dalla redazione confrontando le immagini.",
     "bib": [
      "E. Castelnuovo, *La pittura di Avignone capitale*, in *Roma, Napoli, Avignone. Arte di curia, arte di corte 1300-1377*, a cura di A. Tomei, Torino 1996, pp. 57-91.",
-     "E. Castelnuovo, ad vocem *Avignone*, in *Enciclopedia dell’Arte Medievale*, 2, Roma 1991."
+     "E. Castelnuovo, ad vocem *Avignone*, in *Enciclopedia dell’Arte Medievale*, 2, Roma 1991.",
+     "J. Hayez, *Il migrante e il padrone. Il palazzo nella vita di Francesco Datini*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 169 ss."
     ],
     "extra": [],
     "motivo": "racconto",
@@ -21533,7 +21534,11 @@
      "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
      "*Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
      "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
-     "E. Zappasodi, *L’autunno del Medioevo a Perugia. La pittura da Gentile da Fabriano a Benedetto Bonfigli*, in *L’autunno del Medioevo in Umbria. Cofani nuziali in gesso dorato e una bottega perugina dimenticata*, catalogo della mostra (Perugia, 2019-2020), a cura di A. De Marchi e M. Mazzalupi, Cinisello Balsamo 2019."
+     "E. Zappasodi, *L’autunno del Medioevo a Perugia. La pittura da Gentile da Fabriano a Benedetto Bonfigli*, in *L’autunno del Medioevo in Umbria. Cofani nuziali in gesso dorato e una bottega perugina dimenticata*, catalogo della mostra (Perugia, 2019-2020), a cura di A. De Marchi e M. Mazzalupi, Cinisello Balsamo 2019.",
+     "C. Galassi, *Il “cantiere” di Palazzo Trinci alla luce delle recenti acquisizioni documentarie*, in *Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
+     "L. Lametti, *Palazzo Trinci a Foligno: origine, struttura, storia e stile di una dimora signorile dell’inizio del XV secolo*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 307-402.",
+     "C. Vadée, *Gli affreschi di Palazzo Trinci e la pittura folignate tra Trecento e Quattrocento*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 403-427.",
+     "D. Blume, *Astrologia e antichità. Per una iconologia degli affreschi nel Palazzo Trinci*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 431-446."
     ],
     "extra": [],
     "motivo": "racconto",
@@ -21578,21 +21583,25 @@
     ]
    },
    {
-    "nome": "Sala delle Arti liberali e dei Pianeti (camera delle Rose)",
+    "nome": "Sala delle Arti liberali e dei Pianeti (camera delle Rose o delle Stelle)",
     "collocazione": "Primo piano, camera adiacente alla loggia.",
     "autore": "Gentile da Fabriano e bottega, sulla base delle ricevute di pagamento dell’agosto 1411 e del gennaio 1412 viste nel Settecento da Ludovico Coltellini. Salmi, nel 1919, pensava invece all’ambito di Ottaviano Nelli.",
     "committenza": "Ugolino III Trinci, signore di Foligno.",
     "soggetto": "Le sette Arti liberali in trono con la Filosofia, ciascuna in un’edicola gotica; i sette Pianeti alternati a tondi con le età dell’uomo; nello zoccolo un finto drappo fiorito.",
-    "iconografia": "Il sapere, i cieli e il corso della vita sono messi in rapporto in un solo ambiente. Gli epigrammi dipinti spiegavano ogni figura.",
+    "iconografia": "Il sapere, i cieli e il corso della vita sono messi in rapporto in un solo ambiente, usato forse come studio e biblioteca. Il nome è discusso: per Lametti è la «camera rosarum» citata dal 1427, così detta per le rose dipinte sotto il soffitto, che possono alludere alla rosa d’oro donata a Ugolino da Bonifacio IX; per Blume è la «camera delle Stelle» dell’inventario del 1458.",
     "cronologia": "1411-1412",
     "da": 1411,
     "a": 1412,
-    "fonti": "Soggetti, disposizione ed epigrammi: Salmi 1919; attribuzione e cronologia: Benazzi, Mancini 2001 e Caleca, Toscano 2009.",
+    "fonti": "Soggetti, disposizione ed epigrammi: Salmi 1919; attribuzione e cronologia: Benazzi, Mancini 2001 e Caleca, Toscano 2009; nome, uso e fregio con le rose: Lametti 1989, pp. 327-328; inventario del 1458 e lettura astrologica: Blume 1989, pp. 440-446.",
     "bib": [
      "M. Salmi, *Gli affreschi del Palazzo Trinci a Foligno*, in “Bollettino d’arte”, 13, 1919, pp. 139-180.",
      "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
      "*Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
-     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "C. Galassi, *Il “cantiere” di Palazzo Trinci alla luce delle recenti acquisizioni documentarie*, in *Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
+     "L. Lametti, *Palazzo Trinci a Foligno: origine, struttura, storia e stile di una dimora signorile dell’inizio del XV secolo*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 307-402.",
+     "C. Vadée, *Gli affreschi di Palazzo Trinci e la pittura folignate tra Trecento e Quattrocento*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 403-427.",
+     "D. Blume, *Astrologia e antichità. Per una iconologia degli affreschi nel Palazzo Trinci*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 431-446."
     ],
     "extra": [],
     "motivo": "racconto",
@@ -21628,6 +21637,11 @@
       "src": "img/foligno-palazzo-trinci/arti-grammatica.jpg",
       "didascalia": "La Grammatica nel 1919",
       "crediti": "Immagine tratta da M. Salmi, Gli affreschi del Palazzo Trinci a Foligno, in “Bollettino d’arte”, 13, 1919, fig. 6"
+     },
+     {
+      "src": "img/foligno-palazzo-trinci/camera-rose.jpg",
+      "didascalia": "Il fregio con le rose sotto il soffitto",
+      "crediti": "Immagine tratta da Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci, II, Perugia 1989, fot. 30"
      }
     ],
     "perduto": false,
@@ -21647,11 +21661,13 @@
     "cronologia": "1407 circa (età dell’uomo a monocromo); 1411-1412 circa (Prodi)",
     "da": 1407,
     "a": 1412,
-    "fonti": "Personaggi, iscrizioni francesi e descrizione: Salmi 1919, pp. 156-160; due fasi e proposte attributive: Benazzi, Mancini 2001; Dunlop 2009.",
+    "fonti": "Personaggi, iscrizioni francesi e descrizione: Salmi 1919, pp. 156-160; due fasi e proposte attributive: Benazzi, Mancini 2001; Dunlop 2009; storia delle attribuzioni dei monocromi (Boskovits a Giovanni di Corraduccio, Fratini ad Andrea di Cagno, Mancini e Benazzi a Paolo Nocchi): Picchiarelli 2009, p. 172; Prodi e modelli francesi: Vadée 1989, pp. 420-421.",
     "bib": [
      "M. Salmi, *Gli affreschi del Palazzo Trinci a Foligno*, in “Bollettino d’arte”, 13, 1919, pp. 139-180.",
      "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
-     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "C. Vadée, *Gli affreschi di Palazzo Trinci e la pittura folignate tra Trecento e Quattrocento*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 403-427.",
+     "V. Picchiarelli, *Prima di Gentile: alcune ipotesi sui monocromi della Logia Nova, l’identità di Paolo Nocchi e l’attività di Francesco da Fiano*, in *Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009, pp. 161-190."
     ],
     "extra": [],
     "motivo": "racconto",
@@ -21704,7 +21720,10 @@
      "M.M. Donato, *Gli eroi romani tra storia ed “exemplum”. I primi cicli umanistici di Uomini Famosi*, in *Memoria dell’antico nell’arte italiana*, a cura di S. Settis, II, I generi e i temi ritrovati, Torino 1985, pp. 95-152.",
      "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
      "*Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
-     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "C. Galassi, *Il “cantiere” di Palazzo Trinci alla luce delle recenti acquisizioni documentarie*, in *Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009.",
+     "L. Lametti, *Palazzo Trinci a Foligno: origine, struttura, storia e stile di una dimora signorile dell’inizio del XV secolo*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 307-402.",
+     "D. Blume, *Astrologia e antichità. Per una iconologia degli affreschi nel Palazzo Trinci*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 431-446."
     ],
     "extra": [],
     "motivo": "racconto",
@@ -21756,7 +21775,7 @@
    },
    {
     "nome": "Sala di Sisto IV: soffitto araldico",
-    "collocazione": "Primo piano.",
+    "collocazione": "Piano nobile, in cima alla scala: è la «sala grande capo la scala» dei documenti, in origine una loggia aperta verso le scale.",
     "autore": "Pittore non identificato.",
     "committenza": "Governo pontificio sotto Sisto IV della Rovere, dopo la fine della signoria dei Trinci.",
     "soggetto": "Soffitto ligneo dipinto con le armi di papa Sisto IV.",
@@ -21764,19 +21783,84 @@
     "cronologia": "1477-1482",
     "da": 1477,
     "a": 1482,
-    "fonti": "Datazione e committenza: Benazzi, Mancini 2001; stemmi di Sisto IV nella Sala dei Giganti verso il 1477: Galassi 1990, p. 156.",
+    "fonti": "Datazione e committenza: Benazzi, Mancini 2001; stemmi di Sisto IV nella Sala dei Giganti verso il 1477: Galassi 1990, p. 156; nome antico e forma originaria: Lametti 1989, p. 332; identificazione con l’inventario del 1458: Blume 1989, p. 432.",
     "bib": [
      "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001.",
-     "C. Galassi, *La Sala dei Giganti di Palazzo Trinci: iconologia di un ciclo “politico”*, in “Bollettino storico della città di Foligno”, 14, 1990, pp. 155-182."
+     "C. Galassi, *La Sala dei Giganti di Palazzo Trinci: iconologia di un ciclo “politico”*, in “Bollettino storico della città di Foligno”, 14, 1990, pp. 155-182.",
+     "L. Lametti, *Palazzo Trinci a Foligno: origine, struttura, storia e stile di una dimora signorile dell’inizio del XV secolo*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 307-402.",
+     "D. Blume, *Astrologia e antichità. Per una iconologia degli affreschi nel Palazzo Trinci*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 431-446."
     ],
     "extra": [],
     "motivo": "araldica",
     "visitabile": "Sì",
     "visita": "",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/foligno-palazzo-trinci/sala-sisto.jpg",
+      "didascalia": "La sala prima dei restauri",
+      "crediti": "Immagine tratta da Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci, II, Perugia 1989, fot. 25"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
+    ]
+   },
+   {
+    "nome": "Sale del primo piano e scala gotica: ornati",
+    "collocazione": "Prima, Seconda e Terza Sala del primo piano, collegate alla scala gotica.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Trinci, signori di Foligno.",
+    "soggetto": "Nella Prima Sala ornati di foglie e fiori; nella Seconda formelle quadrilobate, come nella scala; la Terza ha le volte dipinte.",
+    "iconografia": "Era la parte più riservata del palazzo. Gli stessi quadrilobi tornano al piano superiore, nel vano accanto alla loggia di Romolo. La Terza Sala è forse la «camminata» del 1415.",
+    "cronologia": "Primo quarto del XV secolo",
+    "da": 1400,
+    "a": 1425,
+    "fonti": "Ornati, funzione e documento del 1415: Lametti 1989, pp. 326-328, fot. 13 e 18-20. La datazione è ricavata dalle fasi dell’edificio.",
+    "bib": [
+     "L. Lametti, *Palazzo Trinci a Foligno: origine, struttura, storia e stile di una dimora signorile dell’inizio del XV secolo*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 307-402."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Museo della Città di Palazzo Trinci; verificare l’apertura delle sale.",
+    "foto": [
+     {
+      "src": "img/foligno-palazzo-trinci/terza-sala.jpg",
+      "didascalia": "La Terza Sala con le volte dipinte",
+      "crediti": "Immagine tratta da Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci, II, Perugia 1989, fot. 20"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "parati"
+    ]
+   },
+   {
+    "nome": "Camere dei Pappagalli e dei Gigli (perdute)",
+    "collocazione": "Piano nobile: la camera dei Gigli accanto alla Sala degli Imperatori, la sala dei Pappagalli nell’ala di nord-est.",
+    "autore": "Pittori non identificati.",
+    "committenza": "Trinci, signori di Foligno.",
+    "soggetto": "Conosciute solo dal nome. I pappagalli e i gigli dovevano essere il motivo dei parati dipinti.",
+    "iconografia": "Lametti richiama la sala dei Pappagalli di Palazzo Davanzati. Accanto agli eroi antichi il palazzo aveva dunque anche le stanze a finta stoffa comuni nelle case fiorentine.",
+    "cronologia": "Ante 1423 (Gigli) e ante 1429 (Pappagalli)",
+    "da": 1407,
+    "a": 1429,
+    "fonti": "Citazioni del 1423, 1429 e 1458, posizione e confronto: Lametti 1989, pp. 327 e 332; inventario del 1458: Blume 1989, p. 440. Il soggetto dei parati è un’ipotesi basata sul nome.",
+    "bib": [
+     "L. Lametti, *Palazzo Trinci a Foligno: origine, struttura, storia e stile di una dimora signorile dell’inizio del XV secolo*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 307-402.",
+     "D. Blume, *Astrologia e antichità. Per una iconologia degli affreschi nel Palazzo Trinci*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 431-446."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "parati",
+     "bestiario"
     ]
    }
   ]
@@ -21796,22 +21880,26 @@
   "ambienti": [
    {
     "nome": "Allegorie delle Virtù, dei Vizi e della Vita attiva e contemplativa (staccate, a Budapest)",
-    "collocazione": "Da una sala del palazzo in piazza Morlacchi, oggi dell’Università. Le figure staccate nell’Ottocento sono al Szépművészeti Múzeum di Budapest; frammenti con Ercole e le Arti sono riemersi sul posto nel 1993.",
-    "autore": "Cola Petruccioli, secondo Previtali; per Mancini, invece, il figlio Policleto di Cola.",
-    "committenza": "Sono stati proposti i della Corgna.",
-    "soggetto": "Figure femminili entro edicole gotiche, con iscrizioni in volgare: le quattro Virtù cardinali, Fede e Speranza, Vita attiva e Vita contemplativa, Avarizia, Prodigalità, Castità con l’ermellino, una figura coronata con il globo e lo scettro gigliato, e forse la Lussuria. Nei pennacchi e sulle pareti rimaste, storie di Ercole e Arti. Dallo stesso palazzo un’Annunciazione.",
+    "collocazione": "Sala al primo piano del palazzo in piazza Morlacchi 30, di 6,30 × 9,80 metri. Le allegorie erano sul soffitto, l’Annunciazione in alto sulla parete di fronte all’ingresso. Staccate da Domenico Brizi nel 1895, sono al Szépművészeti Múzeum di Budapest.",
+    "autore": "Cola Petruccioli con Andrea di Giovanni, per Boskovits, Fratini e Fehér; per Mancini il figlio Policleto di Cola.",
+    "committenza": "Famiglia della Corgna: forse Francesco di Berardo, morto prima del 1390, o un figlio; per Mancini Corniolo della Corgna, rientrato dall’esilio nel 1416.",
+    "soggetto": "Figure femminili entro edicole gotiche, con iscrizioni in volgare: le quattro Virtù cardinali, Fede e Speranza, Vita attiva e Vita contemplativa, Avarizia, Prodigalità, Castità con l’ermellino, una figura coronata con il globo e lo scettro gigliato, e forse la Lussuria. In origine erano trenta, ne furono comprate ventiquattro. Dallo stesso palazzo un’Annunciazione.",
     "iconografia": "Previtali ha corretto le letture di Salmi sulla base delle iscrizioni: la presunta Primavera è la Vita attiva, la Povertà è l’Avarizia, la Ricchezza è la Prodigalità. Le rosette dei frontoni cambiano secondo la classe di allegorie. Zappasodi vi vede il precedente diretto di palazzo Trinci a Foligno.",
     "cronologia": "Nono decennio del XIV secolo (Boskovits); verso il 1391 (Zappasodi); dopo il 1416 (Mancini)",
     "da": 1380,
     "a": 1393,
-    "fonti": "Soggetti, iscrizioni e attribuzione a Cola: Previtali 1966, pp. 35-41; prima pubblicazione: Salmi 1954; datazione ai primi anni ottanta: Boskovits 1973; Storie di Ercole, Arti e datazione vicina al dittico di Spello del 1391: Zappasodi 2020, pp. 36-37; ipotesi di Policleto, committenza e ritrovamento del 1993: letteratura riassunta da Dunlop 2009 e Zappasodi 2019.",
+    "fonti": "Soggetti, iscrizioni e attribuzione a Cola: Previtali 1966, pp. 35-41; prima pubblicazione: Salmi 1954; sala, numero delle allegorie, acquisto di Károly Pulszky nel 1894 tramite Mariano Rocchi, distacco, Annunciazione e committenza: Fehér 2007, pp. 111-119; datazione ai primi anni ottanta: Boskovits 1973; datazione vicina al dittico di Spello del 1391: Zappasodi 2020, pp. 36-37; ipotesi di Policleto e di una data dopo il 1416: Mancini 1998, pp. 59-74.",
     "bib": [
      "G. Previtali, *Affreschi di Cola Petruccioli*, in “Paragone”, 193, 1966, pp. 33-43.",
      "M. Salmi, *Un ciclo di affreschi umbri nella Galleria Nazionale di Budapest*, in “Bollettino della Deputazione di Storia Patria per l’Umbria”, 1954, pp. 79-82.",
      "M. Boskovits, *Pittura umbra e marchigiana fra Medioevo e Rinascimento*, Firenze 1973.",
      "E. Zappasodi, *Prima e dopo Taddeo. La pittura a Perugia al passaggio tra Tre e Quattrocento*, in *Taddeo di Bartolo*, catalogo della mostra (Perugia, 2020), a cura di G.E. Solberg, Cinisello Balsamo 2020.",
      "E. Zappasodi, *L’autunno del Medioevo a Perugia. La pittura da Gentile da Fabriano a Benedetto Bonfigli*, in *L’autunno del Medioevo in Umbria. Cofani nuziali in gesso dorato e una bottega perugina dimenticata*, catalogo della mostra (Perugia, 2019-2020), a cura di A. De Marchi e M. Mazzalupi, Cinisello Balsamo 2019.",
-     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009."
+     "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
+     "I. Fehér, *Cola Petruccioli’s fresco cycle from the Palazzo Isidori in Perugia*, in “Arte Cristiana”, 95, 839, 2007, pp. 111-119.",
+     "I. Fehér, *Il ciclo di affreschi allegorici del Palazzo Isidori di Perugia alla luce delle ultime ricerche e restauri*, in “Bulletin du Musée Hongrois des Beaux-Arts”, 92-93, 2000, pp. 47-65.",
+     "F.F. Mancini, *La formazione di Benedetto Bonfigli* (*e alcune considerazioni sulla pittura tardogotica a Perugia*), in *Benedetto Bonfigli e il suo tempo*, atti del convegno (Perugia, 1997), Perugia 1998, pp. 59-74.",
+     "C. Fratini, *Su alcuni cicli pittorici profani del tardo medioevo in Umbria*, in *Rocche e fortificazioni nello Stato della Chiesa*, a cura di M. Grazia e M. Ottaviani, Perugia 2004, pp. 255-268."
     ],
     "extra": [],
     "motivo": "racconto",
@@ -21847,12 +21935,66 @@
       "src": "img/perugia-palazzo-stocchi/annunciazione.jpg",
       "didascalia": "Annunciazione",
       "crediti": "Immagine tratta da E. Zappasodi, Prima e dopo Taddeo, in Taddeo di Bartolo, 2020, fig. 3"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/annunciazione-feher.jpg",
+      "didascalia": "L’Annunciazione",
+      "crediti": "Immagine tratta da I. Fehér, Cola Petruccioli’s fresco cycle from the Palazzo Isidori in Perugia, in “Arte Cristiana”, 839, 2007, fig. 1"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/annunciazione-vergine.jpg",
+      "didascalia": "L’Annunciazione, la Vergine",
+      "crediti": "Immagine tratta da I. Fehér, Cola Petruccioli’s fresco cycle from the Palazzo Isidori in Perugia, in “Arte Cristiana”, 839, 2007, fig. 2"
      }
     ],
     "perduto": false,
     "temi": [
      "virtu",
      "antico"
+    ]
+   },
+   {
+    "nome": "Storie di Ercole",
+    "collocazione": "Nella stessa sala, sul posto: parete laterale, vera del pozzo nell’angolo e archi che reggono il soffitto. Venute in luce sotto lo scialbo durante il restauro iniziato nel 1993-1994.",
+    "autore": "Cola Petruccioli con Andrea di Giovanni, per Fehér.",
+    "committenza": "Famiglia della Corgna.",
+    "soggetto": "Ercole davanti al giardino delle Esperidi, mentre assale il serpente che lo custodisce; i pomi d’oro; i cavalli di Diomede, con l’eroe in armatura. Il nome dell’eroe è scritto accanto alle figure.",
+    "iconografia": "Con le allegorie del soffitto Ercole è l’esempio di chi sceglie la virtù: Fehér richiama il tema di Ercole al bivio e gli scritti di Salutati sulle fatiche.",
+    "cronologia": "1385-1391 circa (Boskovits, Fratini, Fehér); dopo il 1416 (Mancini)",
+    "da": 1385,
+    "a": 1420,
+    "fonti": "Ritrovamento, collocazione, soggetti, attribuzione e lettura: Fehér 2007, pp. 113-119, figg. 5-7; datazione dopo il 1416: Mancini 1998, pp. 59-74; contesto dei cicli umbri: Fratini 2004, pp. 255-268.",
+    "bib": [
+     "I. Fehér, *Cola Petruccioli’s fresco cycle from the Palazzo Isidori in Perugia*, in “Arte Cristiana”, 95, 839, 2007, pp. 111-119.",
+     "I. Fehér, *Il ciclo di affreschi allegorici del Palazzo Isidori di Perugia alla luce delle ultime ricerche e restauri*, in “Bulletin du Musée Hongrois des Beaux-Arts”, 92-93, 2000, pp. 47-65.",
+     "F.F. Mancini, *La formazione di Benedetto Bonfigli* (*e alcune considerazioni sulla pittura tardogotica a Perugia*), in *Benedetto Bonfigli e il suo tempo*, atti del convegno (Perugia, 1997), Perugia 1998, pp. 59-74.",
+     "C. Fratini, *Su alcuni cicli pittorici profani del tardo medioevo in Umbria*, in *Rocche e fortificazioni nello Stato della Chiesa*, a cura di M. Grazia e M. Ottaviani, Perugia 2004, pp. 255-268."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Il palazzo è sede universitaria.",
+    "foto": [
+     {
+      "src": "img/perugia-palazzo-stocchi/ercole-diomede.jpg",
+      "didascalia": "Ercole e i cavalli di Diomede",
+      "crediti": "Immagine tratta da I. Fehér, Cola Petruccioli’s fresco cycle from the Palazzo Isidori in Perugia, in “Arte Cristiana”, 839, 2007, fig. 7"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/ercole-giardino.jpg",
+      "didascalia": "Ercole davanti al giardino delle Esperidi",
+      "crediti": "Immagine tratta da I. Fehér, Cola Petruccioli’s fresco cycle from the Palazzo Isidori in Perugia, in “Arte Cristiana”, 839, 2007, fig. 6"
+     },
+     {
+      "src": "img/perugia-palazzo-stocchi/ercole-parete.jpg",
+      "didascalia": "La parete con il giardino delle Esperidi e i pomi d’oro",
+      "crediti": "Immagine tratta da I. Fehér, Cola Petruccioli’s fresco cycle from the Palazzo Isidori in Perugia, in “Arte Cristiana”, 839, 2007, fig. 5"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "virtu"
     ]
    }
   ]
@@ -22476,18 +22618,21 @@
    {
     "nome": "Camera delle due letta: il bosco con gli animali",
     "collocazione": "Piano terreno, a destra dell’ingresso su via ser Lapo Mazzei, in seguito usata come studio.",
-    "autore": "Agnolo Gaddi e Bartolomeo di Bertozzo.",
+    "autore": "Bartolomeo di Bertozzo e Agnolo, «dipintori di camere». Agnolo è stato identificato con Agnolo Gaddi; per Romagnoli i documenti lo escludono.",
     "committenza": "Francesco di Marco Datini, mercante di Prato, con la moglie Margherita Bandini.",
-    "soggetto": "Volta azzurra con gigli d’oro e gli stemmi Datini e Bandini; sulle pareti un bosco di alberi da frutto con cicogne, uccelli, un gatto e altri animali, sopra uno zoccolo con stelle e finti marmi. Sulla porta un Cristo benedicente.",
+    "soggetto": "Volta azzurra con gigli gialli e gli stemmi Datini e Bandini; sulle pareti un bosco di alberi da frutto con cicogne, gazze, un piccione, un gatto d’angora e altri animali, sopra un finto pancale con stemmi e finti marmi. Sulla porta un Cristo benedicente.",
     "iconografia": "Il bosco copre tre quarti della parete senza arcate né cornici. Cole lo collega alla camera del Cervo di Avignone, dove Datini visse per trent’anni, e agli arazzi.",
     "cronologia": "19 settembre - 21 dicembre 1391",
     "da": 1391,
     "a": 1391,
-    "fonti": "Conti dei pittori, date, descrizione e confronto con Avignone: Cole 1967, pp. 61-72; nome della camera, funzioni e Cristo di Tommaso del Mazza: Hayez 2018, pp. 83-85. Cole riteneva il Cristo disegnato da Gaddi.",
+    "fonti": "Conti dei pittori, date e confronto con Avignone: Cole 1967, pp. 61-72, che riferiva Agnolo al Gaddi; revisione dei documenti e dell’identità di Agnolo: Romagnoli 2012, pp. 111-123; animali: Masseti 2012, pp. 145-153; nome della camera, funzioni e Cristo di Tommaso del Mazza: Hayez 2018, pp. 83-85.",
     "bib": [
      "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
      "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
-     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012.",
+     "M. Romagnoli, *La decorazione pittorica di palazzo Datini. Vicende e cronologia*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 111-123.",
+     "C. Gnoni Mavarelli, *La decorazione pittorica delle stanze a pianterreno: suggestioni e modelli*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 141-143.",
+     "M. Masseti, *I “boschetti con animali” e le raffigurazioni zoomorfiche*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 145-153."
     ],
     "extra": [],
     "motivo": "stoffe",
@@ -22508,6 +22653,26 @@
       "src": "img/prato-palazzo-datini/due-letta-bosco.jpg",
       "didascalia": "Una parete negli anni sessanta",
       "crediti": "Immagine tratta da B. Cole, The Interior Decoration of the Palazzo Datini in Prato, 1967, fig. 4"
+     },
+     {
+      "src": "img/prato-palazzo-datini/due-bosco.jpg",
+      "didascalia": "Il bosco sotto la volta",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 143, fig. 6"
+     },
+     {
+      "src": "img/prato-palazzo-datini/due-cicogna.jpg",
+      "didascalia": "La «cicogna»",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 147, fig. 7"
+     },
+     {
+      "src": "img/prato-palazzo-datini/due-gatto.jpg",
+      "didascalia": "Il gatto",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 149, fig. 12"
+     },
+     {
+      "src": "img/prato-palazzo-datini/due-gazza.jpg",
+      "didascalia": "La gazza",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 146, fig. 3"
      }
     ],
     "perduto": false,
@@ -22520,18 +22685,21 @@
    {
     "nome": "Camera dell’uno letto: cacce e finto parato",
     "collocazione": "Piano terreno, a sinistra dell’ingresso, camera degli ospiti.",
-    "autore": "Dino di Puccio e Jacopo d’Agnolo (prima decorazione, 1389, non conservata); Arrigo di Niccolò (decorazione attuale).",
+    "autore": "Dino di Puccio e il suo compagno Jacopo d’Agnolo, per Romagnoli; Cole attribuiva la decorazione attuale ad Arrigo di Niccolò.",
     "committenza": "Francesco di Marco Datini, mercante di Prato, con la moglie Margherita Bandini.",
     "soggetto": "Volta seminata di gigli con un compasso che riunisce gli stemmi Datini e Bandini e quattro teste, dipinte su carta incollata; nelle lunette boschi con cacciatori, cani, uccelli e una tana; sotto, appeso a un’asta, un finto parato a losanghe con corone e gigli.",
-    "iconografia": "Per Cole corone e gigli alludono a Luigi II d’Angiò, ospite di Datini nel 1409-1410. Le lunette riprendono in piccolo il bosco della camera vicina.",
-    "cronologia": "1409 circa",
-    "da": 1409,
+    "iconografia": "Per Cole corone e gigli alludono a Luigi II d’Angiò, ospite di Datini nel 1409-1410. Romagnoli lo nega: il documento su Arrigo riguarda solo una lettiera murata e lo stesso motivo è nelle case dei Lamberti a Firenze e a Palazzo Davanzati. Le lunette mostrano il «boschetto con animali», riserva di caccia dipinta.",
+    "cronologia": "11-19 dicembre 1389 (Romagnoli); 1409 circa (Cole)",
+    "da": 1389,
     "a": 1410,
-    "fonti": "Conti del 1389 e del 1409 circa, descrizione e legame con gli Angiò: Cole 1967, pp. 76-82; nome della camera, teste su carta: Hayez 2018, pp. 83-90.",
+    "fonti": "Ricordanza del dicembre 1389, unica campagna eseguita a secco e rifiuto dell’ipotesi angioina: Romagnoli 2012, pp. 111-116, con i dati del restauro; datazione al 1409 circa e legame con gli Angiò: Cole 1967, pp. 76-82; animali e cacce: Masseti 2012, pp. 145-153; parato: Gnoni Mavarelli 2012, pp. 141-143; nome della camera, teste su carta: Hayez 2018, pp. 83-90.",
     "bib": [
      "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
      "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
-     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012.",
+     "M. Romagnoli, *La decorazione pittorica di palazzo Datini. Vicende e cronologia*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 111-123.",
+     "C. Gnoni Mavarelli, *La decorazione pittorica delle stanze a pianterreno: suggestioni e modelli*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 141-143.",
+     "M. Masseti, *I “boschetti con animali” e le raffigurazioni zoomorfiche*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 145-153."
     ],
     "extra": [],
     "motivo": "stoffe",
@@ -22557,6 +22725,26 @@
       "src": "img/prato-palazzo-datini/uno-letto-teste.jpg",
       "didascalia": "Due teste della volta, dipinte su carta",
       "crediti": "Immagine tratta da J. Hayez, Le palais Datini de Prato, 2018, ill. 15 (© J. Hayez)"
+     },
+     {
+      "src": "img/prato-palazzo-datini/uno-parato.jpg",
+      "didascalia": "Il finto parato con corone e gigli",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 140, fig. 1"
+     },
+     {
+      "src": "img/prato-palazzo-datini/uno-lunetta.jpg",
+      "didascalia": "Una lunetta con il boschetto e gli animali",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 144, fig. 1"
+     },
+     {
+      "src": "img/prato-palazzo-datini/uno-gufo.jpg",
+      "didascalia": "Gufo e rondine",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 148, fig. 8"
+     },
+     {
+      "src": "img/prato-palazzo-datini/uno-cervi.jpg",
+      "didascalia": "Cervi",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 148, fig. 10"
      }
     ],
     "perduto": false,
@@ -22571,18 +22759,20 @@
    {
     "nome": "Cortile e loggia: eroi, Virtù, Vizi e Scienze",
     "collocazione": "Lunette del cortile e pareti della loggia; le lunette sono state staccate e sono esposte nel palazzo.",
-    "autore": "Niccolò di Pietro Gerini, con Agnolo Gaddi e Bartolomeo per le incorniciature.",
+    "autore": "Niccolò di Pietro Gerini, con Bartolomeo di Bertozzo, Agnolo e Arrigo di Niccolò per le incorniciature e i finti marmi.",
     "committenza": "Francesco di Marco Datini, mercante di Prato, con la moglie Margherita Bandini.",
     "soggetto": "In origine quattordici figure nel cortile; restano un guerriero su due corpi, un armato con l’ascia, un sovrano con spada e globo (Cesare?), una figura coronata con il modello di una città (Romolo?) e la lupa con i gemelli. Nella loggia le sette Virtù con i vizi ai piedi, le sette Scienze con i filosofi, quattro filosofi nella volta. I conti ricordano anche Carlo Magno, Giuditta e Camilla, perduti.",
-    "iconografia": "Le figure del cortile potevano appartenere a una serie dei Nove Prodi. È un programma signorile adottato da un mercante.",
+    "iconografia": "Cole pensava ai Nove Prodi. Romagnoli vi legge una serie di Uomini illustri sul modello dell’aula minore di Palazzo Vecchio, voluta da Salutati: tiranni sconfitti, eroi di Roma, Carlo Magno, con Giuditta e Camilla contro la tirannide, cioè contro i Visconti. Il palazzo serviva anche al Comune per ricevere gli ospiti. Nella loggia Virtù e Scienze derivano da Marziano Capella e dal Cappellone degli Spagnoli.",
     "cronologia": "1391",
     "da": 1391,
     "a": 1391,
-    "fonti": "Conto di Gerini, numero e identificazione delle figure, programma della loggia: Cole 1967, pp. 72-76; lunetta staccata e uso degli spazi: Hayez 2018, pp. 83-91.",
+    "fonti": "Conto di Gerini, numero delle figure e ipotesi dei Prodi: Cole 1967, pp. 72-76; lettura come Uomini illustri, figure superstiti, Virtù e Scienze: Romagnoli 2012, pp. 125-139; pittori e tempi: Romagnoli 2012, pp. 117-119; lunetta staccata e uso degli spazi: Hayez 2018, pp. 83-91.",
     "bib": [
      "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
      "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
-     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012.",
+     "M. Romagnoli, *La decorazione pittorica di palazzo Datini. Vicende e cronologia*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 111-123.",
+     "M. Romagnoli, *Gli ambienti esterni. Proposte per una lettura iconografica*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 125-139."
     ],
     "extra": [],
     "motivo": "racconto",
@@ -22613,6 +22803,31 @@
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Prato%2C_palazzo_datini%2C_cortile%2C_figura_allegorica_della_bottega_del_gerini%2C_1391.jpg/1280px-Prato%2C_palazzo_datini%2C_cortile%2C_figura_allegorica_della_bottega_del_gerini%2C_1391.jpg",
       "didascalia": "Figura allegorica",
       "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "img/prato-palazzo-datini/corte-lunetta.jpg",
+      "didascalia": "La lunetta staccata della corte",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 130, fig. 3"
+     },
+     {
+      "src": "img/prato-palazzo-datini/corte-cesare.jpg",
+      "didascalia": "Il sovrano con il globo, particolare",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 124, fig. 1"
+     },
+     {
+      "src": "img/prato-palazzo-datini/corte-finestre.jpg",
+      "didascalia": "La corte con i finti marmi alle finestre",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 129, fig. 2"
+     },
+     {
+      "src": "img/prato-palazzo-datini/loggia-virtu.jpg",
+      "didascalia": "Speranza e Prudenza, dalla loggia",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 132, fig. 7"
+     },
+     {
+      "src": "img/prato-palazzo-datini/loggia-carita.jpg",
+      "didascalia": "La Carità, dalla loggia",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 132, fig. 6"
      }
     ],
     "perduto": false,
@@ -22625,17 +22840,18 @@
    {
     "nome": "Camera a vai: soffitto dipinto",
     "collocazione": "Primo piano, verso via ser Lapo Mazzei.",
-    "autore": "Pittori di camere non identificati.",
+    "autore": "Arrigo di Niccolò per le pareti; Bartolomeo di Bertozzo e Agnolo dipinsero il palco della sala vicina.",
     "committenza": "Francesco di Marco Datini, mercante di Prato, con la moglie Margherita Bandini.",
     "soggetto": "Soffitto ligneo con rosette entro riquadri e fasce rosse e verdi; la camera prendeva il nome dal motivo a vaio delle pareti.",
     "iconografia": "Il finto vaio è lo stesso motivo delle case fiorentine del tempo e delle tele dipinte che Datini vendeva ad Avignone.",
-    "cronologia": "1383-1391 circa",
-    "da": 1383,
+    "cronologia": "Agosto - settembre 1391",
+    "da": 1391,
     "a": 1391,
-    "fonti": "Nome, motivo e soffitto: Hayez 2018, pp. 82-90; tele con verdure, vaio, uomo selvatico e re Artù vendute ad Avignone: ivi, p. 88. La datazione è ricavata dalle fasi della casa.",
+    "fonti": "Pittore e date, se la camera è quella «sopra la sala dove dorme monna Tingha»: Romagnoli 2012, p. 114; nome, motivo e soffitto: Hayez 2018, pp. 82-90; tele con verdure, vaio, uomo selvatico e re Artù vendute ad Avignone: ivi, p. 88.",
     "bib": [
      "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
-     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012.",
+     "M. Romagnoli, *La decorazione pittorica di palazzo Datini. Vicende e cronologia*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 111-123."
     ],
     "extra": [],
     "motivo": "stoffe",
@@ -22655,25 +22871,58 @@
    },
    {
     "nome": "Facciate: storie di Francesco Datini",
-    "collocazione": "Esterno su via Rinaldesca e via ser Lapo Mazzei; staccate negli anni cinquanta, restano le sinopie.",
-    "autore": "Un gruppo di pittori chiamati dal Ceppo.",
+    "collocazione": "Esterno su via Rinaldesca e via ser Lapo Mazzei; dieci scene restano in forma di sinopie, venute in luce con il distacco delle pitture nel 1963 e conservate nel palazzo.",
+    "autore": "Niccolò di Pietro Gerini, Ambrogio di Baldese, Alvaro di Piero (Alvaro Pirez d’Évora), Lippo d’Andrea e Scolaio di Giovanni; con loro Antonio di Cambino e Bettino.",
     "committenza": "Il Ceppo dei poveri di Francesco di Marco, erede del mercante.",
-    "soggetto": "Una dozzina di scene in cui compare Datini in veste scarlatta, entro finti marmi e ornati.",
-    "iconografia": "Il ciclo celebra la beneficenza di un laico, non i suoi affari. Per Hayez, nell’Italia del tempo, appare unico.",
-    "cronologia": "1411",
-    "da": 1411,
+    "soggetto": "Datini fa l’elemosina a un gruppo di donne, offre pane agli affamati e vino agli assetati, visita un prigioniero, riceve un omaggio; altrove una loggia con uomini carichi di sacchi e un gruppo di notabili con un bambino in fasce. Tutto entro finti marmi.",
+    "iconografia": "Per Helas la vita del mercante è raccontata attraverso le opere di misericordia, che sono anche il compito del Ceppo da lui fondato. I disegni di Giuseppe Catani (1910) trasformarono le scene in una celebrazione degli affari e delle visite di Luigi d’Angiò. Prima della fine del Quattrocento un ciclo biografico come questo non è attestato neppure per re e papi.",
+    "cronologia": "Dopo il 1410; 1411 (Hayez)",
+    "da": 1410,
     "a": 1411,
-    "fonti": "Data, committenza, soggetti e lettura: Hayez 2018, pp. 83, 89-91.",
+    "fonti": "Pittori, sinopie, soggetti, disegni di Catani e lettura: Helas 2012, pp. 155-165; Antonio di Cambino e Bettino: Sframeli 1989, p. 311; data e committenza: Hayez 2018, pp. 83, 89-91.",
     "bib": [
      "J. Hayez, *Le palais Datini de Prato. Une demeure au miroir de ses archives*, in *Images de soi dans l’univers domestique. XIIIe-XVIe siècle*, a cura di G. Bartholeyns, M. Bourin, P.-O. Dittmar, Rennes 2018, pp. 79-92.",
      "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
-     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012."
+     "*Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, Firenze 2012.",
+     "Ph. Helas, *Il ciclo pittorico sulle facciate di palazzo Datini*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 155-165.",
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
     ],
     "extra": [],
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Museo Casa Francesco Datini.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/prato-palazzo-datini/facciata-elemosina.jpg",
+      "didascalia": "Datini con la moglie fa l’elemosina, sinopia",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 154, fig. 1"
+     },
+     {
+      "src": "img/prato-palazzo-datini/facciata-vino.jpg",
+      "didascalia": "Datini dà da bere agli assetati, sinopia",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 158, fig. 7"
+     },
+     {
+      "src": "img/prato-palazzo-datini/facciata-omaggio.jpg",
+      "didascalia": "Datini riceve un omaggio, sinopia",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 161, fig. 15"
+     },
+     {
+      "src": "img/prato-palazzo-datini/facciata-prigioniero.jpg",
+      "didascalia": "Visita a un prigioniero, sinopia",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 160, fig. 13"
+     },
+     {
+      "src": "img/prato-palazzo-datini/facciata-loggia.jpg",
+      "didascalia": "Loggia con uomini che portano sacchi, sinopia",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 156, fig. 3"
+     },
+     {
+      "src": "img/prato-palazzo-datini/facciata-catani.jpg",
+      "didascalia": "La facciata su via Rinaldesca nel progetto di ripristino di Giuseppe Catani, 1910",
+      "crediti": "Immagine tratta da Palazzo Datini a Prato, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, p. 164, fig. 23"
+     }
+    ],
     "perduto": false,
     "temi": [
      "storia"
@@ -22701,15 +22950,17 @@
     "committenza": "Famiglia Davizzi.",
     "soggetto": "Finto parato foderato di vaio con formelle geometriche e pappagalli; sopra, un loggiato oltre il quale si vedono alberi e vasi fioriti.",
     "iconografia": "La sala appare come se vi fossero appesi tessuti preziosi, con il giardino dipinto al di là della parete.",
-    "cronologia": "Seconda metà del XIV secolo",
-    "da": 1350,
+    "cronologia": "Seconda metà del XIV secolo; per Carrara 1349-1360",
+    "da": 1349,
     "a": 1395,
-    "fonti": "Tipologia e datazione: Königer 1990; Dachs 1993. Il palazzo fu restaurato dall’antiquario Elia Volpi dopo il 1904, con integrazioni.",
+    "fonti": "Tipologia: Königer 1990; Dachs 1993; decorazione delle sale principali tra il 1349 e il 1360: Carrara 2017, pp. 18-21; uccelli dipinti: Signorini, Canci 2017, pp. 56-61. Il palazzo fu restaurato dall’antiquario Elia Volpi dopo il 1904, con integrazioni.",
     "bib": [
      "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
      "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
      "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
-     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971."
+     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971.",
+     "F. Carrara, *Palazzo Davanzati: la sua storia dai Davizzi, ai Bartolini, ai Davanzati*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 11-31.",
+     "M.A. Signorini, A. Canci, *Natura dipinta: piante e animali nelle pitture murali di Palazzo Davanzati*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 51-65."
     ],
     "extra": [],
     "motivo": "stoffe",
@@ -22725,6 +22976,11 @@
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Palazzo_Davanzati_sala_dei_pappagalli_1.JPG/1280px-Palazzo_Davanzati_sala_dei_pappagalli_1.JPG",
       "didascalia": "Il finto parato con i pappagalli",
       "crediti": "Sailko / Wikimedia Commons, CC BY 2.5"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/pappagalli-parete.jpg",
+      "didascalia": "Il finto parato con la fodera di vaio",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 61, fig. 9"
      }
     ],
     "perduto": false,
@@ -22738,18 +22994,21 @@
     "nome": "Camera dei Pavoni",
     "collocazione": "Primo piano, camera da letto.",
     "autore": "Pittore fiorentino.",
-    "committenza": "Famiglia Davizzi.",
-    "soggetto": "Finto parato a rombi con gigli e corone; in alto, tra colonnine, alberi, vasi e pavoni; stemmi delle famiglie imparentate con i Davizzi.",
-    "iconografia": "Cole la porta a esempio del paesaggio a fascia delle case fiorentine, diverso dal bosco a tutta parete di palazzo Datini.",
-    "cronologia": "Seconda metà del XIV secolo",
+    "committenza": "Famiglia Davizzi; per Carrara le nozze di Gherardo Davizzi con Giovanna Strozzi, intorno al 1359-1360, i cui stemmi sono nel soffitto.",
+    "soggetto": "Finto parato a rombi con gigli e corone; in alto, entro archi e pennacchi, alberi, vasi e più di sessanta uccelli, tra cui pavoni, gazze, cardellini, aironi e un fagiano dorato. Lungo tutta la stanza gli stemmi delle casate europee e delle famiglie legate ai Davizzi.",
+    "iconografia": "Savorelli ha identificato gli stemmi: papa Clemente VI, i re d’Inghilterra, Ungheria, Francia, Boemia, Castiglia, Navarra e Aragona, la Provenza, i Sanseverino e i Del Balzo. È la rete dei rapporti di una famiglia di mercanti. Cole ne fa un esempio del paesaggio a fascia delle case fiorentine, diverso dal bosco a tutta parete di palazzo Datini.",
+    "cronologia": "1359-1360 circa (Carrara); seconda metà del XIV secolo (Königer, Dachs)",
     "da": 1350,
     "a": 1395,
-    "fonti": "Datazione e tipologia: Königer 1990; Dachs 1993; confronto con Prato: Cole 1967, p. 68.",
+    "fonti": "Nozze, stemmi del soffitto e datazione: Carrara 2017, pp. 18-22; regesto degli stemmi: Savorelli 2017, pp. 33-37; piante e uccelli: Signorini, Canci 2017, pp. 53-61; tipologia e datazione generica alla seconda metà del secolo: Königer 1990; Dachs 1993; confronto con Prato: Cole 1967, p. 68.",
     "bib": [
      "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
      "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
      "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
-     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971."
+     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971.",
+     "F. Carrara, *Palazzo Davanzati: la sua storia dai Davizzi, ai Bartolini, ai Davanzati*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 11-31.",
+     "A. Savorelli, *Gli stemmi delle camere nuziali dei Davizzi* (*1350-1361*), in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 33-37.",
+     "M.A. Signorini, A. Canci, *Natura dipinta: piante e animali nelle pitture murali di Palazzo Davanzati*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 51-65."
     ],
     "extra": [],
     "motivo": "stoffe",
@@ -22765,6 +23024,21 @@
       "src": "img/firenze-palazzo-davanzati/pavoni-fregio.jpg",
       "didascalia": "Particolare del fregio con gli alberi e gli stemmi",
       "crediti": "Immagine tratta da B. Cole, The Interior Decoration of the Palazzo Datini in Prato, 1967, fig. 8"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/pavoni-uccelli.jpg",
+      "didascalia": "Alberi, scudi e uccelli",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 58, fig. 7"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/pavoni-pino.jpg",
+      "didascalia": "Il pino, unica pianta riconoscibile con certezza",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 53, fig. 2"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/pavoni-fagiano.jpg",
+      "didascalia": "Il fagiano dorato",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 60, fig. 8"
      }
     ],
     "perduto": false,
@@ -22779,19 +23053,23 @@
     "nome": "Camera della Castellana di Vergy",
     "collocazione": "Secondo piano, camera nuziale.",
     "autore": "Pittore fiorentino.",
-    "committenza": "Famiglia Davizzi; si è pensato alle nozze di Francesco Davizzi con Catelana degli Alberti nel 1395 o, prima, a un’unione degli anni settanta.",
+    "committenza": "Famiglia Davizzi. Gli studi recenti pensano alle nozze di Paolo Davizzi con Lisa degli Alberti, nel 1350; in passato si era pensato a Francesco Davizzi e Catelana degli Alberti, 1395.",
     "soggetto": "Fregio continuo con la storia della Castellana di Vergy: l’amore segreto con il cavaliere Guglielmo, la passione e la vendetta della duchessa, la morte degli amanti. Sotto, finto parato con gli stemmi Davizzi e Alberti; nel fregio anche Baroncelli, Del Rosso e la città di Firenze.",
-    "iconografia": "La fonte è il poemetto francese del Duecento, nella versione toscana del codice Riccardiano 1733. Per Königer i temi cortesi danno dignità nobiliare al ceto mercantile.",
-    "cronologia": "1370-1378 (scheda ICCD); 1395 (Bombe)",
-    "da": 1370,
+    "iconografia": "La fonte è il poemetto francese di 948 versi, scritto verso il 1240-1250, letto nel volgarizzamento del codice Riccardiano 2733. Per Königer i temi cortesi danno dignità nobiliare al ceto mercantile.",
+    "cronologia": "1350 circa (Carrara, Savorelli); 1370-1378 (scheda ICCD); 1395 (Bombe)",
+    "da": 1350,
     "a": 1395,
-    "fonti": "Soggetto, codice Riccardiano e datazione 1370-1378, per gli stemmi di Gregorio XI (morto nel 1378) e di Luigi d’Ungheria (morto nel 1382): scheda ICCD 09/00281135; ipotesi delle nozze del 1395: Bombe 1912; lettura sociale: Königer 1990.",
+    "fonti": "Nozze del 1350 e stemmi del delfino (dal 1349) e di Clemente VI (1342-1352): Carrara 2017, pp. 18-21, e Savorelli 2017, pp. 33-37; poemetto, codice e lettura delle scene parete per parete: Lazzi 2017, pp. 39-49; datazione 1370-1378, con lettura degli stemmi come Gregorio XI e Luigi d’Ungheria: scheda ICCD 09/00281135; ipotesi delle nozze del 1395: Bombe 1912; lettura sociale: Königer 1990.",
     "bib": [
      "W. Bombe, *Die Novelle der Kastellanin von Vergi in einer Freskenfolge des Palazzo Davizzi-Davanzati zu Florenz*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 2, 1912, pp. 1-20.",
      "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
      "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
      "A. Dunlop, *Painted palaces. The rise of secular art in early Renaissance Italy*, University Park 2009.",
-     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971."
+     "L. Berti, *Il Museo di Palazzo Davanzati a Firenze*, Milano 1971.",
+     "F. Carrara, *Palazzo Davanzati: la sua storia dai Davizzi, ai Bartolini, ai Davanzati*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 11-31.",
+     "A. Savorelli, *Gli stemmi delle camere nuziali dei Davizzi* (*1350-1361*), in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 33-37.",
+     "G. Lazzi, *Scene d’amore dal Medioevo: la storia della Castellana di Vergy*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 39-49.",
+     "M.A. Signorini, A. Canci, *Natura dipinta: piante e animali nelle pitture murali di Palazzo Davanzati*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 51-65."
     ],
     "extra": [],
     "motivo": "amore",
@@ -22812,6 +23090,36 @@
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Camera_della_castellana_di_vergy%2C_veduta_01.JPG/1280px-Camera_della_castellana_di_vergy%2C_veduta_01.JPG",
       "didascalia": "Veduta della camera",
       "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/castellana-parete1.jpg",
+      "didascalia": "Parete a destra della porta d’ingresso",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 40"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/castellana-parete2.jpg",
+      "didascalia": "Parete di fondo",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 41"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/castellana-parete3.jpg",
+      "didascalia": "Parete a sinistra della porta d’ingresso",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 40"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/castellana-parete4.jpg",
+      "didascalia": "Parete con la finestra",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 41"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/castellana-cagnolino.jpg",
+      "didascalia": "La castellana con il cagnolino",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 63, fig. 11"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/castellana-falconiere.jpg",
+      "didascalia": "Il falconiere",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 62, fig. 10"
      }
     ],
     "perduto": false,
@@ -22827,22 +23135,34 @@
     "collocazione": "Terzo piano, camera da letto.",
     "autore": "Pittore fiorentino.",
     "committenza": "Famiglia Davizzi.",
-    "soggetto": "Finto parato con gigli, leonesse e animali fantastici; in alto un loggiato con alberi, vasi di fiori e uccelli; scudi araldici.",
+    "soggetto": "Finto parato con gigli, leoni e animali fantastici entro rombi; in alto un loggiato con alberi, vasi con rose e gigli, uccelli; scudi araldici.",
     "iconografia": "Trova confronti a villa Lemmi Tornabuoni a Careggi, a villa Beccari in via di Ripoli e negli affreschi staccati delle case dei Lamberti.",
     "cronologia": "1350-1399",
     "da": 1350,
     "a": 1399,
-    "fonti": "Descrizione, misure, datazione e confronti: scheda ICCD; Königer 1990, pp. 246-247; Dachs 1993, pp. 71-80.",
+    "fonti": "Descrizione, misure, datazione e confronti: scheda ICCD; Königer 1990, pp. 246-247; Dachs 1993, pp. 71-80; piante, vasi e uccelli: Signorini, Canci 2017, pp. 54-57, fig. 6.",
     "bib": [
      "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
      "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
-     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908."
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
+     "M.A. Signorini, A. Canci, *Natura dipinta: piante e animali nelle pitture murali di Palazzo Davanzati*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 51-65."
     ],
     "extra": [],
     "motivo": "stoffe",
     "visitabile": "Sì",
     "visita": "Museo di Palazzo Davanzati.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/firenze-palazzo-davanzati/impannate-albero.jpg",
+      "didascalia": "Albero, rose e vasi con gigli nel loggiato",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 56, fig. 6"
+     },
+     {
+      "src": "img/firenze-palazzo-davanzati/drappo-leoni.jpg",
+      "didascalia": "Finto parato con gigli, leoni e animali fantastici",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 50"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati",
@@ -22868,20 +23188,21 @@
   "ambienti": [
    {
     "nome": "Casa dei Lamberti: loggiato con alberi e uccelli",
-    "collocazione": "Da una stanza al primo piano di via Pellicceria 18, demolita verso il 1894. Frammenti al Museo di Palazzo Davanzati e nella Foresteria del Museo di San Marco.",
+    "collocazione": "Da una stanza al primo piano di via Pellicceria 18, sulla corte interna, demolita verso il 1894. Sette frammenti trasportati nel luglio 1894, divisi tra il Museo di Palazzo Davanzati e la Foresteria del Museo di San Marco.",
     "autore": "Pittore fiorentino.",
     "committenza": "Famiglia Lamberti.",
-    "soggetto": "Archetti acuti trilobati su colonne, alberi, cespugli, uccelli, rosoni e uno stemma non identificato.",
+    "soggetto": "Archetti acuti trilobati su colonne, alberi da frutto, cespugli, uccelli, rosoni; sotto, un drappo di vaio con stemmi. In un altro frammento della stessa casa alberi su fondo rosso sotto il loggiato e rosoni con il sole.",
     "iconografia": "È il giardino dipinto delle case fiorentine, lo stesso di palazzo Davanzati.",
     "cronologia": "1350-1399",
     "da": 1350,
     "a": 1399,
-    "fonti": "Provenienza, descrizione e datazione: scheda ICCD 09/00284672; confronto: Cole 1967, p. 68, fig. 6, che pubblica un frammento allora a San Marco senza indicarne la casa.",
+    "fonti": "Provenienza, data del trasporto, numero dei frammenti, soggetti e datazione alla seconda metà del Trecento: Sframeli 1989, p. 304, n. 265, e n. 269, tav. 7; scheda ICCD 09/00284672; confronto: Cole 1967, p. 68, fig. 6, che pubblica un frammento allora a San Marco senza indicarne la casa.",
     "bib": [
      "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
      "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
      "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
-     "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82."
+     "B. Cole, *The Interior Decoration of the Palazzo Datini in Prato*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 13, 1967, pp. 61-82.",
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
     ],
     "extra": [],
     "motivo": "stoffe",
@@ -22892,6 +23213,16 @@
       "src": "img/firenze-case-centro-antico/frammento-loggia.jpg",
       "didascalia": "Frammento dal vecchio centro di Firenze, già a San Marco",
       "crediti": "Immagine tratta da B. Cole, The Interior Decoration of the Palazzo Datini in Prato, 1967, fig. 6"
+     },
+     {
+      "src": "img/firenze-case-centro-antico/lamberti-alberi.jpg",
+      "didascalia": "Alberi su fondo rosso sotto il loggiato",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, tav. 7"
+     },
+     {
+      "src": "img/firenze-case-centro-antico/lamberti-loggiato.jpg",
+      "didascalia": "Loggiato con alberi da frutto",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, n. 265"
      }
     ],
     "perduto": false,
@@ -22902,25 +23233,37 @@
     ]
    },
    {
-    "nome": "Casa dei Davanzati: finto tendaggio araldico",
-    "collocazione": "Da una casa di via Porta Rossa 12-14, demolita dopo il 1887; oggi al Museo di Palazzo Davanzati.",
+    "nome": "Casa dei Davanzati: finto tendaggio araldico e parato a losanghe",
+    "collocazione": "Da una casa di via Porta Rossa 12-14, stanza al terzo piano, demolita dopo il 1887; oggi al Museo di Palazzo Davanzati.",
     "autore": "Pittore fiorentino.",
     "committenza": "Famiglia Davanzati.",
-    "soggetto": "Tendaggio con gigli di Francia, fasce con caratteri cufici e racemi d’acanto, tre stemmi non identificati; in alto alberi e piante.",
+    "soggetto": "Tendaggio con gigli di Francia, fasce con caratteri cufici e racemi d’acanto, tre stemmi non identificati; in alto alberi davanti a una siepe. Dalla stessa casa un parato a losanghe chiare e scure con rosette, concluso da un fregio a racemi.",
     "iconografia": "I caratteri pseudo-cufici imitano i bordi delle stoffe orientali importate a Firenze.",
-    "cronologia": "XIV secolo",
+    "cronologia": "XIV secolo (tendaggio); fine del XIV - inizio del XV secolo (losanghe)",
     "da": 1300,
-    "a": 1399,
-    "fonti": "Provenienza, descrizione e bibliografia: scheda ICCD, inventario San Marco e Comune 1925, n. 285. Il rapporto con i tessuti orientali è un’osservazione della redazione.",
+    "a": 1410,
+    "fonti": "Provenienza, piano, soggetti, datazioni e restauro di Dino Dini del 1974-1975: Sframeli 1989, nn. 160-161, tavv. 4-5; caratteri cufici e bibliografia: scheda ICCD, inventario San Marco e Comune 1925, n. 285. Il rapporto con i tessuti orientali è un’osservazione della redazione.",
     "bib": [
      "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
-     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129."
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
     ],
     "extra": [],
     "motivo": "stoffe",
     "visitabile": "Sì",
     "visita": "Museo di Palazzo Davanzati.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/davanzati-alberi-gigli.jpg",
+      "didascalia": "Alberi e tendaggio con gigli",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, tav. 4"
+     },
+     {
+      "src": "img/firenze-case-centro-antico/davanzati-rombi.jpg",
+      "didascalia": "Parato a losanghe con rosette",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, tav. 5"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati",
@@ -22932,22 +23275,29 @@
     "collocazione": "Da una casa demolita nel 1887; sette frammenti tra il Museo di Palazzo Davanzati e la Foresteria di San Marco.",
     "autore": "Pittore fiorentino.",
     "committenza": "Discussa: case dei Pescioni per Carocci, dei Teri per gli studi successivi. Vi compare lo stemma Altoviti.",
-    "soggetto": "Dame e cavalieri in abiti contemporanei, forse storie di Tristano e Isotta, con reti geometriche, cervi, cani, struzzi, aquile e scudi.",
-    "iconografia": "Schiaparelli lo segnalò perché riunisce tutti i generi della pittura domestica fiorentina: ornato, araldica, animali e racconto. Lo stato del dipinto non permette di confermare il soggetto tristaniano.",
-    "cronologia": "1350-1399",
-    "da": 1350,
-    "a": 1399,
-    "fonti": "Provenienza, descrizione, stemma e giudizio di Schiaparelli: scheda ICCD, inventario San Marco e Comune 1925, n. 274.",
+    "soggetto": "Riquadri mistilinei azzurri alternati a stemmi: una dama a cavallo, tre donne in cerchio intorno a un albero, un cavaliere con lo stendardo, architetture, cervi, cani, struzzi, aquile e animali mostruosi.",
+    "iconografia": "Carocci vi leggeva Tristano e Isotta, ma lo stato attuale non lo conferma. Le tre donne intorno all’albero sono vicine a un cassone di Palazzo Davanzati con la storia di Paride. Schiaparelli segnalò il dipinto perché riunisce tutti i generi della pittura domestica fiorentina: ornato, araldica, animali e racconto.",
+    "cronologia": "Fine del XIV - inizio del XV secolo",
+    "da": 1380,
+    "a": 1410,
+    "fonti": "Soggetti, misure, confronto con il cassone e datazione: Sframeli 1989, pp. 164-165, n. 100, tav. 3; stemma Altoviti e giudizio di Schiaparelli: scheda ICCD, inventario San Marco e Comune 1925, n. 274, che data alla seconda metà del Trecento.",
     "bib": [
      "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
      "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129.",
-     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278."
+     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278.",
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
     ],
     "extra": [],
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Museo di Palazzo Davanzati.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/pescioni-cavalieri.jpg",
+      "didascalia": "Riquadri con animali, figure e scudi",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, tav. 3"
+     }
+    ],
     "perduto": false,
     "temi": [
      "arturiano",
@@ -22975,7 +23325,13 @@
     "motivo": "stoffe",
     "visitabile": "Da verificare",
     "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/visdomini-uccello.jpg",
+      "didascalia": "Finto tessuto con lettere e uccello",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, p. 408, n. 356"
+     }
+    ],
     "perduto": false,
     "temi": [
      "parati",
@@ -23000,7 +23356,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/teri-stemmi.jpg",
+      "didascalia": "Fregio vegetale e scudi",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, p. 168, n. 105"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -23011,12 +23373,12 @@
     "collocazione": "Stanza al primo piano; sei frammenti staccati dopo il 1887, oggi nella Foresteria del Museo di San Marco.",
     "autore": "Pittori fiorentini.",
     "committenza": "Famiglia Lamberti.",
-    "soggetto": "Finto loggiato, di cui restano un capitello a foglie e un pennacchio.",
-    "iconografia": "Stessa struttura della camera nuziale di Palazzo Davanzati, del 1395, e di una camera terrena di Palazzo Datini a Prato.",
+    "soggetto": "Finto loggiato con scudi sormontati da una mitra; sotto, un drappo con corone e gigli. Sei frammenti.",
+    "iconografia": "Corone e gigli tornano nella camera dell’uno letto di Palazzo Datini a Prato: per Romagnoli sono un ornato corrente, non un omaggio agli Angiò.",
     "cronologia": "1380-1399",
     "da": 1380,
     "a": 1399,
-    "fonti": "Catalogo generale dei beni culturali, scheda ICCD10183178, inventario San Marco e Comune 1925, nn. 260-262, 264, 265; cita *Il centro di Firenze restituito* 1989, p. 305, n. 266.",
+    "fonti": "Soggetti, distacco del 10-16 settembre 1894 e datazione agli ultimi decenni del Trecento: Sframeli 1989, p. 305, n. 266; scheda ICCD10183178, inventario San Marco e Comune 1925, nn. 260-262, 264, 265; confronto con Prato: Romagnoli 2012, pp. 111-123, e Gnoni Mavarelli 2012, pp. 141-143.",
     "bib": [
      "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908.",
      "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
@@ -23025,7 +23387,13 @@
     "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/lamberti-mitra.jpg",
+      "didascalia": "Loggiato con scudi, frammento",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, p. 305, n. 266"
+     }
+    ],
     "perduto": false,
     "temi": [
      "fregi"
@@ -23049,10 +23417,125 @@
     "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/zuffanelli-marmi.jpg",
+      "didascalia": "Finto marmo con rosone",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, p. 177, n. 130"
+     }
+    ],
     "perduto": false,
     "temi": [
      "fregi"
+    ]
+   },
+   {
+    "nome": "Casa degli Strozzi: drappo di vaio sotto finte mensole",
+    "collocazione": "Da una casa degli Strozzi demolita dopo il 1887; oggi al Museo di Palazzo Davanzati.",
+    "autore": "Pittori fiorentini.",
+    "committenza": "Famiglia Strozzi.",
+    "soggetto": "Finte mensole intarsiate, da cui pende un drappo foderato di vaio con il bordo ricamato. Frammento di 172 × 181 cm.",
+    "iconografia": "Le mensole in prospettiva tornano in Spinello Aretino a San Miniato (1387 circa) e in Agnolo Gaddi a Prato (1392-1394).",
+    "cronologia": "XIV secolo, probabilmente verso la fine",
+    "da": 1380,
+    "a": 1399,
+    "fonti": "Provenienza, soggetto, misure, confronti e restauro di Dino Dini del 1974-1975: Sframeli 1989, n. 168, tav. 6. La fine del secolo è suggerita dai confronti citati.",
+    "bib": [
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989.",
+     "M. Dachs, *Zur ornamentalen Freskendekoration des Florentiner Wohnhauses im späten 14. Jahrhundert*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 37, 1993, pp. 71-129."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Museo di Palazzo Davanzati.",
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/strozzi-vaio.jpg",
+      "didascalia": "Drappo di vaio e finte mensole",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, tav. 6"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   },
+   {
+    "nome": "Case dei Pilli: vaio, alberi e uccelli",
+    "collocazione": "Case tra piazza degli Erri e via Porta Rossa, demolite dopo il 1887; frammenti nella Foresteria del Museo di San Marco.",
+    "autore": "Pittori fiorentini.",
+    "committenza": "Famiglia Pilli, il cui stemma è nel bordo.",
+    "soggetto": "Un drappo di vaio sotto una rete, con un alto bordo e le armi Pilli (241 × 99 cm); in altri cinque frammenti alberi tondi, cespugli e uccelli sopra un drappo con stemmi.",
+    "iconografia": "È lo schema completo della camera fiorentina: stoffa in basso, giardino in alto.",
+    "cronologia": "Seconda metà del XIV secolo; un frammento dell’inizio del XV",
+    "da": 1350,
+    "a": 1410,
+    "fonti": "Provenienza, soggetti, misure e datazioni: Sframeli 1989, pp. 234-235, nn. 191-193.",
+    "bib": [
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989.",
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/pilli-vaio.jpg",
+      "didascalia": "Drappo di vaio con rete e stemmi",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, n. 192"
+     },
+     {
+      "src": "img/firenze-case-centro-antico/pilli-alberi.jpg",
+      "didascalia": "Alberi e drappo",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, n. 193"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "araldica",
+     "paesaggio",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Case dei Sassetti: alberi, vaio e versi d’amore",
+    "collocazione": "Stanze al primo e al secondo piano di case demolite dopo il 1887; frammenti nella Foresteria del Museo di San Marco, copie a tempera a Palazzo Davanzati.",
+    "autore": "Pittori fiorentini.",
+    "committenza": "Famiglia Sassetti.",
+    "soggetto": "Al primo piano alberi e uccelli oltre un drappo di vaio, con i versi di una poesia d’amore nel bordo; la copia ottocentesca mostra anche un pavone. Altrove una rete sul vaio e un prato fiorito; al secondo piano finte mensole e ciuffi d’erba.",
+    "iconografia": "I versi nel bordo della finta stoffa sono un caso raro: la camera parla d’amore anche per iscritto, non solo con il giardino.",
+    "cronologia": "Seconda metà del XIV - inizio del XV secolo",
+    "da": 1350,
+    "a": 1410,
+    "fonti": "Provenienza, piani, soggetti e datazioni: Sframeli 1989, pp. 247-248, nn. 196-199; copie a tempera: ivi, p. 484, n. 598; versi: Schiaparelli 1908, p. 145.",
+    "bib": [
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989.",
+     "A. Schiaparelli, *La casa fiorentina e i suoi arredi nei secoli XIV e XV*, Firenze 1908."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Museo di San Marco, Foresteria; verificare l’accesso alle celle.",
+    "foto": [
+     {
+      "src": "img/firenze-case-centro-antico/sassetti-albero.jpg",
+      "didascalia": "Albero sopra il drappo di vaio",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, n. 196"
+     },
+     {
+      "src": "img/firenze-case-centro-antico/sassetti-pavone.jpg",
+      "didascalia": "Pavone, copia a tempera della fine dell’Ottocento",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, p. 484, n. 598b"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "paesaggio",
+     "bestiario",
+     "amore"
     ]
    }
   ]
@@ -23581,11 +24064,12 @@
     "cronologia": "Dopo il 1464, entro il 1470 circa",
     "da": 1464,
     "a": 1470,
-    "fonti": "Soggetti, scoperta sotto lo scialbo nel 1985, attribuzione e programma: Donati 2021, p. 112; stemmi, restauri e committenza: scheda ICCD.",
+    "fonti": "Soggetti, scoperta sotto lo scialbo nel 1985, attribuzione e programma: Donati 2021, p. 112; struttura della sala, uso per le udienze e lettura politica: Marcelli 2002, pp. 72-75; stemmi, restauri e committenza: scheda ICCD.",
     "bib": [
      "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131.",
      "*Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002.",
-     "*Pittori a Camerino nel Quattrocento*, a cura di A. De Marchi, Milano 2002."
+     "*Pittori a Camerino nel Quattrocento*, a cura di A. De Marchi, Milano 2002.",
+     "F. Marcelli, *Appunti per una storia della committenza varanesca*, in *Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, pp. 68-77."
     ],
     "extra": [],
     "motivo": "corte",
@@ -23601,6 +24085,21 @@
       "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Giovanni_Angelo_d%27Antonio._Fresco_in_Palazzo_Ducale_%28Camerino%29.jpg",
       "didascalia": "Particolare degli affreschi",
       "crediti": "Wikimedia Commons, pubblico dominio"
+     },
+     {
+      "src": "img/camerino-palazzo-ducale/sala-lunetta1.jpg",
+      "didascalia": "Conversazione nella finta loggia",
+      "crediti": "Immagine tratta da Il Quattrocento a Camerino, a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, p. 73, fig. 3"
+     },
+     {
+      "src": "img/camerino-palazzo-ducale/sala-lunetta2.jpg",
+      "didascalia": "Personaggi della corte nella finta loggia",
+      "crediti": "Immagine tratta da Il Quattrocento a Camerino, a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, p. 73, fig. 4"
+     },
+     {
+      "src": "img/camerino-palazzo-ducale/sala-volta.jpg",
+      "didascalia": "La volta con le logge e una lunetta",
+      "crediti": "Immagine tratta da Il Quattrocento a Camerino, a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, p. 71, fig. 2"
      }
     ],
     "perduto": false,
@@ -23615,14 +24114,15 @@
     "collocazione": "Nel palazzo, in posizione non accertata.",
     "autore": "Pittore non accertato.",
     "committenza": "Giulio Cesare da Varano, signore di Camerino.",
-    "soggetto": "Francesco Sforza e Jacopo Piccinino, quest’ultimo su un carro tirato dalla Fortuna.",
-    "iconografia": "I due maggiori capitani del tempo sono messi a confronto sotto il segno della Fortuna.",
+    "soggetto": "Francesco Sforza a cavallo e Niccolò o Jacopo Piccinino, quest’ultimo in trionfo sul carro della Fama e della Fortuna, accompagnato dalle Parche.",
+    "iconografia": "I due maggiori capitani del tempo sono messi a confronto sotto il segno della Fortuna. Marcelli ricorda che lo Sforza aveva aiutato i Varano a riprendere Camerino nel 1443.",
     "cronologia": "Terzo quarto del XV secolo",
     "da": 1464,
     "a": 1475,
-    "fonti": "Descrizione di Camillo Lilii del 1652, riportata in Donati 2021, pp. 112-113; la datazione è ricavata dal contesto.",
+    "fonti": "Descrizione di Camillo Lilii del 1652, riportata in Donati 2021, pp. 112-113, che nomina Jacopo Piccinino, e in Marcelli 2002, p. 74, che nomina Niccolò; la datazione è ricavata dal contesto.",
     "bib": [
-     "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131."
+     "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131.",
+     "F. Marcelli, *Appunti per una storia della committenza varanesca*, in *Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, pp. 68-77."
     ],
     "extra": [],
     "motivo": "racconto",
@@ -23641,24 +24141,57 @@
     "autore": "Decoratori non identificati.",
     "committenza": "Giulio Cesare da Varano, signore di Camerino.",
     "soggetto": "A graffito, Venere con le Grazie, Mercurio, Minerva, Apollo, le Muse, le fatiche di Ercole, l’Aurora e la Fortuna.",
-    "iconografia": "La mitologia prende il posto della cavalleria nella parte più nuova del palazzo.",
+    "iconografia": "La mitologia prende il posto della cavalleria nella parte più nuova del palazzo. Per Marcelli l’ispiratore fu Fabrizio da Varano, vescovo di Camerino dal 1482 e allievo dell’accademia romana di Pomponio Leto.",
     "cronologia": "Fine del XV secolo",
     "da": 1489,
     "a": 1499,
-    "fonti": "Soggetti e ruolo di Pontelli: Donati 2021, p. 112; la datazione è ricavata dal cantiere di Pontelli.",
+    "fonti": "Soggetti e ruolo di Pontelli: Donati 2021, p. 112; stato di conservazione e ruolo di Fabrizio da Varano: Marcelli 2002, pp. 75-76, fig. 7; la datazione è ricavata dal cantiere di Pontelli.",
     "bib": [
      "A. Donati, *Cicli perduti di Uomini e Donne Illustri dell’antichità fra Perugia, Milano e Camerino*, in “Il capitale culturale”, 24, 2021, pp. 95-131.",
-     "*Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002."
+     "*Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002.",
+     "F. Marcelli, *Appunti per una storia della committenza varanesca*, in *Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, pp. 68-77."
     ],
     "extra": [],
     "motivo": "racconto",
     "visitabile": "Da verificare",
     "visita": "Sede dell’Università di Camerino, danneggiata dal terremoto del 2016; verificare l’accesso.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/camerino-palazzo-ducale/quadriportico.jpg",
+      "didascalia": "Figura con l’elmo e la lancia, graffito",
+      "crediti": "Immagine tratta da Il Quattrocento a Camerino, a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, p. 76, fig. 7"
+     }
+    ],
     "perduto": false,
     "temi": [
      "antico",
      "musica"
+    ]
+   },
+   {
+    "nome": "Salone con i ritratti dei Varano e i cavalieri (perduto)",
+    "collocazione": "Grande salone delle cerimonie.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Giulio Cesare da Varano, signore di Camerino.",
+    "soggetto": "I ritratti di tre generazioni della famiglia, da Rodolfo III a Giulio Cesare con i figli naturali Ottaviano Augusto, Annibale e Pirro; intorno una serie di cavalieri dipinti a cavallo, con le armi del tempo.",
+    "iconografia": "La dinastia si presenta insieme alla cavalleria. Per Marcelli fu probabilmente il modello dei cicli di Esanatoglia e di Beldiletto.",
+    "cronologia": "Ante 1476",
+    "da": 1460,
+    "a": 1476,
+    "fonti": "Descrizione di Camillo Lilii, elenco dei ritratti, datazione (manca Venanzio, nato nel 1476) e confronto con Esanatoglia e Beldiletto: Marcelli 2002, p. 74.",
+    "bib": [
+     "F. Marcelli, *Appunti per una storia della committenza varanesca*, in *Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, pp. 68-77.",
+     "C. Lilii, *Dell’historia di Camerino*, Macerata 1649-1652."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": [
+     "dinastia",
+     "battaglia"
     ]
    }
   ]
@@ -23782,20 +24315,32 @@
     "collocazione": "Sottotetto, in un ambiente diviso in due piani che ha tagliato le figure.",
     "autore": "Antonio di Giovanni da Esanatoglia (?), attivo tra il 1466 e il 1471.",
     "committenza": "Giulio Cesare da Varano, signore di Camerino.",
-    "soggetto": "Cavalieri in armatura con cavalli e uccelli, forse membri della famiglia Varano.",
-    "iconografia": "Un signore dal naso adunco potrebbe essere Giulio Cesare. Il ciclo era parente di quello del castello di Beldiletto.",
+    "soggetto": "Cavalieri in armatura con cavalli e uccelli e una scena di torneo, rimasta incompiuta. Uno stringe tra le mani un grande ferro di cavallo.",
+    "iconografia": "Il cavaliere con il ferro di cavallo è Giovanni da Varano detto Spaccaferro, per Paino e Paraventi; un signore dal naso adunco potrebbe essere Giulio Cesare. Il ciclo era parente di quello del castello di Beldiletto e forse derivava dal salone di Camerino.",
     "cronologia": "Seconda metà del XV secolo",
     "da": 1450,
     "a": 1499,
-    "fonti": "Collocazione, soggetti, attribuzione, stato e confronti: scheda ICCD.",
+    "fonti": "Collocazione, attribuzione, stato e confronti: scheda ICCD; torneo, Spaccaferro e modello di Camerino: Marcelli 2002, p. 74, figg. 5-6, che cita Paino, Paraventi 2001.",
     "bib": [
-     "A. De Marchi, M. Mazzalupi, *Prosopografie cortesi per i Da Varano, nel castello di Beldiletto*, in *Medioevo: i committenti*, a cura di A.C. Quintavalle, Milano 2011, pp. 657-672."
+     "A. De Marchi, M. Mazzalupi, *Prosopografie cortesi per i Da Varano, nel castello di Beldiletto*, in *Medioevo: i committenti*, a cura di A.C. Quintavalle, Milano 2011, pp. 657-672.",
+     "F. Marcelli, *Appunti per una storia della committenza varanesca*, in *Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, pp. 68-77.",
+     "F. Paino, M. Paraventi, *Esanatoglia. Cavalli, cavalieri e simboli cortesi. Sugli affreschi nell’antica residenza dei Da Varano*, in “L’Appennino Camerte”, 81, 47, 24 novembre 2001, p. 11."
     ],
     "extra": [],
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Ambiente danneggiato dal terremoto; verificare l’accesso.",
     "foto": [
+     {
+      "src": "img/esanatoglia-palazzo-comunale/torneo.jpg",
+      "didascalia": "Cavaliere con la lancia in resta",
+      "crediti": "Immagine tratta da Il Quattrocento a Camerino, a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, p. 74, fig. 5"
+     },
+     {
+      "src": "img/esanatoglia-palazzo-comunale/cavaliere.jpg",
+      "didascalia": "Cavaliere e uccello",
+      "crediti": "Immagine tratta da Il Quattrocento a Camerino, a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, p. 75, fig. 6"
+     },
      {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Palazzo_comunale_-_Esanatoglia_01.jpg/1280px-Palazzo_comunale_-_Esanatoglia_01.jpg",
       "didascalia": "Il palazzo",
@@ -23835,7 +24380,9 @@
     "a": 1499,
     "fonti": "Fotografie, attribuzioni e confronti: scheda ICCD dei dipinti di Esanatoglia; studio monografico: De Marchi, Mazzalupi 2011, pp. 657-672, da consultare per intero.",
     "bib": [
-     "A. De Marchi, M. Mazzalupi, *Prosopografie cortesi per i Da Varano, nel castello di Beldiletto*, in *Medioevo: i committenti*, a cura di A.C. Quintavalle, Milano 2011, pp. 657-672."
+     "A. De Marchi, M. Mazzalupi, *Prosopografie cortesi per i Da Varano, nel castello di Beldiletto*, in *Medioevo: i committenti*, a cura di A.C. Quintavalle, Milano 2011, pp. 657-672.",
+     "F. Marcelli, *Appunti per una storia della committenza varanesca*, in *Il Quattrocento a Camerino. Luce e prospettiva nel cuore della Marca*, catalogo della mostra (Camerino, 2002), a cura di A. De Marchi e M. Giannatiempo López, Milano 2002, pp. 68-77.",
+     "F. Marcelli, A. Paoloni, *Beldiletto: uno “spettro” di vita cortese*, in “Commentari d’arte”, 4, 1998, 9-11, pp. 83-88."
     ],
     "extra": [],
     "motivo": "corte",
@@ -24832,6 +25379,38 @@
      "amore",
      "antico",
      "virtu"
+    ]
+   },
+   {
+    "nome": "Sala terrena: finto drappo e loggiato con alberi",
+    "collocazione": "Villa presso Careggi, piano terreno.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Non accertata.",
+    "soggetto": "Una finta stoffa appesa e, sopra, un loggiato ad archi acuti oltre il quale si vedono alberi su fondo rosso, una rete e cespugli fioriti.",
+    "iconografia": "Lo schema della camera cittadina passa alla villa: è la stessa decorazione della camera delle Impannate di Palazzo Davanzati.",
+    "cronologia": "XIV secolo",
+    "da": 1350,
+    "a": 1399,
+    "fonti": "Soggetto, piano e datazione al Trecento: Signorini, Canci 2017, pp. 52-53, fig. 1; confronto con la camera delle Impannate: Königer 1990, pp. 246-247. La seconda metà del secolo è ricavata dal confronto.",
+    "bib": [
+     "M.A. Signorini, A. Canci, *Natura dipinta: piante e animali nelle pitture murali di Palazzo Davanzati*, in *Palazzo Davanzati e Firenze*, a cura di B. Teodori, Firenze 2017, pp. 51-65.",
+     "M. Königer, *Die profanen Fresken des Palazzo Davanzati in Florenz. Private Repräsentation zur Zeit der internationalen Gotik*, in “Mitteilungen des Kunsthistorischen Institutes in Florenz”, 34, 1990, pp. 245-278."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "No",
+    "visita": "La villa non è un museo.",
+    "foto": [
+     {
+      "src": "img/firenze-villa-lemmi/sala-terrena.jpg",
+      "didascalia": "Il loggiato con alberi",
+      "crediti": "Immagine tratta da Palazzo Davanzati e Firenze, a cura di B. Teodori, Firenze 2017, p. 52, fig. 1"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "paesaggio"
     ]
    }
   ]
@@ -28084,6 +28663,326 @@
     "temi": [
      "parati",
      "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-arte-medici-speziali",
+  "nome": "Residenza dell’Arte dei Medici e Speziali (distrutta)",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7705,
+  "lon": 11.2535,
+  "approx": true,
+  "kq": "Firenze Arte dei Medici e Speziali affresco volta Arte della Seta",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala d’udienza: le insegne delle ventuno Arti",
+    "collocazione": "Sala al primo piano dell’edificio presso San Miniato fra le Torri, nel cosiddetto dado dei Lamberti, demolito alla fine dell’Ottocento. L’affresco fu trasportato sulla volta della sala d’udienza dell’Arte della Seta.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Arte dei Medici e Speziali.",
+    "soggetto": "Una grande ruota dipinta sulla volta: lungo il cerchio le insegne delle ventuno Arti, al centro le chiavi della Chiesa e quattro scudi con la croce del Popolo, il giglio della città, il bianco e rosso del Comune e l’aquila della Parte guelfa. Fondo azzurro a rete.",
+    "iconografia": "È l’ordine politico di Firenze ridotto a schema: le Arti girano attorno alle istituzioni che le tengono insieme.",
+    "cronologia": "XIV secolo, dopo l’acquisto della sede (1314-1349)",
+    "da": 1320,
+    "a": 1399,
+    "fonti": "Sede in affitto nel 1314 e di proprietà entro il 1349, collocazione della sala, soggetto, demolizione e trasporto: Sframeli 1989, pp. 312-314, figg. 211-215; cromolitografie della volta: ivi, p. 484, n. 599. La datazione dell’affresco è ricavata dalla storia dell’edificio e va verificata. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Volta oggi nell’ex sede dell’Arte della Seta, in via di Capaccio.",
+    "foto": [
+     {
+      "src": "img/firenze-arte-medici-speziali/volta-arti.jpg",
+      "didascalia": "La volta dopo il trasporto",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, fig. 215"
+     },
+     {
+      "src": "img/firenze-arte-medici-speziali/acquerello-chini.jpg",
+      "didascalia": "Rilievo ad acquerello di Galileo Chini",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, fig. 214"
+     },
+     {
+      "src": "img/firenze-arte-medici-speziali/sala-arte-seta.jpg",
+      "didascalia": "La sala dell’Arte della Seta con la volta trasportata",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, fig. 213"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "lavoro"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-arte-rigattieri",
+  "nome": "Residenza dell’Arte dei Rigattieri, Linaioli e Sarti (distrutta)",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7713,
+  "lon": 11.254,
+  "approx": true,
+  "kq": "Firenze Residenza Arte Rigattieri Linaioli Mercato Vecchio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Saletta con soffitto dipinto e fregio con il leone di san Marco",
+    "collocazione": "Edificio nel Mercato Vecchio, demolito dopo il 1892. Il soffitto fu ricomposto nel Museo di San Marco, dove sono anche frammenti del fregio.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Arte dei Rigattieri, Linaioli e Sarti.",
+    "soggetto": "Lungo la travatura un fregio con il leone di san Marco, patrono dell’Arte, entro tondi, tra palmette, ovoli e animali chimerici affrontati. All’esterno un altro tondo con il leone, dipinto da Antonio di Cambino e Bettino nel 1415, perduto.",
+    "iconografia": "L’insegna della corporazione diventa ornato all’antica. Per la grande sala d’udienza della stessa sede l’Angelico dipinse il tabernacolo dei Linaioli.",
+    "cronologia": "XV secolo",
+    "da": 1415,
+    "a": 1499,
+    "fonti": "Edificio, saletta, soffitto, fregio e pittori del 1415: Sframeli 1989, pp. 309-312; rilievo di Dario Chini, 1892: ivi, p. 485, n. 600. Il volume non data il fregio: i motivi all’antica fanno pensare al secondo Quattrocento, osservazione della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "*Il centro di Firenze restituito. Affreschi e frammenti lapidei nel Museo di San Marco*, a cura di M. Sframeli, Firenze 1989."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Museo di San Marco; verificare l’esposizione del soffitto.",
+    "foto": [
+     {
+      "src": "img/firenze-arte-rigattieri/fregio-leone.jpg",
+      "didascalia": "Rilievo del fregio, attribuito a Dario Chini, 1892",
+      "crediti": "Immagine tratta da Il centro di Firenze restituito, a cura di M. Sframeli, Firenze 1989, p. 485, n. 600"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "foligno-palazzetto-podesta",
+  "nome": "Palazzetto del Podestà",
+  "comune": "Foligno",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 42.9561,
+  "lon": 12.7049,
+  "approx": true,
+  "kq": "Foligno Palazzetto del Podestà loggia Trinci affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Logia Nova: Virtù, Troia e uomini illustri",
+    "collocazione": "Loggia all’ultimo piano, un tempo unita alla Sala degli Imperatori di Palazzo Trinci da un ponte in pietra, perduto. Scialbata, riscoperta in parte nel 1892 e recuperata dopo il 1986.",
+    "autore": "Discusso: Andrea di Cagno per Todini; Paolo Nocchi per Mancini e Benazzi, ipotesi che Picchiarelli ritiene non verificabile.",
+    "committenza": "Ugolino III Trinci, signore di Foligno, per Mancini e Picchiarelli; Corrado Trinci per chi data verso il 1425-1429.",
+    "soggetto": "Fregio in terra verde con pochi tocchi di rosso. Fede, Speranza, Carità e la Clemenza (Concordia per Vadée) in trono, tra scene di caccia, raccolta e giochi; l’incendio di Troia e un accampamento; un corteo di personaggi davanti a sette fortezze: un re e un papa a cavallo, una donna coronata d’alloro, un frate con la croce.",
+    "iconografia": "La fonte è il Quadriregio di Federico Frezzi, che fa discendere i Trinci dal troiano Tros. Picchiarelli riconosce, in via ipotetica, Trincia Trinci con Urbano V, Astrea, Traiano, Fabrizio, Scipione, Ercole e il beato Paoluccio; Mancini vedeva Ugolino con Minerva e con Bonifacio IX. La loggia era il luogo da cui i signori si mostravano alla piazza.",
+    "cronologia": "1404-1411 (Picchiarelli); 1425-1429 (Lametti, Vadée)",
+    "da": 1404,
+    "a": 1429,
+    "fonti": "Soggetti, fonte letteraria, identificazioni, datazione e attribuzioni: Picchiarelli 2009, pp. 161-178, figg. 1-9; Concordia, scene di vita e datazione tarda: Vadée 1989, pp. 421-422, figg. 10-11; ponte, documenti e uso della loggia: Lametti 1989, p. 332; primo studio: Sensi, Sperandio 1986.",
+    "bib": [
+     "V. Picchiarelli, *Prima di Gentile: alcune ipotesi sui monocromi della Logia Nova, l’identità di Paolo Nocchi e l’attività di Francesco da Fiano*, in *Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009, pp. 161-190.",
+     "C. Vadée, *Gli affreschi di Palazzo Trinci e la pittura folignate tra Trecento e Quattrocento*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 403-427.",
+     "L. Lametti, *Palazzo Trinci a Foligno: origine, struttura, storia e stile di una dimora signorile dell’inizio del XV secolo*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 307-402.",
+     "M. Sensi, B. Sperandio, *La loggia dei Trinci sul palazzo già municipale e pretorio, il cosiddetto Palazzetto del Podestà*, in “Bollettino storico della città di Foligno”, 10, 1986, pp. 385-412.",
+     "*Il Palazzo Trinci di Foligno*, a cura di G. Benazzi e F.F. Mancini, Perugia 2001."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Proprietà del Comune di Foligno.",
+    "foto": [
+     {
+      "src": "img/foligno-palazzetto-podesta/logia-clemenza.jpg",
+      "didascalia": "La Clemenza",
+      "crediti": "Immagine tratta da Nuovi studi sulla pittura tardogotica. Palazzo Trinci, a cura di A. Caleca e B. Toscano, Livorno 2009, p. 164, fig. 2"
+     },
+     {
+      "src": "img/foligno-palazzetto-podesta/logia-trincia-urbano.jpg",
+      "didascalia": "Un re e un papa a cavallo, forse Trincia Trinci e Urbano V",
+      "crediti": "Immagine tratta da Nuovi studi sulla pittura tardogotica. Palazzo Trinci, a cura di A. Caleca e B. Toscano, Livorno 2009, p. 166, fig. 5"
+     },
+     {
+      "src": "img/foligno-palazzetto-podesta/logia-troia.jpg",
+      "didascalia": "L’incendio di Troia",
+      "crediti": "Immagine tratta da Nuovi studi sulla pittura tardogotica. Palazzo Trinci, a cura di A. Caleca e B. Toscano, Livorno 2009, p. 163, fig. 1"
+     },
+     {
+      "src": "img/foligno-palazzetto-podesta/logia-astrea.jpg",
+      "didascalia": "Donna coronata d’alloro, forse Astrea",
+      "crediti": "Immagine tratta da Nuovi studi sulla pittura tardogotica. Palazzo Trinci, a cura di A. Caleca e B. Toscano, Livorno 2009, p. 165, fig. 3"
+     },
+     {
+      "src": "img/foligno-palazzetto-podesta/logia-ovest.jpg",
+      "didascalia": "Alberi, fortezza e trombettiere",
+      "crediti": "Immagine tratta da Nuovi studi sulla pittura tardogotica. Palazzo Trinci, a cura di A. Caleca e B. Toscano, Livorno 2009, p. 171, fig. 9"
+     },
+     {
+      "src": "img/foligno-palazzetto-podesta/loggia-raccolta.jpg",
+      "didascalia": "Scena di raccolta",
+      "crediti": "Immagine tratta da Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci, II, Perugia 1989, fig. 11"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "storia",
+     "dinastia",
+     "antico",
+     "caccia",
+     "lavoro"
+    ]
+   },
+   {
+    "nome": "Facciata: motto dei Trinci e Virtù cardinali",
+    "collocazione": "Esterno sulla piazza.",
+    "autore": "Pittori folignati.",
+    "committenza": "Trinci, signori di Foligno.",
+    "soggetto": "In basso un graffito a modo di arazzo che ripete entro ghirlande la sigla «fa»; in alto, tra gli archi della loggia, Prudenza, Fortezza, Giustizia e Temperanza a mezzo busto. Vi erano murate anche sette teste antiche, intese come le età dell’uomo.",
+    "iconografia": "La sigla si scioglie in «fides adiuvat», motto di Ugolino III. Le Virtù cardinali all’esterno e le teologali all’interno formano un solo programma sul buon governo.",
+    "cronologia": "Inizio del XV secolo, con la loggia",
+    "da": 1404,
+    "a": 1429,
+    "fonti": "Graffito, motto, Virtù e teste antiche: Picchiarelli 2009, p. 163; Virtù e attributi: Vadée 1989, p. 421, fig. 9.",
+    "bib": [
+     "V. Picchiarelli, *Prima di Gentile: alcune ipotesi sui monocromi della Logia Nova, l’identità di Paolo Nocchi e l’attività di Francesco da Fiano*, in *Nuovi studi sulla pittura tardogotica. Palazzo Trinci*, a cura di A. Caleca e B. Toscano, Livorno 2009, pp. 161-190.",
+     "C. Vadée, *Gli affreschi di Palazzo Trinci e la pittura folignate tra Trecento e Quattrocento*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 403-427."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Visibile dalla piazza; molto rovinata.",
+    "foto": [
+     {
+      "src": "img/foligno-palazzetto-podesta/facciata-graffito.jpg",
+      "didascalia": "Il graffito della facciata",
+      "crediti": "Immagine tratta da Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci, II, Perugia 1989, fig. 9"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "parati",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "foligno-abbazia-sassovivo",
+  "nome": "Abbazia di Sassovivo",
+  "comune": "Foligno",
+  "prov": "PG",
+  "regione": "Umbria",
+  "lat": 42.967,
+  "lon": 12.76,
+  "approx": true,
+  "kq": "Foligno abbazia Sassovivo Loggia del Paradiso affreschi monocromi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia del Paradiso: battaglie, scene cortesi e Virtù",
+    "collocazione": "Loggia coperta sul cortile interno del monastero.",
+    "autore": "Attribuiti di solito a Giovanni di Corraduccio; Mancini ha proposto Paolo Nocchi.",
+    "committenza": "Forse Giacomo Trinci, nipote di Ugolino III e abate dal 1411 al 1439.",
+    "soggetto": "Monocromi frammentari sulle pareti e nelle volte: cavalieri in battaglia, scene cortesi, forse il ratto di Deianira, la Forza e la Temperanza.",
+    "iconografia": "È un ciclo profano dentro un’abbazia, spiegabile con la parentela tra l’abate e i signori di Foligno: tecnica e stile sono vicini alle età dell’uomo del corridoio di Palazzo Trinci.",
+    "cronologia": "Primi decenni del XV secolo",
+    "da": 1405,
+    "a": 1439,
+    "fonti": "Soggetti e lettura del ratto di Deianira: Vadée 1989, p. 426; attribuzioni, committenza e confronto con Palazzo Trinci: Key to Umbria, scheda dell’abbazia; il rapporto tra parentela e scelta dei soggetti è un’osservazione della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "C. Vadée, *Gli affreschi di Palazzo Trinci e la pittura folignate tra Trecento e Quattrocento*, in *Signorie in Umbria tra Medioevo e Rinascimento: l’esperienza dei Trinci*, atti del congresso (Foligno, 10-13 dicembre 1986), II, Perugia 1989, pp. 403-427."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Sì",
+    "visita": "Abbazia abitata dai Piccoli Fratelli Jesus Caritas; verificare gli orari.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Abbazia_di_sassovivo%2C_loggia_02.JPG/960px-Abbazia_di_sassovivo%2C_loggia_02.JPG",
+      "didascalia": "Scena di battaglia",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Abbazia_di_sassovivo%2C_loggia_05.JPG/960px-Abbazia_di_sassovivo%2C_loggia_05.JPG",
+      "didascalia": "Figure sovrapposte, particolare",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Abbazia_di_sassovivo%2C_loggia_04.JPG/960px-Abbazia_di_sassovivo%2C_loggia_04.JPG",
+      "didascalia": "Figure ai lati di una finestra",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Abbazia_di_sassovivo%2C_loggia_06.JPG/960px-Abbazia_di_sassovivo%2C_loggia_06.JPG",
+      "didascalia": "La loggia",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "virtu",
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bagno-a-ripoli-villa-le-corti",
+  "nome": "Villa le Corti a Ruballa",
+  "comune": "Bagno a Ripoli",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.742,
+  "lon": 11.345,
+  "approx": true,
+  "kq": "Villa le Corti Ruballa Peruzzi Roberto d’Angiò affresco",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Roberto d’Angiò con due dignitari",
+    "collocazione": "Sala principale del palazzo, piano superiore; la figura del re è stata ritrovata nel sottotetto.",
+    "autore": "Pittore fiorentino.",
+    "committenza": "Famiglia Peruzzi, banchieri degli Angiò.",
+    "soggetto": "Sotto lo stemma angioino il re, affiancato da due dignitari.",
+    "iconografia": "I Peruzzi, considerati «familiares» del re, ricordano in casa propria la visita di Roberto a Firenze: è un ritratto politico in una dimora privata.",
+    "cronologia": "1310-1315 circa",
+    "da": 1310,
+    "a": 1320,
+    "fonti": "Committenza, soggetto, sala e occasione della visita del 1310: Romagnoli 2012, p. 116, che rimanda a Proto Pisani 1986, p. 56; ritrovamento nel sottotetto e data di cinque anni successiva alla visita: Frati 2015; dipinti dei primi del Trecento: Ferrari, Rao, Terenzi 2019. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "M. Romagnoli, *La decorazione pittorica di palazzo Datini. Vicende e cronologia*, in *Palazzo Datini a Prato. Una casa fatta per durare mille anni*, a cura di J. Hayez e D. Toccafondi, I, Firenze 2012, pp. 111-123.",
+     "R.C. Proto Pisani, *Una committenza per la croce di Santo Stefano a Paterno*, in “Prospettiva”, 47, 1986, pp. 52-57.",
+     "M. Frati, *Alle soglie della villa fiorentina: l’architettura delle dimore rurali nel Trecento*, in “Opus Incertum”, n.s., 1, 2015, pp. 16-45.",
+     "M. Ferrari, R. Rao, P. Terenzi, *Rappresentazioni del potere angioino nell’Italia comunale: sovrani, ufficiali, città*, in *Les officiers et la chose publique dans les territoires angevins* (*XIIIe-XVe siècle*), a cura di Th. Pécout, Rome 2019."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Proprietà privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "dinastia",
+     "araldica"
     ]
    }
   ]
