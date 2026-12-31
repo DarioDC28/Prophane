@@ -29253,5 +29253,831 @@
     ]
    }
   ]
+ },
+ {
+  "id": "pistoia-palazzo-vescovi",
+  "nome": "Antico Palazzo dei Vescovi",
+  "comune": "Pistoia",
+  "prov": "PT",
+  "regione": "Toscana",
+  "lat": 43.9335,
+  "lon": 10.9175,
+  "approx": true,
+  "kq": "Pistoia antico palazzo dei Vescovi sala sinodale affreschi battaglia",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala sinodale: scene di battaglia",
+    "collocazione": "Grande sala del palazzo sulla piazza del Duomo.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Vescovi di Pistoia.",
+    "soggetto": "Resti di una battaglia. Sotto le zampe dei cavalli giacciono guerrieri in cotta di maglia con il capo mozzato; una delle teste porta la corona. Accanto ai corpi, uno scudo bianco con un giglio nero e uno scudo nero con un’aquila bianca. In un altro tratto, una serie di medaglioni.",
+    "iconografia": "Il re decapitato fa pensare a un racconto preciso, storico, biblico o epico, che le fonti consultate non identificano. È una rara battaglia dipinta nella sala di un vescovo.",
+    "cronologia": "XIII secolo circa; altri la anticipano al XII",
+    "da": 1200,
+    "a": 1299,
+    "fonti": "Datazione al XIII secolo circa: didascalie delle fotografie su Wikimedia Commons. Altre fonti collegano le pitture alla fase del XII secolo: it.wikipedia, «Palazzo dei Vescovi», che le dice di difficile interpretazione, e pistoia.info, che le lega agli anni prima del soggiorno del Barbarossa. La questione resta aperta e va verificata su Rauty 1981. La descrizione di scudi, teste e corona è tratta dalla fotografia. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "N. Rauty, *L’antico palazzo dei vescovi a Pistoia. Storia e restauro*, Firenze 1981.",
+     "*L’antico Palazzo dei Vescovi a Pistoia. I documenti archeologici*, a cura di G. Vannini, Firenze 1987."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Da verificare",
+    "visita": "Il palazzo fa parte di Pistoia Musei.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Pistoia%2C_antico_palazzo_dei_Vescovi%2C_interno%2C_stanza_sinodale%2C_resti_di_affreschi_con_scene_di_battaglia%2C_xiii_secolo_ca._02_guerrieri_in_armatura_morti_decapitati.jpg/960px-Pistoia%2C_antico_palazzo_dei_Vescovi%2C_interno%2C_stanza_sinodale%2C_resti_di_affreschi_con_scene_di_battaglia%2C_xiii_secolo_ca._02_guerrieri_in_armatura_morti_decapitati.jpg",
+      "didascalia": "Guerrieri decapitati sotto i cavalli; a destra la testa coronata",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Pistoia%2C_antico_palazzo_dei_Vescovi%2C_interno%2C_stanza_sinodale%2C_resti_di_affreschi_con_scene_di_battaglia%2C_xiii_secolo_ca._01.jpg/960px-Pistoia%2C_antico_palazzo_dei_Vescovi%2C_interno%2C_stanza_sinodale%2C_resti_di_affreschi_con_scene_di_battaglia%2C_xiii_secolo_ca._01.jpg",
+      "didascalia": "I resti della battaglia sulla parete",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Pistoia%2C_antico_palazzo_dei_Vescovi%2C_interno%2C_stanza_sinodale%2C_resti_di_affreschi_con_scene_di_battaglia%2C_xiii_secolo_ca._03_medaglioni.jpg/960px-Pistoia%2C_antico_palazzo_dei_Vescovi%2C_interno%2C_stanza_sinodale%2C_resti_di_affreschi_con_scene_di_battaglia%2C_xiii_secolo_ca._03_medaglioni.jpg",
+      "didascalia": "I medaglioni",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Pistoia%2C_antico_palazzo_dei_Vescovi%2C_interno%2C_stanza_sinodale%2C_01.jpg/960px-Pistoia%2C_antico_palazzo_dei_Vescovi%2C_interno%2C_stanza_sinodale%2C_01.jpg",
+      "didascalia": "La sala sinodale",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-torre-importuni",
+  "nome": "Torre degli Importuni",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.76816,
+  "lon": 11.25461,
+  "approx": false,
+  "kq": "Firenze Hotel degli Orafi torre degli Importuni affreschi",
+  "tipo": "torre",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Parete con ondato, uccelli e tenda",
+    "collocazione": "Interno della torre, oggi nell’Hotel degli Orafi, lungarno degli Archibusieri 4.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Forse la famiglia degli Importuni.",
+    "soggetto": "In alto un grande ondato bianco e rosso. Su un’asta stanno posati uccelli neri e bianchi dalla coda lunga, simili a gazze; due si affrontano ai lati di una coppa. Dall’asta pende una tenda bianca a festoni, con bordo a losanghe e fiori neri.",
+    "iconografia": "L’ondato riprende le pellicce di vaio, la tenda i parati di stoffa. Gli uccelli posati sull’asta sciolgono la decorazione in una piccola scena domestica.",
+    "cronologia": "Dopo il 1260, entro la metà del XIV secolo",
+    "da": 1260,
+    "a": 1350,
+    "fonti": "Distruzione della torre nel 1260 e ricostruzione: *Repertorio delle architetture civili di Firenze*, scheda «Palazzo dell’albergo degli Orafi», a cura di C. Paolini. Le pitture appartengono alla torre ricostruita; il termine del 1350 è un’ipotesi della redazione. Il sito dell’albergo parla di una camera nuziale, senza indicare la fonte. Uccelli e tenda sono descritti dalla fotografia; l’identificazione con gazze è della redazione.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "La parete è in una sala dell’albergo.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Hotel_degli_Orafi%2C_interno%2C_torre_degli_importuni%2C_affreschi_con_motivo_ondato_argento-rosso%2C_uccelli_e_stoffato_07.jpg/960px-Hotel_degli_Orafi%2C_interno%2C_torre_degli_importuni%2C_affreschi_con_motivo_ondato_argento-rosso%2C_uccelli_e_stoffato_07.jpg",
+      "didascalia": "Ondato, uccelli e tenda a festoni",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hotel_degli_Orafi%2C_interno%2C_torre_degli_importuni%2C_affreschi_con_motivo_ondato_argento-rosso%2C_uccelli_e_stoffato_05.jpg/960px-Hotel_degli_Orafi%2C_interno%2C_torre_degli_importuni%2C_affreschi_con_motivo_ondato_argento-rosso%2C_uccelli_e_stoffato_05.jpg",
+      "didascalia": "La parete nella sala dell’albergo",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Hotel_degli_Orafi%2C_interno%2C_torre_degli_importuni%2C_affreschi_con_motivo_ondato_argento-rosso%2C_uccelli_e_stoffato_11.jpg/960px-Hotel_degli_Orafi%2C_interno%2C_torre_degli_importuni%2C_affreschi_con_motivo_ondato_argento-rosso%2C_uccelli_e_stoffato_11.jpg",
+      "didascalia": "Particolare degli uccelli e della tenda",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-palazzo-peruzzi",
+  "nome": "Palazzo Peruzzi-Bourbon del Monte",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7689,
+  "lon": 11.2605,
+  "approx": true,
+  "kq": "Firenze Palazzo Peruzzi Bourbon del Monte borgo dei Greci vaio stemmi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala con parato di vaio",
+    "collocazione": "Una grande sala del palazzo di borgo dei Greci.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Famiglia Peruzzi.",
+    "soggetto": "Un drappo di vaio corre lungo le pareti, appeso sotto una fascia rossa.",
+    "iconografia": "La casa dei banchieri che nel 1310 ospitarono Roberto d’Angiò si veste della pelliccia dei signori.",
+    "cronologia": "XIII secolo circa, o prima metà del XIV",
+    "da": 1290,
+    "a": 1350,
+    "fonti": "Datazione al XIII secolo circa: didascalie delle fotografie su Wikimedia Commons. Origine del palazzo fra fine Duecento e Trecento: it.wikipedia, che si appoggia a Ginori Lisci 1972 e Paolini 2009; l’intervallo 1290-1350 è della redazione. Il soggetto è descritto dalle fotografie. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "L. Ginori Lisci, *I palazzi di Firenze nella storia e nell’arte*, II, Firenze 1972, pp. 605-608.",
+     "F. Carrara, *Palazzo Peruzzi. Note storiche sulla sede della Camera del Lavoro*, Firenze 1995.",
+     "C. Paolini, *Architetture fiorentine. Case e palazzi nel quartiere di Santa Croce*, Firenze 2009, pp. 173-174."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Sede della Camera del Lavoro.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_a_vaio_del_xiii_secolo_ca._01.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_a_vaio_del_xiii_secolo_ca._01.jpg",
+      "didascalia": "Il parato di vaio",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_a_vaio_del_xiii_secolo_ca._03.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_a_vaio_del_xiii_secolo_ca._03.jpg",
+      "didascalia": "Il vaio lungo la parete",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   },
+   {
+    "nome": "Decorazione con le pere dei Peruzzi",
+    "collocazione": "Un altro ambiente del palazzo.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Famiglia Peruzzi.",
+    "soggetto": "Compassi quadrilobi con tre pere in un tondo e altri con gigli; in un tratto diverso, un intreccio a stelle con scudi.",
+    "iconografia": "Le pere sono l’arma parlante dei Peruzzi. L’insegna diventa modulo del parato, come nelle altre case fiorentine del Trecento.",
+    "cronologia": "XIII secolo circa, o prima metà del XIV",
+    "da": 1290,
+    "a": 1350,
+    "fonti": "Datazione al XIII secolo circa: didascalie delle fotografie su Wikimedia Commons. Origine del palazzo fra fine Duecento e Trecento: it.wikipedia, che si appoggia a Ginori Lisci 1972 e Paolini 2009; l’intervallo 1290-1350 è della redazione. Il soggetto è descritto dalle fotografie. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "L. Ginori Lisci, *I palazzi di Firenze nella storia e nell’arte*, II, Firenze 1972, pp. 605-608.",
+     "F. Carrara, *Palazzo Peruzzi. Note storiche sulla sede della Camera del Lavoro*, Firenze 1995.",
+     "C. Paolini, *Architetture fiorentine. Case e palazzi nel quartiere di Santa Croce*, Firenze 2009, pp. 173-174."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Sede della Camera del Lavoro.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._03.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._03.jpg",
+      "didascalia": "Quadrilobo con le tre pere dei Peruzzi",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._01.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._01.jpg",
+      "didascalia": "La decorazione araldica",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._02.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._02.jpg",
+      "didascalia": "Altro tratto della parete",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._04.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._04.jpg",
+      "didascalia": "L’intreccio a stelle con gli scudi",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia",
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-palazzo-vegni",
+  "nome": "Palazzo Gianni-Lucchesini-Vegni",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.765,
+  "lon": 11.26,
+  "approx": true,
+  "kq": "Firenze Palazzo Vegni via San Niccolò affreschi trecenteschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala con parato e archetti",
+    "collocazione": "Piani superiori del palazzo di via San Niccolò.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Famiglia Gianni.",
+    "soggetto": "Un finto parato a festoni, con una larga bordura chiara e un campo a motivi rossi e verdi, pende sotto una cornice a dentelli. In alto corre un loggiato di archetti. Il soffitto ha travi e mensole dipinte.",
+    "iconografia": "Stoffa in basso e loggia in alto: lo schema delle camere fiorentine del Trecento, da confrontare con Palazzo Davanzati.",
+    "cronologia": "XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Sale trecentesche con travi dipinte, pareti «a finto parato» e grande camino: *Repertorio delle architetture civili di Firenze*, scheda del palazzo, a cura di C. Paolini; Lamberini 1996. La descrizione è tratta dalle fotografie, il confronto con Palazzo Davanzati è della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "D. Lamberini, *Palazzo Vegni*, in *Le sedi storiche della Facoltà di Architettura*, a cura di D. Lamberini, Firenze 1996, pp. 87-104.",
+     "C. Paolini, *Architetture d’Oltrarno*, Firenze 2010, pp. 29-32."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Sede universitaria del Dipartimento di Architettura.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Palazzo_gianni_vegni%2C_affreschi_trecenteschi_03.JPG/960px-Palazzo_gianni_vegni%2C_affreschi_trecenteschi_03.JPG",
+      "didascalia": "Il parato a festoni, la cornice e gli archetti",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 2.5"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Palazzo_gianni_vegni%2C_affreschi_trecenteschi_10.JPG/960px-Palazzo_gianni_vegni%2C_affreschi_trecenteschi_10.JPG",
+      "didascalia": "La sala",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 2.5"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Palazzo_gianni_vegni%2C_affreschi_trecenteschi_09.JPG/960px-Palazzo_gianni_vegni%2C_affreschi_trecenteschi_09.JPG",
+      "didascalia": "Il fregio con gli archetti",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 2.5"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-palazzo-anselmi-ristori",
+  "nome": "Palazzo Anselmi Ristori",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7709,
+  "lon": 11.2527,
+  "approx": true,
+  "kq": "Firenze via de' Sassetti 6 Palazzo Anselmi Ristori androne affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Androne dipinto",
+    "collocazione": "Androne di via de’ Sassetti 6, all’angolo con via degli Strozzi.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Non nota.",
+    "soggetto": "Volta con fasce ornamentali e riquadri con rosoni.",
+    "iconografia": "Una decorazione d’ingresso, rara tra i resti delle case del vecchio centro.",
+    "cronologia": "XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Luogo e secolo: didascalie delle fotografie su Wikimedia Commons; per l’edificio, Sframeli 1989, p. 237. La descrizione è tratta dalle fotografie. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "*Il centro di Firenze restituito*, a cura di M. Sframeli, Firenze 1989, p. 237."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Via_de%27_Sassetti_6_angolo_via_degli_strozzi%2C_Palazzo_Anselmi_Ristori%2C_androne%2C_affreschi_del_xiv_secolo_01.jpg/960px-Via_de%27_Sassetti_6_angolo_via_degli_strozzi%2C_Palazzo_Anselmi_Ristori%2C_androne%2C_affreschi_del_xiv_secolo_01.jpg",
+      "didascalia": "La volta dell’androne",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Via_de%27_Sassetti_6_angolo_via_degli_strozzi%2C_Palazzo_Anselmi_Ristori%2C_androne%2C_affreschi_del_xiv_secolo_02.jpg/960px-Via_de%27_Sassetti_6_angolo_via_degli_strozzi%2C_Palazzo_Anselmi_Ristori%2C_androne%2C_affreschi_del_xiv_secolo_02.jpg",
+      "didascalia": "Fasce ornamentali e rosoni",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-bargello",
+  "nome": "Palazzo del Podestà (Bargello)",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7704,
+  "lon": 11.258,
+  "approx": false,
+  "kq": "Firenze Bargello palazzo del Podestà pitture infamanti",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala grande: pitture di Fino di Tedaldo (perdute)",
+    "collocazione": "Sopra la porta della sala grande e sul banco del giudice.",
+    "autore": "Fino di Tedaldo.",
+    "committenza": "Comune di Firenze.",
+    "soggetto": "Soggetto ignoto.",
+    "iconografia": "È la più antica notizia di pittura nel palazzo. Le immagini scomparvero probabilmente nei tumulti del 1295.",
+    "cronologia": "1292",
+    "da": 1292,
+    "a": 1292,
+    "fonti": "Pittore, data, collocazione e probabile perdita: it.wikipedia, «Palazzo del Bargello». La decorazione delle sale che si vede oggi è dell’Ottocento (Gaetano Bianchi).",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Palazzo_del_Bargello_%28Florence%29.jpg/960px-Palazzo_del_Bargello_%28Florence%29.jpg",
+      "didascalia": "Il palazzo del Podestà, oggi Museo nazionale del Bargello",
+      "crediti": "Yair Haklai / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": true,
+    "temi": []
+   },
+   {
+    "nome": "Il duca d’Atene e i suoi (perduta)",
+    "collocazione": "Esterno della torre del palazzo.",
+    "autore": "Giottino, secondo la tradizione.",
+    "committenza": "Comune di Firenze.",
+    "soggetto": "Gualtieri di Brienne, duca d’Atene, e i suoi seguaci, dipinti a infamia dopo la cacciata del 1343.",
+    "iconografia": "Il signore cacciato resta esposto alla città come un condannato. La pittura si vedeva ancora durante l’assedio del 1529.",
+    "cronologia": "1343-1344",
+    "da": 1343,
+    "a": 1344,
+    "fonti": "Soggetto, autore, data e durata: it.wikipedia, «Palazzo del Bargello»; sul genere, Ortalli 1979 ed Edgerton 1985. Le pagine precise dei due volumi sono da verificare.",
+    "bib": [
+     "G. Ortalli, *“.pingatur in Palatio.”. La pittura infamante nei secoli XIII-XVI*, Roma 1979.",
+     "S.Y. Edgerton, *Pictures and Punishment. Art and Criminal Prosecution during the Florentine Renaissance*, Ithaca-London 1985."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Palazzo_del_Bargello_%28Florence%29.jpg/960px-Palazzo_del_Bargello_%28Florence%29.jpg",
+      "didascalia": "Il palazzo del Podestà, oggi Museo nazionale del Bargello",
+      "crediti": "Yair Haklai / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "infamante",
+     "storia"
+    ]
+   },
+   {
+    "nome": "Gli impiccati di Andrea del Castagno (perduti)",
+    "collocazione": "Facciata del palazzo.",
+    "autore": "Andrea del Castagno.",
+    "committenza": "Comune di Firenze.",
+    "soggetto": "I ribelli fiorentini nemici dei Medici, appesi per i piedi.",
+    "iconografia": "L’opera diede al pittore il soprannome di «Andreino degli Impiccati».",
+    "cronologia": "1440, dopo la battaglia di Anghiari",
+    "da": 1440,
+    "a": 1440,
+    "fonti": "La data 1440 è quella corrente negli studi; it.wikipedia, «Palazzo del Bargello», indica il 1434. Sul genere, Ortalli 1979 ed Edgerton 1985. Le pagine precise dei due volumi sono da verificare. La congiura dei Pazzi dipinta da Botticelli non è schedata qui: le fonti ne discutono la collocazione, al Bargello o presso la Dogana di Palazzo Vecchio.",
+    "bib": [
+     "G. Ortalli, *“.pingatur in Palatio.”. La pittura infamante nei secoli XIII-XVI*, Roma 1979.",
+     "S.Y. Edgerton, *Pictures and Punishment. Art and Criminal Prosecution during the Florentine Renaissance*, Ithaca-London 1985."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Palazzo_del_Bargello_%28Florence%29.jpg/960px-Palazzo_del_Bargello_%28Florence%29.jpg",
+      "didascalia": "Il palazzo del Podestà, oggi Museo nazionale del Bargello",
+      "crediti": "Yair Haklai / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "infamante",
+     "storia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pisa-palazzo-blu",
+  "nome": "Palazzo Blu (Giuli Rosselmini Gualandi)",
+  "comune": "Pisa",
+  "prov": "PI",
+  "regione": "Toscana",
+  "lat": 43.7147,
+  "lon": 10.4005,
+  "approx": true,
+  "kq": "Pisa Palazzo Blu affreschi vaio ondato XIII secolo",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Piano terra: ondato",
+    "collocazione": "Piano terra.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Non nota.",
+    "soggetto": "Resti di un ondato rosso e grigio.",
+    "iconografia": "L’onda è la versione più semplice del finto vaio.",
+    "cronologia": "XIII secolo",
+    "da": 1200,
+    "a": 1299,
+    "fonti": "Motivo e secolo: didascalie delle fotografie su Wikimedia Commons, unica fonte trovata; servirebbe uno studio sul palazzo. Il legame fra ondato e vaio è un’osservazione della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Museo di Palazzo Blu.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Pisa%2C_palazzo_blu%2C_piano_terra%2C_resti_di_affreschi_con_ondato%2C_xiii_secolo_01.jpg/960px-Pisa%2C_palazzo_blu%2C_piano_terra%2C_resti_di_affreschi_con_ondato%2C_xiii_secolo_01.jpg",
+      "didascalia": "I resti dell’ondato",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   },
+   {
+    "nome": "Primo piano: vaio",
+    "collocazione": "Primo piano.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Non nota.",
+    "soggetto": "Resti di una parete a pelli di vaio.",
+    "iconografia": "Il finto vaio era il parato di pregio delle case toscane.",
+    "cronologia": "XIII secolo",
+    "da": 1200,
+    "a": 1299,
+    "fonti": "Motivo e secolo: didascalie delle fotografie su Wikimedia Commons, unica fonte trovata; servirebbe uno studio sul palazzo. La data è precoce rispetto agli esempi fiorentini, per lo più trecenteschi. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Museo di Palazzo Blu.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Pisa%2C_palazzo_blu%2C_primo_piano%2C_resti_di_affreschi_con_motivo_di_vaio%2C_xiii_secolo_01.jpg/960px-Pisa%2C_palazzo_blu%2C_primo_piano%2C_resti_di_affreschi_con_motivo_di_vaio%2C_xiii_secolo_01.jpg",
+      "didascalia": "Il finto vaio",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Pisa%2C_palazzo_blu%2C_primo_piano%2C_resti_di_affreschi_con_motivo_di_vaio%2C_xiii_secolo_03.jpg/960px-Pisa%2C_palazzo_blu%2C_primo_piano%2C_resti_di_affreschi_con_motivo_di_vaio%2C_xiii_secolo_03.jpg",
+      "didascalia": "Altro tratto del vaio",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pisa-palazzo-lanfranchi",
+  "nome": "Palazzo Lanfranchi",
+  "comune": "Pisa",
+  "prov": "PI",
+  "regione": "Toscana",
+  "lat": 43.7139,
+  "lon": 10.405,
+  "approx": true,
+  "kq": "Pisa Palazzo Lanfranchi lungarno Galilei decorazione vaio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Frammento di vaio",
+    "collocazione": "Entro un arco del palazzo di lungarno Galilei.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Non nota.",
+    "soggetto": "Un frammento di finto vaio.",
+    "iconografia": "Con Palazzo Blu mostra che il parato di vaio era diffuso anche a Pisa.",
+    "cronologia": "Forse XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Motivo e datazione dubitativa: didascalia della fotografia su Wikimedia Commons, unica fonte trovata. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pisa%2C_palazzo_lanfranchi%2C_decorazione_di_vaio%2C_forse_del_xiv_secolo.jpg/960px-Pisa%2C_palazzo_lanfranchi%2C_decorazione_di_vaio%2C_forse_del_xiv_secolo.jpg",
+      "didascalia": "Il frammento",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fucecchio-palazzo-corsini",
+  "nome": "Palazzo Corsini, Museo di Fucecchio",
+  "comune": "Fucecchio",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7287,
+  "lon": 10.8085,
+  "approx": true,
+  "kq": "Fucecchio Palazzo Corsini museo affreschi terra verde battaglia",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Scena di battaglia a terra verde",
+    "collocazione": "Una sala del palazzo, oggi nel museo civico.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Forse ser Jacopo di Maestro Tommasino, cittadino fiorentino, proprietario nei primi decenni del Quattrocento.",
+    "soggetto": "Su un fondo giallo si alzano monti rocciosi rossi e verdi. Davanti, tre figure a terra verde: una sorregge un corpo riverso, un’altra tiene un’asta con penne rosse. Altre aste sono piantate accanto. In alto corre un fregio geometrico a stelle, di gusto cosmatesco.",
+    "iconografia": "La guida del museo vi legge una battaglia. Il gruppo che soccorre il caduto e le frecce potrebbero però appartenere a un racconto preciso, ancora da riconoscere.",
+    "cronologia": "Fine del XIV o primi decenni del XV secolo",
+    "da": 1390,
+    "a": 1430,
+    "fonti": "Soggetto e proprietario: guida del Museo di Fucecchio, collana «Piccoli Grandi Musei», diretta da A. Paolucci; datazione fra fine Trecento e primo Quattrocento: Fucecchio online; storia della proprietà: Malvolti 2003. La descrizione e il dubbio sul soggetto sono della redazione, dalle fotografie. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "A. Malvolti, *La fattoria di Fucecchio: dalle proprietà medievali ai Corsini* (*secoli XIII-XVII*), in “Erba d’Arno”, 94-95, 2003, pp. 44-60."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Da verificare",
+    "visita": "Nel Museo di Fucecchio.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Fucecchio%2C_palazzo_corsini%2C_affreschi_frammentari_tardogotici_a_terra_verde%2C_xiv-xv_secolo%2C_02_figure_con_frecce.jpg/960px-Fucecchio%2C_palazzo_corsini%2C_affreschi_frammentari_tardogotici_a_terra_verde%2C_xiv-xv_secolo%2C_02_figure_con_frecce.jpg",
+      "didascalia": "Le figure e le aste piumate",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Fucecchio%2C_palazzo_corsini%2C_affreschi_frammentari_tardogotici_a_terra_verde%2C_xiv-xv_secolo%2C_01.jpg/960px-Fucecchio%2C_palazzo_corsini%2C_affreschi_frammentari_tardogotici_a_terra_verde%2C_xiv-xv_secolo%2C_01.jpg",
+      "didascalia": "La parete con i monti e il fregio",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Fucecchio%2C_palazzo_corsini%2C_affreschi_frammentari_tardogotici_a_terra_verde%2C_xiv-xv_secolo%2C_03.jpg/960px-Fucecchio%2C_palazzo_corsini%2C_affreschi_frammentari_tardogotici_a_terra_verde%2C_xiv-xv_secolo%2C_03.jpg",
+      "didascalia": "Un altro frammento",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "paesaggio",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prato-palazzo-pretorio",
+  "nome": "Palazzo Pretorio",
+  "comune": "Prato",
+  "prov": "PO",
+  "regione": "Toscana",
+  "lat": 43.8809,
+  "lon": 11.0964,
+  "approx": false,
+  "kq": "Prato Palazzo Pretorio affreschi stemmi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Stemmi di podestà e famiglie",
+    "collocazione": "Pareti del piano terra e del secondo piano.",
+    "autore": "Tra i pittori ricordati nel palazzo: Bettino di Corsino (1307), Pietro e Antonio di Miniato (1425).",
+    "committenza": "Magistrati del Comune di Prato.",
+    "soggetto": "File di scudi, alcuni con iscrizioni, dipinti su fascia rossa entro cornici ornate; altri stemmi si aggiungono fino all’età moderna.",
+    "iconografia": "Ogni magistrato lascia la propria arma: la parete diventa l’elenco dipinto di chi ha governato la città.",
+    "cronologia": "Dal XIV secolo; gli stemmi visibili sono in gran parte del XV secolo e più tardi",
+    "da": 1307,
+    "a": 1499,
+    "fonti": "Pittori e date: it.wikipedia, «Palazzo Pretorio (Prato)»; la fonte non dice quali pitture restino di loro. L’età degli stemmi visibili è una valutazione della redazione sulla forma degli scudi, da verificare.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Sede del Museo di Palazzo Pretorio.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Palazzo_Pretorio_%28Prato%29-affreschi_su_porta.jpg/960px-Palazzo_Pretorio_%28Prato%29-affreschi_su_porta.jpg",
+      "didascalia": "Scudi su fascia rossa sopra una porta",
+      "crediti": "Massimilianogalardi / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Palazzo_Pretorio_%28Prato%29-affreschi_in_sala_1.jpg/960px-Palazzo_Pretorio_%28Prato%29-affreschi_in_sala_1.jpg",
+      "didascalia": "Una delle sale con gli stemmi",
+      "crediti": "Massimilianogalardi / Wikimedia Commons, CC BY-SA 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Prato%2C_palazzo_pretorio%2C_primo_mezzanino%2C_resti_di_affreschi.JPG/960px-Prato%2C_palazzo_pretorio%2C_primo_mezzanino%2C_resti_di_affreschi.JPG",
+      "didascalia": "Resti di affreschi nel primo mezzanino",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "viterbo-palazzo-papi",
+  "nome": "Palazzo dei Papi",
+  "comune": "Viterbo",
+  "prov": "VT",
+  "regione": "Lazio",
+  "lat": 42.417,
+  "lon": 12.101,
+  "approx": false,
+  "kq": "Viterbo Palazzo dei Papi sala del Conclave affreschi leone",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala del Conclave: leone e fregio",
+    "collocazione": "Sala del Conclave.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Forse il Comune di Viterbo, che costruì il palazzo per i papi.",
+    "soggetto": "Un leone dorato su fondo azzurro, con un arbusto e fiori, e un fregio a girali fioriti su fondo giallo.",
+    "iconografia": "Il leone è l’emblema di Viterbo. Nella sala dei papi può essere la firma della città che li ospitava.",
+    "cronologia": "Probabilmente seconda metà del XIII secolo",
+    "da": 1257,
+    "a": 1281,
+    "fonti": "La didascalia delle fotografie su Wikimedia Commons dice «XII secolo», ma il palazzo papale fu costruito dopo il 1257 sotto Raniero Gatti: it.wikipedia, «Palazzo dei Papi». La data qui proposta e la lettura del leone sono ipotesi della redazione, da verificare.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Visita con il Museo del Colle del Duomo.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Viterbo%2C_palazzo_dei_papi%2C_sala_del_conclave%2C_resti_di_affreschi_del_xii_secolo_01.jpg/960px-Viterbo%2C_palazzo_dei_papi%2C_sala_del_conclave%2C_resti_di_affreschi_del_xii_secolo_01.jpg",
+      "didascalia": "Il leone",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Viterbo%2C_palazzo_dei_papi%2C_sala_del_conclave%2C_resti_di_affreschi_del_xii_secolo_02.jpg/960px-Viterbo%2C_palazzo_dei_papi%2C_sala_del_conclave%2C_resti_di_affreschi_del_xii_secolo_02.jpg",
+      "didascalia": "Il fregio a girali",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vercelli-palazzo-centori",
+  "nome": "Palazzo Centori",
+  "comune": "Vercelli",
+  "prov": "VC",
+  "regione": "Piemonte",
+  "lat": 45.3245,
+  "lon": 8.4245,
+  "approx": true,
+  "kq": "Vercelli Palazzo Centori cortile affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Cortile dipinto",
+    "collocazione": "Cortile a doppio loggiato, corso Libertà 206.",
+    "autore": "Pittori ignoti, di ambito lombardo bramantesco.",
+    "committenza": "Famiglia Centori.",
+    "soggetto": "Fregi a monocromo su fondo scuro con centauri e divinità marine, medaglioni con i Cesari, grottesche; candelabre, losanghe e tondi nei sottarchi.",
+    "iconografia": "L’antico entra nel cortile di una famiglia cittadina. I centauri possono alludere anche al nome dei Centori.",
+    "cronologia": "Fine del XV o primi decenni del XVI secolo",
+    "da": 1490,
+    "a": 1499,
+    "fonti": "Soggetti, ambito e cronologia: FAI, scheda «Palazzo Centori»; viavaiblog. Il cortile può superare di poco il limite del 1499 seguito dall’atlante. L’allusione al nome è un’ipotesi della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Centoris.jpg/960px-Centoris.jpg",
+      "didascalia": "Il cortile con i fregi e i sottarchi dipinti",
+      "crediti": "Blusea2001 / Wikimedia Commons, CC0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "antico",
+     "fregi",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "faenza-palazzo-manfredi",
+  "nome": "Palazzo Manfredi, oggi Comunale",
+  "comune": "Faenza",
+  "prov": "RA",
+  "regione": "Emilia-Romagna",
+  "lat": 44.2856,
+  "lon": 11.8836,
+  "approx": false,
+  "kq": "Faenza Palazzo Manfredi palazzo comunale loggia affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Loggia: le imprese dei Manfredi (perdute)",
+    "collocazione": "Loggiato sulla piazza.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Manfredi, signori di Faenza.",
+    "soggetto": "Le gesta dei Manfredi, a cui si aggiunsero gli stemmi dei governatori.",
+    "iconografia": "La storia della casata era dipinta sulla piazza, davanti alla città. Scomparve nei lavori del 1859-1861.",
+    "cronologia": "Probabilmente XV secolo, forse dal 1468",
+    "da": 1468,
+    "a": 1499,
+    "fonti": "Fonte: *Gli ambienti storici del Palazzo Comunale di Faenza*, historiafaentina.it, letto solo in estratto: autore e pagine sono da verificare. L’inizio dei lavori al tempo di Carlo II Manfredi, nel 1468, viene dalla stessa fonte; che la loggia sia di quegli anni è un’ipotesi della redazione.",
+    "bib": [],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Faenza%2C_piazza_del_popolo%2C_palazzo_manfredi_01.jpg/960px-Faenza%2C_piazza_del_popolo%2C_palazzo_manfredi_01.jpg",
+      "didascalia": "Il palazzo sulla piazza del Popolo",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": true,
+    "temi": [
+     "dinastia",
+     "storia"
+    ]
+   },
+   {
+    "nome": "Sala Viride",
+    "collocazione": "Interno del palazzo.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Manfredi, signori di Faenza.",
+    "soggetto": "Imprese e stemmi dei Manfredi.",
+    "iconografia": "La sala prende nome dal verde e porta le insegne della casa. Il palazzo aveva anche una Camera delle stelle, di posizione incerta.",
+    "cronologia": "Dopo il 1468",
+    "da": 1468,
+    "a": 1499,
+    "fonti": "Fonte: *Gli ambienti storici del Palazzo Comunale di Faenza*, historiafaentina.it, letto solo in estratto: autore e pagine sono da verificare. La datazione segue l’inizio dei lavori di Carlo II Manfredi, nel 1468.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Il palazzo è sede del Comune.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Faenza%2C_piazza_del_popolo%2C_palazzo_manfredi_01.jpg/960px-Faenza%2C_piazza_del_popolo%2C_palazzo_manfredi_01.jpg",
+      "didascalia": "Il palazzo sulla piazza del Popolo",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
+   }
+  ]
  }
 ]
