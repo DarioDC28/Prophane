@@ -28986,5 +28986,272 @@
     ]
    }
   ]
+ },
+ {
+  "id": "genova-chiostro-canonici",
+  "nome": "Chiostro dei Canonici di San Lorenzo",
+  "comune": "Genova",
+  "prov": "GE",
+  "regione": "Liguria",
+  "lat": 44.40793,
+  "lon": 8.92966,
+  "approx": false,
+  "kq": "Genova Museo Diocesano chiostro dei Canonici ciclo dei Mesi affresco",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Stanza dei Mesi",
+    "collocazione": "Una delle stanze private dei canonici, affacciata sull’anello superiore del chiostro.",
+    "autore": "Maestranze liguri.",
+    "committenza": "Canonici della cattedrale di San Lorenzo.",
+    "soggetto": "Una parete a losanghe rosse e azzurre; in alto corre una fascia figurata con i mesi da gennaio a giugno, riconoscibili dai lavori dell’anno.",
+    "iconografia": "Il calendario dei lavori, di solito scolpito sui portali delle chiese, qui orna la stanza di un canonico. Pesenti ne nota il tono quotidiano, estraneo ai modelli colti francesi. La parete a losanghe ricorda un parato di stoffa.",
+    "cronologia": "Primo quarto del XIII secolo",
+    "da": 1200,
+    "a": 1225,
+    "fonti": "Soggetto, collocazione e datazione al tempo del cantiere della cattedrale: Museo Diocesano di Genova, pagina «Apparato decorativo», e Musei di Genova, scheda «Ciclo dei mesi»; carattere delle scene e datazione al principio del Duecento: Pesenti 2005, p. 578. La scheda del Ministero della cultura colloca invece le pitture delle sale nel XIV secolo. Il confronto con i parati è un’osservazione della redazione.",
+    "bib": [
+     "F.R. Pesenti, *La scultura e la pittura dal Duecento alla metà del Seicento*, in *Storia della cultura ligure*, a cura di D. Puncuh, “Atti della Società Ligure di Storia Patria”, n.s., XLV, 2, 2005, pp. 567 ss."
+    ],
+    "extra": [],
+    "motivo": "mesi",
+    "visitabile": "Sì",
+    "visita": "Lungo il percorso del Museo Diocesano di Genova.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Genova_-_Museo_diocesano_%28Genova%29_-_2024-09-25_22-42-10_001.JPG/960px-Genova_-_Museo_diocesano_%28Genova%29_-_2024-09-25_22-42-10_001.JPG",
+      "didascalia": "La stanza dei Mesi: losanghe e, in alto, la fascia figurata",
+      "crediti": "ElisabettaCastellano / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "mesi",
+     "lavoro",
+     "parati"
+    ]
+   },
+   {
+    "nome": "Stanza dei finti marmi e del velario",
+    "collocazione": "Un’altra stanza dei canonici sull’anello superiore del chiostro.",
+    "autore": "Maestranze liguri.",
+    "committenza": "Canonici della cattedrale di San Lorenzo.",
+    "soggetto": "Finti conci rossi, gialli e grigio-azzurri, ravvivati da piccoli segni regolari; in alto una fascia arancio con fiori, in basso un velario bianco a pieghe appeso a una cornice.",
+    "iconografia": "La parete unisce i due repertori della stanza medievale di pregio, la pietra rara e la stoffa appesa.",
+    "cronologia": "Seconda metà del XIII secolo",
+    "da": 1250,
+    "a": 1299,
+    "fonti": "Ritrovamento sotto una pittura più tarda e datazione: Museo Diocesano di Genova, pagina «Apparato decorativo». Colori, fascia e velario sono descritti dalla fotografia.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Lungo il percorso del Museo Diocesano di Genova.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Genova_-_Museo_diocesano_%28Genova%29_-_2024-09-27_17-24-30_001.JPG/960px-Genova_-_Museo_diocesano_%28Genova%29_-_2024-09-27_17-24-30_001.JPG",
+      "didascalia": "Finti conci e velario; a destra il finto vaio quattrocentesco",
+      "crediti": "ElisabettaCastellano / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Parato di finto vaio",
+    "collocazione": "Dalla stanza dei finti marmi, che copriva; oggi un frammento è esposto a pannello sulla parete accanto.",
+    "autore": "Maestranze liguri.",
+    "committenza": "Canonici della cattedrale di San Lorenzo.",
+    "soggetto": "File regolari di pelli di vaio chiare e scure.",
+    "iconografia": "Nel Quattrocento i canonici aggiornano la stanza e sostituiscono il marmo dipinto con la pelliccia più costosa del tempo, come nelle case fiorentine e trevigiane.",
+    "cronologia": "XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Decorazione «a pelle di vaio», datazione e sovrapposizione ai finti marmi: Museo Diocesano di Genova, pagina «Apparato decorativo». L’identificazione del pannello esposto e il confronto con Firenze e Treviso sono della redazione.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Lungo il percorso del Museo Diocesano di Genova.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Genova_-_Museo_diocesano_%28Genova%29_-_2024-09-27_17-24-30_001.JPG/960px-Genova_-_Museo_diocesano_%28Genova%29_-_2024-09-27_17-24-30_001.JPG",
+      "didascalia": "Sulla parete di fondo, il pannello con il finto vaio",
+      "crediti": "ElisabettaCastellano / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "savona-palazzo-pubblico",
+  "nome": "Palazzo pubblico",
+  "comune": "Savona",
+  "prov": "SV",
+  "regione": "Liguria",
+  "lat": 44.3073,
+  "lon": 8.4843,
+  "approx": true,
+  "kq": "Savona palazzo pubblico Turino Vanni 1416 affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Pitture di Turino Vanni (perdute)",
+    "collocazione": "Palazzo del Comune; la sala non è nota.",
+    "autore": "Turino Vanni.",
+    "committenza": "Comune di Savona.",
+    "soggetto": "Soggetto ignoto.",
+    "iconografia": "Resta solo la notizia del lavoro del pittore pisano. Pesenti la porta a esempio di quanta pittura laica sia scomparsa in Liguria.",
+    "cronologia": "1416",
+    "da": 1416,
+    "a": 1416,
+    "fonti": "Presenza del pittore e data: Pesenti 2005, p. 585. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "F.R. Pesenti, *La scultura e la pittura dal Duecento alla metà del Seicento*, in *Storia della cultura ligure*, a cura di D. Puncuh, “Atti della Società Ligure di Storia Patria”, n.s., XLV, 2, 2005, pp. 567 ss."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "No",
+    "visita": "",
+    "foto": [],
+    "perduto": true,
+    "temi": []
+   }
+  ]
+ },
+ {
+  "id": "fermo-girfalco",
+  "nome": "Rocca del Girfalco",
+  "comune": "Fermo",
+  "prov": "FM",
+  "regione": "Marche",
+  "lat": 43.1618,
+  "lon": 13.7163,
+  "approx": true,
+  "kq": "Fermo Girfalco Nicola di Ulisse da Siena 1442 Francesco Sforza camera",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Camera di Francesco Sforza e Bianca Maria Visconti (perduta)",
+    "collocazione": "Rocca del Girfalco, residenza degli Sforza, demolita nel 1446.",
+    "autore": "Nicola di Ulisse da Siena e la sua compagnia.",
+    "committenza": "Francesco Sforza, tramite il fratello Alessandro.",
+    "soggetto": "Soggetto ignoto.",
+    "iconografia": "Il 29 gennaio 1442 Alessandro Sforza chiese ai consoli di Norcia di mandare il pittore a decorare la camera del fratello, destinata ad accogliere la giovane sposa. Quattro anni dopo i fermani si ribellarono e distrussero la rocca.",
+    "cronologia": "1442",
+    "da": 1442,
+    "a": 1442,
+    "fonti": "Lettera del 1442: Cordella 2000, citato da Rivoletti 2013; destinazione della camera e distruzione della rocca: presentazione editoriale di Il Quattrocento a Fermo 2018.",
+    "bib": [
+     "R. Cordella, *Artisti dalmati a Norcia e altri contatti fra Valnerina, Marche e Dalmazia nel sec. XV*, in *Adriatico. Un mare di storia, arte, cultura*, atti del convegno (Ancona, 1999), a cura di B. Cleri, Ripatransone 2000, pp. 96-102.",
+     "D. Rivoletti, ad vocem *Nicola di Ulisse da Siena*, in *Dizionario Biografico degli Italiani*, 78, Roma 2013.",
+     "*Il Quattrocento a Fermo. Tradizione e avanguardie da Nicola di Ulisse da Siena a Carlo Crivelli*, catalogo della mostra (Fermo, 2018), a cura di A. Marchi e G. Spina, Cinisello Balsamo 2018."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Sul colle resta il parco del Girfalco.",
+    "foto": [],
+    "perduto": true,
+    "temi": []
+   }
+  ]
+ },
+ {
+  "id": "orvieto-palazzo-del-popolo",
+  "nome": "Palazzo del Popolo",
+  "comune": "Orvieto",
+  "prov": "TR",
+  "regione": "Umbria",
+  "lat": 42.7199,
+  "lon": 12.1112,
+  "approx": true,
+  "kq": "Orvieto Palazzo del Popolo Sala dei Quattrocento affreschi capitani podestà",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dei Quattrocento: capitani, podestà e pontefici",
+    "collocazione": "Grande sala al primo piano.",
+    "autore": "Pittori diversi, non identificati.",
+    "committenza": "Magistrati del Comune.",
+    "soggetto": "Resti di pitture che ricordano il succedersi dei capitani del popolo, dei podestà e dei pontefici.",
+    "iconografia": "La sala del consiglio diventa il registro dipinto di chi ha governato la città, aggiornato per tre secoli.",
+    "cronologia": "Dal XIV al XVII secolo; qui interessa la parte medievale",
+    "da": 1300,
+    "a": 1499,
+    "fonti": "Soggetto e cronologia: Touring Club Italiano, scheda «Palazzo del Popolo»; la fonte non distingue le singole mani né le singole date. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Il palazzo è un centro congressi.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Palazzo_Capitano_del_Popolo.jpg/960px-Palazzo_Capitano_del_Popolo.jpg",
+      "didascalia": "Il palazzo dall’esterno",
+      "crediti": "Claudio Caravano / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "storia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "narni-palazzo-dei-priori",
+  "nome": "Palazzo dei Priori",
+  "comune": "Narni",
+  "prov": "TR",
+  "regione": "Umbria",
+  "lat": 42.5177,
+  "lon": 12.5159,
+  "approx": true,
+  "kq": "Narni Palazzo dei Priori Sala della Vergine grifo stemmi Alberti",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala del Consiglio: stemmi e grifo",
+    "collocazione": "Piano superiore, sala del consiglio di Cernita, detta della Vergine.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Comune di Narni.",
+    "soggetto": "Frammenti di stemmi, uno riferibile alla famiglia Alberti di Narni, scudi, armi e il grifo rampante della città. Tracce di pitture, iscrizioni e stemmi anche nella loggia sulla piazza.",
+    "iconografia": "Le insegne della città e delle sue famiglie stanno accanto alla Madonna del 1488 che dà il nome alla sala.",
+    "cronologia": "Probabilmente XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Soggetti, collocazione e data della Madonna: F. Torricelli, «Narni, una nuova vita per il palazzo dei Priori», UmbriaOn, 20 aprile 2016; pitture della loggia: Comune di Narni, scheda del palazzo. Gli stemmi non sono datati: il secolo è un’ipotesi della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Nel palazzo hanno sede servizi comunali e l’Ente Corsa all’Anello.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/NarniPalazzoPriori4.jpg/960px-NarniPalazzoPriori4.jpg",
+      "didascalia": "La loggia del palazzo sulla piazza",
+      "crediti": "LigaDue / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
+   }
+  ]
  }
 ]
