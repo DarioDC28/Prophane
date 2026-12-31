@@ -11542,7 +11542,7 @@
     "cronologia": "Seconda metà del Trecento",
     "da": 1360,
     "a": 1390,
-    "fonti": "De Cristofaro 2023, p. 344.",
+    "fonti": "De Cristofaro 2023, p. 344. Schede ERPAC FVG OA_50756 e OA_50771.",
     "bib": [
      "D. De Cristofaro, *I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento*, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023.",
      "F. Zuliani, *Gli affreschi Perusini del Museo Civico di Udine*, in “Arte Veneta”, 19, 1965.",
@@ -11552,7 +11552,8 @@
      "D. De Cristofaro, *Tempo e potere nei Mesi di torre Aquila. Un ciclo atemporale per un principe temporale*, in *Malconsiglio/Buonconsiglio: il Castello e la città di Trento tra conflitti e connessioni*, a cura di I. Zavattero, Spoleto 2026, pp. 149-165."
     ],
     "extra": [
-     "Carnera 2016 e il Bollettino dei Civici Musei: i frammenti emersero dopo i bombardamenti del 7 marzo 1945 dalle pareti di casa Antonini-Perusini, furono depositati nel museo cittadino e restaurati nel 1948 e quarant'anni dopo; si riconoscono maggio (nobili presso una fontana), ottobre (vendemmia), novembre (ritorno dalla caccia) e, secondo Carnera, luglio (fienagione, con un uomo con il rastrello e dame con cestini di fiori); manca il rapporto con lo zodiaco presente a Torre Aquila. Datazioni proposte dal settimo decennio del Trecento ai primi del Quattrocento, con prevalenza per il 1380 circa."
+     "Carnera 2016 e il Bollettino dei Civici Musei: i frammenti emersero dopo i bombardamenti del 7 marzo 1945 dalle pareti di casa Antonini-Perusini, furono depositati nel museo cittadino e restaurati nel 1948 e quarant'anni dopo; si riconoscono maggio (nobili presso una fontana), ottobre (vendemmia), novembre (ritorno dalla caccia) e, secondo Carnera, luglio (fienagione, con un uomo con il rastrello e dame con cestini di fiori); manca il rapporto con lo zodiaco presente a Torre Aquila. Datazioni proposte dal settimo decennio del Trecento ai primi del Quattrocento, con prevalenza per il 1380 circa.",
+     "Schede ERPAC OA_50756 (vendemmia, ritorno dalla caccia e rientro dai campi, 370 × 352 cm) e OA_50771 (figure in un giardino con fontana, 181 × 190 cm). La datazione è oscillata fra il Quattrocento inoltrato (Perusini, Piazzo), il 1390 circa (Cozzi 1976), il settimo decennio del Trecento con attribuzione al primo aiuto di Vitale da Bologna (Skerl Del Conte) e il 1380 circa (Cozzi 2002)."
     ],
     "motivo": "mesi",
     "visitabile": "Sì",
@@ -11669,6 +11670,43 @@
     "temi": [
      "virtu",
      "cosmo"
+    ]
+   },
+   {
+    "nome": "Soffitto dell'Osteria del Moro: Piramo e Tisbe",
+    "collocazione": "Pordenone, antica Osteria del Moro, piano terra di un edificio unito a palazzo Ricchieri; 93 pettenelle smontate, oggi al Museo civico d'arte.",
+    "autore": "Bottega pordenonese.",
+    "committenza": "Forse la famiglia Ricchieri.",
+    "soggetto": "Storia di Piramo e Tisbe; cattura della cerva bianca; cavalieri contro orsi, draghi, unicorni e uomini selvatici.",
+    "iconografia": "I racconti si svolgono su un prato con alberelli, padiglioni, torri e fontane. Accanto agli amanti di Ovidio, filtrati dalla letteratura cortese, compaiono la cerva bianca, creature dalle orecchie a punta e uomini selvatici. Le cantinelle a losanghe rosse e azzurre ripetono il motivo delle cornici affrescate nel palazzo.",
+    "cronologia": "1420–1440 circa",
+    "da": 1420,
+    "a": 1440,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_134359.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "G. Ganzer, *Le favolose Historie di Palazzo Ricchieri*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "L. Battaglia Ricci, *Frammenti di storie dipinte*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "G. Brunettin, *Il cielo in una stanza, ovvero l’Orizzonte rappresentativo di un Casato cittadino. Le tavolette dell’insula Richeria e Pordenone sul finire del XIV secolo*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "A. Crosato, *Meraviglie d’Oriente nei “palazzi Ricchier”*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "C. Guerzi, *“Fabulae cortesi” sulle cantinelle di Pordenone*, in *Gli echi della terra. Cultura celtica in Friuli: dati materiali e momenti dell’immaginario*, Pisa 2002.",
+     "E. Cozzi, *Tavolette da soffitto di soggetto cavalleresco*, in *Le stanze di Artù. Gli affreschi di Frugarolo e l’immaginario cavalleresco nell’autunno del Medioevo*, Milano 1999.",
+     "E. Cozzi, *Tavolette da soffitto tardogotiche di soggetto cavalleresco a Pordenone*, in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, Venezia 1996.",
+     "M.G. Nosella, *Le “cantinelle” figurate e la pittura profana tardogotica in Friuli*, in “Arte in Friuli Arte a Trieste”, 12-13, 1993."
+    ],
+    "extra": [
+     "La scheda regionale indica il 1420-1440 e nel testo i primi decenni del XV secolo; Brunettin 2008 accosta invece le tavolette alla Pordenone di fine Trecento."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo civico d'arte di Pordenone, palazzo Ricchieri.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "novella",
+     "amore",
+     "bestiario",
+     "antico"
     ]
    }
   ],
@@ -12975,6 +13013,11 @@
     "visita": "Abbazia visitabile.",
     "foto": [
      {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Duello_tra_cavalieri_Sesto_al_Reghena.jpg/960px-Duello_tra_cavalieri_Sesto_al_Reghena.jpg",
+      "didascalia": "I registri con i cavalieri nella loggetta",
+      "crediti": "Giulio1996Cordignano / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sesto_al_Reghena_Abbazia_di_Santa_Maria_in_Silvis_Chiesa_Portale_1.jpg/960px-Sesto_al_Reghena_Abbazia_di_Santa_Maria_in_Silvis_Chiesa_Portale_1.jpg",
       "didascalia": "La facciata con la loggetta al piano superiore",
       "crediti": "Zairon / Wikimedia Commons, CC BY-SA 4.0"
@@ -12984,6 +13027,62 @@
     "temi": [
      "virtu",
      "arturiano"
+    ]
+   },
+   {
+    "nome": "Atrio: duello di cavalieri",
+    "collocazione": "Sesto al Reghena, abbazia, tra la parete dell'atrio e l'antica residenza degli abati, oggi municipio; due frammenti (67 × 43 e 64 × 34 cm).",
+    "autore": "Pittore di cultura altoadriatica.",
+    "committenza": "Abbazia.",
+    "soggetto": "Cavaliere con insegne al grifone; duello con le spade.",
+    "iconografia": "In alto avanza un cavaliere in maglia di ferro: gualdrappa e sella portano uno scudo bianco e rosso con un grifone a colori scambiati. In basso due guerrieri si affrontano e la spada di uno si è appena spezzata, con la punta che cade. Cozzi li avvicina alle miniature veneziane dell'Entrée d'Espagne (Biblioteca Marciana, fr. XXI): un'altra traccia, dopo Otinel, dell'epica francese nell'abbazia.",
+    "cronologia": "Metà del XIV secolo circa",
+    "da": 1340,
+    "a": 1360,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_23724.",
+    "bib": [
+     "E. Cozzi, *L’arte medievale*, in *L’Abbazia di Santa Maria di Sesto. L’arte medievale e moderna*, Fiume Veneto 2001, p. 163.",
+     "P. Casadio, *La decorazione plastica e pittorica dell’abbazia* (*XII-XX secolo*), in *L’Abbazia di Santa Maria di Sesto al Reghena. Guida*, Milano 2000.",
+     "G. Bergamini, *L’abbazia di Sesto al Reghena. Storia e Arte*, Udine 1997."
+    ],
+    "extra": [],
+    "motivo": "battaglia",
+    "visitabile": "Da verificare",
+    "visita": "Abbazia visitabile.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "battaglia",
+     "araldica",
+     "arturiano"
+    ]
+   },
+   {
+    "nome": "Scena allegorica con palazzo merlato",
+    "collocazione": "Sesto al Reghena, abbazia; dipinto murale di 240 × 330 cm.",
+    "autore": "Pittore di ambito veneto-friulano.",
+    "committenza": "Abbazia.",
+    "soggetto": "Edificio con persone alle finestre, arciere, uomo seduto con elmo, due esseri dalla testa di lupo o d'orso armati di spada; soggetto non identificato.",
+    "iconografia": "È uno dei soggetti più enigmatici del Duecento friulano. Davanti a una facciata merlata un arciere si apposta presso una colonna tortile, tra i balconi cresce una pianta simile a una palma con frutti gialli, due creature pelose combattono con le spade. Un'iscrizione frammentaria, ACT(UM) FILOXOF…, sembra evocare un filosofo.",
+    "cronologia": "Terzo quarto del XIII secolo",
+    "da": 1250,
+    "a": 1274,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_4325.",
+    "bib": [
+     "E. Cozzi, *L’arte medievale*, in *L’Abbazia di Santa Maria di Sesto. L’arte medievale e moderna*, Fiume Veneto 2001, p. 163.",
+     "P. Casadio, *La decorazione plastica e pittorica dell’abbazia* (*XII-XX secolo*), in *L’Abbazia di Santa Maria di Sesto al Reghena. Guida*, Milano 2000.",
+     "G. Bergamini, *L’abbazia di Sesto al Reghena. Storia e Arte*, Udine 1997.",
+     "E. Cozzi, *Pittura murale di soggetto profano in Friuli dal XII al XV secolo*, Pordenone 1976.",
+     "I. Furlan, *L’abbazia di Sesto al Reghena*, Milano 1968."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Abbazia visitabile.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "bestiario"
     ]
    }
   ],
@@ -16527,9 +16626,16 @@
     "fonti": "Casadio 1996, scheda I.11; Cozzi 1987.",
     "bib": [
      "P. Casadio, *Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione* (*schede I.1-I.17*), in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, a cura di G. Fiaccadori, M. Grattoni d’Arcano, Venezia 1996.",
-     "E. Cozzi, *Pittura murale di soggetto profano in Friuli dal XIV al XV secolo, San Vito al Tagliamento*, 1976."
+     "E. Cozzi, *Pittura murale di soggetto profano in Friuli dal XII al XV secolo*, Pordenone 1976.",
+     "E. Cozzi, *Antonio Altan e l’Umanesimo. Gli affreschi di San Vito*, San Vito al Tagliamento 1987.",
+     "E. Cozzi, *Pittura di epoca gotica e tardogotica nel patriarcato di Aquileia*, in *Splendori del Gotico nel Patriarcato di Aquileia*, Udine 2008.",
+     "E. Cozzi, *La pittura della prima metà del XV secolo nel Friuli occidentale*, in *Il Quattrocento nel Friuli occidentale*, II, Pordenone 1996.",
+     "C. Furlan, *La pittura del Quattrocento in Friuli: per un itinerario*, in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, Venezia 1996.",
+     "V. Tramontin, *Affreschi dei secoli XV e XVI scoperti a San Vito*, in “Antichità Altoadriatiche”, 16, 1980."
     ],
-    "extra": [],
+    "extra": [
+     "Scheda ERPAC OA_56326: tre pannelli staccati (194 × 252, 195 × 224 e 140 × 75 cm). Costanza, accompagnata da una consorella, incontra tre uomini a cavallo; altrove monache che leggono e un suonatore di corno, due dame che reggono uno scudo, un cavaliere armato e un fregio con un clipeo femminile ed elmi piumati."
+    ],
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Museo civico di San Vito al Tagliamento (affreschi staccati).",
@@ -16555,9 +16661,16 @@
     "fonti": "Casadio 1996, scheda I.11; Cozzi 1987.",
     "bib": [
      "P. Casadio, *Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione* (*schede I.1-I.17*), in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, a cura di G. Fiaccadori, M. Grattoni d’Arcano, Venezia 1996.",
-     "E. Cozzi, *Pittura murale di soggetto profano in Friuli dal XIV al XV secolo, San Vito al Tagliamento*, 1976."
+     "E. Cozzi, *Pittura murale di soggetto profano in Friuli dal XII al XV secolo*, Pordenone 1976.",
+     "E. Cozzi, *Antonio Altan e l’Umanesimo. Gli affreschi di San Vito*, San Vito al Tagliamento 1987.",
+     "E. Cozzi, *Pittura di epoca gotica e tardogotica nel patriarcato di Aquileia*, in *Splendori del Gotico nel Patriarcato di Aquileia*, Udine 2008.",
+     "E. Cozzi, *La pittura della prima metà del XV secolo nel Friuli occidentale*, in *Il Quattrocento nel Friuli occidentale*, II, Pordenone 1996.",
+     "C. Furlan, *La pittura del Quattrocento in Friuli: per un itinerario*, in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, Venezia 1996.",
+     "V. Tramontin, *Affreschi dei secoli XV e XVI scoperti a San Vito*, in “Antichità Altoadriatiche”, 16, 1980."
     ],
-    "extra": [],
+    "extra": [
+     "Il catalogo ERPAC distingue tre mani. Al Maestro di San Vito Secondo spettano le Sibille, tra cui la Cumana con il cartiglio virgiliano (OA_56332), e un cavaliere su fondo verde (OA_56356); al Maestro di San Vito Terzo le figure allegoriche con versi e animali simbolici, scudo e drago, spada e leone, tartaruga, cervo, e le Virtù su panche lignee con terzine dantesche (OA_56335)."
+    ],
     "motivo": "corte",
     "visitabile": "Sì",
     "visita": "Museo civico di San Vito al Tagliamento (affreschi staccati).",
@@ -30620,6 +30733,852 @@
       "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
      }
     ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "udine-palazzo-vanni-degli-onesti",
+  "nome": "Palazzo Vanni degli Onesti",
+  "comune": "Udine",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.064,
+  "lon": 13.2352,
+  "approx": true,
+  "kq": "palazzo Vanni degli Onesti via Mercatovecchio Udine soffitto pettenelle",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto del primo piano: amori, cacce, danze e lavoro della lana",
+    "collocazione": "Udine, via Mercatovecchio, primo piano; soffitto smontato, 56 pettenelle in collezione privata.",
+    "autore": "Bottega di Antonio Baietto.",
+    "committenza": "Filippo Vanni degli Onesti (morto nel 1437), di famiglia toscana attiva nell'arte della lana.",
+    "soggetto": "Scene cortesi, cacce, danze, cavalieri e armigeri d'Occidente e d'Oriente; lavorazione della lana; stemmi Vanni degli Onesti.",
+    "iconografia": "Al repertorio cavalleresco si affianca il mestiere del padrone di casa: alcune tavolette mostrano le fasi della lavorazione della lana, da cui veniva la fortuna dei Vanni. Lo stemma con la testa di bue d'oro su azzurro, ripetuto più volte, ha permesso di riconoscere il committente.",
+    "cronologia": "1437 circa (entro la morte di Filippo)",
+    "da": 1420,
+    "a": 1437,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_134475.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "M. d’Arcano Grattoni, *Interni di case e botteghe di Toscani in Friuli: il complesso Vanni degli Onesti a Udine nel XV secolo*, in *I Toscani nel Patriarcato di Aquileia in età medioevale*, Udine 2010.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti in Friuli tra basso Medioevo e primo Rinascimento*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "P. Zerbinatti, *Strumenti musicali in pettenelle del Friuli tardogotico*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [
+     "L'inventario del 1437, steso a tutela dei figli minori, registra molte cantinelle, in parte già dipinte: segno di un cantiere aperto. Il soffitto fu ritrovato nei primi anni Novanta del Novecento sotto rifacimenti posteriori."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Collezione privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "musica",
+     "lavoro",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Soffitto del secondo piano: cavalieri, concerti ed esseri fantastici",
+    "collocazione": "Udine, via Mercatovecchio, secondo piano; soffitto smontato, 42 pettenelle in collezione privata.",
+    "autore": "Bottega di Antonio Baietto.",
+    "committenza": "Filippo Vanni degli Onesti.",
+    "soggetto": "Creature fantastiche, cavalieri e armigeri, coppie cortesi, piccoli concerti all'aperto, allegorie; stemmi Vanni degli Onesti.",
+    "iconografia": "Le armature, descritte con competenza, e gli strumenti musicali, fra cui una viella con il cavigliere ricurvo a falce, sono gli argomenti principali per l'attribuzione: gli stessi strumenti e gli stessi volti tornano nella cappella del Gonfalone del duomo di Venzone, dipinta da Baietto tra il 1410 e il 1420, e il padre del pittore, Tomasino, di origine senese, era armaiolo.",
+    "cronologia": "1437 circa (entro la morte di Filippo)",
+    "da": 1420,
+    "a": 1437,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_129855.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "M. d’Arcano Grattoni, *Interni di case e botteghe di Toscani in Friuli: il complesso Vanni degli Onesti a Udine nel XV secolo*, in *I Toscani nel Patriarcato di Aquileia in età medioevale*, Udine 2010.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti in Friuli tra basso Medioevo e primo Rinascimento*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "P. Zerbinatti, *Strumenti musicali in pettenelle del Friuli tardogotico*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Collezione privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "musica",
+     "bestiario",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "udine-palazzo-de-brandis",
+  "nome": "Palazzo de Brandis, già Moises",
+  "comune": "Udine",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0662,
+  "lon": 13.2356,
+  "approx": true,
+  "kq": "palazzo de Brandis piazzetta Palladio Udine soffitto Moises",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto Moises: dame a caccia e giochi d'arme",
+    "collocazione": "Udine, piazzetta Palladio; 24 pettenelle rimontate nel secondo Novecento in un altro ambiente del palazzo.",
+    "autore": "Bottega di Antonio Baietto.",
+    "committenza": "Candido e Giovanni Moises.",
+    "soggetto": "Caccia al cinghiale, al cervo e con il falcone; esercizi di combattimento; incontri di una dama e un cavaliere; concerti; stemma Moises.",
+    "iconografia": "Le protagoniste delle cacce sono quasi sempre donne, tanto che il ciclo è stato definito «un soffitto al femminile»: tre tavolette seguono le fasi di una caccia al cinghiale. I duelli trovano confronto nelle figure del Flos duellatorum di Fiore dei Liberi, il trattato d'armi del maestro di Premariacco.",
+    "cronologia": "1435 circa",
+    "da": 1435,
+    "a": 1437,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_126806.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "M. d’Arcano Grattoni, F. Fratta de Tomas, *Un soffitto al femminile nella Udine del primo Quattrocento: la riscoperta di un ciclo considerato perduto*, in *Storie di animali e di iconografie lontane*, Viadana 2018.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti in Friuli tra basso Medioevo e primo Rinascimento*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "P. Zerbinatti, *Strumenti musicali in pettenelle del Friuli tardogotico*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "M.G. Nosella, *Le “cantinelle” figurate e la pittura profana tardogotica in Friuli*, in “Arte in Friuli Arte a Trieste”, 12-13, 1993.",
+     "G. Ganzer, *Le favolose Historie di Palazzo Ricchieri*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "G. Ganzer, *Il gotico a palazzo Ricchieri*, in *Splendori del Gotico nel Patriarcato di Aquileia*, Udine 2008."
+    ],
+    "extra": [
+     "Il 6 febbraio 1435 i Moises incaricarono Stefano Scarnaz di Venzone di ampliare la casa (Archivio di Stato di Udine, Archivio notarile antico, 5181); tra i testimoni compare il pittore Nicolò di Tomasino, fratello di Antonio Baietto. Lo stemma è una rotella di sperone a sei punte."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Palazzo privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "caccia",
+     "amore",
+     "musica",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Soffitto araldico Moises-Sbroiavacca",
+    "collocazione": "Udine, palazzo de Brandis; soffitto di 50 pettenelle, otto delle quali rifatte.",
+    "autore": "Bottega friulana.",
+    "committenza": "Bernardino di Sbroiavacca e Fontana Moises.",
+    "soggetto": "Stemmi Moises, Rinoldi, Maniago e Sbroiavacca; racemi su fondi rossi e azzurri alternati.",
+    "iconografia": "È un soffitto di nozze: accanto alle armi degli sposi compaiono quelle della madre di lei, Elisabetta Rinoldi. Mostra come nello stesso palazzo, a due generazioni di distanza, le scene cavalleresche cedano il posto alla sola araldica.",
+    "cronologia": "Ultimo quarto del XV secolo",
+    "da": 1475,
+    "a": 1499,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_134580.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Palazzo privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "udine-palazzo-caiselli",
+  "nome": "Palazzo Caiselli",
+  "comune": "Udine",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0668,
+  "lon": 13.2331,
+  "approx": true,
+  "kq": "palazzo Caiselli Udine università soffitto pettenelle",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto araldico del piano terra",
+    "collocazione": "Udine, palazzo Caiselli, sala al piano terra; soffitto in opera, 86 pettenelle.",
+    "autore": "Bottega friulana.",
+    "committenza": "Probabilmente i Cergneu, ramo di Brazzà.",
+    "soggetto": "Stemmi di famiglie, per lo più friulane, e di comunità entro archi trilobi; fiori rossi e verdi.",
+    "iconografia": "Quasi un armoriale del Friuli dipinto sopra una sala. Solo due famiglie hanno il privilegio dello scudo da torneo con elmo e cimiero: i Savorgnan e i Cergneu, che abitavano una delle case poi assorbite dal palazzo. Il colore occupa soltanto lo spazio dentro l'arco, il resto dell'asse è legno nudo. Le cantinelle, a nodi alternati a quadrilobi neri su rosso, sono fra le più elaborate della regione.",
+    "cronologia": "Prima metà del XV secolo",
+    "da": 1400,
+    "a": 1449,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_129939.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Sede dell'Università degli Studi di Udine.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "udine-casa-beltrame",
+  "nome": "Casa Beltrame",
+  "comune": "Udine",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0635,
+  "lon": 13.236,
+  "approx": true,
+  "kq": "casa Beltrame Udine soffitto pettenelle stemmi",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto araldico del primo piano",
+    "collocazione": "Udine, casa Beltrame, ambiente al primo piano; soffitto in opera, 34 pettenelle.",
+    "autore": "Bottega friulana.",
+    "committenza": "Ignota.",
+    "soggetto": "Stemmi, tra cui quello dei Savorgnan, entro archi trilobi; fiori rossi e verdi.",
+    "iconografia": "Appartiene a un gruppo compatto di soffitti a stemmi con lo stesso modello di arco e di fiori: Caiselli a Udine, de Nordis, de Puppi e de Claricini a Cividale. Due tavolette con soli fiori sono probabilmente inserti recenti.",
+    "cronologia": "Prima metà del XV secolo",
+    "da": 1400,
+    "a": 1449,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_128410.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "Edificio privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "udine-palazzo-arcivescovile",
+  "nome": "Palazzo Arcivescovile",
+  "comune": "Udine",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0647,
+  "lon": 13.2385,
+  "approx": true,
+  "kq": "palazzo Arcivescovile Udine Virtù affreschi museo diocesano",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Virtù teologali e cardinali",
+    "collocazione": "Udine, palazzo Arcivescovile, Museo diocesano e Gallerie del Tiepolo; due brani di dipinto murale.",
+    "autore": "Pittore friulano.",
+    "committenza": "Ignota.",
+    "soggetto": "Carità, Speranza e Fede sedute su una panca; Fortezza e Giustizia; stemma di Udine.",
+    "iconografia": "Le Virtù siedono in fila su una lunga panca ad archetti, sotto un fregio vegetale: la Carità velata allatta due bambini, la Speranza prega di tre quarti, la Fede incoronata tiene croce e calice. Delle cardinali restano solo le parti alte: la Fortezza con una torre su cui sventola lo stemma della città e la Giustizia con la spada levata.",
+    "cronologia": "Prima metà del XV secolo (datazione discussa)",
+    "da": 1400,
+    "a": 1450,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, schede OA_15930 e OA_15931.",
+    "bib": [
+     "G. Bergamini, L. Marioni Bros, *Museo diocesano e Gallerie del Tiepolo. Guida breve*, Udine 2012.",
+     "E. Bartolini, G. Bergamini, L. Sereni, *Raccontare Udine. Vicende di case e palazzi*, Udine 1983.",
+     "G. Biasutti, *Storia e guida del Palazzo Arcivescovile di Udine*, Udine 1958."
+    ],
+    "extra": [
+     "Le due schede regionali datano i dipinti al 1400-1424; la scheda delle Virtù di palazzo Altan a San Vito (OA_56335), del 1439-1443 circa, le indica invece come modello di queste, che scenderebbero così verso la metà del secolo. La questione va verificata."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Museo diocesano e Gallerie del Tiepolo: verificare l'esposizione dei due brani.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Palazzo_Arcivescovile_%28Udine%29.jpg/960px-Palazzo_Arcivescovile_%28Udine%29.jpg",
+      "didascalia": "Il palazzo Arcivescovile di Udine, veduta esterna",
+      "crediti": "Udine2812 / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cividale-casa-bront",
+  "nome": "Casa Bront",
+  "comune": "Cividale del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.094,
+  "lon": 13.43,
+  "approx": true,
+  "kq": "casa Bront Cividale del Friuli soffitto pettenelle",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto cortese del secondo piano",
+    "collocazione": "Cividale del Friuli, casa Bront, secondo piano; soffitto smontato e diviso fra tre raccolte, una parte ancora nella casa.",
+    "autore": "Bottega di Antonio Baietto.",
+    "committenza": "Ignota.",
+    "soggetto": "Dame con il falcone, cacce, un cavaliere contro un leone, suonatori di viella, liuto e arpa; stemmi.",
+    "iconografia": "Ogni tavoletta è una piccola scena fra due alberi. Tre dame a cavallo, sempre diverse nell'abito, sono colte in momenti successivi della caccia con il falco; un giovane con il liuto accompagna una dama all'arpa. Alcune composizioni ripetono quasi alla lettera quelle di Venzone e di Udine: la bottega lavorava con un repertorio di modelli.",
+    "cronologia": "Terzo decennio del XV secolo",
+    "da": 1420,
+    "a": 1429,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_129773.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "P. Zerbinatti, *Strumenti musicali in pettenelle del Friuli tardogotico*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [
+     "I registri dei camerari di Cividale ricordano nel 1422 un «Antonio pittore», incaricato dell'insegna di Venezia: potrebbe essere Baietto. La scheda generale dà per non identificati gli stemmi, ma nel catalogo una delle tavolette collegate porta il titolo «stemma gentilizio: de Nordis» (s_id 497748)."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Collezione privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "musica",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cividale-palazzo-de-nordis-fontana",
+  "nome": "Palazzo de Nordis Fontana",
+  "comune": "Cividale del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0936,
+  "lon": 13.432,
+  "approx": true,
+  "kq": "palazzo de Nordis Fontana corso Mazzini Cividale soffitto pettenelle",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto del primo piano: tipi umani, animali e Virtù",
+    "collocazione": "Cividale del Friuli, corso Mazzini, primo piano; soffitto in opera, in parte rifatto.",
+    "autore": "Bottega friulana.",
+    "committenza": "Famiglia de Nordis, linea secondogenita.",
+    "soggetto": "Contadini, nobildonne, cavalieri, uomini con libri, animali reali e fantastici; Prudenza, Fortezza, Giustizia, Temperanza e Fede; stemmi de Nordis e Formentini.",
+    "iconografia": "Sotto un arco trilobo, che fa da finestra, si affaccia ogni volta una figura diversa, a tocchi bruni su fondo scuro: un campionario della società del tempo, dal contadino con la cesta al cavaliere armato. In un settore del soffitto le Virtù furono coperte da una finta arcatura a mascherina e riemergono dove la ridipintura è caduta.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_126838.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "E. Bonessa, *“Di rosso alla fascia d’argento”. L’araldica cividalese quale fonte documentaria*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "E. Martin, *Dalla gonnella alla giornea: i costumi nelle pettenelle di Cividale tra Gotico e Rinascimento*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [
+     "La forma degli archi farebbe pensare al primo Quattrocento, ma gli abiti sono di moda nella seconda metà del secolo. Dallo stesso palazzo vengono dieci tavolette con tre gigli rossi o azzurri, oggi in collezione privata (scheda OA_130391)."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Palazzo privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "bestiario",
+     "lavoro",
+     "araldica"
+    ]
+   },
+   {
+    "nome": "Pettenelle cortesi: la partita a scacchi",
+    "collocazione": "Cividale del Friuli, palazzo de Nordis Fontana; tredici pettenelle da un soffitto smembrato.",
+    "autore": "Bottega friulana.",
+    "committenza": "Famiglia de Nordis.",
+    "soggetto": "Corteggiamenti, coppia che gioca a scacchi, cavalieri, soldati con lance; stemma con la ruota di Magonza.",
+    "iconografia": "Su fondi rossi si susseguono le tappe di un amore: l'incontro presso un albero, la mano sul braccio, la partita a scacchi, metafora consueta della schermaglia amorosa. Un giovane regge un cartiglio in francese, «Parlés de vous he non de moi».",
+    "cronologia": "1450–1490 circa",
+    "da": 1450,
+    "a": 1490,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_129898.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "E. Bonessa, *“Di rosso alla fascia d’argento”. L’araldica cividalese quale fonte documentaria*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "E. Martin, *Dalla gonnella alla giornea: i costumi nelle pettenelle di Cividale tra Gotico e Rinascimento*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [
+     "I de Nordis, arrivati da Treviso, ebbero nel 1470 il titolo comitale da Federico III. La stessa bottega è stata riconosciuta in quattro tavolette senza provenienza del Museo etnografico del Friuli a Udine: una caccia al cinghiale, Adamo ed Eva e due donne con cartigli, uno dei quali dice «La fin fa il tuto» (scheda OA_133032)."
+    ],
+    "motivo": "scacchi",
+    "visitabile": "No",
+    "visita": "Palazzo privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "giochi",
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cividale-palazzo-de-nordis",
+  "nome": "Palazzo de Nordis",
+  "comune": "Cividale del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0938,
+  "lon": 13.4333,
+  "approx": true,
+  "kq": "palazzo de Nordis piazza Duomo Cividale del Friuli",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto araldico",
+    "collocazione": "Cividale del Friuli, piazza Duomo, forse una stanza al piano terra; tre pettenelle superstiti, oggi nel palazzo dei Provveditori Veneti.",
+    "autore": "Bottega friulana.",
+    "committenza": "Probabilmente la famiglia de Nordis.",
+    "soggetto": "Stemmi entro archi trilobi, con fiori.",
+    "iconografia": "Poche tavolette bastano a riconoscere il modello araldico diffuso fra Cividale e Udine, con lo scudo sotto un arco e il legno lasciato nudo all'esterno. La provenienza si fonda sulla descrizione del palazzo di Angelo de Benvenuti, che vi ricordava due soffitti dipinti.",
+    "cronologia": "Prima metà del XV secolo",
+    "da": 1400,
+    "a": 1450,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_134454.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "E. Bonessa, *“Di rosso alla fascia d’argento”. L’araldica cividalese quale fonte documentaria*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Le tavolette sono nella sede del Museo archeologico nazionale: verificare se esposte.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Palazzo_De_Nordis.jpg/960px-Palazzo_De_Nordis.jpg",
+      "didascalia": "Palazzo de Nordis visto da piazza Duomo",
+      "crediti": "Cascafico / Wikimedia Commons, CC0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cividale-palazzo-de-claricini",
+  "nome": "Palazzo de Claricini Dornpacher",
+  "comune": "Cividale del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0947,
+  "lon": 13.4312,
+  "approx": true,
+  "kq": "palazzo de Claricini Dornpacher liceo Paolo Diacono Cividale",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto araldico di Deodato de Gaubertis",
+    "collocazione": "Cividale del Friuli, liceo classico Paolo Diacono, ambiente inglobato nel palazzo; soffitto in opera.",
+    "autore": "Bottega friulana.",
+    "committenza": "Deodato (Dorde) de Gaubertis, morto prima del 1426.",
+    "soggetto": "Stemmi di famiglie entro archi trilobi, con fiori.",
+    "iconografia": "Letti uno dopo l'altro, gli scudi compongono secondo Enrico Bonessa una biografia per stemmi: parentele e relazioni di Deodato de Gaubertis. I Claricini, che danno nome al palazzo, lo costruirono solo più tardi. In un secondo tempo alle tavolette fu sovrapposta una cornice intagliata che ricalca l'arco dipinto, caso unico tra i soffitti noti della regione.",
+    "cronologia": "Primo quarto del XV secolo (entro il 1426)",
+    "da": 1400,
+    "a": 1426,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_130075.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "E. Bonessa, *“Di rosso alla fascia d’argento”. L’araldica cividalese quale fonte documentaria*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Edificio scolastico.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cividale-palazzo-de-puppi",
+  "nome": "Palazzo de Puppi",
+  "comune": "Cividale del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0943,
+  "lon": 13.4316,
+  "approx": true,
+  "kq": "palazzo de Puppi Foro Giulio Cesare Cividale soffitto",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto araldico",
+    "collocazione": "Cividale del Friuli, Foro Giulio Cesare; soffitto di 25 pettenelle, molto rovinate.",
+    "autore": "Bottega friulana.",
+    "committenza": "Ignota.",
+    "soggetto": "Stemmi, in gran parte non identificati, entro archi trilobi; fiori.",
+    "iconografia": "È la versione più semplice del tipo a stemmi e archi noto a Cividale e Udine. Le armi ancora leggibili sono quasi tutte estranee all'araldica friulana, e i de Puppi risultano proprietari solo dal Cinquecento: il primo committente resta senza nome.",
+    "cronologia": "Prima metà del XV secolo",
+    "da": 1400,
+    "a": 1449,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_132518.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "E. Bonessa, *“Di rosso alla fascia d’argento”. L’araldica cividalese quale fonte documentaria*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cividale-palazzo-formentini",
+  "nome": "Palazzo Formentini di Cusano",
+  "comune": "Cividale del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.095,
+  "lon": 13.43,
+  "approx": true,
+  "kq": "palazzo Formentini di Cusano Al Fortino Cividale soffitto",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto con stemmi, animali e commercio del vino",
+    "collocazione": "Cividale del Friuli, sala di circa 6,65 × 4,68 m; soffitto in opera, 54 pettenelle.",
+    "autore": "Bottega friulana.",
+    "committenza": "Ignota; non i Formentini, proprietari almeno dal 1510.",
+    "soggetto": "Figure e animali entro archi trilobi; produzione e vendita del vino; stemmi, tra cui quello dei Comini.",
+    "iconografia": "Trentatré tavolette hanno una figura singola a tocchi bruni sotto l'arco, come in palazzo de Nordis Fontana, dove si riconosce la stessa bottega. Rare, e forse legate all'attività del committente, le scene dedicate al vino.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_132435.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [
+     "Alla stessa bottega è riferito anche il soffitto di palazzo Manin a Udine, non ancora schedato qui. Il nesso fra le scene del vino e il mestiere del committente è un'ipotesi redazionale."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "La sala risulta occupata da un ristorante.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "lavoro"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cividale-palazzo-boiani",
+  "nome": "Palazzo Boiani",
+  "comune": "Cividale del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.093,
+  "lon": 13.431,
+  "approx": true,
+  "kq": "palazzo Boiani Cividale del Friuli soffitto pettenelle busti",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto del salone: ritratti in clipeo",
+    "collocazione": "Cividale del Friuli, palazzo Boiani, grande sala al primo piano (11,30 × 9,55 m), oggi divisa; soffitto smembrato, pettenelle in collezione privata.",
+    "autore": "Bottega friulana.",
+    "committenza": "Famiglia Boiani.",
+    "soggetto": "Busti maschili e femminili entro clipei e corone d'alloro.",
+    "iconografia": "Profili alla moda, tracciati con una linea nera sicura e continua che ricorda quella dei ceramisti, si alternano a teste bizzarre: un giovane trafitto alla testa da un dardo, un altro con un pugnale conficcato, uno mascherato. Una maschera simile viene da un soffitto di Venzone, forse della stessa bottega.",
+    "cronologia": "Ultimi due decenni del XV secolo",
+    "da": 1480,
+    "a": 1499,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_130439.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [
+     "Dopo pochi decenni, forse a seguito del terremoto del 1511, i ritratti furono coperti con carta dipinta a fiori incollata sul posto; tolta quasi del tutto dopo la scoperta degli anni Settanta del Novecento, ha protetto i colori originali."
+    ],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Collezione privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cividale-palazzo-de-brandis",
+  "nome": "Palazzo de Brandis",
+  "comune": "Cividale del Friuli",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.0934,
+  "lon": 13.4325,
+  "approx": true,
+  "kq": "palazzo de Brandis Cividale del Friuli soffitto pettenelle",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto araldico su fondo rosso",
+    "collocazione": "Cividale del Friuli, palazzo de Brandis; soffitto con poche pettenelle superstiti.",
+    "autore": "Bottega friulana.",
+    "committenza": "Forse Francesco Candidi, a Cividale dal 1441.",
+    "soggetto": "Stemmi, tra cui Candidi (ripetuto), Brandis e de Egregiis, fra motivi floreali.",
+    "iconografia": "A differenza degli altri soffitti a stemmi della città, qui non ci sono archi e il rosso copre tutta la tavoletta. L'unico scudo ripetuto è quello dei Candidi; nel 1449 Francesco Candidi fece testamento in favore dei Brandis, il che spiega la presenza delle loro armi.",
+    "cronologia": "1440–1460 circa",
+    "da": 1440,
+    "a": 1460,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_130516.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "F. Fratta de Tomas, *Soffitti lignei dipinti a Cividale del Friuli*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "E. Bonessa, *“Di rosso alla fascia d’argento”. L’araldica cividalese quale fonte documentaria*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "venzone-palazzo-moretti",
+  "nome": "Palazzo Moretti",
+  "comune": "Venzone",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.3336,
+  "lon": 13.1396,
+  "approx": true,
+  "kq": "palazzo Moretti Venzone soffitto pettenelle Baietto",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto cortese",
+    "collocazione": "Venzone, palazzo Moretti; una quarantina di pettenelle smontate, quasi tutte ancora nell'edificio.",
+    "autore": "Bottega di Antonio Baietto.",
+    "committenza": "Ignota.",
+    "soggetto": "Cacce, incontri d'amore, piccoli concerti all'aperto.",
+    "iconografia": "Una o due figure per tavoletta e molto spazio intorno: è il primo soffitto noto della bottega Baietto, dipinto quando Antonio lavorava nella cappella del Gonfalone del duomo. La costruzione è ancora incerta rispetto ai soffitti udinesi; alcune scene tornano identiche in casa Bront a Cividale.",
+    "cronologia": "Verso la fine del secondo decennio del XV secolo",
+    "da": 1410,
+    "a": 1420,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_130487.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "P. Zerbinatti, *Strumenti musicali in pettenelle del Friuli tardogotico*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013.",
+     "M.G. Nosella, *Le “cantinelle” figurate e la pittura profana tardogotica in Friuli*, in “Arte in Friuli Arte a Trieste”, 12-13, 1993.",
+     "L. Ciceri, *Venzone: tavolette cinquecentesche*, in “Sot la Nape”, 28, 4, 1976."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "No",
+    "visita": "Collezione privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "amore",
+     "caccia",
+     "musica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "polcenigo-convento-san-giacomo",
+  "nome": "Convento di San Giacomo",
+  "comune": "Polcenigo",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.037,
+  "lon": 12.501,
+  "approx": true,
+  "kq": "convento San Giacomo Polcenigo soffitto pettenelle",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto con stemmi, animali e gesti osceni",
+    "collocazione": "Polcenigo, ex convento francescano di San Giacomo; soffitto rimontato, 38 pettenelle, 19 dipinte.",
+    "autore": "Bottega friulana.",
+    "committenza": "Francescani di San Giacomo, con i conti di Polcenigo e Fanna.",
+    "soggetto": "Stemmi di Polcenigo e Fanna, insegna francescana; laici ed ecclesiastici con cartigli; lepre, sirena, uccelli dai colli intrecciati; uomo che fa il gesto della fica.",
+    "iconografia": "Un soffitto profano in casa di frati. Su fondo nero a racemi un uomo dai tratti grossolani infila il pollice tra indice e medio, gesto di scherno rivolto forse a una figura virtuosa della tavoletta accanto, oggi perduta; il confronto è con il giovane superbo dell'Allegoria della Povertà di Assisi. Gli animali si leggono in chiave morale, come vizi e tentazioni.",
+    "cronologia": "1480–1490 circa",
+    "da": 1480,
+    "a": 1491,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_130432.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019."
+    ],
+    "extra": [
+     "Lavori importanti al convento sono documentati nel 1483 e nel 1491."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Chiostro_della_Chiesa_di_San_Giacomo%2C_Polcenigo.jpg",
+      "didascalia": "Il chiostro di San Giacomo a Polcenigo",
+      "crediti": "AndreaFullinSalamon / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pordenone-palazzo-barzan",
+  "nome": "Palazzo Barzan",
+  "comune": "Pordenone",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.9553,
+  "lon": 12.6598,
+  "approx": true,
+  "kq": "palazzo Barzan corso Vittorio Emanuele II Pordenone soffitto Tristano",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto con storie cavalleresche (Tristano?)",
+    "collocazione": "Pordenone, corso Vittorio Emanuele II; 82 pettenelle smontate negli anni Settanta del Novecento, oggi al Museo civico d'arte.",
+    "autore": "Bottega pordenonese.",
+    "committenza": "Ignota.",
+    "soggetto": "Uno o più romanzi cavallereschi, forse Tristano; scene cortesi, animali fantastici.",
+    "iconografia": "La pittura è rapida e il racconto difficile da ricomporre, ma due indizi orientano: una T sulla bandiera di una nave e un'altra sullo scudo di un giovane che sale in barca. L'iniziale potrebbe essere quella di Tristano, il cui romanzo è dipinto anche sulle pareti del vicino palazzo Ricchieri.",
+    "cronologia": "1420–1440 circa",
+    "da": 1420,
+    "a": 1440,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_133037.",
+    "bib": [
+     "F. Fratta de Tomas, *Soffitti lignei in Friuli fra Medioevo e Rinascimento*, Cinisello Balsamo 2019.",
+     "G. Ganzer, *Le favolose Historie di Palazzo Ricchieri*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "L. Battaglia Ricci, *Frammenti di storie dipinte*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "G. Brunettin, *Il cielo in una stanza, ovvero l’Orizzonte rappresentativo di un Casato cittadino. Le tavolette dell’insula Richeria e Pordenone sul finire del XIV secolo*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "A. Crosato, *Meraviglie d’Oriente nei “palazzi Ricchier”*, in *Le favolose historie di Palazzo Ricchieri. Testimonianze tardogotiche nei soffitti lignei di Pordenone*, Treviso 2008.",
+     "C. Guerzi, *“Fabulae cortesi” sulle cantinelle di Pordenone*, in *Gli echi della terra. Cultura celtica in Friuli: dati materiali e momenti dell’immaginario*, Pisa 2002.",
+     "E. Cozzi, *Tavolette da soffitto di soggetto cavalleresco*, in *Le stanze di Artù. Gli affreschi di Frugarolo e l’immaginario cavalleresco nell’autunno del Medioevo*, Milano 1999.",
+     "E. Cozzi, *Tavolette da soffitto tardogotiche di soggetto cavalleresco a Pordenone*, in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, Venezia 1996.",
+     "M.G. Nosella, *Le “cantinelle” figurate e la pittura profana tardogotica in Friuli*, in “Arte in Friuli Arte a Trieste”, 12-13, 1993."
+    ],
+    "extra": [
+     "Lo smontaggio avvenne senza annotare l'ordine delle tavolette; una pulitura maldestra e una vernice ingiallita hanno alterato i colori."
+    ],
+    "motivo": "nave",
+    "visitabile": "Sì",
+    "visita": "Museo civico d'arte di Pordenone, palazzo Ricchieri.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "arturiano",
+     "amore",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-via-carlo-alberto",
+  "nome": "Palazzetto in via Carlo Alberto",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.664,
+  "lon": 12.249,
+  "approx": true,
+  "kq": "via Carlo Alberto Treviso facciata affreschi regalzier",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Facciata a finto regalzier",
+    "collocazione": "Treviso, via Carlo Alberto, facciata di un palazzetto parte di un complesso di quattro edifici.",
+    "autore": "Anonimo.",
+    "committenza": "Ignota.",
+    "soggetto": "Motivi ornamentali su fondo a regalzier.",
+    "iconografia": "Sotto una seconda decorazione del Cinquecento, con san Bernardino, il trigramma e stemmi, i restauri hanno recuperato la veste trecentesca: la cortina di finti mattoni che rivestiva gran parte della Treviso medievale.",
+    "cronologia": "XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "I. Feltrin Jefwa, articolo su oggitreviso.it, 18-19 ottobre 2024; restauro ditta Gatto, progetto Piero Feiffer.",
+    "bib": [],
+    "extra": [
+     "La notizia viene dalla stampa locale: datazione e lettura attendono uno studio scientifico."
+    ],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "Facciata visibile dalla strada.",
+    "foto": [],
     "perduto": false,
     "temi": [
      "parati"
