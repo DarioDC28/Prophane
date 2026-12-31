@@ -10317,6 +10317,30 @@
   "tipo": "palazzo",
   "ambienti": [
    {
+    "nome": "Rocca Nuova: drappi foderati di vaio e stemmi Pio (staccati)",
+    "collocazione": "Parte alta di una stanza della Rocca Nuova, nel castello dei Pio; pitture scoperte per caso, strappate e divise in pannelli, oggi al Museo Civico di Carpi.",
+    "autore": "Pittore attivo a Carpi.",
+    "committenza": "I Pio, signori di Carpi.",
+    "soggetto": "Un drappo verde pomo, annodato in alto, mostra la fodera di vaio e lascia vedere il fondo nero. Sopra corre una fascia geometrica rossa, bianca e gialla con specchi lobati, in cui stanno lo stemma dei Pio, a fasce bianche e rosse e leone verde, e un leone.",
+    "iconografia": "Le schede confrontano il parato con quelli del Palazzo Ducale di Mantova e del castello di Pavia: a Carpi i Pio adottano il gusto delle corti maggiori.",
+    "cronologia": "1390-1410 circa",
+    "da": 1390,
+    "a": 1410,
+    "fonti": "Catalogo generale dei beni culturali, scheda 0800233886, e schede SIGEC ICCD4013640, ICCD4013642, ICCD4013644, ICCD4013647, lette in estratto.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Musei di Palazzo dei Pio, Carpi.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "araldica",
+     "dinastia"
+    ]
+   },
+   {
     "nome": "Torre del Passerino: sala della Dama",
     "collocazione": "Carpi, palazzo dei Pio, torre del Passerino (1320 circa), sala del piano nobile; descialbata nel 1920, in restauro dal 2022.",
     "autore": "Ambito di Giovanni da Modena: per Turci un collaboratore stretto, forse Bartolomeo di maestro Giovanni Faloppi da Modena, documentato a Carpi (De Marchi lo attribuisce a Giovanni stesso).",
@@ -10806,7 +10830,7 @@
     "bib": [
      "D. De Cristofaro, *I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento*, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023.",
      "E. Napione, *Gli affreschi della torre di Alberto della Scala e altri ritrovamenti nel palazzo del Capitanio a Verona*, in *Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento*, atti del convegno (Rovereto, 7-8 aprile 2022), a cura di D. De Cristofaro e M. Beato, Rovereto 2023 (“Memorie dell’Accademia Roveretana degli Agiati”, n.s., 11), pp. 189-206.",
-     "*Da Altichiero a Pisanello*, catalogo della mostra (Verona, Museo di Castelvecchio), a cura di L. Magagnato, Venezia 1958.",
+     "*Da Altichiero a Pisanello*, catalogo della mostra (Verona, Museo di Castelvecchio, 1958), a cura di L. Magagnato, Venezia 1958.",
      "C. Hoeniger, *The Illuminated Tacuinum sanitatis Manuscripts from Northern Italy ca. 1380-1400*, in *Visualizing Medieval Medicine and Natural History, 1200-1550*, a cura di J.A. Givens, K.M. Reeds, A. Touwaide, Aldershot 2006 (“AVISTA Studies”, 5)."
     ],
     "extra": [
@@ -10843,13 +10867,19 @@
     "bib": [
      "D. De Cristofaro, *I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento*, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023.",
      "E. Napione, *Gli affreschi della torre di Alberto della Scala e altri ritrovamenti nel palazzo del Capitanio a Verona*, in *Dentro e fuori la corte. La funzione politica della pittura profana nel Nord Italia tra Tre e Quattrocento*, atti del convegno (Rovereto, 7-8 aprile 2022), a cura di D. De Cristofaro e M. Beato, Rovereto 2023 (“Memorie dell’Accademia Roveretana degli Agiati”, n.s., 11), pp. 189-206.",
-     "E. Napione, *Gli affreschi trecenteschi della Torre del Capitanio e la pittura di corte nei palazzi scaligeri: le storie dal Ab urbe condita di Tito Livio*, in *La Torre del Capitanio*, a cura di A. Costantino, E. Napione, M. Valdinoci, Crocetta del Montello s.d., pp. 39-58."
+     "E. Napione, *Gli affreschi trecenteschi della Torre del Capitanio e la pittura di corte nei palazzi scaligeri: le storie dal Ab urbe condita di Tito Livio*, in *La Torre del Capitanio*, a cura di A. Costantino, E. Napione, M. Valdinoci, Crocetta del Montello s.d., pp. 39-58.",
+     "C. Cipolla, *Affresco nell’antico palazzo Scaligero*, in “Foglio periodico della Prefettura di Verona”, 1883, pp. 842-844.",
+     "*Da Altichiero a Pisanello*, catalogo della mostra (Verona, Museo di Castelvecchio, 1958), a cura di L. Magagnato, Venezia 1958, pp. 6-7.",
+     "S. Samadelli, scheda in *Gli Scaligeri 1277-1387*, catalogo della mostra (Verona, 1988), a cura di G.M. Varanini, Verona 1988, pp. 210-211.",
+     "A. Quazza, scheda 16, in *Le stanze di Artù. Gli affreschi di Frugarolo e l’immaginario cavalleresco nell’autunno del Medioevo*, catalogo della mostra (Alessandria, 1999), a cura di E. Castelnuovo, Milano 1999, p. 175.",
+     "S. Ferrari, scheda 27, in *Museo di Castelvecchio. Catalogo generale dei dipinti e delle miniature delle collezioni civiche veronesi*, I, Cinisello Balsamo 2010, pp. 59-60."
     ],
     "extra": [
      "Scheda SIGEC ICCD16573073 (Museo di Castelvecchio, inv. 17133, cm 194×250): il frammento fu trovato nel 1883 in una sala al pianterreno dell'attuale palazzo dei Tribunali e staccato da Raffaldini nel 1939. Datazioni proposte: 1330-1350 (Quazza 1999), metà Trecento (Tessari 1966; Samadelli 1988), anni Sessanta (Ferrari 2010, che lo lega al completamento del palazzo di Cansignorio intorno al 1364). L'identificazione con Lucrezia è di Napione 2009, pp. 52-62.",
      "Beato la ricorda come «scena di battaglia» datata agli anni Cinquanta del Trecento e la usa per datare elmi e sorcotti di palazzo Noriller (Beato 2020, p. 31).",
      "Il frammento minore con l'iscrizione latina, nei depositi civici, fu danneggiato quando era esposto nella casa di Giulietta e restaurato da Stevanato nel 2017 (Napione 2023, pp. 191–192).",
-     "Napione legge i frammenti (Museo di Castelvecchio e depositi) come Storie di Bruto e Lucrezia dal primo libro di Tito Livio: un'iscrizione latina ricalca il passo di Ab urbe condita I, 58 sull'irruzione di Sesto Tarquinio nella camera di Lucrezia; ne sottolinea l'origine 'classica' e la valenza politica nella pittura di corte scaligera."
+     "Napione legge i frammenti (Museo di Castelvecchio e depositi) come Storie di Bruto e Lucrezia dal primo libro di Tito Livio: un'iscrizione latina ricalca il passo di Ab urbe condita I, 58 sull'irruzione di Sesto Tarquinio nella camera di Lucrezia; ne sottolinea l'origine 'classica' e la valenza politica nella pittura di corte scaligera.",
+     "Scoperta nel 1883, la pittura fu coperta con assi e deperì per il salnitro; nel 1939 Arturo Raffaldini la staccò e durante l’operazione si divise in due. Il frammento maggiore mostra anche una torre con merli guelfi e una città; per il soggetto è stata proposta anche la battaglia del 1354 contro Fregnano della Scala (L. Passarini, scheda «Palazzo dei Tribunali», Centro Studi Rossana Bossaglia)."
     ],
     "motivo": "racconto",
     "visitabile": "Sì",
@@ -30148,6 +30178,451 @@
     "temi": [
      "virtu",
      "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bergamo-luogo-pio-colleoni",
+  "nome": "Luogo Pio Colleoni",
+  "comune": "Bergamo",
+  "prov": "BG",
+  "regione": "Lombardia",
+  "lat": 45.7044,
+  "lon": 9.6608,
+  "approx": true,
+  "kq": "Bergamo Luogo Pio Colleoni sala picta Virtù uomini illustri",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala picta: Virtù, uomini illustri e stemmi",
+    "collocazione": "Pianterreno della casa di Bartolomeo Colleoni, via Colleoni 11, nella sala del consiglio del Luogo Pio della Pietà.",
+    "autore": "Maestro di Martinengo (attribuito) per le lunette; pittore dell’Italia settentrionale per le Virtù.",
+    "committenza": "Consiglio del Luogo Pio della Pietà, l’istituto per le doti fondato da Bartolomeo Colleoni.",
+    "soggetto": "Sulle pareti dieci Virtù, ciascuna in uno spazio aperto fra due pilastri, davanti a un paesaggio con due alberelli. Sono riconosciute Umiltà, Castità, Pace, Carità, Fortezza, Temperanza e Prudenza, quest’ultima con tre volti; una figura maschile in robone è forse un uomo illustre. Nelle lunette si alternano uomini illustri di profilo e stemmi Colleoni. Nei pennacchi stanno gli apostoli; al centro del finto cassettonato, il Cristo benedicente in un sole raggiante.",
+    "iconografia": "Le Virtù e gli uomini illustri ricordavano ai consiglieri la condotta richiesta dal loro ufficio. L’Umiltà è incoronata, con un agnello in grembo e il giogo sulle spalle. Gli stemmi, uno dei quali con i gigli d’Angiò, tengono presente il fondatore.",
+    "cronologia": "1476-1479",
+    "da": 1476,
+    "a": 1479,
+    "fonti": "Soggetti, datazione e attribuzione delle lunette: Catalogo generale dei beni culturali, schede 0303243339 e 0303243341. Storia della casa, funzione della sala e ridipinture di Giuliano Volpi (1896): it.wikipedia, «Luogo Pio Colleoni», che pone le pitture entro il 1478 e accosta le Virtù a Bramante; è un’ipotesi da verificare. Nella prima sala è un Colleoni a cavallo, strappato nel 1882 e assegnato a Nicola Boneri, di data non accertata. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "B. Belotti, *La vita di Bartolomeo Colleoni*, Bergamo 1933.",
+     "*Guida ai percorsi colleoneschi della Bergamasca*, a cura di G. Medolago, 2010, pp. 44-47.",
+     "M. Albertario, *Pietro Bussolo scultore a Bergamo nel segno del Rinascimento*, Bergamo 2016, pp. 82-93."
+    ],
+    "extra": [],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Sede e museo del Luogo Pio Colleoni.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Luogo_Pio_Colleoni%2C_Sala_del_Consiglio_03.jpg/960px-Luogo_Pio_Colleoni%2C_Sala_del_Consiglio_03.jpg",
+      "didascalia": "La volta: lunette con uomini illustri e stemmi, apostoli nei pennacchi",
+      "crediti": "Dans / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Sala_del_consiglio_-Luogo_Pio_Colleoni.jpg/960px-Sala_del_consiglio_-Luogo_Pio_Colleoni.jpg",
+      "didascalia": "Uomini illustri di profilo nelle lunette",
+      "crediti": "Nazasca / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Luogo_Pio_Colleoni%2C_Sala_del_Consiglio_04.jpg/960px-Luogo_Pio_Colleoni%2C_Sala_del_Consiglio_04.jpg",
+      "didascalia": "La volta dal lato opposto",
+      "crediti": "Dans / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Luogo_Pio_Colleoni%2C_Sala_del_Consiglio_01.jpg/960px-Luogo_Pio_Colleoni%2C_Sala_del_Consiglio_01.jpg",
+      "didascalia": "Il Cristo benedicente e il finto cassettonato",
+      "crediti": "Dans / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "storia",
+     "araldica",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "modena-ghirlandina",
+  "nome": "Torre Ghirlandina",
+  "comune": "Modena",
+  "prov": "MO",
+  "regione": "Emilia-Romagna",
+  "lat": 44.6464,
+  "lon": 10.9261,
+  "approx": false,
+  "kq": "Modena torre Ghirlandina Sala della Secchia affreschi finto vaio",
+  "tipo": "torre",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Stanza dei Torresani: motivo a gigli",
+    "collocazione": "Quinto livello, abitazione dei custodi della torre.",
+    "autore": "Forse maestranze campionesi.",
+    "committenza": "Comune di Modena o fabbrica del Duomo.",
+    "soggetto": "Resti di una decorazione dipinta con un motivo a giglio.",
+    "iconografia": "È un raro resto del colore che rivestiva un edificio pubblico del primo Duecento.",
+    "cronologia": "Prima metà del XIII secolo",
+    "da": 1200,
+    "a": 1249,
+    "fonti": "Motivo, datazione e ambito: Comune di Modena, guida «Torre Ghirlandina», visitmodena.it, letta in estratto; l’estratto non chiarisce la posizione esatta della pittura.",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "La torre è aperta al pubblico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ghirlandina_torresani_capitelli_3_4_5.JPG/960px-Ghirlandina_torresani_capitelli_3_4_5.JPG",
+      "didascalia": "I capitelli della stanza dei Torresani",
+      "crediti": "Icco80 / Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
+   },
+   {
+    "nome": "Sala della Secchia: finto vaio e volta stellata",
+    "collocazione": "Sala a metà della torre, dove si conservava la «Sacrestia» del Comune, con archivi e beni preziosi; oggi vi è appesa la copia della Secchia rapita.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Comune di Modena.",
+    "soggetto": "Le pareti sono rivestite di finto vaio, che pende da un bordo ondulato giallo sotto un fregio a girali. La volta è divisa in riquadri verdi e azzurri, ciascuno con una stella; costoloni e profili hanno bande geometriche di gusto cosmatesco.",
+    "iconografia": "La stanza del tesoro del Comune è addobbata come una camera signorile, con la pelliccia alle pareti e il cielo sopra.",
+    "cronologia": "XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Finto vaio, fregio e datazione al XV secolo: ilcapochiave.it, «Antiche simbologie medievali: il motivo a finto vaio», 29 marzo 2021; datazione confermata da museionline.info. Uso della sala: Comune di Modena, guida «Torre Ghirlandina», visitmodena.it. Volta e bande sono descritte dalle fotografie; nessuna fonte specialistica è stata ancora letta.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Sì",
+    "visita": "La torre è aperta al pubblico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Modena_Ghirlandina_Interno_Sala_della_Secchia_rapita_1.jpg/960px-Modena_Ghirlandina_Interno_Sala_della_Secchia_rapita_1.jpg",
+      "didascalia": "Finto vaio alle pareti e volta stellata",
+      "crediti": "Zairon / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Modena_Ghirlandina_Interno_Sala_della_Secchia_rapita_2.jpg/960px-Modena_Ghirlandina_Interno_Sala_della_Secchia_rapita_2.jpg",
+      "didascalia": "La volta stellata con la copia della Secchia",
+      "crediti": "Zairon / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "cosmo",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "castelfranco-casa-costanzo",
+  "nome": "Casa Costanzo",
+  "comune": "Castelfranco Veneto",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.671424,
+  "lon": 11.924735,
+  "approx": false,
+  "kq": "Castelfranco Veneto Casa Costanzo affreschi fregio Tuzio Costanzo",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Salone: stemmi e fregi con creature marine",
+    "collocazione": "Salone della casa di vicolo del Paradiso, già residenza dei podestà prima del 1410.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Tuzio Costanzo, committente della pala di Giorgione, giunto da Cipro intorno al 1475.",
+    "soggetto": "Stemmi dei Costanzo e dei Verni di Maiorca, la famiglia della moglie. Due fregi: su fondo rosso scuro due figure femminili affrontate; su fondo giallo oro cavalli marini alati, leoni e sirene tra i fogliami.",
+    "iconografia": "Le armi degli sposi e il repertorio all’antica presentano alla città una famiglia arrivata da lontano.",
+    "cronologia": "Dopo il 1475, probabilmente entro la fine del XV secolo",
+    "da": 1475,
+    "a": 1499,
+    "fonti": "Soggetti, colori, famiglie e storia della casa: Regione del Veneto, Veneto Around Me, scheda «Casa Costanzo». La fonte non data i fregi: l’intervallo è della redazione e i fregi potrebbero scendere al primo Cinquecento.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "No",
+    "visita": "L’interno non è visitabile.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi",
+     "bestiario",
+     "antico"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "castelfranco-torre-civica",
+  "nome": "Torre civica",
+  "comune": "Castelfranco Veneto",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6722,
+  "lon": 11.9277,
+  "approx": true,
+  "kq": "Castelfranco Veneto torre civica carro carrarese volta",
+  "tipo": "torre",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Volta d’ingresso: carro dei Carraresi",
+    "collocazione": "Sotto la volta del passaggio della torre.",
+    "autore": "Pittore non identificato.",
+    "committenza": "I da Carrara, signori di Padova.",
+    "soggetto": "Il carro, arma parlante dei da Carrara.",
+    "iconografia": "Chi entrava in città passava sotto l’insegna del nuovo signore. Il dominio durò otto anni, il carro è rimasto.",
+    "cronologia": "1380-1388",
+    "da": 1380,
+    "a": 1388,
+    "fonti": "Carro sotto la volta d’ingresso: Regione del Veneto, Veneto Around Me, scheda «Torre Civica»; anni del dominio e natura di affresco: it.wikivoyage, «Castelfranco Veneto». La data è quella del dominio carrarese. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "La torre apre in giorni stabiliti.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Torre_castelfranco.jpg/960px-Torre_castelfranco.jpg",
+      "didascalia": "La torre",
+      "crediti": "Ste81 / Wikimedia Commons, CC BY-SA 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "treviso-palazzo-rinaldi",
+  "nome": "Palazzo Rinaldi",
+  "comune": "Treviso",
+  "prov": "TV",
+  "regione": "Veneto",
+  "lat": 45.6677,
+  "lon": 12.2458,
+  "approx": true,
+  "kq": "Treviso Palazzo Rinaldi finta tappezzeria XIII secolo",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Salone: finta tappezzeria con uccelli",
+    "collocazione": "Salone del palazzo di piazza Rinaldi 2; tracce della stessa decorazione nel piccolo vano a destra.",
+    "autore": "Pittore veneto.",
+    "committenza": "Famiglia Rinaldi.",
+    "soggetto": "Un parato dipinto a dischi, con palmette, rosette, foglie, uccelli e motivi geometrici.",
+    "iconografia": "Gli uccelli entro dischi vengono dalle sete orientali e sono frequenti nelle case trevigiane del Duecento.",
+    "cronologia": "Ultimo quarto del XIII secolo",
+    "da": 1275,
+    "a": 1299,
+    "fonti": "Motivi, datazione, collocazione e restauro del professor Gatto: Catalogo generale dei beni culturali, scheda 0500080384. Doglioni 1987, p. 38, ricorda nel palazzo i resti dipinti di un ambiente a due falde; che siano gli stessi è probabile, ma non accertato. L’origine dai tessuti è un’osservazione della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [
+     "F. Doglioni, *Ambienti di dimore medievali. Temi di ricerca*, in *Ambienti di dimore medievali a Verona*, catalogo della mostra (Verona, Museo di Castelvecchio, luglio–settembre 1987), a cura di F. Doglioni, Venezia 1987, pp. 17-43."
+    ],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "Sede di uffici comunali.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Treviso_-_piazza_Rinaldi.jpeg/960px-Treviso_-_piazza_Rinaldi.jpeg",
+      "didascalia": "Piazza Rinaldi",
+      "crediti": "Phante / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "viadana-palazzo-cavalcabo",
+  "nome": "Palazzo Cavalcabò (già Vigna, ora Penazzi)",
+  "comune": "Viadana",
+  "prov": "MN",
+  "regione": "Lombardia",
+  "lat": 44.927,
+  "lon": 10.52,
+  "approx": true,
+  "kq": "Viadana Palazzo Cavalcabò Museo Parazzi affreschi stemmi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Fregio con stemma e girali (staccato)",
+    "collocazione": "Fascia alta di una stanza, staccata nell’Ottocento; oggi nel Museo Civico «Antonio Parazzi» di Viadana, sala IV.",
+    "autore": "Pittore anonimo attivo a Viadana.",
+    "committenza": "Forse i Cavalcabò.",
+    "soggetto": "Un girale con frutti divide la fascia; vi stanno uno scudo d’argento a bande nere e un’alzata colma di frutta.",
+    "iconografia": "Lo stesso museo conserva un altro frammento, da un palazzo non identificato: uno scudo rosso e argento con un cavaliere su cavallo impennato. Per Parazzi un solo pittore decorò le case dei notabili di Viadana.",
+    "cronologia": "XV secolo; per Parazzi, inizio del secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Catalogo generale dei beni culturali, schede 0300146828 e 0300146827 (L. Orsatti, 1991). Il titolo del testo di Parazzi è da completare. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Nel Museo Civico Parazzi.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "viterbo-palazzo-comunale",
+  "nome": "Palazzo comunale (dei Priori)",
+  "comune": "Viterbo",
+  "prov": "VT",
+  "regione": "Lazio",
+  "lat": 42.4164,
+  "lon": 12.1046,
+  "approx": true,
+  "kq": "Viterbo palazzo dei Priori emblema affresco Museo Civico",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Emblema in quadrilobo (staccato)",
+    "collocazione": "Dal palazzo comunale; oggi nel Museo Civico di Viterbo, piano superiore del chiostro.",
+    "autore": "Pittore laziale.",
+    "committenza": "Comune di Viterbo.",
+    "soggetto": "Un emblema entro una cornice quadriloba, con un’iscrizione in caratteri gotici e un bordo a piccoli motivi geometrici.",
+    "iconografia": "Cornice e lettere conservano forme del Trecento in un’opera già del secolo seguente.",
+    "cronologia": "Primi anni del XV secolo",
+    "da": 1400,
+    "a": 1425,
+    "fonti": "Catalogo generale dei beni culturali, scheda 1200164534 (M.C. Oberti, 1979). La scheda non descrive l’emblema; il termine del 1425 è della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Nel Museo Civico.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Palazzo_dei_Priori_-_Viterbo%2C_Italy_-_DSC02109.jpg/960px-Palazzo_dei_Priori_-_Viterbo%2C_Italy_-_DSC02109.jpg",
+      "didascalia": "Il palazzo dei Priori",
+      "crediti": "Daderot / Wikimedia Commons, pubblico dominio"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-casa-benvenuti-galletti",
+  "nome": "Casa Benvenuti Galletti",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.769,
+  "lon": 11.2612,
+  "approx": true,
+  "kq": "Firenze piazza Santa Croce 13 volta dipinta vaio",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Volta a finto vaio",
+    "collocazione": "Ambiente voltato in piazza Santa Croce 13, oggi locale pubblico.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Non nota.",
+    "soggetto": "File di pelli di vaio coprono tutta la volta a crociera.",
+    "iconografia": "Di solito il vaio pende alle pareti. Qui sale fino al soffitto, come in una tenda.",
+    "cronologia": "Probabilmente XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Luogo e motivo: didascalie delle fotografie su Wikimedia Commons, che non danno una data. Il secolo è un’ipotesi della redazione, per confronto con le altre case fiorentine; l’uso del locale è dedotto dalla fotografia. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Piazza_santa_croce_13%2C_Casa_Benvenuti_Galletti%2C_interno%2C_soffitto_a_volta_dipinto_di_vaio_01.jpg/960px-Piazza_santa_croce_13%2C_Casa_Benvenuti_Galletti%2C_interno%2C_soffitto_a_volta_dipinto_di_vaio_01.jpg",
+      "didascalia": "La volta a vaio",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Piazza_santa_croce_13%2C_Casa_Benvenuti_Galletti%2C_interno%2C_soffitto_a_volta_dipinto_di_vaio_02.jpg/960px-Piazza_santa_croce_13%2C_Casa_Benvenuti_Galletti%2C_interno%2C_soffitto_a_volta_dipinto_di_vaio_02.jpg",
+      "didascalia": "Altra veduta della volta",
+      "crediti": "Francesco Bini / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firenze-palazzo-gerini-buonarroti",
+  "nome": "Palazzo Gerini, via Buonarroti",
+  "comune": "Firenze",
+  "prov": "FI",
+  "regione": "Toscana",
+  "lat": 43.7706,
+  "lon": 11.2664,
+  "approx": true,
+  "kq": "Firenze Palazzo Gerini via Buonarroti tendaggi a vaio",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Parete con tenda di vaio",
+    "collocazione": "Una stanza del palazzo, già Centro didattico nazionale.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Non nota.",
+    "soggetto": "Sotto fasce orizzontali rosse e gialle pende una tenda di vaio.",
+    "iconografia": "Lo stesso schema del vicino Palazzo Peruzzi, in forma più semplice.",
+    "cronologia": "XIV-XV secolo",
+    "da": 1350,
+    "a": 1449,
+    "fonti": "Luogo, motivo e secoli: didascalia della fotografia su Wikimedia Commons, unica fonte trovata; l’intervallo 1350-1449 è della redazione. La posizione sulla mappa è indicativa.",
+    "bib": [],
+    "extra": [],
+    "motivo": "stoffe",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palazzo_gerini_di_via_buonarroti%2C_resti_di_decorazioni_con_tendaggi_a_vaio%2C_xiv-xv_secolo.jpg/960px-Palazzo_gerini_di_via_buonarroti%2C_resti_di_decorazioni_con_tendaggi_a_vaio%2C_xiv-xv_secolo.jpg",
+      "didascalia": "Il frammento di parete",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "parati"
     ]
    }
   ]
