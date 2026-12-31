@@ -19375,6 +19375,34 @@
   "tipo": "palazzo",
   "ambienti": [
    {
+    "nome": "Stemmi e scritte anteriori al Monte",
+    "collocazione": "Una parete al piano oggi occupato dal museo, accanto all’iscrizione dipinta del 1480.",
+    "autore": "Mani diverse, non professionali.",
+    "committenza": "Forse soldati alloggiati nell’edificio.",
+    "soggetto": "Uno scudo fasciato di rosso e di bianco, altri scudi appena tracciati e molte righe di scrittura gotica. A destra una finta lapide ricorda papa Sisto IV e l’anno 1480.",
+    "iconografia": "Non è una decorazione commissionata, ma la parete usata da chi abitava la casa per lasciare il proprio nome e la propria arma.",
+    "cronologia": "XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Secolo e ipotesi delle truppe di stanza: didascalia della fotografia su Wikimedia Commons. La descrizione e la lettura della data 1480 nella finta lapide sono della redazione, dalla fotografia.",
+    "bib": [],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Visibile nel percorso del Museo della Ceramica.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Savona%2C_palazzo_del_monte_di_piet%C3%A0%2C_stemmi_e_graffiti_del_xiv_secolo%2C_forse_lasciati_da_truppe_di_stazza_01.jpg/960px-Savona%2C_palazzo_del_monte_di_piet%C3%A0%2C_stemmi_e_graffiti_del_xiv_secolo%2C_forse_lasciati_da_truppe_di_stazza_01.jpg",
+      "didascalia": "Scudi e scritte; a destra la finta lapide del 1480",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   },
+   {
     "nome": "Decorazione araldica",
     "collocazione": "Savona, palazzo del Monte di Pietà (via Aonzo 9), dimora medievale ampliata dopo il 1479, quando Sisto IV vi istituì il Monte di Pietà; oggi sede del Museo della Ceramica.",
     "autore": "Pittore ligure.",
@@ -29421,16 +29449,16 @@
     ]
    },
    {
-    "nome": "Decorazione con le pere dei Peruzzi",
+    "nome": "Decorazioni araldiche",
     "collocazione": "Un altro ambiente del palazzo.",
     "autore": "Pittore non identificato.",
     "committenza": "Famiglia Peruzzi.",
-    "soggetto": "Compassi quadrilobi con tre pere in un tondo e altri con gigli; in un tratto diverso, un intreccio a stelle con scudi.",
-    "iconografia": "Le pere sono l’arma parlante dei Peruzzi. L’insegna diventa modulo del parato, come nelle altre case fiorentine del Trecento.",
+    "soggetto": "Compassi quadrilobi con tre pere in un tondo e altri con gigli. In un angolo, un intreccio di stelle verdi, rosse e blu racchiude scudi con il giglio rosso, il partito bianco e rosso e la croce rossa.",
+    "iconografia": "Le pere sono l’arma parlante dei Peruzzi. Il giglio, il partito e la croce sono le insegne di Firenze: del Comune, dell’unione con Fiesole e del Popolo. Il parato lega così la famiglia alla città.",
     "cronologia": "XIII secolo circa, o prima metà del XIV",
     "da": 1290,
     "a": 1350,
-    "fonti": "Datazione al XIII secolo circa: didascalie delle fotografie su Wikimedia Commons. Origine del palazzo fra fine Duecento e Trecento: it.wikipedia, che si appoggia a Ginori Lisci 1972 e Paolini 2009; l’intervallo 1290-1350 è della redazione. Il soggetto è descritto dalle fotografie. La posizione sulla mappa è indicativa.",
+    "fonti": "Datazione al XIII secolo circa: didascalie delle fotografie su Wikimedia Commons. Origine del palazzo fra fine Duecento e Trecento: it.wikipedia, che si appoggia a Ginori Lisci 1972 e Paolini 2009; l’intervallo 1290-1350 è della redazione. Il soggetto è descritto dalle fotografie. La posizione sulla mappa è indicativa. La lettura delle insegne fiorentine è della redazione.",
     "bib": [
      "L. Ginori Lisci, *I palazzi di Firenze nella storia e nell’arte*, II, Firenze 1972, pp. 605-608.",
      "F. Carrara, *Palazzo Peruzzi. Note storiche sulla sede della Camera del Lavoro*, Firenze 1995.",
@@ -29447,6 +29475,11 @@
       "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
      },
      {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._04.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._04.jpg",
+      "didascalia": "L’intreccio a stelle con gli scudi",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._01.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._01.jpg",
       "didascalia": "La decorazione araldica",
       "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
@@ -29454,11 +29487,6 @@
      {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._02.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._02.jpg",
       "didascalia": "Altro tratto della parete",
-      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
-     },
-     {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._04.jpg/960px-Palazzo_Peruzzi-Bourbon_del_Monte%2C_resti_di_decorazione_con_stemmi_peruzzi_del_xiii_secolo_ca._04.jpg",
-      "didascalia": "L’intreccio a stelle con gli scudi",
       "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
      }
     ],
@@ -30076,6 +30104,50 @@
     "temi": [
      "araldica",
      "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verona-palazzo-ragione",
+  "nome": "Palazzo della Ragione",
+  "comune": "Verona",
+  "prov": "VR",
+  "regione": "Veneto",
+  "lat": 45.443,
+  "lon": 10.9977,
+  "approx": false,
+  "kq": "Verona Palazzo della Ragione affresco donna incoronata",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Tondo con donna incoronata su una fiera",
+    "collocazione": "Interno del palazzo del Comune; la sala è da precisare.",
+    "autore": "Pittore non identificato.",
+    "committenza": "Forse il Comune o i signori di Verona.",
+    "soggetto": "In un tondo a bordo giallo e rosso, una donna con corona e scettro gigliato sta sopra una grande fiera scura dalle zampe artigliate. Accanto restano le lettere «…EONA». La parte centrale è perduta.",
+    "iconografia": "L’immagine non è stata riconosciuta dalle fonti consultate. Le lettere si possono leggere «LEONA», e la figura potrebbe essere una personificazione o una regina seduta sul leone. Nel palazzo dei giudici un’allegoria di governo o di giustizia sarebbe al suo posto.",
+    "cronologia": "XIV secolo",
+    "da": 1300,
+    "a": 1399,
+    "fonti": "Luogo, soggetto generale («allegoria di donna incoronata») e secolo: didascalia della fotografia su Wikimedia Commons, unica fonte trovata. La descrizione, la lettura delle lettere e le ipotesi sul soggetto sono della redazione.",
+    "bib": [],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Nel palazzo ha sede la Galleria d’Arte Moderna Achille Forti.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Verona%2C_Palazzo_della_Ragione%2C_affresco_con_allegoria_di_donna_incoronata%2C_xiv_secolo.jpg/960px-Verona%2C_Palazzo_della_Ragione%2C_affresco_con_allegoria_di_donna_incoronata%2C_xiv_secolo.jpg",
+      "didascalia": "Il tondo con la donna incoronata",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "virtu",
+     "bestiario"
     ]
    }
   ]
