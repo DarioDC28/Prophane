@@ -11737,9 +11737,13 @@
     "fonti": "De Cristofaro 2023, pp. 347–348.",
     "bib": [
      "D. De Cristofaro, *I dipinti di casa Minerbi-Dal Sale e la decorazione domestica a Ferrara tra Tre e Quattrocento*, tesi di dottorato, Dottorato in Storia delle arti e dello spettacolo, ciclo XXXV, 2023.",
-     "P. Casadio, *Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione* (*schede I.1-I.17*), in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, a cura di G. Fiaccadori, M. Grattoni d’Arcano, Venezia 1996."
+     "P. Casadio, *Interni friulani dei secoli XIV e XV: la decorazione delle pareti; La decorazione* (*schede I.1-I.17*), in *In domo habitationis. L’arredo in Friuli nel tardo Medioevo*, a cura di G. Fiaccadori, M. Grattoni d’Arcano, Venezia 1996.",
+     "E. Cozzi, *Pittura murale di soggetto profano in Friuli dal XII al XV secolo*, Pordenone 1976."
     ],
-    "extra": [],
+    "extra": [
+     "Il catalogo ERPAC (schede OA_30253-30259 e OA_30327) data la scena cortese con «CRUSUO» al 1420-1440; Casadio la lega a Giacomo di Valvasone, lettore di romanzi cavallereschi, morto nel 1436. I due tondi sull'albero, che il catalogo lascia senza spiegazione, portano scritte in volgare veneto: nel primo, con bambini che giocano, «QUI S(CO)MENCA A CUGAR» (qui cominciano a giocare); nel secondo, con due uomini, «QUI I CHO METEL AD AL TRU» (qui in capo lo mette ad un altro). Si accordano con le età dell'uomo riconosciute in De Cristofaro 2023 (nesso redazionale).",
+     "Nel portico murato, sopra il parato con rose bianche, uccelli affrontati poggiano su un ramo nodoso; un volto villoso fa pensare che tra i girali si affacciassero uomini selvatici (Casadio, scheda OA_30327)."
+    ],
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Castello di Valvasone: verificare aperture.",
@@ -31582,6 +31586,574 @@
     "perduto": false,
     "temi": [
      "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zoppola-castello",
+  "nome": "Castello di Zoppola",
+  "comune": "Zoppola",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.968,
+  "lon": 12.769,
+  "approx": true,
+  "kq": "castello di Zoppola affresco guerriero",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Parete con guerriero e ornati geometrici",
+    "collocazione": "Zoppola, castello, passaggio interno fra l'ala di ponente e il corpo centrale; in origine parete esterna (324 × 225 cm).",
+    "autore": "Pittore friulano.",
+    "committenza": "Ignota.",
+    "soggetto": "Guerriero in corazza entro una finta nicchia; ornati geometrici e vegetali.",
+    "iconografia": "Un armato a figura intera fa la guardia su una parete a compassi geometrici, dipinta quando questo muro dava ancora sull'esterno. Gli ampliamenti del castello l'hanno inglobata e una porta, forse del Cinquecento, l'ha poi interrotta. Gli ornati rimandano alle facciate trevigiane, in particolare alla casa sul canale dei Buranelli.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_13668.",
+    "bib": [
+     "M. Botter, *Affreschi decorativi di antiche case trivigiane dal XIII al XV secolo*, Treviso 1979."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Da verificare",
+    "visita": "Castello in parte privato.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "parati"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valvasone-palazzo-martinuzzi-dulio",
+  "nome": "Palazzo Martinuzzi Dulio",
+  "comune": "Valvasone Arzene",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.9957,
+  "lon": 12.8657,
+  "approx": true,
+  "kq": "palazzo Martinuzzi Dulio Valvasone affreschi",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Stanza dipinta: la lite nel giardino",
+    "collocazione": "Valvasone, palazzo Martinuzzi Dulio, stanza con pitture su più pareti, scoperte nel 1998.",
+    "autore": "Pittore friulano.",
+    "committenza": "Forse legata ai Cucagna, di cui compare lo stemma.",
+    "soggetto": "Due uomini che si azzuffano in un giardino, con un piccolo animale; teste in clipei; girali con profili maschili; natura morta; stemma Cucagna.",
+    "iconografia": "Una rissa al posto dell'idillio: nel prato fiorito, di solito riservato agli amanti, due uomini in farsetto si afferrano per il collo mentre una bestiola si agita fra le loro gambe. Attorno convivono vecchio e nuovo, i girali con volti di gusto gotico e i ritratti in clipeo di moda nel Rinascimento padovano. Un programma unitario non è stato riconosciuto.",
+    "cronologia": "1450–1470 circa",
+    "da": 1450,
+    "a": 1470,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, schede OA_25782, OA_25785, OA_25786, OA_25793 e OA_30321.",
+    "bib": [
+     "E. Cozzi, *Affreschi votivi e riquadri isolati dalle origini al primo Quattrocento*, in *Il Duomo di Spilimbergo. 1284-1984*, Spilimbergo 1985."
+    ],
+    "extra": [
+     "Lo stemma sta in un ambiente contiguo, separato da un tramezzo: in origine l'edificio era probabilmente uno solo (scheda OA_25793)."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "fregi",
+     "araldica",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tolmezzo-casa-cussigh",
+  "nome": "Casa Cussigh in via Cavour",
+  "comune": "Tolmezzo",
+  "prov": "UD",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 46.4058,
+  "lon": 13.015,
+  "approx": true,
+  "kq": "Tolmezzo via Cavour casa Cussigh affresco museo carnico",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Allegoria con tre donne e una città (staccata)",
+    "collocazione": "Da una casa di via Cavour a Tolmezzo; oggi al Museo Carnico delle Arti Popolari Michele Gortani (200 × 210 cm).",
+    "autore": "Pittore friulano; accostato alla scuola di Tolmezzo e a Gianfrancesco da Tolmezzo.",
+    "committenza": "Ignota.",
+    "soggetto": "Figure in cammino tra le rocce con sfere e cartigli, davanti a una città turrita sull'acqua; forse le età della vita.",
+    "iconografia": "Tre figure avanzano verso destra: una appoggiata a un bastone intagliato, una giovane incoronata e nuda sotto un velo, una terza velata con un globo d'oro; di una quarta si vede appena il volto. Franco Quai vi lesse nascita, vigore e morte dell'uomo. I cartigli, oggi illeggibili, portavano forse la chiave del soggetto.",
+    "cronologia": "XV secolo (datazione discussa)",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_17631.",
+    "bib": [
+     "C. Puppini, *Tolmezzo. Storia e cronache di una città murata e della Contrada di Cargna dalle origini al XVII secolo*, Udine 1996, pp. 303-304.",
+     "R. Lizzi, *Tolmezzo. Museo “M. Gortani”*, in *La tutela dei beni culturali e ambientali nel Friuli Venezia Giulia* (*1986-1987*), Trieste 1991.",
+     "T. Dalla Marta, *Arturo Cussigh - pittore* (*1911-1990*), in *Tumieç*, Udine 1998."
+    ],
+    "extra": [
+     "Creduto trecentesco al ritrovamento, nel 1932, è oggi schedato alla prima metà del Quattrocento; Quai e Puppini lo portano invece alla fine del secolo."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo Carnico delle Arti Popolari, Tolmezzo.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "san-vito-castello-patriarcale",
+  "nome": "Castello patriarcale",
+  "comune": "San Vito al Tagliamento",
+  "prov": "PN",
+  "regione": "Friuli-Venezia Giulia",
+  "lat": 45.915,
+  "lon": 12.856,
+  "approx": true,
+  "kq": "San Vito al Tagliamento castello patriarcale affreschi",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Fregio del salone: testa di donna in clipeo (staccato)",
+    "collocazione": "San Vito al Tagliamento, sede patriarcale, salone al secondo piano; frammento nel Museo civico Federico De Rocco, torre Raimonda (48 × 83 cm).",
+    "autore": "Pittore avvicinato a Giovanni Storlato.",
+    "committenza": "Forse i patriarchi di Aquileia.",
+    "soggetto": "Testa di donna con acconciatura a fasce o turbante entro clipeo bianco; girali di foglie.",
+    "iconografia": "È il resto meglio conservato del fregio che correva nel salone dei patriarchi: una testina frontale, viva e ben tornita, fra larghe foglie. La scheda la confronta con le figure di Storlato nella cappella di San Luca a Santa Giustina di Padova.",
+    "cronologia": "XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Catalogo regionale del patrimonio culturale, ERPAC FVG, scheda OA_26265.",
+    "bib": [
+     "V. Tramontin, *Panoramica sulla scultura e la pittura nel sanvitese*, in *San Vit al Tiliment*, Udine 1973."
+    ],
+    "extra": [
+     "Lo strappo fu opera di Federico De Rocco, morto nel 1962; la provenienza dal salone si fonda sul ricordo del compilatore della scheda."
+    ],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Museo civico Federico De Rocco, torre Raimonda.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caravaggio-casa-aratori",
+  "nome": "Casa Aratori (palazzo comunale)",
+  "comune": "Caravaggio",
+  "prov": "BG",
+  "regione": "Lombardia",
+  "lat": 45.4972,
+  "lon": 9.643,
+  "approx": true,
+  "kq": "casa Aratori Caravaggio palazzo comunale tavolette soffitto",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Due soffitti a tavolette: eroi, eroine e sapienti",
+    "collocazione": "Caravaggio, casa Aratori, poi palazzo comunale, due stanze; tavolette smontate, in deposito al Museo civico di Cremona.",
+    "autore": "Due botteghe locali, vicine al maestro di San Bernardino a Caravaggio e a quello della cappella battesimale di San Martino a Treviglio.",
+    "committenza": "Fermo Aratori e Giustina Baruffi.",
+    "soggetto": "Busti con il nome: Arianna, Elena, Lavinia, Pantasilea, Piramo, Tarsia, Ippocrate, Plinio; gli sposi Firmus e Iustina; stemmi.",
+    "iconografia": "Su ogni tavoletta un volto spezza in due il proprio nome a grandi lettere chiare. Accanto agli amanti e alle eroine dei romanzi antichi, compresa la rara Tarsia, figlia di Apollonio di Tiro, siedono medici e naturalisti; fra loro prendono posto i padroni di casa. Fermo e Giustina sono antenati materni di Michelangelo Merisi, il Caravaggio.",
+    "cronologia": "Ultimo decennio del XV secolo",
+    "da": 1490,
+    "a": 1499,
+    "fonti": "Marubbi 2010 e 2021 (dagli abstract e dagli estratti in rete); nomi letti sulle fotografie.",
+    "bib": [
+     "*Gli eroi antichi di Casa Aratori. Tavolette da soffitto del Quattrocento a Caravaggio*, a cura di M. Marubbi, Azzano San Paolo 2010.",
+     "R. Aglio, *Le tavolette lignee di Caravaggio: singolare crogiolo di motivi iconografici*, in *Gli eroi antichi di Casa Aratori. Tavolette da soffitto del Quattrocento a Caravaggio*, a cura di M. Marubbi, Azzano San Paolo 2010.",
+     "M. Marubbi, *I soffitti dipinti a Cremona e in Lombardia: origine e fortuna di una tipologia*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021.",
+     "M. Marubbi, *Appunti sulla fortuna delle tavolette da soffitto in Lombardia*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013, pp. 108-113."
+    ],
+    "extra": [
+     "Nel 2010 Marubbi lega i soffitti alle nozze di Fermo e Giustina; nel 2021 li riferisce a lavori nella casa successivi al matrimonio e probabilmente a due campagne distinte."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Da verificare",
+    "visita": "Museo civico Ala Ponzone, Cremona: verificare l'esposizione.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_pantasilea.jpg/960px-Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_pantasilea.jpg",
+      "didascalia": "Pantasilea, tavoletta da casa Aratori",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_tarsia.jpg/960px-Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_tarsia.jpg",
+      "didascalia": "Tarsia, tavoletta da casa Aratori",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_elena_di_troia.jpg/960px-Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_elena_di_troia.jpg",
+      "didascalia": "Elena, tavoletta da casa Aratori",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_piramo.jpg/960px-Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_piramo.jpg",
+      "didascalia": "Piramo, tavoletta da casa Aratori",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_lavinia.jpg/960px-Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_lavinia.jpg",
+      "didascalia": "Lavinia, tavoletta da casa Aratori",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_adriana.jpg/960px-Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_adriana.jpg",
+      "didascalia": "Arianna («Adriana»), tavoletta da casa Aratori",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_ippocrate.jpg/960px-Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_ippocrate.jpg",
+      "didascalia": "Ippocrate, tavoletta da casa Aratori",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_plinio.jpg/960px-Tavolette_dal_soffitto_di_casa_aratori_a_caravaggio%2C_con_exempla_virtutis%2C_plinio.jpg",
+      "didascalia": "Plinio, tavoletta da casa Aratori",
+      "crediti": "Sailko / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "prodi",
+     "antico",
+     "amore",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crema-palazzo-vimercati",
+  "nome": "Palazzo Vimercati in via Civerchi",
+  "comune": "Crema",
+  "prov": "CR",
+  "regione": "Lombardia",
+  "lat": 45.362,
+  "lon": 9.688,
+  "approx": true,
+  "kq": "palazzo Vimercati via Civerchi Crema tavolette Poldi Pezzoli",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto con ritratti e stemmi",
+    "collocazione": "Da palazzo Vimercati a Crema; 98 tavolette oggi a Milano, Museo Poldi Pezzoli.",
+    "autore": "Bottega cremasca.",
+    "committenza": "Bartolomeo Vimercati.",
+    "soggetto": "Busti di uomini e donne, di profilo e di fronte; stemmi Vimercati e di altre famiglie cremasche.",
+    "iconografia": "È il tipo che nella seconda metà del secolo si impone nelle case di Crema e Cremona: una folla di volti ben vestiti, alternati agli scudi del parentado, guarda la sala dall'alto. Più che ritratti riconoscibili sono una parata di famiglia.",
+    "cronologia": "Seconda metà del XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "L. Bellingeri, scheda in Restituzioni 2004; Museo Poldi Pezzoli, scheda su Google Arts & Culture.",
+    "bib": [
+     "L. Ceserani Ermentini, *Tavolette rinascimentali. Un fenomeno di costume a Crema*, Crema 1999.",
+     "M. Marubbi, *I soffitti dipinti a Cremona e in Lombardia: origine e fortuna di una tipologia*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021.",
+     "M. Marubbi, *Appunti sulla fortuna delle tavolette da soffitto in Lombardia*, in *Tabulae Pictae. Pettenelle e cantinelle a Cividale fra Medioevo e Rinascimento*, Cinisello Balsamo 2013, pp. 108-113."
+    ],
+    "extra": [
+     "Dopo i bombardamenti del 1943-1944 le tavolette supplirono fino al 1973 alla decorazione perduta del Salone Dorato del museo. Su Wikimedia Commons il palazzo è detto di Cremona; museo e Restituzioni indicano Crema. Commons data le tavolette al 1500 circa."
+    ],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Museo Poldi Pezzoli, Milano: verificare l'esposizione.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Pittore_cremonese%2C_tavolette_da_soffitto%2C_1500_ca._01_da_un_palazzo_vimercati_a_cremona_03.JPG/960px-Pittore_cremonese%2C_tavolette_da_soffitto%2C_1500_ca._01_da_un_palazzo_vimercati_a_cremona_03.JPG",
+      "didascalia": "Tavolette da palazzo Vimercati a Crema. Milano, Museo Poldi Pezzoli",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Pittore_cremonese%2C_tavolette_da_soffitto%2C_1500_ca._01_da_un_palazzo_vimercati_a_cremona_04.JPG/960px-Pittore_cremonese%2C_tavolette_da_soffitto%2C_1500_ca._01_da_un_palazzo_vimercati_a_cremona_04.JPG",
+      "didascalia": "Tavolette da palazzo Vimercati a Crema. Milano, Museo Poldi Pezzoli (altra serie)",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     },
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Pittore_cremonese%2C_tavolette_da_soffitto%2C_1500_ca._01_da_un_palazzo_vimercati_a_cremona_01.JPG/960px-Pittore_cremonese%2C_tavolette_da_soffitto%2C_1500_ca._01_da_un_palazzo_vimercati_a_cremona_01.JPG",
+      "didascalia": "Tavolette da palazzo Vimercati a Crema, particolare della serie. Milano, Museo Poldi Pezzoli",
+      "crediti": "Sailko / Wikimedia Commons, CC BY 3.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crema-palazzo-benzoni",
+  "nome": "Palazzo Benzoni",
+  "comune": "Crema",
+  "prov": "CR",
+  "regione": "Lombardia",
+  "lat": 45.3637,
+  "lon": 9.6878,
+  "approx": true,
+  "kq": "palazzo Benzoni Crema biblioteca comunale tavolette",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto a tavolette (smontato)",
+    "collocazione": "Da palazzo Benzoni, via Civerchi 9, oggi Biblioteca comunale; tavolette al Museo civico di Crema e del Cremasco.",
+    "autore": "Bottega cremasca.",
+    "committenza": "Famiglia Benzoni.",
+    "soggetto": "Serie di tavolette da soffitto dipinte.",
+    "iconografia": "È la serie di riferimento per la produzione cremasca del Quattrocento, studiata da Sara Colombetti. I soggetti delle singole tavolette restano da schedare dal vero o dagli studi.",
+    "cronologia": "XV secolo",
+    "da": 1400,
+    "a": 1499,
+    "fonti": "Lombardia Beni Culturali, scheda della collezione; Turismo Crema, pagina del Museo civico.",
+    "bib": [
+     "L. Ceserani Ermentini, *Tavolette rinascimentali. Un fenomeno di costume a Crema*, Crema 1999.",
+     "S. Colombetti, *Tavolette rinascimentali di scuola cremasca*, Crema 1993.",
+     "M. Marubbi, *I soffitti dipinti a Cremona e in Lombardia: origine e fortuna di una tipologia*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021."
+    ],
+    "extra": [
+     "Il numero varia nelle fonti: 93 tavolette per Lombardia Beni Culturali, sessanta per Turismo Crema, forse quelle esposte."
+    ],
+    "motivo": "corte",
+    "visitabile": "Sì",
+    "visita": "Museo civico di Crema e del Cremasco.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crema-palazzo-provincia",
+  "nome": "Palazzo della Provincia",
+  "comune": "Crema",
+  "prov": "CR",
+  "regione": "Lombardia",
+  "lat": 45.3628,
+  "lon": 9.6862,
+  "approx": true,
+  "kq": "Palazzo della Provincia Crema via Matteotti soffitti tavolette",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Salone: stemmi, ritratti e animali delle favole",
+    "collocazione": "Crema, via Matteotti 39, salone; soffitto in opera, 130 tavolette.",
+    "autore": "Bottega cremasca.",
+    "committenza": "Forse Bartolomeo Colleoni.",
+    "soggetto": "Stemmi Colleoni, Benzoni, Capitani, Castelli, Berlendis, Benvenuti e Verdelli; ritratti; animali reali e fantastici.",
+    "iconografia": "Lo scudo del condottiero Colleoni fra quelli delle maggiori famiglie cremasche ha fatto pensare a una sua casa in città. Gli animali richiamano le favole medievali, un repertorio dipinto anche a Orzinuovi.",
+    "cronologia": "1466–1475 circa",
+    "da": 1466,
+    "a": 1475,
+    "fonti": "Turismo Crema, pagina «Palazzo della Provincia».",
+    "bib": [
+     "L. Ceserani Ermentini, *Tavolette rinascimentali. Un fenomeno di costume a Crema*, Crema 1999.",
+     "M. Marubbi, *I soffitti dipinti a Cremona e in Lombardia: origine e fortuna di una tipologia*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021."
+    ],
+    "extra": [
+     "I soffitti sono riapparsi nel restauro del 1998-1999 e hanno smentito che il palazzo fosse tutto settecentesco."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Via Matteotti 39: segnalato come proprietà privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
+   },
+   {
+    "nome": "Androne: stemmi, ritratti e animali",
+    "collocazione": "Crema, via Matteotti 39, androne; soffitto in opera, 20 tavolette.",
+    "autore": "Bottega cremasca.",
+    "committenza": "Ignota.",
+    "soggetto": "Stemmi, ritratti, animali.",
+    "iconografia": "Chi entrava trovava già sopra la testa il campionario che avrebbe rivisto, più ricco, nel salone.",
+    "cronologia": "XV secolo",
+    "da": 1450,
+    "a": 1499,
+    "fonti": "Turismo Crema, pagina «Palazzo della Provincia».",
+    "bib": [
+     "L. Ceserani Ermentini, *Tavolette rinascimentali. Un fenomeno di costume a Crema*, Crema 1999.",
+     "M. Marubbi, *I soffitti dipinti a Cremona e in Lombardia: origine e fortuna di una tipologia*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Via Matteotti 39: segnalato come proprietà privata.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chieri-casa-bertone",
+  "nome": "Casa Bertone",
+  "comune": "Chieri",
+  "prov": "TO",
+  "regione": "Piemonte",
+  "lat": 45.0118,
+  "lon": 7.8235,
+  "approx": true,
+  "kq": "casa Bertone Chieri via Visca soffitto ligneo dipinto",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala magna: soffitto con stemmi e bestiario",
+    "collocazione": "Chieri, via Visca 4, antica sala magna; soffitto in opera in un negozio.",
+    "autore": "Maestranze chieresi dei Fantini.",
+    "committenza": "Giovanardo Bertone, giurista e consigliere dei duchi di Savoia.",
+    "soggetto": "Stemmi Bertone e delle famiglie alleate; animali, ibridi e chimere; scene morali.",
+    "iconografia": "L'araldica racconta le alleanze matrimoniali del padrone di casa, il bestiario fa il controcanto: il cavallo con le zampe davanti a forma di mani umane ha dato il titolo allo studio dedicato al soffitto, Quando i cavalli avevano le mani.",
+    "cronologia": "1455–1460 circa",
+    "da": 1455,
+    "a": 1460,
+    "fonti": "Piemonteis.org, «Itinerario a Chieri: da casa Bertone alla chiesa di San Giorgio Martire»; titolo del volume di Donato.",
+    "bib": [
+     "*Quando i cavalli avevano le mani. Il soffitto quattrocentesco di Giovanardo Bertone a Chieri*, a cura di G. Donato, Chieri 2018.",
+     "A. Mignozzetti, *Chieri. I monumenti, gli artisti*, 2016.",
+     "L.C. Gentile, *Plafonds peints médiévaux en Piémont*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021.",
+     "*Cieli dipinti. Soffitti lignei nell’Europa meridionale fra Medioevo e Rinascimento*, a cura di M. d’Arcano Grattoni e F. Fratta de Tomas, Cinisello Balsamo 2023."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Nei locali di un'attività commerciale.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "virtu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pavarolo-castello",
+  "nome": "Castello di Pavarolo",
+  "comune": "Pavarolo",
+  "prov": "TO",
+  "regione": "Piemonte",
+  "lat": 45.07,
+  "lon": 7.836,
+  "approx": true,
+  "kq": "castello di Pavarolo soffitto dipinto",
+  "tipo": "castello",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto: scudi d'Europa, chimere e saltimbanchi",
+    "collocazione": "Pavarolo, castello, piano nobile, in origine un'unica sala; soffitto in opera, 138 formelle su sette travi.",
+    "autore": "Attribuito al Maestro di Montiglio.",
+    "committenza": "Probabilmente i Balbo di Chieri, ramo Signorini.",
+    "soggetto": "Stemmi Angiò, Visconti, della Scala, Savoia, conti del Tirolo e famiglie chieresi; giullari, musici, amanti, cacciatori; scimmia che fila, mondo alla rovescia; draghi, sirena, cammello.",
+    "iconografia": "I signori di Pavarolo si collocano, a colpi di scudi, tra le grandi casate d'Europa e del Nord Italia, dai Visconti ai conti del Tirolo. Fra uno stemma e l'altro si affaccia un mondo scherzoso da margine di manoscritto: una scimmia filatrice, un vescovo benedicente, un vecchio che si scalda i piedi, figura di febbraio. Mancano del tutto duelli e giostre, di norma immancabili.",
+    "cronologia": "1350–1360 circa",
+    "da": 1350,
+    "a": 1360,
+    "fonti": "L.C. Gentile 2019 (dall'abstract); sito del castello di Pavarolo; Comune di Pavarolo, Giornate FAI 2024, per l'attribuzione.",
+    "bib": [
+     "L.C. Gentile, *Scudi, chimere e saltimbanchi: il soffitto trecentesco del castello di Pavarolo*, in “Studi Piemontesi”, 48, 2019.",
+     "L.C. Gentile, *Plafonds peints médiévaux en Piémont*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021.",
+     "*Cieli dipinti. Soffitti lignei nell’Europa meridionale fra Medioevo e Rinascimento*, a cura di M. d’Arcano Grattoni e F. Fratta de Tomas, Cinisello Balsamo 2023."
+    ],
+    "extra": [
+     "Scoperto una ventina d'anni prima dello studio di Gentile, sotto calce e controsoffitto; conservato per due terzi. La calce ha quasi cancellato gli azzurri. È uno dei pochi soffitti piemontesi del Trecento."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Su prenotazione",
+    "visita": "Dimora privata: aperture straordinarie e visite guidate.",
+    "foto": [
+     {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Pavarolo_-_Castello_-_2024-09-28_08-12-07_009.JPEG/960px-Pavarolo_-_Castello_-_2024-09-28_08-12-07_009.JPEG",
+      "didascalia": "Il castello di Pavarolo, veduta esterna",
+      "crediti": "Simona Gallina / Wikimedia Commons, CC BY-SA 4.0"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "bestiario",
+     "musica",
+     "amore",
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "faenza-casa-corso-saffi",
+  "nome": "Casa in corso Saffi (soffitto Manfredi)",
+  "comune": "Faenza",
+  "prov": "RA",
+  "regione": "Emilia-Romagna",
+  "lat": 44.288,
+  "lon": 11.8835,
+  "approx": true,
+  "kq": "Faenza corso Saffi soffitto ligneo Pinacoteca sala Manfredi",
+  "tipo": "casa",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto con imprese di Galeotto Manfredi",
+    "collocazione": "Da una casa in corso Saffi; acquistato nel 1920 e rimontato nella sala Manfredi della Pinacoteca comunale, 66 tavolette (555 × 614 cm).",
+    "autore": "Bottega faentina.",
+    "committenza": "Forse Galeotto Manfredi, signore di Faenza, per il suo barbiere Jacopo da Ferrara (ipotesi di Tambini).",
+    "soggetto": "Stemma Manfredi, palma di Galeotto con la sega dei Bentivoglio; motti in latino e tedesco; cani a caccia, delfini, draghi, uomini-tartaruga, centauri; coppie di amanti.",
+    "iconografia": "La palma fiorita di Galeotto unita alla sega bentivolesca celebra le nozze con Francesca Bentivoglio, finite nel sangue: nel 1488 il signore fu assassinato. Attorno, motti in latino e uno in tedesco, «Wan ich mach», e una fauna bizzarra. Anna Tambini pensa alla casa con bottega che Galeotto comprò nel 1486 per donarla al suo barbiere.",
+    "cronologia": "1480 circa; 1482–1488 per Tambini",
+    "da": 1480,
+    "a": 1488,
+    "fonti": "Pinacoteca comunale di Faenza, scheda «Soffitto ligneo».",
+    "bib": [
+     "A. Tambini, in *Storia delle arti figurative a Faenza*, III, Faenza 2009, pp. 222-226, 231.",
+     "S. Casadei, *Pinacoteca di Faenza*, Bologna 1991, p. 39."
+    ],
+    "extra": [
+     "Soffitti simili sono ricordati in casa Ragnoli e casa Bertolazzi a Faenza, da schedare. Restauro concluso nel 2026."
+    ],
+    "motivo": "araldica",
+    "visitabile": "Sì",
+    "visita": "Pinacoteca comunale di Faenza, sala Manfredi.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "amore",
+     "bestiario",
+     "caccia"
     ]
    }
   ]
