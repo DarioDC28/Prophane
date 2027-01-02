@@ -11609,8 +11609,7 @@
     ],
     "extra": [
      "Cozzi 2006: monografia sui due cicli scoperti e restaurati tra il 1965 e il 1969; nella sala del primo piano l'autrice riconosce, dal Tristano veneto, il Viaggio per mare di Tristano e Isotta spinto dalla tempesta sull'Isola dei Giganti e, sulla parete adiacente, il Torneo d'Irlanda tra Tristano e Palamede alla presenza di Isotta e Branguina; discute anche le pettenelle dipinte del soffitto e gli altri soffitti tardogotici pordenonesi.",
-     "Per Meneghetti il ciclo, ispirato al Tristan en prose, non va oltre il 1380, e la sua presenza si spiega con l'appartenenza di Pordenone agli Asburgo.",
-     "Un soffitto con draghi, pappagalli e motivi vegetali, di fine XIV–inizio XV secolo, è ancora in opera nel palazzo (Fratta 2014-2015, cat. 10)."
+     "Per Meneghetti il ciclo, ispirato al Tristan en prose, non va oltre il 1380, e la sua presenza si spiega con l'appartenenza di Pordenone agli Asburgo."
     ],
     "motivo": "amore",
     "visitabile": "Sì",
@@ -11703,13 +11702,51 @@
     "motivo": "racconto",
     "visitabile": "Sì",
     "visita": "Museo civico d'arte di Pordenone, palazzo Ricchieri.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/pordenone-palazzo-ricchieri/piramo-tisbe.jpg",
+      "didascalia": "Storia di Piramo e Tisbe",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 218"
+     }
+    ],
     "perduto": false,
     "temi": [
      "novella",
      "amore",
      "bestiario",
      "antico"
+    ]
+   },
+   {
+    "nome": "Soffitto del primo piano: draghi e pappagalli",
+    "collocazione": "Pordenone, palazzo Ricchieri, sala affrescata del primo piano; soffitto in opera, sette pettenelle originali.",
+    "autore": "Ignoto.",
+    "committenza": "Famiglia Ricchieri.",
+    "soggetto": "Draghi dai colli intrecciati, pappagalli affrontati o di spalle, motivi vegetali entro archi trilobi.",
+    "iconografia": "Le losanghe rosse e azzurre dei listelli sono le stesse che incorniciano gli affreschi della sala: pareti e soffitto furono pensati insieme. Il resto delle tavolette è rifacimento degli anni Sessanta del Novecento.",
+    "cronologia": "Fine del XIV–inizio del XV secolo",
+    "da": 1380,
+    "a": 1410,
+    "fonti": "Fratta 2014-2015, cat. 10, pp. 330-331.",
+    "bib": [
+     "F. Fratta, *“Cum figuris et armis”: soffitti lignei in Friuli fra tardo Gotico e primo Rinascimento*, tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, cat. 10.",
+     "E. Cozzi, *Tristano e Isotta in palazzo Ricchieri a Pordenone. Gli affreschi gotici di soggetto cavalleresco e allegorico*, Pordenone 2006."
+    ],
+    "extra": [],
+    "motivo": "frammenti",
+    "visitabile": "Sì",
+    "visita": "Museo civico d'arte, palazzo Ricchieri.",
+    "foto": [
+     {
+      "src": "img/pordenone-palazzo-ricchieri/soffitto-draghi.jpg",
+      "didascalia": "Pappagalli, motivi vegetali e draghi dai colli intrecciati",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 331"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "bestiario",
+     "fregi"
     ]
    }
   ],
@@ -30823,7 +30860,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Collezione privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/udine-palazzo-vanni-degli-onesti/dialoghi.jpg",
+      "didascalia": "Scene di corteggiamento e conversazione",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 323"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -30855,7 +30898,18 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Collezione privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/udine-palazzo-vanni-degli-onesti/cavalieri-1.jpg",
+      "didascalia": "Cavalieri in giostra e in battaglia",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 245"
+     },
+     {
+      "src": "img/udine-palazzo-vanni-degli-onesti/cavalieri-2.jpg",
+      "didascalia": "Giochi guerreschi fra cavalieri",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 246"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -30906,7 +30960,18 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Palazzo privato.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/udine-palazzo-de-brandis/dame.jpg",
+      "didascalia": "Dame, musici e stemma Moises",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 317"
+     },
+     {
+      "src": "img/udine-palazzo-de-brandis/giochi-arme.jpg",
+      "didascalia": "Duelli con spada e boccoliere",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 318"
+     }
+    ],
     "perduto": false,
     "temi": [
      "caccia",
@@ -30974,7 +31039,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Sede dell'Università degli Studi di Udine.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/udine-palazzo-caiselli/soffitto.jpg",
+      "didascalia": "Il soffitto con le pettenelle",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 28"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -31014,7 +31085,13 @@
     "motivo": "araldica",
     "visitabile": "No",
     "visita": "Edificio privato.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/udine-casa-beltrame/stemmi.jpg",
+      "didascalia": "Stemmi Cergneu di Brazzà e Savorgnan",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 354"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -31108,7 +31185,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Collezione privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/cividale-casa-bront/scene.jpg",
+      "didascalia": "Cacce, lotta con il leone e suonatori",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 313"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -31156,7 +31239,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Palazzo privato.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/cividale-palazzo-de-nordis-fontana/figure.jpg",
+      "didascalia": "Mezze figure, uccello e lupo",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 258"
+     }
+    ],
     "perduto": false,
     "temi": [
      "virtu",
@@ -31281,7 +31370,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "Edificio scolastico.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/cividale-palazzo-de-claricini/soffitto.jpg",
+      "didascalia": "Il soffitto",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 352"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -31324,7 +31419,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/cividale-palazzo-de-puppi/soffitto.jpg",
+      "didascalia": "Il soffitto",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 349"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica"
@@ -31367,7 +31468,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "La sala risulta occupata da un ristorante.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/cividale-palazzo-formentini/vino.jpg",
+      "didascalia": "Pigiatura, spillatura e vendita del vino; uccello",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 344"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -31412,7 +31519,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Collezione privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/cividale-palazzo-boiani/ritratti.jpg",
+      "didascalia": "Teste e busti entro ghirlande",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 373"
+     }
+    ],
     "perduto": false,
     "temi": [
      "antico"
@@ -31454,7 +31567,13 @@
     "motivo": "araldica",
     "visitabile": "Da verificare",
     "visita": "",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/cividale-palazzo-de-brandis/soffitto.jpg",
+      "didascalia": "Il soffitto",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 358"
+     }
+    ],
     "perduto": false,
     "temi": [
      "araldica",
@@ -31498,7 +31617,13 @@
     "motivo": "corte",
     "visitabile": "No",
     "visita": "Collezione privata.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/venzone-palazzo-moretti/scene.jpg",
+      "didascalia": "Dame e cavalieri, re, cacce",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 308"
+     }
+    ],
     "perduto": false,
     "temi": [
      "amore",
@@ -31601,7 +31726,13 @@
     "motivo": "nave",
     "visitabile": "Sì",
     "visita": "Museo civico d'arte di Pordenone, palazzo Ricchieri.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/pordenone-palazzo-barzan/scene.jpg",
+      "didascalia": "Battaglia, torneo, viaggio per mare, lotta con il drago",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 305"
+     }
+    ],
     "perduto": false,
     "temi": [
      "arturiano",
@@ -32364,29 +32495,63 @@
   "wikidata": "",
   "ambienti": [
    {
-    "nome": "Soffitto con bestiario",
+    "nome": "Soffitto del pianterreno: favole e mondo alla rovescia",
     "collocazione": "Viadana, palazzo Avigni, soffitto in opera.",
     "autore": "Bottega viadanese.",
     "committenza": "Ambiente legato al marchesato dei Gonzaga.",
-    "soggetto": "Animali, un drago, un mostro dal volto umano.",
-    "iconografia": "Draghi e ibridi dal volto umano occupano le tavolette al posto degli stemmi, che altrove dominano. È il tratto che distingue i soffitti di Viadana: un bestiario quasi puro, studiato da Roberta Aglio per i suoi modelli lontani.",
-    "cronologia": "Prima metà del XV secolo (Marubbi); metà del secolo per i primi studi",
+    "soggetto": "Volpe e cicogna, lepre che insegue il cane, asino che frusta un uomo aggiogato, cavallo imbizzarrito e belva, gallo che vince la volpe, duello con piccoli scudi; un drago e un mostro dal volto umano.",
+    "iconografia": "L'asino impugna la frusta e l'uomo cammina a quattro zampe; la lepre insegue il cane. Accanto, in due tavolette, la favola di Esopo: la volpe serve la cena nel piatto piano, la cicogna ricambia con il vaso dal collo stretto. Le stesse scene tornano a Bellinzona e a Carcassonne, e Vera Segre le lega al carnevale.",
+    "cronologia": "1450 circa (Segre); prima metà del XV secolo (Marubbi)",
     "da": 1400,
     "a": 1460,
-    "fonti": "Marubbi 2021 e Aglio 2013 (da abstract ed estratti in rete).",
+    "fonti": "Segre 2016, pp. 12, 18-25, 30-31; Marubbi 2021 e Aglio 2013 (da estratti in rete).",
     "bib": [
      "R. Aglio, *I soffitti di Viadana: storie di animali e di iconografie lontane*, in “Vitelliana”, 8, 2013, pp. 11-42.",
      "M. Marubbi, *I soffitti dipinti a Cremona e in Lombardia: origine e fortuna di una tipologia*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021.",
-     "*Storie di animali e di iconografie lontane*, atti dell’incontro (Viadana 2017), Viadana 2018."
+     "*Storie di animali e di iconografie lontane*, atti dell’incontro (Viadana 2017), Viadana 2018.",
+     "V. Segre, *Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, da Bellinzona a Carcassonne*, in “Archivio Storico Ticinese”, 159, 2016, pp. 4-35."
     ],
     "extra": [],
-    "motivo": "frammenti",
+    "motivo": "racconto",
     "visitabile": "Da verificare",
     "visita": "Accesso da verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/viadana-palazzo-avigni/asino-uomo.jpg",
+      "didascalia": "L'asino frusta l'uomo messo al giogo",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 25, ill. 56"
+     },
+     {
+      "src": "img/viadana-palazzo-avigni/volpe-cicogna-1.jpg",
+      "didascalia": "La volpe e la cicogna: la cena nel piatto",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 21, ill. 48-49"
+     },
+     {
+      "src": "img/viadana-palazzo-avigni/volpe-cicogna-2.jpg",
+      "didascalia": "La volpe e la cicogna: la cena nel vaso",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 21, ill. 48-49"
+     },
+     {
+      "src": "img/viadana-palazzo-avigni/lepre-cane.jpg",
+      "didascalia": "La lepre rincorre il cane",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 21, ill. 50"
+     },
+     {
+      "src": "img/viadana-palazzo-avigni/cavallo.jpg",
+      "didascalia": "Cavallo imbizzarrito",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 25, ill. 57-58"
+     },
+     {
+      "src": "img/viadana-palazzo-avigni/orso.jpg",
+      "didascalia": "La belva che spaventa il cavallo (orso o cane)",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 25, ill. 57-58"
+     }
+    ],
     "perduto": false,
     "temi": [
-     "bestiario"
+     "bestiario",
+     "novella",
+     "giochi"
     ]
    }
   ]
@@ -32409,33 +32574,41 @@
     "collocazione": "Viadana, palazzo Gardani, soffitto in opera.",
     "autore": "Bottega viadanese.",
     "committenza": "Ambiente legato al marchesato dei Gonzaga.",
-    "soggetto": "Animali reali e fantastici.",
+    "soggetto": "Animali fantastici e ibridi: un mostro alato dal volto umano barbuto, una fiera cornuta con ali fiammeggianti; un uccello che estrae un verme dal corpo di un uomo.",
     "iconografia": "Secondo bestiario dipinto di Viadana, compagno di quello di palazzo Avigni. La Società Storica Viadanese vi collega una pittura con due figure dal corpo di bestia che si sfidano a colpi di libri: le sillabe rimandano ai Distici di Catone, «Vergilium legito», e i due volumi sarebbero le Georgiche di Virgilio e l'Arte di amare di Ovidio.",
-    "cronologia": "XV secolo",
-    "da": 1400,
-    "a": 1499,
-    "fonti": "Aglio 2013 (da estratti in rete); Società Storica Viadanese, pagina iniziale del sito, per la pittura con i libri.",
+    "cronologia": "1450–1460 circa (Aglio)",
+    "da": 1450,
+    "a": 1460,
+    "fonti": "Aglio 2025, pp. 110-111 e fig. 2; Segre 2016, p. 15; Aglio 2013 (da estratti); Società Storica Viadanese, sito, per la pittura con i libri.",
     "bib": [
      "R. Aglio, *I soffitti di Viadana: storie di animali e di iconografie lontane*, in “Vitelliana”, 8, 2013, pp. 11-42.",
      "M. Marubbi, *I soffitti dipinti a Cremona e in Lombardia: origine e fortuna di una tipologia*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021.",
-     "*Storie di animali e di iconografie lontane*, atti dell’incontro (Viadana 2017), Viadana 2018."
+     "*Storie di animali e di iconografie lontane*, atti dell’incontro (Viadana 2017), Viadana 2018.",
+     "R. Aglio, *Un esempio di dispersione e di difficile contestualizzazione artistica: le tavole da soffitto di palazzo Secco Pastore a San Martino Gusnago* (*Mantova*), in “Ricerche di S/Confine”, Dossier 9, 2025, pp. 106-118.",
+     "V. Segre, *Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, da Bellinzona a Carcassonne*, in “Archivio Storico Ticinese”, 159, 2016, pp. 4-35."
     ],
     "extra": [
-     "Da verificare: il sito della Società Storica non dice in quale edificio si trovi la pittura con i due libri né la data."
+     "Da verificare: il sito della Società Storica non dice in quale edificio si trovi la pittura con i due libri né la data.",
+     "Per Aglio le tavolette mantovane anteriori al terzo quarto del Quattrocento mostrano animali e ibridi; gli ornati all'antica e gli stemmi si diffondono dopo l'arrivo di Mantegna a Mantova nel 1460."
     ],
     "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "Accesso da verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/viadana-palazzo-gardani/ibrido.jpg",
+      "didascalia": "Ibrido alato dal volto umano",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 111, fig. 2 (CC BY-NC-ND 4.0)"
+     },
+     {
+      "src": "img/viadana-palazzo-gardani/fiera.jpg",
+      "didascalia": "Fiera cornuta dalle ali fiammeggianti",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 111, fig. 2 (CC BY-NC-ND 4.0)"
+     }
+    ],
     "perduto": false,
     "temi": [
      "bestiario"
-    ],
-    "vedi": [
-     {
-      "t": "Foto del soffitto (RCPPM)",
-      "url": "https://rcppm.org/blog/1-palazzo-gardani/"
-     }
     ]
    }
   ]
@@ -32455,7 +32628,7 @@
   "ambienti": [
    {
     "nome": "Sale di San Faustino e di San Giovita: soldati e antenati",
-    "collocazione": "Brescia, palazzo della Mercanzia: sala di San Faustino al piano terra e sala di San Giovita al primo piano.",
+    "collocazione": "Brescia, palazzo della Mercanzia: sala di San Faustino e sala di San Giovita, su due piani.",
     "autore": "Bottega bresciana.",
     "committenza": "Ignota; ricorre il motivo della bilancia.",
     "soggetto": "Soldati in lotta su fondi blu e rossi; re medievali, il sofista Gorgia, Orazio e Ovidio; stemmi e ritratti virili.",
@@ -32859,7 +33032,7 @@
      "P.V. Begni Redona *et alii*, *Tavolette lignee a Salò. Percorsi nella pittura 1475-1513*, Salò 2002."
     ],
     "extra": [
-     "A Salò restano altri due cicli, entrambi del Cinquecento secondo la stessa scheda: 52 tavolette dalla sala dei Provveditori nel palazzo della Magnifica Patria e 66 nella canonica del Duomo."
+     "A Salò restano altri due cicli: le 52 tavolette dalla sala dei Provveditori, schedate a parte, e le 66 della canonica del Duomo, del primo decennio del Cinquecento."
     ],
     "motivo": "frammenti",
     "visitabile": "No",
@@ -32942,27 +33115,60 @@
     "collocazione": "Dal palazzo di San Martino Gusnago; tavolette divise fra il Metropolitan Museum di New York (inv. 05.2.1-12), il Victoria and Albert Museum di Londra (inv. 663-668.1904) e raccolte private.",
     "autore": "Bottega bresciana influenzata da Foppa, Butinone e Zenale («Maestro di San Martino»).",
     "committenza": "Francesco Secco, condottiero dei Gonzaga, marito di Caterina Gonzaga.",
-    "soggetto": "Teste maschili e femminili di profilo e di tre quarti entro archi a lacunari, con ghirlande e tondi.",
-    "iconografia": "Ogni volto si affaccia da un arco dipinto in prospettiva, come da una finestra: una donna velata, un uomo con il turbante, un giovane con le lettere «RE» sul cappello. Francesco Secco dovette fuggire da Mantova nel 1491, accusato di tradimento, e perse il palazzo. Nel 1882-1883 il collezionista Henry Willett comprò a Brescia 44 tavolette, poi sparse fra Londra e l'America.",
+    "soggetto": "Teste maschili e femminili di profilo e di tre quarti entro archi a lacunari, fra cui un doge.",
+    "iconografia": "Ogni volto si affaccia da un arco dipinto in prospettiva, come da una finestra: cortigiani in berretto, una donna velata, un uomo con il turbante. C'è anche un doge, soggetto mai visto nei soffitti mantovani: per Roberta Aglio si spiega con Francesco Secco, garante del passaggio dei Gonzaga dalla parte di Venezia. Nel 1491 Secco fuggì, accusato di tradimento, e perse il palazzo.",
     "cronologia": "Entro il 1491",
     "da": 1478,
     "a": 1491,
-    "fonti": "Aglio 2025; identificazione dei soggetti dalle fotografie del Metropolitan Museum.",
+    "fonti": "Aglio 2025; soggetti delle singole teste dalle fotografie.",
     "bib": [
      "R. Aglio, *Un esempio di dispersione e di difficile contestualizzazione artistica: le tavole da soffitto di palazzo Secco Pastore a San Martino Gusnago* (*Mantova*), in “Ricerche di S/Confine”, Dossier 9, 2025, pp. 106-118.",
      "F. Zeri, E. Gardner, *The Metropolitan Museum of Art. Italian Paintings. North Italian School*, New York 1986, pp. 72-74.",
      "M. Vignoli, *Storia e architettura del palazzo Secco-Pastore*, in *Dal castello al palazzo*, 1997, pp. 43-76.",
      "W. Terni de Gregory, *Pittura artigiana lombarda del Rinascimento*, Milano 1958.",
      "J. Pope-Hennessy, *in “The Burlington Magazine”, 76*, 1940, p. 31.",
-     "A.H. Church, *The Master of San Martino di Gusnago*, in “The Portfolio”, 1884, pp. 35-37."
+     "A.H. Church, *The Master of San Martino di Gusnago*, in “The Portfolio”, 1884, pp. 35-37.",
+     "R. Aglio, *Il soffitto di palazzo Secco-Pastore a San Martino Gusnago* (*Mantova*) *e la dispersione delle tavolette lignee tra XIX e XX secolo*, in *Storie di animali e di iconografie lontane*, a cura di M. Bourin, M. Marubbi, G. Milanesi, Viadana 2018, pp. 181-232.",
+     "M. Dolci, *Congiure e misteri alla corte dei Gonzaga. Il processo a Francesco Secco*, Mantova 2017."
     ],
     "extra": [
-     "Attribuzioni passate: Bramantino (1905), Floriano Ferramola (Pope-Hennessy 1940). Terni de Gregory datava la serie al 1510-1520, seguita da Zeri; Aglio la riporta entro la fuga di Secco nel 1491."
+     "Attribuzioni passate: Bramantino (1905), Floriano Ferramola (Pope-Hennessy 1940). Terni de Gregory datava la serie al 1510-1520, seguita da Zeri; Aglio la riporta entro la fuga di Secco nel 1491.",
+     "Nel 1882-1883 il collezionista Henry Willett comprò a Brescia 44 pannelli tolti dal palazzo; alla sua morte, nel 1905, si dispersero fra Londra e gli Stati Uniti. Due sono nella collezione Zeri di Mentana."
     ],
     "motivo": "corte",
     "visitabile": "Da verificare",
     "visita": "Verificare l'esposizione al Metropolitan e al Victoria and Albert.",
     "foto": [
+     {
+      "src": "img/san-martino-gusnago-palazzo-secco-pastore/vam-2.jpg",
+      "didascalia": "Uomo con cappello nero e veste a righe",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 107, fig. 1 (CC BY-NC-ND 4.0)"
+     },
+     {
+      "src": "img/san-martino-gusnago-palazzo-secco-pastore/vam-1.jpg",
+      "didascalia": "Uomo con cuffia e cappello, veste di broccato",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 107, fig. 1 (CC BY-NC-ND 4.0)"
+     },
+     {
+      "src": "img/san-martino-gusnago-palazzo-secco-pastore/vam-3.jpg",
+      "didascalia": "Giovane dai lunghi capelli con berretto",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 107, fig. 1 (CC BY-NC-ND 4.0)"
+     },
+     {
+      "src": "img/san-martino-gusnago-palazzo-secco-pastore/vam-4.jpg",
+      "didascalia": "Giovane con veste rossa",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 107, fig. 1 (CC BY-NC-ND 4.0)"
+     },
+     {
+      "src": "img/san-martino-gusnago-palazzo-secco-pastore/vam-5.jpg",
+      "didascalia": "Giovane con lettere sul cappello",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 107, fig. 1 (CC BY-NC-ND 4.0)"
+     },
+     {
+      "src": "img/san-martino-gusnago-palazzo-secco-pastore/vam-6.jpg",
+      "didascalia": "Giovane con berretto nero e veste a fasce",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 107, fig. 1 (CC BY-NC-ND 4.0)"
+     },
      {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Twelve_Heads_MET_ep05.2.10.bw.R.jpg/960px-Twelve_Heads_MET_ep05.2.10.bw.R.jpg",
       "didascalia": "Giovane dai lunghi capelli, con le lettere «RE» sul cappello",
@@ -32999,6 +33205,34 @@
      "dinastia",
      "antico"
     ]
+   },
+   {
+    "nome": "Sala del pianterreno: fregio con lo stemma Secco-Aragona",
+    "collocazione": "San Martino Gusnago, palazzo Secco Pastore, una sala a pianterreno.",
+    "autore": "Ignoto.",
+    "committenza": "Francesco Secco.",
+    "soggetto": "Fregio con lo stemma Secco inquartato con quello degli Aragona.",
+    "iconografia": "Lo stemma racconta una promozione: nel 1478 il re di Napoli concesse a Francesco Secco di unire al proprio scudo le armi d'Aragona, e il condottiero le fece dipingere in casa. È il termine da cui datare la decorazione.",
+    "cronologia": "1478–1491",
+    "da": 1478,
+    "a": 1491,
+    "fonti": "Aglio 2025, p. 109.",
+    "bib": [
+     "R. Aglio, *Un esempio di dispersione e di difficile contestualizzazione artistica: le tavole da soffitto di palazzo Secco Pastore a San Martino Gusnago* (*Mantova*), in “Ricerche di S/Confine”, Dossier 9, 2025, pp. 106-118.",
+     "M. Vignoli, *Storia e architettura del palazzo Secco-Pastore*, in *Dal castello al palazzo*, 1997, pp. 43-76.",
+     "M. Dolci, *Congiure e misteri alla corte dei Gonzaga. Il processo a Francesco Secco*, Mantova 2017."
+    ],
+    "extra": [],
+    "motivo": "araldica",
+    "visitabile": "Da verificare",
+    "visita": "Accesso da verificare.",
+    "foto": [],
+    "perduto": false,
+    "temi": [
+     "araldica",
+     "dinastia",
+     "fregi"
+    ]
    }
   ]
  },
@@ -33020,17 +33254,17 @@
     "collocazione": "Lagnasco, castello, sala degli Scudi al primo piano; soffitto in opera con 167 scudi.",
     "autore": "Bottega piemontese.",
     "committenza": "Probabilmente Gaspare Tapparelli, influente alla corte di Amedeo IX di Savoia.",
-    "soggetto": "Scudi dei Tapparelli e degli alleati; volpe e cicogna, volpe-frate che predica alle oche, topo che insegue il gatto, lepri che portano il cane, la pagliuzza e la trave; albero dei falli, donna che pesca falli.",
+    "soggetto": "Scudi dei Tapparelli e degli alleati; danza, duello con piccoli scudi, cavalcata alla rovescia su un caprone; volpe-frate che predica a oche e galline, volpe e cicogna, pagliuzza e trave; elefante, cavaliere e lumaca, pesci pescati a terra; albero dei falli e pesca di falli.",
     "iconografia": "Le alleanze dei Tapparelli sfilano negli scudi; fra l'uno e l'altro, su fondo rosso, il mondo gira al contrario. Una dama scuote col bastone un albero carico di falli e le compagne li raccolgono in un paniere: il tema è lo stesso della Fonte dell'Abbondanza a Massa Marittima, ma qui senza litigi. Vera Segre lo riconduce al carnevale, non alla stregoneria.",
     "cronologia": "1465–1470 circa",
     "da": 1465,
     "a": 1475,
-    "fonti": "S. Lincos, G. Stilo, «Il mistero dell'albero dei falli di Lagnasco», Query Online, 3 settembre 2026 (da Debernardi e Gentile 2024 e Segre 2016); Mondi Medievali per il numero degli scudi.",
+    "fonti": "Segre 2016, pp. 10-14, 17-21, 27, 30, 32; S. Lincos, G. Stilo, «Il mistero dell'albero dei falli di Lagnasco», Query Online, 3 settembre 2026, per datazione e committenza; Mondi Medievali per il numero degli scudi.",
     "bib": [
      "L. Debernardi, L.C. Gentile, *Mostri, scudi, mondo alla rovescia. Immaginario e politica alla fine del Medioevo nei soffitti dipinti del castello di Lagnasco*, Cuneo 2024.",
      "L.C. Gentile, *Plafonds peints médiévaux en Piémont*, in *De l’Aragon au Frioul. Esquisse d’une géographie des plafonds peints médiévaux*, Paris 2021.",
-     "V. Segre, *Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, da Bellinzona a Carcassonne*, in “Archivio Storico Ticinese”, 159, 2016, pp. 4 sgg.",
-     "G. Gritella, *Il rosso e l’argento. I castelli di Lagnasco: tracce di architetture e di storia dell’arte per il restauro*, Torino 2008."
+     "G. Gritella, *Il rosso e l’argento. I castelli di Lagnasco: tracce di architetture e di storia dell’arte per il restauro*, Torino 2008.",
+     "V. Segre, *Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, da Bellinzona a Carcassonne*, in “Archivio Storico Ticinese”, 159, 2016, pp. 4-35."
     ],
     "extra": [
      "Luisa Gentile studia altri due soffitti del castello: quello della sala del Camino nel castello di Ponente e quello, più fragile, della cosiddetta cucina, in origine sala nobile. I soggetti non sono descritti nelle fonti consultate."
@@ -33039,6 +33273,41 @@
     "visitabile": "Sì",
     "visita": "Castelli di Lagnasco, visite guidate: verificare i giorni di apertura.",
     "foto": [
+     {
+      "src": "img/lagnasco-castello/albero.jpg",
+      "didascalia": "L'albero dei falli: una dama lo scuote, le altre raccolgono",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 19, ill. 43"
+     },
+     {
+      "src": "img/lagnasco-castello/volpe-predica.jpg",
+      "didascalia": "La volpe travestita da frate predica a oche e galline",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 27, ill. 63"
+     },
+     {
+      "src": "img/lagnasco-castello/pagliuzza.jpg",
+      "didascalia": "La pagliuzza e la trave",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 27, ill. 62"
+     },
+     {
+      "src": "img/lagnasco-castello/cavalcata.jpg",
+      "didascalia": "Cavalcata alla rovescia su un caprone",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 21, ill. 51"
+     },
+     {
+      "src": "img/lagnasco-castello/danza.jpg",
+      "didascalia": "Danza, scudo e ibrido musicante",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 11, ill. 11"
+     },
+     {
+      "src": "img/lagnasco-castello/duello.jpg",
+      "didascalia": "Duello con piccoli scudi fra ibridi",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 13, ill. 18"
+     },
+     {
+      "src": "img/lagnasco-castello/pesca.jpg",
+      "didascalia": "La pesca dei falli",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 19, ill. 42"
+     },
      {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Lagnasco_Castelli_Tapparelli.JPG/960px-Lagnasco_Castelli_Tapparelli.JPG",
       "didascalia": "I castelli di Lagnasco, esterno",
@@ -33050,13 +33319,8 @@
      "araldica",
      "novella",
      "bestiario",
-     "dinastia"
-    ],
-    "vedi": [
-     {
-      "t": "Foto delle tavolette (Query Online)",
-      "url": "https://www.queryonline.it/2026/09/03/il-mistero-dellalbero-dei-falli-di-lagnasco/"
-     }
+     "giochi",
+     "musica"
     ]
    }
   ]
@@ -33153,10 +33417,10 @@
   "ambienti": [
    {
     "nome": "Soffitto con figure e animali fantastici",
-    "collocazione": "Udine, palazzo Manin; soffitto in opera, 98 pettenelle in origine, poche originali.",
+    "collocazione": "Udine, via Manin, portico di palazzo Manin; soffitto in opera, 98 pettenelle in origine, poche originali.",
     "autore": "Stessa bottega dei palazzi de Nordis Fontana e Formentini di Cividale (Fratta).",
     "committenza": "Probabilmente i Manin, con due stemmi.",
-    "soggetto": "Figure umane, animali fantastici, due stemmi Manin.",
+    "soggetto": "Figure umane e animali fantastici a monocromo bruno entro archi trilobi; due stemmi Manin.",
     "iconografia": "Terza prova di una bottega che lavorava fra Cividale e Udine: gli stessi tipi umani e le stesse bestie passano da una famiglia all'altra, cambiano solo gli stemmi.",
     "cronologia": "Seconda metà del XV secolo",
     "da": 1450,
@@ -33170,7 +33434,13 @@
     "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "Accesso da verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/udine-palazzo-manin/portico-1944.jpg",
+      "didascalia": "Il soffitto del portico in una fotografia del 1944",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 346"
+     }
+    ],
     "perduto": false,
     "temi": [
      "bestiario",
@@ -33211,11 +33481,235 @@
     "motivo": "frammenti",
     "visitabile": "Da verificare",
     "visita": "Accesso da verificare.",
-    "foto": [],
+    "foto": [
+     {
+      "src": "img/pordenone-palazzo-polacco-barbarich/soffitto.jpg",
+      "didascalia": "Il soffitto",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 334"
+     },
+     {
+      "src": "img/pordenone-palazzo-polacco-barbarich/animali.jpg",
+      "didascalia": "Drago e uccello",
+      "crediti": "Immagine tratta da F. Fratta, «Cum figuris et armis», tesi di dottorato, Università degli Studi di Udine, a.a. 2014-2015, p. 334"
+     }
+    ],
     "perduto": false,
     "temi": [
      "bestiario",
      "fregi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brescia-palazzo-brognoli-bonera",
+  "nome": "Palazzo Brognoli Bonera",
+  "comune": "Brescia",
+  "prov": "BS",
+  "regione": "Lombardia",
+  "lat": 45.5395,
+  "lon": 10.22,
+  "approx": true,
+  "kq": "palazzo Brognoli Bonera Brescia soffitto ligneo 1977",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto con busti alla moda",
+    "collocazione": "Brescia, palazzo Brognoli Bonera; indirizzo da verificare.",
+    "autore": "Bottega bresciana.",
+    "committenza": "Ignota.",
+    "soggetto": "Busti maschili e femminili entro archi a cassettoni, vestiti secondo la moda del tempo; alcuni in abiti orientali.",
+    "iconografia": "Una galleria di volti d'attualità: capelli lunghi, cappelli scuri, barbe folte. I pilastrini decorati sono gli stessi di palazzo Calzaveglia e di dodici tavolette oggi a palazzo Venezia a Roma: lo stesso repertorio girava fra le botteghe della città.",
+    "cronologia": "1470 circa",
+    "da": 1470,
+    "a": 1480,
+    "fonti": "Aglio 2025, pp. 113-114 e fig. 4.",
+    "bib": [
+     "*Un soffitto ligneo del ’400 a Brescia*, a cura di P.V. Begni Redona, Brescia 1977.",
+     "R. Aglio, *Un esempio di dispersione e di difficile contestualizzazione artistica: le tavole da soffitto di palazzo Secco Pastore a San Martino Gusnago* (*Mantova*), in “Ricerche di S/Confine”, Dossier 9, 2025, pp. 106-118."
+    ],
+    "extra": [],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Accesso da verificare.",
+    "foto": [
+     {
+      "src": "img/brescia-palazzo-brognoli-bonera/busto-1.jpg",
+      "didascalia": "Uomo barbuto dai lunghi capelli",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 114, fig. 4 (CC BY-NC-ND 4.0)"
+     },
+     {
+      "src": "img/brescia-palazzo-brognoli-bonera/busto-2.jpg",
+      "didascalia": "Vecchio dalla barba bianca",
+      "crediti": "Immagine tratta da R. Aglio, Un esempio di dispersione, in «Ricerche di S/Confine», Dossier 9, 2025, p. 114, fig. 4 (CC BY-NC-ND 4.0)"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "dinastia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "salo-palazzo-della-magnifica-patria",
+  "nome": "Palazzo della Magnifica Patria",
+  "comune": "Salò",
+  "prov": "BS",
+  "regione": "Lombardia",
+  "lat": 45.6062,
+  "lon": 10.5222,
+  "approx": true,
+  "kq": "Salò palazzo Provveditori tavolette lignee 2002",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Sala dei Provveditori: soffitto a tavolette (smontato)",
+    "collocazione": "Salò, palazzo della Magnifica Patria, dalla sala dei Provveditori veneti; 52 tavolette nella Civica Raccolta del Disegno ed esposte in Comune.",
+    "autore": "Bottega del «Maestro delle tavolette di Salò».",
+    "committenza": "Comunità della Riviera di Salò.",
+    "soggetto": "Volti dal tratto disegnato e solenne; soggetti da precisare sul catalogo del 2002.",
+    "iconografia": "Il palazzo era la sede del governo veneto sulla Riviera del Garda. Bonfadini riconosce nelle tavolette l'avvio di un linguaggio locale, fatto di volti ieratici e di segno netto, che lo stesso pittore porterà negli affreschi di Solarolo di Manerba.",
+    "cronologia": "Ottavo decennio del XV secolo (Bonfadini); entro il primo quarto del XVI (Catalogo generale)",
+    "da": 1470,
+    "a": 1499,
+    "fonti": "Bonfadini 2014, pp. 42, 48-49; Catalogo generale dei beni culturali, scheda 0303270165, per il numero delle tavolette.",
+    "bib": [
+     "P.V. Begni Redona *et alii*, *Tavolette lignee a Salò. Percorsi nella pittura 1475-1513*, Salò 2002.",
+     "P. Bonfadini, *Colori di legno. Soffitti con tavolette dipinte a Brescia e nel territorio* (*secoli XV-XVI*), Brescia 2005, pp. 78-81.",
+     "P. Bonfadini, *Preziosi frammenti di vita: soffitti lignei dipinti a Brescia e nel territorio fra metà Quattrocento e primi Cinquecento*, in “Commentari dell’Ateneo di Brescia per l’anno 2009”, 2014, pp. 41 sgg."
+    ],
+    "extra": [
+     "Le due datazioni non concordano: la mostra del 2002 abbracciava gli anni 1475-1513."
+    ],
+    "motivo": "corte",
+    "visitabile": "Da verificare",
+    "visita": "Verificare l'esposizione in Comune.",
+    "foto": [],
+    "perduto": false,
+    "temi": []
+   }
+  ]
+ },
+ {
+  "id": "bellinzona-palazzo-ghiringhelli",
+  "nome": "Palazzo Ghiringhelli, poi albergo della Cervia",
+  "comune": "Bellinzona",
+  "prov": "",
+  "regione": "Ticino (Svizzera)",
+  "lat": 46.1925,
+  "lon": 9.022,
+  "approx": true,
+  "kq": "Bellinzona albergo della Cervia soffitto Segre",
+  "tipo": "palazzo",
+  "wikidata": "",
+  "ambienti": [
+   {
+    "nome": "Soffitto del salone: il mondo alla rovescia (staccato)",
+    "collocazione": "Bellinzona, dal salone del palazzo Ghiringhelli, demolito nel 1970; carte dipinte staccate dalle tavolette, metà al Museo di Castelgrande e metà nei depositi dell'Ufficio dei beni culturali.",
+    "autore": "Ignoto.",
+    "committenza": "Famiglie di mercanti Ghiringhelli e Muggiasca.",
+    "soggetto": "280 tavolette: dodici scene del mondo alla rovescia, musici, putti, cacce, draghi e centauri, elefante con castello; ritratti di Francesco Sforza e Bianca Maria Visconti; Virtù, Trionfi, imperatori, Età dell'uomo.",
+    "iconografia": "Sopra il camino sfilavano i duchi di Milano; subito sotto il mondo si capovolgeva. L'uomo tira il carretto e l'asino lo guida, la volpe in saio predica alle oche che tengono il rosario nel becco, due giovani segano la trave che regge il soffitto. È la serie più ampia del tema prima delle stampe del Cinquecento: per Vera Segre viene dal carnevale e guarda ad Avignone e alla Linguadoca più che alla Lombardia.",
+    "cronologia": "Terzo quarto del XV secolo circa",
+    "da": 1450,
+    "a": 1480,
+    "fonti": "Segre 2016, pp. 4-6, 10-12, 22-35. La datazione è dedotta dai ritratti dei duchi (1450-1466) e dai confronti proposti dall'autrice, che in questo saggio non dà un anno.",
+    "bib": [
+     "V. Segre, *Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, da Bellinzona a Carcassonne*, in “Archivio Storico Ticinese”, 159, 2016, pp. 4-35.",
+     "V. Segre, *Il soffitto della Cervia di Bellinzona: interpretazione iconografica*, in “Zeitschrift für Schweizerische Archäologie und Kunstgeschichte”, 73, 2016, pp. 125-144.",
+     "V. Segre, *Il soffitto della Cervia. Ricerche riguardo alla committenza*, in “Archivio Storico Ticinese”, 156, 2014, pp. 22-33.",
+     "R. Cardani Vergani, *Soffitti dipinti del Quattrocento. Una scelta dal Cantone Ticino*, in *Soffitti lignei*, atti del convegno (Pavia 2001), a cura di L. Giordano, Pisa 2005, pp. 151-154.",
+     "V. Pini, *Mundus inversus. Il mondo alla rovescia quale tema iconografico in una dimora quattrocentesca*, in “I nostri monumenti storici”, 38, 1987, pp. 255-265."
+    ],
+    "extra": [
+     "In Ticino restano da schedare il soffitto di Massagno e quelli della casa del Negromante e del castello a Locarno (Segre 2016, p. 5)."
+    ],
+    "motivo": "racconto",
+    "visitabile": "Sì",
+    "visita": "Museo di Castelgrande, Bellinzona: metà delle carte è esposta.",
+    "foto": [
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/uomo-carro.jpg",
+      "didascalia": "L'uomo al giogo tira il carretto, l'asino lo guida",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 26, ill. 59"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/volpe-oche.jpg",
+      "didascalia": "La volpe predica alle oche con il rosario nel becco",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 27, ill. 61"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/predica.jpg",
+      "didascalia": "La predica alla rovescia",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 22, ill. 53"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/sega-1.jpg",
+      "didascalia": "Giovane che sega la trave (A41)",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 28-29, ill. 64-65"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/sega-2.jpg",
+      "didascalia": "Giovane che sega la trave (A42)",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 28-29, ill. 64-65"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/asino-bastone.jpg",
+      "didascalia": "L'asino bastona l'uomo davanti al mulino",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 24, ill. 54"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/cavallo.jpg",
+      "didascalia": "Il cavallo disarciona il cavaliere",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 24, ill. 55"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/povero-ricco.jpg",
+      "didascalia": "Il povero comanda il ricco",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 26, ill. 60"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/guinzaglio.jpg",
+      "didascalia": "L'uomo al guinzaglio",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 30, ill. 66"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/luccio.jpg",
+      "didascalia": "Il pesce fuor d'acqua",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 31, ill. 67"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/drago.jpg",
+      "didascalia": "Drago",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 32-33, ill. 68"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/elefante.jpg",
+      "didascalia": "Elefante con il castello",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 34-35, ill. 70"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/bombarda.jpg",
+      "didascalia": "Suonatore di bombarda",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 11, ill. 12-13"
+     },
+     {
+      "src": "img/bellinzona-palazzo-ghiringhelli/tromba.jpg",
+      "didascalia": "Suonatore di tromba",
+      "crediti": "Immagine tratta da V. Segre, Carnevale, giochi e trasgressione nei soffitti dipinti tardo-medievali, in «Archivio Storico Ticinese», 159, 2016, p. 11, ill. 12-13"
+     }
+    ],
+    "perduto": false,
+    "temi": [
+     "novella",
+     "giochi",
+     "musica",
+     "bestiario",
+     "virtu",
+     "dinastia"
     ]
    }
   ]
