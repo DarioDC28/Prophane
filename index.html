@@ -478,6 +478,7 @@ body.idxmode>section:not(#indici),body.idxmode>#cerca,body.idxmode>#regioni{disp
 #rep textarea{min-height:110px}
 .ok{color:#1f8a5b;font-weight:700}
 img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vedi{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}.vedi a{font-size:14px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:6px 0}
 .gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:16px -28px 0;padding:0 28px 6px}
 .gal figure{flex:none;scroll-snap-align:start;margin:0;width:min(78%,420px)}
 .gal button{display:block;border:0;padding:0;border-radius:14px;overflow:hidden;width:100%;cursor:zoom-in;background:var(--card)}
@@ -787,6 +788,7 @@ function sheet(s){
  const F=[['Autore',a.autore],['Committenza',a.committenza],['Soggetto',a.soggetto],['Iconografia',a.iconografia],['Collocazione',a.collocazione]];
  const vv=a.visitabile||'Da verificare',vc={'Sì':'#1f8a5b','Su prenotazione':'#b7791f','No':'#b8322a'}[vv]||'#6b7394';
  $('sheet').innerHTML=`<h3>${esc(a.nome)}</h3><p class="chron">${esc(a.cronologia)}</p>${(()=>{const T1=(a.temi||[]).map(k=>`<a href="#indici/t/${k}">${esc(TL[k]||k)}</a>`).join(''),P1=persOf(a).map(([k,key,n])=>`<a class="${k}" href="#indici/${k}/${key}" title="${k==='p'?'Artista o bottega':'Committente'}">${esc(n)}</a>`).join('');return T1||P1?`<div class="tags">${T1}${P1}</div>`:''})()}
+ ${(a.vedi||[]).length?`<p class="vedi">${a.vedi.map(v=>`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.t)}</a>`).join('')}</p>`:''}
  ${(a.foto||[]).length?`<div class="gal">${a.foto.map((f,j)=>`<figure><button data-lb="${j}" aria-label="Ingrandisci la fotografia"><img src="${esc(fsrc(f))}" alt="${esc(f.didascalia||a.nome)}" loading="lazy"></button><figcaption>${esc(f.didascalia||'')}${f.crediti?` <span>© ${esc(f.crediti)}</span>`:''}</figcaption></figure>`).join('')}</div>`:''}
  ${a.perduto?'<p class="warn lostw">Dipinto perduto: noto da documenti, fotografie, disegni o descrizioni.</p>':''}
  ${s.approx?'<p class="warn">Posizione del segnaposto approssimativa: ubicazione da verificare.</p>':''}
